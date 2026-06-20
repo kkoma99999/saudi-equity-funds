@@ -1,0 +1,143 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 4.69,
+  "ytdPct": 1.33,
+  "oneYearPct": -1.75,
+  "threeYearPct": 3.72,
+  "sinceInceptionPct": 9.67,
+  "navPerUnit": 82.34,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.64
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 8.25
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.17
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.91
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.96
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 6.36
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "weightPct": 4.15
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 90.95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 9.05
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 25.6
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 16.07
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 11.55
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 10.58
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 9.05
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 8.25
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 6.36
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 4.55
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 4.15
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 3.84
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1471720000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-10-14_17-13-41_Ar.pdf"
+}

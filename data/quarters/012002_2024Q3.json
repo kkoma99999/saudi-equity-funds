@@ -1,0 +1,88 @@
+{
+  "listingCode": "012002",
+  "internalId": "351",
+  "inceptionDate": "1992-08-05",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 7.74,
+  "ytdPct": 24.9,
+  "oneYearPct": 41.73,
+  "threeYearPct": 70.22,
+  "sinceInceptionPct": 1376.04,
+  "navPerUnit": 1476.0395,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.3
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "nameAr": "تكافل الراجحي",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغازات الوطنية",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Saudi Tadawul Group",
+      "nameAr": "المجموعة السعودية للأبحاث (تداول)",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "أنابيب السعودية",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Saudi Research and Media Group",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2046116952.43,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-14_15-27-19_Ar.pdf"
+}

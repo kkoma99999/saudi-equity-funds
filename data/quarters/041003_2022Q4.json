@@ -1,0 +1,117 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-05",
+  "returnPct": -7.32,
+  "ytdPct": -4.61,
+  "oneYearPct": -4.61,
+  "threeYearPct": 32.69,
+  "sinceInceptionPct": 272.83,
+  "navPerUnit": 372.8268,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 14.75
+    },
+    {
+      "nameEn": "Aramco",
+      "weightPct": 14.31
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 9.98
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.31
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Sipchem",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "SABIC Agri",
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "weightPct": 3.16
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 41.92
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 14.09
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.02
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 2.03
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Consumer",
+        "labelAr": "الاستهلاكي",
+        "pct": 4.92
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": "العقارات وصناديق الاستثمار العقاري",
+        "pct": 4.59
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 3.77
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4.04
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 854411647.35,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2023-01-05_14-20-15_Ar.pdf"
+}

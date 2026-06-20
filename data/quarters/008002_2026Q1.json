@@ -1,0 +1,88 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -0.54,
+  "ytdPct": -0.54,
+  "oneYearPct": -7.71,
+  "threeYearPct": 38.61,
+  "sinceInceptionPct": null,
+  "navPerUnit": 257.0154,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.54
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.21
+    },
+    {
+      "nameEn": "ALDREES PERTOLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 6.05
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.92
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "MAADEN MINING",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "ALMASANE ALKOBRA MINING",
+      "nameAr": "المصانع الكبرى للتعدين",
+      "weightPct": 3.78
+    },
+    {
+      "nameEn": "SAUDI GROUND SERVICES",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 3.64
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 177501753.17,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2026-04-14_16-43-25_Ar.pdf"
+}

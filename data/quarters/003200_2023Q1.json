@@ -1,0 +1,107 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-11",
+  "returnPct": 3.29,
+  "ytdPct": 3.29,
+  "oneYearPct": -14.3,
+  "threeYearPct": 120.17,
+  "sinceInceptionPct": null,
+  "navPerUnit": 418.5971,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 10.7
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.1
+    },
+    {
+      "nameEn": "Al Ahli Bank (NCB)",
+      "nameAr": null,
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Bank Al-Riyadh",
+      "nameAr": null,
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Sira",
+      "nameAr": "سيرا",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "SABIC (Agricultural)",
+      "nameAr": null,
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 43.7
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 16.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Industries",
+        "labelAr": null,
+        "pct": 7.6
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 10.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 28631596,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-04-11_15-55-43_En.pdf"
+}

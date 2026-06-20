@@ -1,0 +1,82 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-13",
+  "returnPct": -3.02,
+  "ytdPct": 23.92,
+  "oneYearPct": 23.92,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.1326,
+  "holdings": [
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.77
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "Ades Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "Alhassan Ghazi Shaker",
+      "nameAr": null,
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "Mouwasat Medical Srvc",
+      "nameAr": null,
+      "weightPct": 4.35
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 106733289.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-01-13_19-29-42_En.pdf"
+}

@@ -1,0 +1,117 @@
+{
+  "listingCode": "011044",
+  "internalId": "350",
+  "inceptionDate": "1998-06-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -3.64,
+  "ytdPct": -3.97,
+  "oneYearPct": -4.96,
+  "threeYearPct": 2.9,
+  "sinceInceptionPct": 11.03,
+  "navPerUnit": 17,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 19.17
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.11
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "weightPct": 3.65
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 3.53
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 3.27
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 32.02
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 17
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 8.83
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.86
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 7.61
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 7.26
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.97
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 5.34
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.11
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 893590000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-07-14_17-31-23_Ar.pdf"
+}

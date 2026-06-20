@@ -1,0 +1,123 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 8.77,
+  "ytdPct": 15.58,
+  "oneYearPct": 10.25,
+  "threeYearPct": 100.37,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.1587,
+  "holdings": [
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 12.3
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Tabuk Cement Co.",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 59
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 37275936.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2023-07-13_17-46-13_En.pdf"
+}

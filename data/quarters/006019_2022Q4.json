@@ -1,0 +1,133 @@
+{
+  "listingCode": "006019",
+  "internalId": "324",
+  "inceptionDate": "2004-05-01",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -5.67,
+  "ytdPct": 7.4,
+  "oneYearPct": 8.8,
+  "threeYearPct": 18.84,
+  "sinceInceptionPct": 372.02,
+  "navPerUnit": 47.23,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.76
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 9.92
+    },
+    {
+      "nameEn": "Saudi Basic Industries (SABIC)",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "Arabian Internet & Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 4.97
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "Nahdi Medical",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Alhammadi Holding",
+      "nameAr": "شركة الحمادي القابضة",
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Arabian Contracting Services",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 3.34
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 31.07
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.7
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الاستهلاكية",
+        "pct": 7.86
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.24
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.44
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": "التقنية",
+        "pct": 4.86
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 3.98
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 3.38
+      },
+      {
+        "labelEn": "Software & Technology Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 2.58
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2098273023.03,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2023-01-12_17-20-04_Ar.pdf"
+}

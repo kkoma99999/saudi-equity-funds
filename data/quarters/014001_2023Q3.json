@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-19",
+  "returnPct": -1.37,
+  "ytdPct": 16.86,
+  "oneYearPct": 8.19,
+  "threeYearPct": 54.33,
+  "sinceInceptionPct": 1.6,
+  "navPerUnit": 1.016,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.3
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Al Othaim Markets",
+      "nameAr": "أسواق عبدالله العثيم",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Saudi Tawteen Co",
+      "nameAr": "التموين السعودية",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Budget Saudi Arabia",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "SPCC",
+      "nameAr": "سبسكو",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "SIERA",
+      "nameAr": "سيرا",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "AlBilad SAR Diversified Fund",
+      "nameAr": "صندوق البلاد المتنوع بالريال السعودي",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 604710443,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2023-10-19_12-14-16_Ar.pdf"
+}

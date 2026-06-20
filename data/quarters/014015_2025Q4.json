@@ -1,0 +1,25 @@
+{
+  "listingCode": "014015",
+  "internalId": "352",
+  "inceptionDate": "2023-01-16",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -7.4,
+  "ytdPct": -11.39,
+  "oneYearPct": -11.39,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.2873,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 115389435,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/352_5_2026-01-14_17-54-15_En.pdf"
+}

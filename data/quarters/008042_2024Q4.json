@@ -1,0 +1,158 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-13",
+  "returnPct": -4.2,
+  "ytdPct": 19.7,
+  "oneYearPct": 19.7,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.7156,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.3
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 9.28
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.97
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "ARABIAN PIPES",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "ALHASSAN GHAZI SHAKER",
+      "nameAr": null,
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 21.58
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.69
+      },
+      {
+        "labelEn": "Health Care & Svc",
+        "labelAr": null,
+        "pct": 11.39
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.79
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.61
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": null,
+        "pct": 5.38
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.44
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3.86
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3.68
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.31
+      },
+      {
+        "labelEn": "Commercial Services",
+        "labelAr": null,
+        "pct": 3.22
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 2.82
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.54
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 0.73
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 115838449.47,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-01-13_19-30-40_En.pdf"
+}

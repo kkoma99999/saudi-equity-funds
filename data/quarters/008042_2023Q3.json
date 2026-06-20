@@ -1,0 +1,148 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": 0.57,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.5156,
+  "holdings": [
+    {
+      "nameEn": "SEERA TRAVEL GROUP",
+      "nameAr": null,
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION",
+      "nameAr": null,
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": "SAUDI AIR CATERING",
+      "nameAr": null,
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "ANAAM INTERNATIONAL HOLDING",
+      "nameAr": null,
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "TAM DEVELOPMENT",
+      "nameAr": null,
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "WAFRAH IND & DEVEL",
+      "nameAr": null,
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "SAUDI CERAMICS",
+      "nameAr": null,
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ALKHORAYEF WATER & POWER",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 3.91
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Hotels & Tourism",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Commercial & Professional",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Diversified",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 25520765.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-10-12_17-20-03_En.pdf"
+}

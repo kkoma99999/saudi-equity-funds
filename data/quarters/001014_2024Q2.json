@@ -1,0 +1,82 @@
+{
+  "listingCode": "001014",
+  "internalId": "321",
+  "inceptionDate": "1992-12-03",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -3.64,
+  "ytdPct": 1.68,
+  "oneYearPct": 15.44,
+  "threeYearPct": 57.96,
+  "sinceInceptionPct": null,
+  "navPerUnit": 39.55,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 11.38
+    },
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 10.64
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 7.98
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 4.44
+    },
+    {
+      "nameEn": "SAL SAUDI LOGISTICS",
+      "nameAr": "سال",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 4.15
+    },
+    {
+      "nameEn": "ALMOUWSAT",
+      "nameAr": null,
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "nameAr": null,
+      "weightPct": 3.51
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 3.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 142464415.52,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-07-14_13-12-10_En.pdf"
+}

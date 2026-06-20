@@ -1,0 +1,133 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-05-17",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-18",
+  "returnPct": -3.17,
+  "ytdPct": 10.39,
+  "oneYearPct": 15.32,
+  "threeYearPct": 60.6,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.31,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 18.8
+    },
+    {
+      "nameEn": "Mis",
+      "nameAr": "ام آي اس",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Alhammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Fitness Time",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Almrakez",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Acwa Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 20.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 19.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 13.6
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 10.2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.7
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 145532855.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2022-07-18_10-00-47_En.pdf"
+}

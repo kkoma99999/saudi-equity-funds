@@ -1,0 +1,148 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 1.01,
+  "ytdPct": 11.71,
+  "oneYearPct": 8.99,
+  "threeYearPct": 67.04,
+  "sinceInceptionPct": 29.59,
+  "navPerUnit": 12.64,
+  "holdings": [
+    {
+      "nameEn": "Elm (Alm)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Dawaa Medical",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Tadawul",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Waqt al Liyaqa (Fit Time)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 36.19
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10.58
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.71
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 6.03
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.41
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 4.99
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.78
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.35
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 2.88
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 7270742,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2022-10-13_16-45-29_En.pdf"
+}

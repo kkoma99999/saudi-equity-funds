@@ -1,0 +1,142 @@
+{
+  "listingCode": "024001",
+  "internalId": "331",
+  "inceptionDate": "2007-03-31",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-12",
+  "returnPct": 6.39,
+  "ytdPct": 6.39,
+  "oneYearPct": -6.72,
+  "threeYearPct": 101.86,
+  "sinceInceptionPct": 293.39,
+  "navPerUnit": 3.9337,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 14.8
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "LUBEREF",
+      "nameAr": "لوبريف",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 2.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 17.8
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24.4
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 12.1
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 4.1
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 158103389.4,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/331_5_2023-04-12_15-44-30_En.pdf"
+}

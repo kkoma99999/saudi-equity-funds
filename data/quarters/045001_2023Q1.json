@@ -1,0 +1,128 @@
+{
+  "listingCode": "045001",
+  "internalId": "362",
+  "inceptionDate": "2011-01-01",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-12",
+  "returnPct": 4.06,
+  "ytdPct": 4.06,
+  "oneYearPct": -13.35,
+  "threeYearPct": 109.8,
+  "sinceInceptionPct": null,
+  "navPerUnit": 28,
+  "holdings": [
+    {
+      "nameEn": "Alrajhi",
+      "nameAr": null,
+      "weightPct": 16.08
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.95
+    },
+    {
+      "nameEn": "Awpt",
+      "nameAr": null,
+      "weightPct": 7.52
+    },
+    {
+      "nameEn": "Bjaz",
+      "nameAr": null,
+      "weightPct": 6.01
+    },
+    {
+      "nameEn": "Tanmiah",
+      "nameAr": null,
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "Alhammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 5.83
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "Chemanol",
+      "nameAr": null,
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": 4.38
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.2
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 12.9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 11.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 8.7
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45733110.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2023-04-12_14-17-49_En.pdf"
+}

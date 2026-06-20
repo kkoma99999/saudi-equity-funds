@@ -1,0 +1,134 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 1.25,
+  "ytdPct": -4.92,
+  "oneYearPct": 4.68,
+  "threeYearPct": 8.11,
+  "sinceInceptionPct": 10.23,
+  "navPerUnit": 83.81,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 16.01
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.01
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "SAUDI TADAWUL GROUP HOLDING",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "SAVOLA",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 4.35
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 4.34
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 98.07
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 1.93
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 35.62
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 16.98
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 13.57
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 10.63
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 6.71
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 4.16
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 4.34
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 3.07
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 1.93
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2934160000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-10-14_18-10-36_Ar.pdf"
+}

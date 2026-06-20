@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-12",
+  "returnPct": 6.75,
+  "ytdPct": 6.75,
+  "oneYearPct": -19.76,
+  "threeYearPct": 101.03,
+  "sinceInceptionPct": 102.62,
+  "navPerUnit": 20.2621,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ARABIAND AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CHEMANOL AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EXTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZOUJAJ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "THEEB AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 135193468.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2023-04-12_15-50-40_En.pdf"
+}

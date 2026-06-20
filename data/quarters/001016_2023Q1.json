@@ -1,0 +1,72 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 6.59,
+  "ytdPct": 6.59,
+  "oneYearPct": -7.58,
+  "threeYearPct": 120.3,
+  "sinceInceptionPct": 1344,
+  "navPerUnit": 14.44,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "weightPct": 21.38
+    },
+    {
+      "nameEn": "ALINMA",
+      "weightPct": 6.92
+    },
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 4.97
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "ALHABIB",
+      "weightPct": 3.57
+    },
+    {
+      "nameEn": "MA'ADEN",
+      "weightPct": 3.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 806352744.98,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2023-04-13_13-11-55_Ar.pdf"
+}

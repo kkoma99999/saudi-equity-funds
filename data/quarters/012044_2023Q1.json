@@ -1,0 +1,128 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 4.29,
+  "ytdPct": 4.29,
+  "oneYearPct": -18.2,
+  "threeYearPct": 77.01,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.2348,
+  "holdings": [
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 11.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.9
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 29
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 21
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Telecoms",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45849923.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2023-04-13_15-51-18_En.pdf"
+}

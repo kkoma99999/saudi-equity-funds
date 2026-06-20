@@ -1,0 +1,98 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.94,
+  "ytdPct": -16,
+  "oneYearPct": -16,
+  "threeYearPct": 27.76,
+  "sinceInceptionPct": 408.24,
+  "navPerUnit": 50.8236,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.83
+    },
+    {
+      "nameEn": "Saudi Reinsurance Company",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.38
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Etihad Etisalat Co. (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "Atheeb Telecommunication",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "Wqt Al Liyaqah",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 3.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.46
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.54
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97.46
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.54
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 782930000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2026-01-14_13-02-34_Ar.pdf"
+}

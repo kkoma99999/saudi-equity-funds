@@ -1,0 +1,47 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -0.42,
+  "ytdPct": -0.42,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.9579,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "IPO Investments (to be listed)",
+        "labelAr": null,
+        "pct": 49.58
+      },
+      {
+        "labelEn": "Murabaha",
+        "labelAr": null,
+        "pct": 44.55
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.87
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 29079207.6,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2024-10-14_09-15-13_En.pdf"
+}

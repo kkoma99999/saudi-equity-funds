@@ -1,0 +1,154 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-12",
+  "returnPct": -2.76,
+  "ytdPct": 7.39,
+  "oneYearPct": 7.39,
+  "threeYearPct": 25.02,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.8967,
+  "holdings": [
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 8.35
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6.25
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 6.08
+    },
+    {
+      "nameEn": "EQUIPMENT HOUSE",
+      "nameAr": null,
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "QUARA",
+      "nameAr": "شركة كوارا للتمويل",
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "LUBEREF",
+      "nameAr": "لوبريف",
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies C",
+      "nameAr": null,
+      "weightPct": 4.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 17.51
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 14.01
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.81
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 10.36
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 7.22
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.04
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.02
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.26
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.17
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 1.68
+      },
+      {
+        "labelEn": "Industrial",
+        "labelAr": null,
+        "pct": 1.31
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.43
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2025-01-12_17-54-14_En.pdf"
+}

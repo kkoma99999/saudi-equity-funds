@@ -1,0 +1,128 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 6.28,
+  "ytdPct": 21.76,
+  "oneYearPct": 35.14,
+  "threeYearPct": 37.72,
+  "sinceInceptionPct": 72.64,
+  "navPerUnit": 17.2641,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.48
+    },
+    {
+      "nameEn": "Altaiseer Group",
+      "nameAr": null,
+      "weightPct": 8.62
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 8.26
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 6.78
+    },
+    {
+      "nameEn": "Jamjoom Pharmaceuticals",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 6.19
+    },
+    {
+      "nameEn": "Alyamamah Steel",
+      "nameAr": null,
+      "weightPct": 5.71
+    },
+    {
+      "nameEn": "Shaker",
+      "nameAr": null,
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "Sadafco",
+      "nameAr": "الشركة السعودية لمنتجات الألبان والأغذية",
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 21.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.48
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 31.56
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 12.02
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology & Life Sciences",
+        "labelAr": null,
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 2.19
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.64
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.71
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.29
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.71
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 59950000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2024-10-14_21-53-59_En.pdf"
+}

@@ -1,0 +1,91 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-16",
+  "returnPct": 11.11,
+  "ytdPct": 35.27,
+  "oneYearPct": 54.55,
+  "threeYearPct": 94.68,
+  "sinceInceptionPct": 90.58,
+  "navPerUnit": 19.0582,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.1
+    },
+    {
+      "nameEn": "Al Rajhi Company for Cooperative Insurance (Al Rajhi Takaful)",
+      "nameAr": "تكافل الراجحي",
+      "weightPct": 6.67
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Al Rajhi Private Fund 5",
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "أنابيب",
+      "weightPct": 3.72
+    },
+    {
+      "nameEn": "Obeikan Glass Co.",
+      "nameAr": "زجاج",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 2.96
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 0
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2159651996,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-16_17-13-20_Ar.pdf"
+}

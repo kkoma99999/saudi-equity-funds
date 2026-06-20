@@ -1,0 +1,77 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 12.66,
+  "ytdPct": 12.66,
+  "oneYearPct": -6.6,
+  "threeYearPct": null,
+  "sinceInceptionPct": 15.4,
+  "navPerUnit": 11.5404,
+  "holdings": [
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "weightPct": 4.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi",
+        "labelAr": "السعودية",
+        "pct": 98.3
+      },
+      {
+        "labelEn": "Bahraini",
+        "labelAr": "البحرين",
+        "pct": 1.7
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 317304061.18,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-04-13_15-59-14_Ar.pdf"
+}

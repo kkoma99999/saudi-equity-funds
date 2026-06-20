@@ -1,0 +1,133 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 9.78,
+  "ytdPct": 9.78,
+  "oneYearPct": 33.7,
+  "threeYearPct": 55.43,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.857,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 12.92
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 11.49
+    },
+    {
+      "nameEn": "CATERING",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 6.05
+    },
+    {
+      "nameEn": "BJAZ",
+      "nameAr": null,
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "SACO",
+      "nameAr": null,
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "KEC",
+      "nameAr": null,
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "BINDAWOOD",
+      "nameAr": null,
+      "weightPct": 3.28
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 3.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Usufruct Rights",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 22.42
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.49
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 8.03
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.02
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Telecommunication Service",
+        "labelAr": null,
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.03
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 1.55
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 23170000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-04-21_15-47-56_En.pdf"
+}

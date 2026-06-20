@@ -1,0 +1,82 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.4824,
+  "holdings": [
+    {
+      "nameEn": "Alhokair Group",
+      "nameAr": null,
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Saudi Transport and Investment",
+      "nameAr": null,
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Al Tayyar Travel Group",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Chemical Company",
+      "nameAr": "الكيميائية",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Saudi Research and Marketing",
+      "nameAr": null,
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Saudi Research and Marketing",
+      "nameAr": null,
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Perfect Presentation",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Tamween",
+      "nameAr": "التموين",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Alamar",
+      "nameAr": null,
+      "weightPct": 4.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 15171208.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-07-13_18-28-16_En.pdf"
+}

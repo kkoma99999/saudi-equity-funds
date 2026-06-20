@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -2.69,
+  "ytdPct": 0.46,
+  "oneYearPct": 3.3,
+  "threeYearPct": 43.9,
+  "sinceInceptionPct": 210.65,
+  "navPerUnit": 10.6262,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Re for Cooperative Reinsurance",
+      "nameAr": "الشركة السعودية لإعادة التأمين التعاوني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Co for Cooperative Insurance (Tawuniya)",
+      "nameAr": "شركة التأمين للتأمين التعاوني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyadh Cable Group Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al-Khaleej Training and Education (Shaker)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 252277050.75,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-07-14_13-29-37_En.pdf"
+}

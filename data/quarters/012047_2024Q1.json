@@ -1,0 +1,92 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 13.88,
+  "ytdPct": 13.88,
+  "oneYearPct": 41.07,
+  "threeYearPct": null,
+  "sinceInceptionPct": 62.8,
+  "navPerUnit": 16.2797,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.8
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "الأبحاث والإعلام",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Co.",
+      "nameAr": "مسك",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Company",
+      "nameAr": "التموين",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 91
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 6
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 847469629.62,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-07-14_09-45-21_Ar.pdf"
+}

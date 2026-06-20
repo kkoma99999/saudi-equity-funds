@@ -1,0 +1,173 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-12",
+  "returnPct": -8.69,
+  "ytdPct": -10.86,
+  "oneYearPct": -10.86,
+  "threeYearPct": 28.86,
+  "sinceInceptionPct": 175.28,
+  "navPerUnit": 27.528,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.75
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 8.07
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 5.76
+    },
+    {
+      "nameEn": "Etihad Etisalat Co. (Mobily)",
+      "nameAr": "شركة اتحاد إتصالات",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co (Ma'aden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "United International Transportation Co.",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 3.02
+    },
+    {
+      "nameEn": "Umm Al Qura For Development & Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 2.94
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 26.94
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Discretionary",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 14.63
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10.13
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.76
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.29
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.14
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "الاتصالات",
+        "pct": 4.94
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 4.72
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 3.67
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.02
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 2.71
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.37
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.01
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.71
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Staples",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 1.49
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 1.02
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 808334940.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2026-01-12_13-44-45_Ar.pdf"
+}

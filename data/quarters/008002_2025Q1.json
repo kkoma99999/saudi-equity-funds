@@ -1,0 +1,153 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 5.61,
+  "ytdPct": 5.61,
+  "oneYearPct": 5.62,
+  "threeYearPct": 35.44,
+  "sinceInceptionPct": null,
+  "navPerUnit": 278.5014,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.61
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.93
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.65
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.03
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.53
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.81
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 11.54
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.21
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.96
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.37
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.43
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.71
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.59
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Real Estate Mgmt",
+        "labelAr": null,
+        "pct": 1.93
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.5
+      },
+      {
+        "labelEn": "Pharma Biotech & Life Science",
+        "labelAr": null,
+        "pct": 0.15
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 187521471.52,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-04-16_16-43-24_En.pdf"
+}

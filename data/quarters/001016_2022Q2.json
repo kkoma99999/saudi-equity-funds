@@ -1,0 +1,82 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -12.48,
+  "ytdPct": 6.48,
+  "oneYearPct": 18.3,
+  "threeYearPct": 59.4,
+  "sinceInceptionPct": 1267.13,
+  "navPerUnit": 13.671285,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 24
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Hulul",
+      "nameAr": "حلول",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال للتطوير العمراني",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Al Nahdi Medical",
+      "nameAr": "النهدي",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 801436048.98,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2022-07-20_13-42-02_Ar.pdf"
+}

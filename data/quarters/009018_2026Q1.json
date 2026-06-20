@@ -1,0 +1,144 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": 6.09,
+  "ytdPct": 6.09,
+  "oneYearPct": -3.91,
+  "threeYearPct": 1.5,
+  "sinceInceptionPct": 9.27,
+  "navPerUnit": 79.14,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.48
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 9.27
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 8.61
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.93
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.86
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS CO",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 3.33
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 92.66
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 7.34
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 27.42
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 18.16
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 16.62
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 7.34
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 7.27
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 6.86
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 5.45
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 2.51
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1167460000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_15-08-00_Ar.pdf"
+}

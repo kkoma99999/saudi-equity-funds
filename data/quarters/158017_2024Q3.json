@@ -1,0 +1,82 @@
+{
+  "listingCode": "158017",
+  "internalId": "1061",
+  "inceptionDate": null,
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -2.68,
+  "ytdPct": 3.72,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.72,
+  "navPerUnit": 10.3720848,
+  "holdings": [
+    {
+      "nameEn": "APCO AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EXTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "JAMJOOMP AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDREES AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EEC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "LUMI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CARE AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "TAWUNIYA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 67234586.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2024-10-14_17-19-12_En.pdf"
+}

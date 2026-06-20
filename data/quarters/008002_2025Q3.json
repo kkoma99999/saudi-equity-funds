@@ -1,0 +1,153 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -0.23,
+  "ytdPct": 2.85,
+  "oneYearPct": 0.19,
+  "threeYearPct": 46.34,
+  "sinceInceptionPct": null,
+  "navPerUnit": 271.2211,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.21
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.33
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 6.22
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 27.54
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 11.23
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.11
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 9.93
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.42
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.43
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.62
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.39
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Real Estate Mgmt",
+        "labelAr": null,
+        "pct": 2.31
+      },
+      {
+        "labelEn": "Commercial & Professional Svcs",
+        "labelAr": null,
+        "pct": 2.28
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.07
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 1.35
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 177004494.34,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-10-14_17-18-36_En.pdf"
+}

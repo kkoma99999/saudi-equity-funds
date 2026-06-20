@@ -1,0 +1,117 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-02",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-11",
+  "returnPct": -5.19,
+  "ytdPct": 4.64,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.4635,
+  "holdings": [
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZAIN KSA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "JAMDOOM PHARMA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "TASNEE",
+      "nameAr": "تصنيع",
+      "weightPct": null
+    },
+    {
+      "nameEn": "FIRST MILLS",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "RETAL",
+      "nameAr": "ريتال",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Kayan",
+      "nameAr": "الكيميائية السعودية",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 34
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5380280.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2023-10-11_18-13-55_En.pdf"
+}

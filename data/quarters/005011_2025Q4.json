@@ -1,0 +1,173 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-12",
+  "returnPct": -6.64,
+  "ytdPct": -6.99,
+  "oneYearPct": -6.99,
+  "threeYearPct": 32.61,
+  "sinceInceptionPct": 1670.41,
+  "navPerUnit": 17704.09,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.71
+    },
+    {
+      "nameEn": "Saudi Automotive Services Company (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 8.05
+    },
+    {
+      "nameEn": "Saudi National Bank (SNB)",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Services Co.",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "Mobily (Etihad Etisalat Co.)",
+      "nameAr": "شركة اتحاد إتصالات",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 3.72
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 3.52
+    },
+    {
+      "nameEn": "Ma'aden (Saudi Arabian Mining Co.)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.21
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 35.28
+      },
+      {
+        "labelEn": "Retailing & Distribution of Luxury Goods",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 12.97
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 8.62
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.18
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 4.91
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 4.79
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الإتصالات",
+        "pct": 4.23
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 4.02
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.97
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 2.76
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.31
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.89
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.76
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Goods",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 1.65
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.58
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.15
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 0.99
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 560750873.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2026-01-12_13-43-49_Ar.pdf"
+}

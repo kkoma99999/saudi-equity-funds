@@ -1,0 +1,153 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-12",
+  "returnPct": -10.72,
+  "ytdPct": -15.78,
+  "oneYearPct": -15.78,
+  "threeYearPct": -2.15,
+  "sinceInceptionPct": 47.53,
+  "navPerUnit": 7.6648,
+  "holdings": [
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.88
+    },
+    {
+      "nameEn": "Saudi Cement Co",
+      "nameAr": "شركة الأسمنت السعودية",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "United International Transport",
+      "nameAr": null,
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.44
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Sahara International Petrochem",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "United Electronics Co",
+      "nameAr": "شركة الإلكترونيات المتحدة",
+      "weightPct": 3.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 24.25
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 14.35
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 11.01
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9.25
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.08
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.09
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.44
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.08
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 1.84
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.74
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 1.36
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 28502330.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2026-01-12_13-47-35_En.pdf"
+}

@@ -1,0 +1,143 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": -1.35,
+  "ytdPct": -1.35,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.3044,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 7.42
+    },
+    {
+      "nameEn": "Sahara Petrochemical",
+      "nameAr": null,
+      "weightPct": 6.94
+    },
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 6.83
+    },
+    {
+      "nameEn": "Al Rajhi REIT",
+      "nameAr": null,
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.22
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "Cenomi Centers",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "United Electronics",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 4.14
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 31.15
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.81
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9.35
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 7.45
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": null,
+        "pct": 5.41
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 4.29
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.67
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.17
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 16996574.9,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-04-21_17-23-10_En.pdf"
+}

@@ -1,0 +1,102 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-15",
+  "returnPct": -6.55,
+  "ytdPct": 10.3,
+  "oneYearPct": 10.3,
+  "threeYearPct": 24.29,
+  "sinceInceptionPct": 9.32,
+  "navPerUnit": 3.61,
+  "holdings": [
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 9.37
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "weightPct": 8.21
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 8.17
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 7.67
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "EAST PIPES INTEGRATED CO FOR",
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "BAWAN CO",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "AL-DAWAA MEDICAL SERVICES CO",
+      "weightPct": 5.65
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 5.38
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": "المواد الأساسية",
+        "pct": 24.6
+      },
+      {
+        "labelEn": "INDUSTRIALS",
+        "labelAr": "الصناعة",
+        "pct": 22.18
+      },
+      {
+        "labelEn": "CONSUMER STAPLES",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 13.32
+      },
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": "الخدمات المالية",
+        "pct": 16.55
+      },
+      {
+        "labelEn": "CONSUMER DISCRETIONARY",
+        "labelAr": "السلع الكمالية",
+        "pct": 10.65
+      },
+      {
+        "labelEn": "HEALTH CARE",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.37
+      },
+      {
+        "labelEn": "CASH AND EQUIVALENTS",
+        "labelAr": "النقد والنقد المعادل",
+        "pct": 3.33
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 129870000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-01-15_18-26-31_Ar.pdf"
+}

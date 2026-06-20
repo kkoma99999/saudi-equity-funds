@@ -1,0 +1,194 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -3.29,
+  "ytdPct": -6.82,
+  "oneYearPct": -6.69,
+  "threeYearPct": 41.06,
+  "sinceInceptionPct": 463.77,
+  "navPerUnit": 56.3768,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.74
+    },
+    {
+      "nameEn": "Aldrees Petroleum",
+      "nameAr": "الدريس",
+      "weightPct": 6.02
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "Saudi Re",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "Budget Saudi Arabia",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 5.42
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.53
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.02
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.67
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.33
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 25.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 14.56
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 8.6
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 8.1
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.59
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 6.04
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.08
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 3.92
+      },
+      {
+        "labelEn": "Technology Apps & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 3.95
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.87
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.77
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 1.88
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.33
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 0.98
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 0.49
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 0.41
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 96.17
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.33
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 1.5
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1066630000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2025-07-14_12-09-52_Ar.pdf"
+}

@@ -1,0 +1,112 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -9.24,
+  "ytdPct": 8.59,
+  "oneYearPct": 14.84,
+  "threeYearPct": 29.39,
+  "sinceInceptionPct": 9.54,
+  "navPerUnit": 3.56,
+  "holdings": [
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "weightPct": 7.32
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 7.15
+    },
+    {
+      "nameEn": "MIDDLE EAST PAPER CO",
+      "weightPct": 6.86
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 6.42
+    },
+    {
+      "nameEn": "ALMUNAJEM FOODS CO",
+      "weightPct": 6.24
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 6.21
+    },
+    {
+      "nameEn": "METHANOL CHEMICALS CO",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 5.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 12.59
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 17.07
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.32
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 33.97
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.43
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية غير الأساسية",
+        "pct": 5.45
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 12.66
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 2.97
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد والنقد المعادل",
+        "pct": 2.53
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 135720000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-07-20_22-58-54_Ar.pdf"
+}

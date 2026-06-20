@@ -1,0 +1,88 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 6.66,
+  "ytdPct": 6.66,
+  "oneYearPct": -10.73,
+  "threeYearPct": 28.54,
+  "sinceInceptionPct": null,
+  "navPerUnit": 51.87,
+  "holdings": [
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 11.1
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "انبلاد",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Aldrees Petroleum",
+      "nameAr": "اندريس",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Co-operative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 57498418.54,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-04-14_15-19-58_Ar.pdf"
+}

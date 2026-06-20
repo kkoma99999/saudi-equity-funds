@@ -1,0 +1,149 @@
+{
+  "listingCode": "024006",
+  "internalId": "331",
+  "inceptionDate": "2008-06-09",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -8.57,
+  "ytdPct": -8.57,
+  "oneYearPct": -24.92,
+  "threeYearPct": 4.46,
+  "sinceInceptionPct": 337.53,
+  "navPerUnit": 4375.31306,
+  "holdings": [
+    {
+      "nameEn": "ACWA POWER",
+      "weightPct": 8.03
+    },
+    {
+      "nameEn": "TASHEEL",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "GO TELECOM",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "ARABIAN DRILLING",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "THEEB",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "YC",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "ALMAJDIAH",
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "ADVANCED",
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "YAQEEN",
+      "weightPct": 3.56
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 67.15
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 32.85
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": "توزيع وتجزئة السلع الاستهلاكية",
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 4.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 8
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 6.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 34188082.87,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/331_5_2026-04-14_13-57-39_Ar.pdf"
+}

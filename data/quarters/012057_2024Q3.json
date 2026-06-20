@@ -1,0 +1,77 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-16",
+  "returnPct": 7.71,
+  "ytdPct": 29.69,
+  "oneYearPct": 43.66,
+  "threeYearPct": null,
+  "sinceInceptionPct": 42.01,
+  "navPerUnit": 14.2007,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Company",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Aldrees Petroleum",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Saudia Dairy And",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Development",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "weightPct": 2.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 462133796.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-16_17-50-34_Ar.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -6.92,
+  "ytdPct": 8.56,
+  "oneYearPct": 21.22,
+  "threeYearPct": 76.22,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.33,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Acwa Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Tanmiah",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Sulaiman Alhabib",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Ades",
+      "nameAr": "أديس",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.8
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 248796188.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2024-07-14_15-06-31_En.pdf"
+}

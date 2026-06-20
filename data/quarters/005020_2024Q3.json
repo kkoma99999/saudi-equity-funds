@@ -1,0 +1,148 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-13",
+  "returnPct": 7.02,
+  "ytdPct": 8.68,
+  "oneYearPct": 28.31,
+  "threeYearPct": 49.77,
+  "sinceInceptionPct": 218.42,
+  "navPerUnit": 31.8423,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.52
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 7.36
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co (SASCO)",
+      "nameAr": "ساسكو",
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Sira Holding Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "Al-Kharif Water & Energy Technology",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 3.43
+    },
+    {
+      "nameEn": "Arab Internet & Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3.13
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 18.34
+      },
+      {
+        "labelEn": "Oil",
+        "labelAr": "النفط",
+        "pct": 17.72
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.78
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 15.33
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "الاتصالات",
+        "pct": 6.56
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Discretionary",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 5.24
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 3.54
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.43
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Staples",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 3.27
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.05
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.74
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.48
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 906535534.15,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2024-10-13_16-46-09_Ar.pdf"
+}

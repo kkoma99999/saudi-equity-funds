@@ -1,0 +1,98 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 2.61,
+  "ytdPct": 2.61,
+  "oneYearPct": -10.54,
+  "threeYearPct": 23.6,
+  "sinceInceptionPct": 421.51,
+  "navPerUnit": 52.1511,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.88
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Etihad Etisalat Co. (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Saudi Reinsurance Company",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "Atheeb Telecommunication",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 3.61
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 3.54
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.05
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.95
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99.05
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.95
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 670280000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2026-04-14_18-22-58_Ar.pdf"
+}

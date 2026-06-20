@@ -1,0 +1,25 @@
+{
+  "listingCode": "024017",
+  "internalId": "331",
+  "inceptionDate": "2024-12-24",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-22",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1.72,
+  "navPerUnit": 10.17205,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 6287120.49,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/331_5_2025-01-22_13-02-19_En.pdf"
+}

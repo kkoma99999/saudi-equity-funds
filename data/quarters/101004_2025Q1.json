@@ -1,0 +1,142 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-05-07",
+  "returnPct": -7.14,
+  "ytdPct": -7.14,
+  "oneYearPct": -11.99,
+  "threeYearPct": 32.4,
+  "sinceInceptionPct": null,
+  "navPerUnit": 1.85,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.01
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 9.03
+    },
+    {
+      "nameEn": "RIYADH CABLES",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 3.38
+    },
+    {
+      "nameEn": "HERFY FOODS",
+      "nameAr": null,
+      "weightPct": 3.37
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 3.13
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 3.11
+    },
+    {
+      "nameEn": "RETAL",
+      "nameAr": "ريتال",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 3.03
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.34
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 9.03
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.45
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 5.49
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.38
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.75
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.95
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4530000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2025-05-07_16-53-44_En.pdf"
+}

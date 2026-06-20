@@ -1,0 +1,178 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-03-14",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -1.69,
+  "ytdPct": 1.6,
+  "oneYearPct": -1.47,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.3905,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 7.94
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical Services",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.59
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": "Saudi First Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "العربية للأنابيب",
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.04
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10.17
+      },
+      {
+        "labelEn": "Health Care & Life Sciences",
+        "labelAr": null,
+        "pct": 9.29
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 8.33
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": null,
+        "pct": 6.11
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.47
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.95
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2.48
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 1.29
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 1.29
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Sciences",
+        "labelAr": null,
+        "pct": 1.04
+      },
+      {
+        "labelEn": "Consumer Goods",
+        "labelAr": null,
+        "pct": 0.99
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.11
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 98.71
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 1.29
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 114582634.8,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-10-14_17-23-01_En.pdf"
+}

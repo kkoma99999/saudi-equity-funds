@@ -1,0 +1,164 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -9.51,
+  "ytdPct": 10.41,
+  "oneYearPct": 17.54,
+  "threeYearPct": 59.34,
+  "sinceInceptionPct": null,
+  "navPerUnit": 186.0898,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp.",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 180904986.08,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2022-07-20_13-59-31_En.pdf"
+}

@@ -1,0 +1,86 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-05-02",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": 2.15,
+  "ytdPct": 15.43,
+  "oneYearPct": 18.31,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.484,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Pharmaceutical",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 64367328,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3023_5_2024-07-14_16-12-59_En.pdf"
+}

@@ -1,0 +1,97 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-08-03",
+  "returnPct": 12.47,
+  "ytdPct": 21.99,
+  "oneYearPct": 17.91,
+  "threeYearPct": 23.47,
+  "sinceInceptionPct": 10.7,
+  "navPerUnit": 2.34,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 7.83
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 6.47
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPO",
+      "nameAr": null,
+      "weightPct": 6.01
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 5.62
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "nameAr": "شركة مجموعة كابلات الرياض",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "POWER & WATER UTILITY CO FOR",
+      "nameAr": null,
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "EMIRATES TELECOM GROUP CO",
+      "nameAr": null,
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "ABU DHABI ISLAMIC BANK",
+      "nameAr": null,
+      "weightPct": 4.04
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 77.49
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 16.15
+      },
+      {
+        "labelEn": "KUWAIT",
+        "labelAr": null,
+        "pct": 3.91
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 2.45
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 154380000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-08-03_14-38-27_En.pdf"
+}

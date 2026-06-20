@@ -1,0 +1,127 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-16",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 2.29,
+  "ytdPct": 2.29,
+  "oneYearPct": -14.19,
+  "threeYearPct": 28.31,
+  "sinceInceptionPct": null,
+  "navPerUnit": 195.07,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 16
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SAUDI BRITISH BANK",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "POWER & WATER UTILITY CO FOR",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 48.06
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 16.47
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.55
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 5.58
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 5.47
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 4.88
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.98
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 2.92
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.83
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 0.27
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 717670604,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-04-13_17-32-11_En.pdf"
+}

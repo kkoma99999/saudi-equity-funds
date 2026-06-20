@@ -1,0 +1,148 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-13",
+  "returnPct": -1.07,
+  "ytdPct": 16.77,
+  "oneYearPct": 16.77,
+  "threeYearPct": 74.58,
+  "sinceInceptionPct": 143.86,
+  "navPerUnit": 19.7454,
+  "holdings": [
+    {
+      "nameEn": "Alef Education",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Andalus Property",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Leejam Sports (Al Ljam)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Talco",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Qw (Qo Telecommunications)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services",
+      "nameAr": "سال اللوجستية",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 14.81
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.63
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 14.11
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.59
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.61
+      },
+      {
+        "labelEn": "Energy (duplicate label)",
+        "labelAr": null,
+        "pct": 6.27
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 11.07
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 9.54
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2482941,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2025-01-13_19-14-12_En.pdf"
+}

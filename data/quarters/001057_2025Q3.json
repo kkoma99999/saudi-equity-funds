@@ -1,0 +1,82 @@
+{
+  "listingCode": "001057",
+  "internalId": "321",
+  "inceptionDate": "2023-10-24",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 4.43,
+  "ytdPct": -3.94,
+  "oneYearPct": -11.69,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.82,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 24
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 10.09
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.38
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.78
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 7.61
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 6.42
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALHABIB",
+      "nameAr": null,
+      "weightPct": 3.13
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 218576165.97,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-10-14_15-50-07_En.pdf"
+}

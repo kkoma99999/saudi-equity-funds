@@ -1,0 +1,82 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -4.05,
+  "ytdPct": 5.5,
+  "oneYearPct": 5.5,
+  "threeYearPct": 64.06,
+  "sinceInceptionPct": 1254.33,
+  "navPerUnit": 13.543269,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 22
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Riyad SAR Trading Fund",
+      "nameAr": "صندوق الرياض للمتاجرة بالريال",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "شركة علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Sulaiman Al Habib",
+      "nameAr": "الحبيب",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 786778173.34,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2023-01-12_15-50-02_Ar.pdf"
+}

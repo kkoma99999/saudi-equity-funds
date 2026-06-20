@@ -1,0 +1,98 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -1.154,
+  "navPerUnit": 9.8846,
+  "holdings": [
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Theeb Rent a Car Co.",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Malath Cooperative Insurance and Reinsurance Company",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 19.92
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 17.23
+      },
+      {
+        "labelEn": "Missing Industry Group",
+        "labelAr": "Missing Industry Group",
+        "pct": 14.65
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 8.98
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 8.31
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 7.42
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "الخدمات العامة",
+        "pct": 5.44
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلكين",
+        "pct": 4.18
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 3.71
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 95577788.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-10-15_11-19-06_Ar.pdf"
+}

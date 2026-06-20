@@ -1,0 +1,104 @@
+{
+  "listingCode": "006020",
+  "internalId": "326",
+  "inceptionDate": "2004-08-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-25",
+  "returnPct": -6.89,
+  "ytdPct": 15.98,
+  "oneYearPct": 32.83,
+  "threeYearPct": 56.43,
+  "sinceInceptionPct": 276.55,
+  "navPerUnit": 37.66,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.74
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 19.69
+    },
+    {
+      "nameEn": "Saudi British Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 10.01
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.89
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 9.49
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 9.35
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 8.06
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 7.04
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 2.96
+    },
+    {
+      "nameEn": "Tadawul",
+      "nameAr": null,
+      "weightPct": 1.76
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 97.73
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 1.68
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 97.73
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 1.68
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 134130000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/326_5_2022-07-25_12-34-22_En.pdf"
+}

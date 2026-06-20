@@ -1,0 +1,158 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -4.53,
+  "ytdPct": -3.52,
+  "oneYearPct": -3.52,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.1978,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.85
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 8.17
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical Services",
+      "nameAr": null,
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Maaden (Saudi Arabian Mining)",
+      "nameAr": null,
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "Al Masanea (Large Industries for Mining)",
+      "nameAr": null,
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "Middle East Pharmaceutical Industries",
+      "nameAr": null,
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 19.85
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 13.03
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 11.59
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10.2
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 8.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.97
+      },
+      {
+        "labelEn": "Technology Applications",
+        "labelAr": null,
+        "pct": 6.22
+      },
+      {
+        "labelEn": "Pharmaceutical",
+        "labelAr": null,
+        "pct": 5.49
+      },
+      {
+        "labelEn": "Retail Trade",
+        "labelAr": null,
+        "pct": 5.12
+      },
+      {
+        "labelEn": "Wholesale Trade",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.12
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": null,
+        "pct": 2.67
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 2.04
+      },
+      {
+        "labelEn": "Consumer Goods",
+        "labelAr": null,
+        "pct": 2.02
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 1.93
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 280381069.21,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2026-01-14_18-04-06_En.pdf"
+}

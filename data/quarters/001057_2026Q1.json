@@ -1,0 +1,88 @@
+{
+  "listingCode": "001057",
+  "internalId": "321",
+  "inceptionDate": "2023-10-24",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 6.58,
+  "ytdPct": 6.58,
+  "oneYearPct": -8.2,
+  "threeYearPct": null,
+  "sinceInceptionPct": -4.1,
+  "navPerUnit": 9.59,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 24.7
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.5
+    },
+    {
+      "nameEn": "Al Marai",
+      "nameAr": "المراعي",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Mobily",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Aldrees Petroleum",
+      "nameAr": "الدريس",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "معادن",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 206054842.84,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-04-14_15-22-42_Ar.pdf"
+}

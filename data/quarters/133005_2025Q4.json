@@ -1,0 +1,87 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-02-23",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -10.51,
+  "ytdPct": -16.79,
+  "oneYearPct": -16.79,
+  "threeYearPct": 45.23,
+  "sinceInceptionPct": 269.28,
+  "navPerUnit": 36.9283,
+  "holdings": [
+    {
+      "nameEn": "Etihad Atheeb Telecom (GO Telecom)",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "Fawaz Abdulaziz Alhokair & Co (Cenomi Retail)",
+      "nameAr": "شركة فواز عبدالعزيز الحكير وشركاه",
+      "weightPct": 4.36
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Maaden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "National Agricultural Development Company (NADEC)",
+      "nameAr": "الشركة الوطنية للتنمية الزراعية",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "Yamamah Cement Company",
+      "nameAr": "شركة أسمنت اليمامة",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 3.69
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 98.43
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": "دول مجلس التعاون الخليجي",
+        "pct": 1.59
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1719983807.75,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2026-01-14_17-31-44_Ar.pdf"
+}

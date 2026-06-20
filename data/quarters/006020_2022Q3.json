@@ -1,0 +1,124 @@
+{
+  "listingCode": "006020",
+  "internalId": "324",
+  "inceptionDate": "2004-08-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": -2.61,
+  "ytdPct": 12.95,
+  "oneYearPct": 22.41,
+  "threeYearPct": null,
+  "sinceInceptionPct": 266.73,
+  "navPerUnit": 35.6,
+  "holdings": [
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 19.7
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.16
+    },
+    {
+      "nameEn": "Saudi British Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 10.08
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.87
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.01
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 6.98
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Saudi Investment Bank",
+      "nameAr": "البنك السعودي للاستثمار",
+      "weightPct": 1.95
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 95.85
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 1.16
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.03
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 95.85
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 1.16
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.03
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 129291170.94,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-10-13_15-25-27_En.pdf"
+}

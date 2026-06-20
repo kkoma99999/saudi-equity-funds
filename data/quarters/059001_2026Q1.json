@@ -1,0 +1,138 @@
+{
+  "listingCode": "059001",
+  "internalId": "2142",
+  "inceptionDate": "2025-08-10",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 7.1,
+  "ytdPct": 7.1,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 0.53,
+  "navPerUnit": 10.0527,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.5
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Dr Sulaiman Al Habib",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "البلاد",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Al-Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا",
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 35
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 10
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 4
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 54480000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/2142_5_2026-04-14_12-45-12_Ar.pdf"
+}

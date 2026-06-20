@@ -1,0 +1,93 @@
+{
+  "listingCode": "012002",
+  "internalId": "351",
+  "inceptionDate": "1992-08-05",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 8.52,
+  "ytdPct": 19.32,
+  "oneYearPct": 14.22,
+  "threeYearPct": 134.45,
+  "sinceInceptionPct": 970.3581,
+  "navPerUnit": 1070.3581,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.6
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "العربية للحفر",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Co.",
+      "nameAr": "أسواق عبدالله العثيم",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة د. سليمان الحبيب",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 799024711.39,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-07-13_17-45-12_Ar.pdf"
+}

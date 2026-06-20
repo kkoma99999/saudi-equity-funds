@@ -1,0 +1,49 @@
+{
+  "listingCode": "478001",
+  "internalId": "8207",
+  "inceptionDate": "2025-11-11",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -0.09,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -0.09,
+  "navPerUnit": 9.9914,
+  "holdings": [
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": 100
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 176154007.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/8207_5_2026-01-14_14-29-44_En.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -3.37,
+  "ytdPct": 6.26,
+  "oneYearPct": 6.26,
+  "threeYearPct": 60.35,
+  "sinceInceptionPct": null,
+  "navPerUnit": 179.0967,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.39
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.86
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corporation",
+      "nameAr": "سابك",
+      "weightPct": 5.98
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Al Arabia",
+      "nameAr": "العربية",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Americana Restaurants International PLC",
+      "nameAr": "شركة أمريكانا للمطاعم العالمية بي إل سي",
+      "weightPct": 3.61
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 36.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.6
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Information Technology Services",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 167940749.51,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-01-12_15-34-31_En.pdf"
+}

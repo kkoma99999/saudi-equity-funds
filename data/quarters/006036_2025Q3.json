@@ -1,0 +1,189 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 0.1,
+  "ytdPct": -6.73,
+  "oneYearPct": -8.53,
+  "threeYearPct": 34.39,
+  "sinceInceptionPct": 464.32,
+  "navPerUnit": 56.432,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.48
+    },
+    {
+      "nameEn": "Saudi Re",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "Aldrees Petroleum",
+      "nameAr": "الدريس",
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "Budget Saudi Arabia",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Riyadh Cables Group",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.27
+    },
+    {
+      "nameEn": "Atheeb Telecom",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 3.11
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.01
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد وما يعادله",
+        "pct": 3.99
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 21.93
+      },
+      {
+        "labelEn": "General Retailers",
+        "labelAr": "تجار التجزئة العامة",
+        "pct": 17.11
+      },
+      {
+        "labelEn": "Travel & Leisure",
+        "labelAr": "السفر والترفيه",
+        "pct": 8.66
+      },
+      {
+        "labelEn": "Construction & Materials",
+        "labelAr": "البناء والمواد",
+        "pct": 7.63
+      },
+      {
+        "labelEn": "Software & Computer Services",
+        "labelAr": "خدمات البرمجيات والكمبيوتر",
+        "pct": 6.66
+      },
+      {
+        "labelEn": "Industrial Transportation",
+        "labelAr": "النقل الصناعي",
+        "pct": 4.78
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.99
+      },
+      {
+        "labelEn": "Non-life Insurance",
+        "labelAr": "التأمين على غير الحياة",
+        "pct": 3.34
+      },
+      {
+        "labelEn": "Mobile Telecommunications",
+        "labelAr": "الاتصالات المتنقلة",
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Pharmaceuticals & Biotechnology",
+        "labelAr": "الأدوية والتكنولوجيا الحيوية",
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 3.27
+      },
+      {
+        "labelEn": "Chemicals",
+        "labelAr": "المواد الكيميائية",
+        "pct": 3.02
+      },
+      {
+        "labelEn": "Real Estate & Investment Services",
+        "labelAr": "العقارات والاستثمار Svcs",
+        "pct": 2.68
+      },
+      {
+        "labelEn": "Life Insurance",
+        "labelAr": "التأمين على الحياة",
+        "pct": 2.43
+      },
+      {
+        "labelEn": "Fixed Line Telecommunications",
+        "labelAr": "اتصالات الخطوط الثابتة",
+        "pct": 2.24
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 2.34
+      },
+      {
+        "labelEn": "Electronic & Electrical Equipment",
+        "labelAr": "المعدات الإلكترونية والكهربائية",
+        "pct": 2.11
+      },
+      {
+        "labelEn": "Food Producers",
+        "labelAr": "منتجي المواد الغذائية",
+        "pct": 1.58
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 96.01
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.99
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 912.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2025-10-14_20-28-37_Ar.pdf"
+}

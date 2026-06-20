@@ -1,0 +1,199 @@
+{
+  "listingCode": "004003",
+  "internalId": "324",
+  "inceptionDate": "1995-07-26",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-13",
+  "returnPct": -4.24,
+  "ytdPct": -8.02,
+  "oneYearPct": -7.58,
+  "threeYearPct": 33.49,
+  "sinceInceptionPct": 1518.99,
+  "navPerUnit": 161.8993,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.02
+    },
+    {
+      "nameEn": "SAUDI RE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 5.76
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "Umm Al Qura for Development & Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 3.35
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia (Equities)",
+        "labelAr": null,
+        "pct": 97.11
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.29
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.93
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 14.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 8.57
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.08
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 7.72
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.18
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.58
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.29
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0.43
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 0.97
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 0.23
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology",
+        "labelAr": null,
+        "pct": 1.91
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 4.37
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.76
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.39
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.11
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.29
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 87890000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-07-13_21-49-19_En.pdf"
+}

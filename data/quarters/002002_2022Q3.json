@@ -1,0 +1,174 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-03",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 2.35,
+  "ytdPct": 7.01,
+  "oneYearPct": 1.57,
+  "threeYearPct": 76.14,
+  "sinceInceptionPct": 569.09,
+  "navPerUnit": 669.0902,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.94
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.39
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.94
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الإتصالات السعودية",
+      "weightPct": 5.67
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "Alujain",
+      "nameAr": "اللجين",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 3.58
+    },
+    {
+      "nameEn": "Nahdi Medical",
+      "nameAr": "النهدي",
+      "weightPct": 3.06
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 2.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93.69
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد ومافي حكمه",
+        "pct": 6.31
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 31.14
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 14.19
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الإتصالات",
+        "pct": 9.37
+      },
+      {
+        "labelEn": "Cash & equivalents",
+        "labelAr": "النقد ومافي حكمه",
+        "pct": 6.31
+      },
+      {
+        "labelEn": "Software & Tech Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 5.18
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.16
+      },
+      {
+        "labelEn": "Food Retailing",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 5
+      },
+      {
+        "labelEn": "Consumer Discretionary Retailing",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.45
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.37
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.46
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "الإستثمار والتمويل",
+        "pct": 1.74
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 0.94
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 0.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 579213338.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2022-10-13_22-11-33_Ar.pdf"
+}

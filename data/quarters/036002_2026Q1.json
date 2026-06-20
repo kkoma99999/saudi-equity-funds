@@ -1,0 +1,87 @@
+{
+  "listingCode": "036002",
+  "internalId": "336",
+  "inceptionDate": "2019-05-10",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -5.4,
+  "ytdPct": -5.4,
+  "oneYearPct": -26.71,
+  "threeYearPct": -9.05,
+  "sinceInceptionPct": 25.53,
+  "navPerUnit": 12.5533,
+  "holdings": [
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 8.35
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 8.35
+    },
+    {
+      "nameEn": "United Electronics Co",
+      "nameAr": "شركة الإلكترونيات المتحدة",
+      "weightPct": 5.29
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "بنك الراجحي",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "Saudi Cement Co",
+      "nameAr": "شركة الأسمنت السعودية",
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "National Glass & Ceramics Co",
+      "nameAr": "شركة الصناعات الزجاجية الوطنية",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "Dr Sulaiman Al-Habib Medical Group",
+      "nameAr": "المركز الطبي للدكتور سليمان الحبيب",
+      "weightPct": 4.38
+    },
+    {
+      "nameEn": "Nama Chemicals",
+      "nameAr": "نماء للكيماويات",
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "Arab Internet & Communications Services",
+      "nameAr": "الإنترنت والاتصالات العربية",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "Um Al-Qura Cement",
+      "nameAr": "شركة اسمنت ام القرى",
+      "weightPct": 3.61
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "الأسهم",
+        "pct": 94
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 6
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 2808562,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/336_5_2026-04-14_11-57-18_Ar.pdf"
+}

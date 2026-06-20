@@ -1,0 +1,122 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -0.05,
+  "ytdPct": 8.53,
+  "oneYearPct": 26.15,
+  "threeYearPct": 25.65,
+  "sinceInceptionPct": 12.55,
+  "navPerUnit": 6.77,
+  "holdings": [
+    {
+      "nameEn": "WALAA COOPERATIVE INSURANCE",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 6.52
+    },
+    {
+      "nameEn": "MEDITERRANEAN & GULF INSURANCE",
+      "weightPct": 6.36
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 6.15
+    },
+    {
+      "nameEn": "AL BABTAIN POWER & TELECOMMU",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "JAHEZ INTERNATIONAL CO",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "SUSTAINED INFRASTRUCTURE HOL",
+      "weightPct": 4.87
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "INDUSTRIALS",
+        "labelAr": "الصناعة",
+        "pct": 23.81
+      },
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": "القطاع المالي",
+        "pct": 23.11
+      },
+      {
+        "labelEn": "CONSUMER DISCRETIONARY",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 18.35
+      },
+      {
+        "labelEn": "HEALTH CARE",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.52
+      },
+      {
+        "labelEn": "ENERGY",
+        "labelAr": "الطاقة",
+        "pct": 5.33
+      },
+      {
+        "labelEn": "REAL ESTATE",
+        "labelAr": "العقارات",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": "المواد الأساسية",
+        "pct": 4.84
+      },
+      {
+        "labelEn": "CONSUMER STAPLES",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 3.98
+      },
+      {
+        "labelEn": "COMMUNICATION SERVICES",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 3.91
+      },
+      {
+        "labelEn": "UTILITIES",
+        "labelAr": "المرافق العامة",
+        "pct": 3.51
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "نقد",
+        "pct": 2.05
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1516540000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-10-14_16-34-27_Ar.pdf"
+}

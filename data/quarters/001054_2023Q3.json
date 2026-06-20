@@ -1,0 +1,82 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -1.93,
+  "ytdPct": 8.49,
+  "oneYearPct": 2.8,
+  "threeYearPct": 26.27,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.21,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 16.15
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 12.09
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 10.96
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "JAMJOOM PHARM.",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 3.64
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOP.",
+      "nameAr": null,
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "nameAr": null,
+      "weightPct": 2.84
+    },
+    {
+      "nameEn": "ALJAZIRA BANK",
+      "nameAr": null,
+      "weightPct": 2.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 43978749.98,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-10-12_14-58-37_En.pdf"
+}

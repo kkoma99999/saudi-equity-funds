@@ -1,0 +1,77 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 3.86,
+  "ytdPct": 0.68,
+  "oneYearPct": 0.13,
+  "threeYearPct": 35.82,
+  "sinceInceptionPct": 163.22,
+  "navPerUnit": 26.3217,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 13
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Saudi Industrial...",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "National Gas and...",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "The National...",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 673138971.94,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_16-42-48_Ar.pdf"
+}

@@ -1,0 +1,88 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-05-06",
+  "returnPct": 6.58,
+  "ytdPct": 6.58,
+  "oneYearPct": -4.15,
+  "threeYearPct": 24.66,
+  "sinceInceptionPct": 1700,
+  "navPerUnit": 18,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 29.5
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Mobily",
+      "nameAr": "إتحاد اتصالات",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Sulaiman Al Habib",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 722352433.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-05-06_12-36-04_Ar.pdf"
+}

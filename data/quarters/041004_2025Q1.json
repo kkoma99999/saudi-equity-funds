@@ -1,0 +1,128 @@
+{
+  "listingCode": "041004",
+  "internalId": "360",
+  "inceptionDate": "2024-11-27",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 8.28,
+  "ytdPct": 8.28,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 8.28,
+  "navPerUnit": 10.824,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinna Bank",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AlBabtain",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MESC",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APPC",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 96.7
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 3.3
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 47.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Comm. Services",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 3.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 10824009.21,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2025-04-16_11-41-35_En.pdf"
+}

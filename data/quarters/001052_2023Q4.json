@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 17.66,
+  "ytdPct": 52,
+  "oneYearPct": 52,
+  "threeYearPct": 135.09,
+  "sinceInceptionPct": 217.94,
+  "navPerUnit": 55.71,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.88
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "nameAr": null,
+      "weightPct": 5.59
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.58
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 5.29
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "CATERING",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 4.13
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 3.48
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 28676890.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-01-14_13-13-15_En.pdf"
+}

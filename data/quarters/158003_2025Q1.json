@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-23",
+  "returnPct": 3.27,
+  "ytdPct": 3.27,
+  "oneYearPct": 7.47,
+  "threeYearPct": 24.86,
+  "sinceInceptionPct": 219.34,
+  "navPerUnit": 29.6109,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Almarai Co",
+      "nameAr": "المراعي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Leejam Sports Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Co for Cooperative Insurance (Tawuniya)",
+      "nameAr": "شركة التأمين للتأمين التعاوني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Pipes Co",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 222418160.09,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-04-23_18-14-09_En.pdf"
+}

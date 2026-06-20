@@ -1,0 +1,72 @@
+{
+  "listingCode": "158002",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.02,
+  "ytdPct": -9.47,
+  "oneYearPct": -9.47,
+  "threeYearPct": 41.44,
+  "sinceInceptionPct": 179.94,
+  "navPerUnit": 25.8346,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 43.08
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 26.33
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.37
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6.93
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 5.18
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.23
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98.46
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 259015411.45,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2026-01-14_14-33-00_En.pdf"
+}

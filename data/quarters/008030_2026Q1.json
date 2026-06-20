@@ -1,0 +1,159 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-08-05",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -6.8,
+  "ytdPct": -6.8,
+  "oneYearPct": -23.71,
+  "threeYearPct": 25.23,
+  "sinceInceptionPct": 80.55,
+  "navPerUnit": 18.055,
+  "holdings": [
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 8.83
+    },
+    {
+      "nameEn": "ALDREES PERTOLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 7.95
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "أكوا باور",
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "FLYNAS CO",
+      "nameAr": "طيران ناس",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "RASAN INFO TECH",
+      "nameAr": "رسن لتقنية المعلومات",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "ALMASANE ALKOBRA MINING",
+      "nameAr": "المصانع الكبرى للتعدين",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أدريس القابضة",
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 4.33
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "SAUDI AUTOMOTIVE SRVC",
+      "nameAr": "خدمات السيارات والمعدات",
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 15.67
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 12.58
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 12
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 9.16
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الادوية",
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Retail & Consumer Goods",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 3.86
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 3.42
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.69
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 2.37
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.68
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.45
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 194809942.51,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2026-04-14_16-47-29_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-11",
+  "returnPct": -4.3,
+  "ytdPct": 12.1,
+  "oneYearPct": 0.99,
+  "threeYearPct": 56.28,
+  "sinceInceptionPct": 112.79,
+  "navPerUnit": 21.2786,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EEC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APPC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIIG AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SGS AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ATAA AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 143718230.09,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2023-10-11_17-38-20_En.pdf"
+}

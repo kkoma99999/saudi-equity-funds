@@ -1,0 +1,122 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 0.44,
+  "ytdPct": -5.42,
+  "oneYearPct": 2.7,
+  "threeYearPct": 5.75,
+  "sinceInceptionPct": 9.84,
+  "navPerUnit": 209.79,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 13.65
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 9.79
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "SAUDI TADAWUL GROUP HOLDING",
+      "nameAr": null,
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "nameAr": null,
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 4.37
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 46.64
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.63
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.96
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6.41
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4.85
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 4.39
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 3.63
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.4
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 677350000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-10-14_18-11-53_En.pdf"
+}

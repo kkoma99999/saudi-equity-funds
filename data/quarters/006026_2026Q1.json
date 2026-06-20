@@ -1,0 +1,199 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 6.38,
+  "ytdPct": 6.38,
+  "oneYearPct": 5.4,
+  "threeYearPct": 42.28,
+  "sinceInceptionPct": 60.02,
+  "navPerUnit": 16.0018,
+  "holdings": [
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 12.59
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "اديس",
+      "weightPct": 9.16
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.88
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "Amak",
+      "nameAr": "أماك",
+      "weightPct": 5.11
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "Saudi Cable",
+      "nameAr": "الكابلات السعودية",
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "Zamil Industrial",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "أكوا باور",
+      "weightPct": 3.58
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.53
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 2.47
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.47
+      },
+      {
+        "labelEn": "Diversified Metals and Mining",
+        "labelAr": "التعدين المتنوع",
+        "pct": 17.71
+      },
+      {
+        "labelEn": "Oil and Gas Drilling",
+        "labelAr": "حفر النفط والغاز",
+        "pct": 9.16
+      },
+      {
+        "labelEn": "Integrated Oil and Gas",
+        "labelAr": "النفط والغاز المتكامل",
+        "pct": 8.88
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "المستحضرات الصيدلانية",
+        "pct": 6.17
+      },
+      {
+        "labelEn": "Electrical Components and Equipment",
+        "labelAr": "المكونات والمعدات الكهربائية",
+        "pct": 11.99
+      },
+      {
+        "labelEn": "Steel",
+        "labelAr": "الحديد والصلب",
+        "pct": 9.04
+      },
+      {
+        "labelEn": "Multi-line Utilities",
+        "labelAr": "خدمات متعددة الخطوط",
+        "pct": 3.58
+      },
+      {
+        "labelEn": "Entertainment and Recreation",
+        "labelAr": "الترفيه والاستجمام",
+        "pct": 3.54
+      },
+      {
+        "labelEn": "Personal Products",
+        "labelAr": "منتجات شخصية",
+        "pct": 3.49
+      },
+      {
+        "labelEn": "Employment Services",
+        "labelAr": "خدمات التوظيف",
+        "pct": 5.62
+      },
+      {
+        "labelEn": "Marine Port Services",
+        "labelAr": "خدمات الموانئ البحرية",
+        "pct": 3
+      },
+      {
+        "labelEn": "Auto Parts and Equipment",
+        "labelAr": "قطع غيار السيارات والشاحنات والدراجات النارية",
+        "pct": 2.98
+      },
+      {
+        "labelEn": "Paper Products",
+        "labelAr": "منتجات ورقية",
+        "pct": 2.39
+      },
+      {
+        "labelEn": "Oil and Gas Refining and Marketing",
+        "labelAr": "تكرير وتسويق النفط والغاز",
+        "pct": 2.29
+      },
+      {
+        "labelEn": "Healthcare Facilities",
+        "labelAr": "مرافق وخدمات الرعاية الصحية",
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Air Freight and Logistics",
+        "labelAr": "خدمات البريد السريع والبريد والشحن الجوي",
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Agricultural Chemicals",
+        "labelAr": "المواد الكيميائية الزراعية",
+        "pct": 1.92
+      },
+      {
+        "labelEn": "Real Estate Development for Rent",
+        "labelAr": "تطوير العقارات للإيجار",
+        "pct": 1.09
+      },
+      {
+        "labelEn": "Passenger Transport",
+        "labelAr": "مجموعة نقل الركاب",
+        "pct": 0.73
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97.53
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.47
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 50110000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2026-04-14_18-15-40_Ar.pdf"
+}

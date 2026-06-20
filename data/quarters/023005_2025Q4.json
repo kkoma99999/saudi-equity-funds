@@ -1,0 +1,122 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-12",
+  "returnPct": -9.35,
+  "ytdPct": -9.84,
+  "oneYearPct": -9.84,
+  "threeYearPct": 16.47,
+  "sinceInceptionPct": 64.24,
+  "navPerUnit": 16.4238,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Saudi Co.",
+      "nameAr": null,
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "nameAr": "معادن",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Etihad Etisalat Co.",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Tamkeen Human Resource Co.",
+      "nameAr": null,
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 11.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 17.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 90426132.71,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2026-01-12_11-36-06_En.pdf"
+}

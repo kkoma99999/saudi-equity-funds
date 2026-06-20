@@ -1,0 +1,127 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 22.45,
+  "ytdPct": 20.56,
+  "oneYearPct": 43.9,
+  "threeYearPct": 25.74,
+  "sinceInceptionPct": null,
+  "navPerUnit": 5.04,
+  "holdings": [
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 12.85
+    },
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 7.31
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 6.04
+    },
+    {
+      "nameEn": "ACADEMY OF LEARNING",
+      "nameAr": "شركة أكاديمية التعلم",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Sure",
+      "nameAr": null,
+      "weightPct": 4.01
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "NABA ALSAHA",
+      "nameAr": null,
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "OBEIKAN GLASS",
+      "nameAr": null,
+      "weightPct": 3.57
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "NETWORKERS",
+      "nameAr": null,
+      "weightPct": 3.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.4
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 10.25
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 9.73
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.32
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.69
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6.35
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.05
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 3.57
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.42
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 44650000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-04-21_15-51-49_En.pdf"
+}

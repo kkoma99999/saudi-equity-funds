@@ -1,0 +1,163 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -3.78,
+  "ytdPct": -8.52,
+  "oneYearPct": -10.94,
+  "threeYearPct": 56.26,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.1292,
+  "holdings": [
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 9.25
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 7.97
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "Arabian Contracting Services",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "Al-Kharif Water and Energy",
+      "nameAr": null,
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 3.82
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": null,
+        "pct": 11.81
+      },
+      {
+        "labelEn": "Healthcare Services",
+        "labelAr": null,
+        "pct": 11.36
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 10.29
+      },
+      {
+        "labelEn": "Public Utilities",
+        "labelAr": null,
+        "pct": 8.82
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.24
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": null,
+        "pct": 8.12
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 5.67
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.74
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 4.18
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.72
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 2.59
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.58
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 1.66
+      },
+      {
+        "labelEn": "Real Estate Development",
+        "labelAr": null,
+        "pct": 0.91
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 0.16
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (Saudi Arabia)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 295814743.1,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-10-14_17-22-22_En.pdf"
+}

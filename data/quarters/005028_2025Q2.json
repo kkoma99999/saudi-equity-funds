@@ -1,0 +1,163 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-10",
+  "returnPct": -6.93,
+  "ytdPct": -2.96,
+  "oneYearPct": -4.09,
+  "threeYearPct": 7.89,
+  "sinceInceptionPct": 70.05,
+  "navPerUnit": 9.0553,
+  "holdings": [
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Arriyadh Development Company",
+      "nameAr": null,
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "United Electronics Company",
+      "nameAr": null,
+      "weightPct": 3.76
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 26.27
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 12.02
+      },
+      {
+        "labelEn": "Real Estate & Dev",
+        "labelAr": null,
+        "pct": 11.08
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": null,
+        "pct": 8.88
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.06
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.67
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 4.99
+      },
+      {
+        "labelEn": "Food & Staples",
+        "labelAr": null,
+        "pct": 3.66
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.51
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.25
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.29
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 1.07
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.95
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 38835352.35,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2025-07-10_15-43-47_En.pdf"
+}

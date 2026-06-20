@@ -1,0 +1,113 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-19",
+  "returnPct": -12.15,
+  "ytdPct": 8.81,
+  "oneYearPct": 2.32,
+  "threeYearPct": 44.25,
+  "sinceInceptionPct": null,
+  "navPerUnit": 188.3547,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.35
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 11.33
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 10.45
+    },
+    {
+      "nameEn": "SAUDI ARABIA FERTILIZERS CO",
+      "nameAr": null,
+      "weightPct": 10.05
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.84
+    },
+    {
+      "nameEn": "BANK ALJAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 7.51
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING COMPANY",
+      "nameAr": "معادن",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "ELM CO.",
+      "nameAr": "شركة علم",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "SAUDI TELECOM",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.34
+    },
+    {
+      "nameEn": "SAUDI AUTOMOTIVE SERVICES",
+      "nameAr": null,
+      "weightPct": 5.09
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": null,
+        "pct": 43.6
+      },
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": null,
+        "pct": 16.8
+      },
+      {
+        "labelEn": "ENERGY",
+        "labelAr": null,
+        "pct": 9.8
+      },
+      {
+        "labelEn": "INFORMATION TECHNOLOGY",
+        "labelAr": null,
+        "pct": 6.4
+      },
+      {
+        "labelEn": "TELECOMMUNICATION SERVICES",
+        "labelAr": null,
+        "pct": 6.3
+      },
+      {
+        "labelEn": "CONSUMER DISCRETIONARY",
+        "labelAr": null,
+        "pct": 5.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4831828.68,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/332_5_2022-07-19_09-37-30_En.pdf"
+}

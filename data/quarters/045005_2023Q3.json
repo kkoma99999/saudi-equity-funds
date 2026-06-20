@@ -1,0 +1,133 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": 3.02,
+  "ytdPct": 27.12,
+  "oneYearPct": 24.79,
+  "threeYearPct": 87.62,
+  "sinceInceptionPct": null,
+  "navPerUnit": 17.28,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.3
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Cenomi Centers",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Tanmiah",
+      "nameAr": null,
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Awpt",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Alarabia",
+      "nameAr": null,
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": 4.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 15.9
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 13.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.9
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 12.8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 193589031.42,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2023-10-12_12-19-44_En.pdf"
+}

@@ -1,0 +1,117 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-18",
+  "returnPct": 8.93,
+  "ytdPct": 8.93,
+  "oneYearPct": 40.09,
+  "threeYearPct": 87.1,
+  "sinceInceptionPct": null,
+  "navPerUnit": 359.46,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.3
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Ri'aya Healthcare",
+      "nameAr": null,
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.67
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 21.35
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.91
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 8.98
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.19
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": null,
+        "pct": 4.49
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 9.61
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 142061647,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2024-04-18_15-47-03_En.pdf"
+}

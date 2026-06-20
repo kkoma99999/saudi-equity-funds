@@ -1,0 +1,97 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 3.84,
+  "ytdPct": 12.87,
+  "oneYearPct": 17.4,
+  "threeYearPct": 16.73,
+  "sinceInceptionPct": 10.19,
+  "navPerUnit": 2.1,
+  "holdings": [
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.23
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 6.23
+    },
+    {
+      "nameEn": "EMAAR PROPERTIES PJSC",
+      "nameAr": null,
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "EMIRATES TELECOM GROUP CO",
+      "nameAr": null,
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "nameAr": null,
+      "weightPct": 4.35
+    },
+    {
+      "nameEn": "SAUDI IND INVESTMENT GROUP",
+      "nameAr": null,
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "QASSIM CEMENT/THE",
+      "nameAr": null,
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "ADVANCED PETROCHEMICALS CO",
+      "nameAr": null,
+      "weightPct": 4.01
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 86.3
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 7.93
+      },
+      {
+        "labelEn": "KUWAIT",
+        "labelAr": null,
+        "pct": 2.99
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 2.79
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 159480000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2022-10-13_18-21-33_En.pdf"
+}

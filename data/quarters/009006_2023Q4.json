@@ -1,0 +1,122 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 8.58,
+  "ytdPct": 17.44,
+  "oneYearPct": 17.44,
+  "threeYearPct": 20.03,
+  "sinceInceptionPct": 10.28,
+  "navPerUnit": 221.81,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 13.42
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.44
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "SAUDI AWWAL BANK",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "nameAr": "الحفر العربية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS CO",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 4.03
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": null,
+        "pct": 41.63
+      },
+      {
+        "labelEn": "ENERGY",
+        "labelAr": null,
+        "pct": 17.44
+      },
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": null,
+        "pct": 15.22
+      },
+      {
+        "labelEn": "HEALTH CARE",
+        "labelAr": null,
+        "pct": 6.61
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 6.23
+      },
+      {
+        "labelEn": "CONSUMER STAPLES",
+        "labelAr": null,
+        "pct": 4.86
+      },
+      {
+        "labelEn": "CONSUMER DISCRETIONARY",
+        "labelAr": null,
+        "pct": 4.01
+      },
+      {
+        "labelEn": "REAL ESTATE",
+        "labelAr": null,
+        "pct": 3.02
+      },
+      {
+        "labelEn": "INDUSTRIALS",
+        "labelAr": null,
+        "pct": 0.97
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 788500000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-01-14_14-46-44_En.pdf"
+}

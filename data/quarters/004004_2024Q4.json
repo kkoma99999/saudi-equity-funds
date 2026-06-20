@@ -1,0 +1,109 @@
+{
+  "listingCode": "004004",
+  "internalId": "324",
+  "inceptionDate": "1999-12-28",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 3.86,
+  "ytdPct": 0.9,
+  "oneYearPct": 0.9,
+  "threeYearPct": 5.34,
+  "sinceInceptionPct": 614.6,
+  "navPerUnit": 71.6375,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.09
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 18.14
+    },
+    {
+      "nameEn": "SAUDI AWWAL BANK",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 9.82
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "BANQUE SAUDI FRANSI",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 8.98
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.95
+    },
+    {
+      "nameEn": "ARAB NATIONAL BANK",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 8.19
+    },
+    {
+      "nameEn": "THE SAUDI INVESTMENT BANK",
+      "nameAr": null,
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.26
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 97.73
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.27
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 97.73
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.27
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.73
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.27
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 31900000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-01-14_14-34-23_En.pdf"
+}

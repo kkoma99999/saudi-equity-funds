@@ -1,0 +1,82 @@
+{
+  "listingCode": "158006",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 2.5,
+  "ytdPct": 4.08,
+  "oneYearPct": 5.18,
+  "threeYearPct": 47.24,
+  "sinceInceptionPct": 203.82,
+  "navPerUnit": 28.1416,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 51.21
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 15.62
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 7.73
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.71
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6.77
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.48
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 1.49
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.33
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.48
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 182171711.24,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-10-14_09-56-21_En.pdf"
+}

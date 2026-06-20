@@ -1,0 +1,117 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 18.74,
+  "ytdPct": 31.21,
+  "oneYearPct": 31.75,
+  "threeYearPct": 97.49,
+  "sinceInceptionPct": null,
+  "navPerUnit": 1.73,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.28
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 6.79
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": 3.31
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 3.27
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 12.97
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.48
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 9.4
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 7.77
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.23
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5.39
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2.71
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 2610000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2023-07-13_15-37-49_En.pdf"
+}

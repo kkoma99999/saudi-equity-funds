@@ -1,0 +1,142 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -0.72,
+  "ytdPct": 12.21,
+  "oneYearPct": 19.76,
+  "threeYearPct": 58.98,
+  "sinceInceptionPct": null,
+  "navPerUnit": 2.06,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.02
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 8.26
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 5.42
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "ALMRAKEZ",
+      "nameAr": null,
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "LUMI",
+      "nameAr": null,
+      "weightPct": 3.73
+    },
+    {
+      "nameEn": "MIS",
+      "nameAr": "ام آي اس",
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "HERFY FOODS",
+      "nameAr": null,
+      "weightPct": 2.98
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.02
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 12.58
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 8.26
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.68
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 7.59
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 6.25
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.18
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 4.81
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.73
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.86
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.77
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.56
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5710000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-10-14_17-30-15_En.pdf"
+}

@@ -1,0 +1,127 @@
+{
+  "listingCode": "003214",
+  "internalId": "323",
+  "inceptionDate": "2021-11-15",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 15.05,
+  "ytdPct": 25.37,
+  "oneYearPct": 22.61,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.52,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.67
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 9.26
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 8.46
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.61
+    },
+    {
+      "nameEn": "SPIMACO",
+      "nameAr": null,
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 22.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 21.63
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11.55
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.94
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 13.79
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 4.04
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 2.93
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.28
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.74
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 163960930,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-07-12_16-31-20_En.pdf"
+}

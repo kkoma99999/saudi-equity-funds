@@ -1,0 +1,153 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -2.64,
+  "ytdPct": 13.66,
+  "oneYearPct": 13.66,
+  "threeYearPct": 76.61,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.29,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.2
+    },
+    {
+      "nameEn": "Acwa Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 11.7
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Arabian Internet And Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "The Power And Water Utility Company For Jubail And Yanbu",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Dr. Soliman Abdel Kader Fakeeh Hospital Co.",
+      "nameAr": null,
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 19.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 18.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 17.2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 13.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.1
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": null,
+        "pct": 1.1
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 0.9
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 0.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 0.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 224512895.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2025-01-14_18-55-27_En.pdf"
+}

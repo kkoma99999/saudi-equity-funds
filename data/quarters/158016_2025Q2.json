@@ -1,0 +1,82 @@
+{
+  "listingCode": "158016",
+  "internalId": "1061",
+  "inceptionDate": "2024-02-06",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -0.6,
+  "ytdPct": -0.03,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 9.69,
+  "navPerUnit": 10.2186,
+  "holdings": [
+    {
+      "nameEn": "Budget Saudi Arabia (BUDGET AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Company (MESC AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Company (EIC AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyadh Cables Group Company (RIYADHCA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Real Estate Company (SAUDIRE AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services (ALDREES AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Middle East Healthcare Company (MEH AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Company for Cooperative Insurance (TAWUNIYA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al-Hassan G.I. Shaker Company (SHAKER AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Advanced Petrochemical Company (CHEMICAL AB)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 153014801.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-07-14_13-35-01_En.pdf"
+}

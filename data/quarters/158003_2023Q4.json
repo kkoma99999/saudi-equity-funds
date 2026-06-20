@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-11",
+  "returnPct": 19.05,
+  "ytdPct": 33.46,
+  "oneYearPct": 33.46,
+  "threeYearPct": 77.57,
+  "sinceInceptionPct": 153.33,
+  "navPerUnit": 25.3325,
+  "holdings": [
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EXTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EEC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APPC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SGS AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "LEEJAM AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUDGET AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "NADEC AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 172697027.26,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2024-01-11_17-30-35_En.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "008043",
+  "internalId": "327",
+  "inceptionDate": "2024-03-24",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -4.2,
+  "ytdPct": -3.94,
+  "oneYearPct": -1.08,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.2103,
+  "holdings": [
+    {
+      "nameEn": "ETIHAD ETISALAT TELECOM",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 13.02
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 12.61
+    },
+    {
+      "nameEn": "MOAMAR INFORMATION SYSTEM",
+      "nameAr": "المعمار لتقنية المعلومات",
+      "weightPct": 8.41
+    },
+    {
+      "nameEn": "ARABIAN CONTRACTING SRVC",
+      "nameAr": "العربية للتشييدات البنية",
+      "weightPct": 7.14
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 7.03
+    },
+    {
+      "nameEn": "TAM DEVELOPMENT",
+      "nameAr": null,
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "EDARAT COMM & IT",
+      "nameAr": null,
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "NAS AIR",
+      "nameAr": "شركة طيران ناس",
+      "weightPct": 4.98
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 33.06
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 22.58
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 7.14
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 7.03
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 6.07
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.62
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.49
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 48766190.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-10-14_17-26-24_En.pdf"
+}

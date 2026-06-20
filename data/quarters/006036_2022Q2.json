@@ -1,0 +1,133 @@
+{
+  "listingCode": "006036",
+  "internalId": "326",
+  "inceptionDate": "2012-01-07",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-25",
+  "returnPct": -9.01,
+  "ytdPct": 10.69,
+  "oneYearPct": 23.11,
+  "threeYearPct": 96.15,
+  "sinceInceptionPct": 299.66,
+  "navPerUnit": 39.97,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.01
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 9.81
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 9.45
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.86
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Sahara International Petrochemical (Sipchem)",
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Arabian Contracting Services",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co. (Aramco)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 3.76
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 38.14
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 20.95
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الإستهلاكية",
+        "pct": 9.13
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الإتصالات",
+        "pct": 4.97
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.93
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": "التقنية",
+        "pct": 4.83
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 4.01
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.83
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الإتصالات",
+        "pct": 2.98
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 430270000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/326_5_2022-07-25_12-44-35_Ar.pdf"
+}

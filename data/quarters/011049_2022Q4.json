@@ -1,0 +1,97 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-15",
+  "returnPct": -6.91,
+  "ytdPct": 5.06,
+  "oneYearPct": 5.06,
+  "threeYearPct": 11.68,
+  "sinceInceptionPct": 9.24,
+  "navPerUnit": 1.95,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 8.81
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.66
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 6.22
+    },
+    {
+      "nameEn": "FERTIGLOBE PLC",
+      "nameAr": null,
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "EMAAR PROPERTIES PJSC",
+      "nameAr": null,
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "EMIRATES TELECOM GROUP CO",
+      "nameAr": null,
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "QASSIM CEMENT/THE",
+      "nameAr": null,
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 72.38
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 18.5
+      },
+      {
+        "labelEn": "KUWAIT",
+        "labelAr": null,
+        "pct": 3.03
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 6.09
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 133620000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-01-15_18-28-29_En.pdf"
+}

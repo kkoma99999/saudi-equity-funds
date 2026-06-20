@@ -1,0 +1,127 @@
+{
+  "listingCode": "003214",
+  "internalId": "323",
+  "inceptionDate": "2021-11-15",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-12",
+  "returnPct": 6.24,
+  "ytdPct": 11.46,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.9029,
+  "holdings": [
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "SAFCO",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Bank Al Jazira",
+      "nameAr": null,
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Solutions",
+      "nameAr": "حلول",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Al Majmuah Al Saudia",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Al Arabia",
+      "nameAr": "العربية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 25.08
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18.22
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.79
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 7.08
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.39
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 5.38
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.15
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4.96
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 3.7
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 201179465.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2022-10-12_15-40-54_En.pdf"
+}

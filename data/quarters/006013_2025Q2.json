@@ -1,0 +1,194 @@
+{
+  "listingCode": "006013",
+  "internalId": "324",
+  "inceptionDate": "1997-11-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -2.94,
+  "ytdPct": -6.86,
+  "oneYearPct": -6.74,
+  "threeYearPct": 38.09,
+  "sinceInceptionPct": 2569.87,
+  "navPerUnit": 176.2379,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.82
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 6.31
+    },
+    {
+      "nameEn": "SAUDI RE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.97
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 5.67
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 3.58
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 3.49
+    },
+    {
+      "nameEn": "BUPA ARABIA",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.24
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.11
+      },
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 99.89
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.57
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.35
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 1.96
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.11
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 8.25
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.36
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 8.88
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.15
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 15.18
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 0.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 0.51
+      },
+      {
+        "labelEn": "Pharmaceuticals Biotechnology",
+        "labelAr": null,
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.97
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.05
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.76
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.67
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.82
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0.48
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98.31
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 1.57
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.11
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 163920000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-07-14_10-46-39_En.pdf"
+}

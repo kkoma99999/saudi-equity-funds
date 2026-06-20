@@ -1,0 +1,112 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-17",
+  "returnPct": 10.44,
+  "ytdPct": 10.44,
+  "oneYearPct": 26.72,
+  "threeYearPct": 40.43,
+  "sinceInceptionPct": 375.91,
+  "navPerUnit": 475.906,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 14.5
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Aramco",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Dar Al Arkan",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Arabian Centres",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 38.94
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.24
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 9.77
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Consumer",
+        "labelAr": "المستهلك",
+        "pct": 4.21
+      },
+      {
+        "labelEn": "F&B",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 4.05
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": "العقارات وصناديق الاستثمار العقاري",
+        "pct": 11.67
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 7.49
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 9.83
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1092556105.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2024-04-17_13-17-10_Ar.pdf"
+}

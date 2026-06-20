@@ -1,0 +1,81 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-04",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 7.19,
+  "ytdPct": 7.19,
+  "oneYearPct": 41.93,
+  "threeYearPct": 82.47,
+  "sinceInceptionPct": 892.56,
+  "navPerUnit": 992.5632,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "الراجحي",
+      "weightPct": 19.78
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 8.11
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.01
+    },
+    {
+      "nameEn": "Saudi Reinsurance Co.",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 2.71
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 2.52
+    },
+    {
+      "nameEn": "ALHABIB",
+      "weightPct": 2.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 709302595.46,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2024-04-21_19-11-40_Ar.pdf"
+}

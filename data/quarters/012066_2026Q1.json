@@ -1,0 +1,104 @@
+{
+  "listingCode": "012066",
+  "internalId": "351",
+  "inceptionDate": "2024-09-07",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 12.65,
+  "ytdPct": 12.65,
+  "oneYearPct": 1.68,
+  "threeYearPct": null,
+  "sinceInceptionPct": -9.236,
+  "navPerUnit": 9.0764,
+  "holdings": [
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 17.6
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 11.5
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "weightPct": 11.3
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Co",
+      "weightPct": 10.8
+    },
+    {
+      "nameEn": "Advanced Petrochemical Company",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "ADNOC GAS PLC",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "National Industrialization Co",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Company",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "ARB-KSA MURABAHA-1",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "مواد",
+        "pct": 93
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "طاقة",
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 340677269,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_17-23-45_Ar.pdf"
+}

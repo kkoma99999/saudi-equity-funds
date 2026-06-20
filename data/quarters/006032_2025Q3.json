@@ -1,0 +1,154 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-09",
+  "returnPct": -4.07,
+  "ytdPct": -5.23,
+  "oneYearPct": -6.56,
+  "threeYearPct": 6.31,
+  "sinceInceptionPct": -22.42,
+  "navPerUnit": 7.7585,
+  "holdings": [
+    {
+      "nameEn": "YAMAMA CEMENT",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 7.07
+    },
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 6.44
+    },
+    {
+      "nameEn": "SAUDI CABLE",
+      "nameAr": "الكابلات السعودية",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "ZAMIL INDUST",
+      "nameAr": null,
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "MESC",
+      "nameAr": null,
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "TAMKEEN",
+      "nameAr": null,
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 4.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.55
+      },
+      {
+        "labelEn": "SAUDI ARABIA (equities)",
+        "labelAr": null,
+        "pct": 97.45
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Construction & Materials",
+        "labelAr": null,
+        "pct": 30.56
+      },
+      {
+        "labelEn": "Electronic & Electrical Equip.",
+        "labelAr": null,
+        "pct": 19.47
+      },
+      {
+        "labelEn": "Industrial Metals",
+        "labelAr": null,
+        "pct": 11.55
+      },
+      {
+        "labelEn": "Household Goods",
+        "labelAr": null,
+        "pct": 9.62
+      },
+      {
+        "labelEn": "General Retailers",
+        "labelAr": null,
+        "pct": 9.59
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 7.07
+      },
+      {
+        "labelEn": "Chemicals",
+        "labelAr": null,
+        "pct": 3.55
+      },
+      {
+        "labelEn": "Software & Computer Services",
+        "labelAr": null,
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Travel & Leisure",
+        "labelAr": null,
+        "pct": 1.76
+      },
+      {
+        "labelEn": "General Industrials",
+        "labelAr": null,
+        "pct": 1.42
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.55
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 97.45
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.55
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 41710000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-10-09_20-42-59_En.pdf"
+}

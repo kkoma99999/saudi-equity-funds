@@ -1,0 +1,92 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 1,
+  "year": 2022,
+  "asOf": "2022-04-14",
+  "returnPct": 8.76,
+  "ytdPct": 8.76,
+  "oneYearPct": 8.94,
+  "threeYearPct": 6.32,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.9345,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 23.66
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Amlak Real Estate",
+      "nameAr": null,
+      "weightPct": 9.44
+    },
+    {
+      "nameEn": "Hulool",
+      "nameAr": null,
+      "weightPct": 8.85
+    },
+    {
+      "nameEn": "Group Five",
+      "nameAr": null,
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Al Nayfat",
+      "nameAr": null,
+      "weightPct": 3.29
+    },
+    {
+      "nameEn": "Al-Nahdi Pharmacy",
+      "nameAr": null,
+      "weightPct": 2.95
+    },
+    {
+      "nameEn": "Al-Dawaa Pharmacy",
+      "nameAr": null,
+      "weightPct": 2.18
+    },
+    {
+      "nameEn": "Al Manjem",
+      "nameAr": null,
+      "weightPct": 1.34
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 9.44
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 23.66
+      },
+      {
+        "labelEn": "Financial",
+        "labelAr": null,
+        "pct": 25.06
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5567804,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2022-04-14_14-28-37_En.pdf"
+}

@@ -1,0 +1,158 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": 4.26,
+  "ytdPct": 4.26,
+  "oneYearPct": -0.43,
+  "threeYearPct": -0.95,
+  "sinceInceptionPct": 82.7,
+  "navPerUnit": 9.7291,
+  "holdings": [
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 5.08
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Arriyadh Development Company",
+      "nameAr": null,
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets",
+      "nameAr": "شركة أسواق عبدالله العثيم",
+      "weightPct": 4.01
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 4.01
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 31.14
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 11.57
+      },
+      {
+        "labelEn": "Real Estate & Dev",
+        "labelAr": null,
+        "pct": 8.03
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.99
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.08
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 4.42
+      },
+      {
+        "labelEn": "Food & Staples",
+        "labelAr": null,
+        "pct": 4.01
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.38
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.22
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.19
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.92
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.46
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.19
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 41901975.22,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2025-04-15_13-20-31_En.pdf"
+}

@@ -1,0 +1,97 @@
+{
+  "listingCode": "012002",
+  "internalId": "351",
+  "inceptionDate": "1992-08-05",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-20",
+  "returnPct": -5.93,
+  "ytdPct": -5.39,
+  "oneYearPct": 1.91,
+  "threeYearPct": 49.16,
+  "sinceInceptionPct": 1295.57,
+  "navPerUnit": 1395.5744,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.9
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "MUR 1",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "nameAr": "معادن",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "nameAr": "جبل عمر للتطوير",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "بوان",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغازات الوطنية",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 3.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2664063956.48,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-07-20_16-55-20_Ar.pdf"
+}

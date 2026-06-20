@@ -1,0 +1,87 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-02-23",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -1.69,
+  "ytdPct": -7.02,
+  "oneYearPct": -10.17,
+  "threeYearPct": 56.51,
+  "sinceInceptionPct": 312.64,
+  "navPerUnit": 41.2644,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.76
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecom (GO Telecom)",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "Yamamah Cement Company",
+      "nameAr": "شركة أسمنت اليمامة",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "National Medical Care Company (Care)",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "شركة علم",
+      "weightPct": 3.35
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Maaden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.33
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97.49
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": "دول مجلس التعاون الخليجي",
+        "pct": 2.51
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1961945188.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-10-14_16-29-13_Ar.pdf"
+}

@@ -1,0 +1,168 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-16",
+  "returnPct": -3.37,
+  "ytdPct": 3.35,
+  "oneYearPct": 4.04,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.6724,
+  "holdings": [
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.45
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.36
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.27
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "Alrajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Albabtain Power & Telecom",
+      "nameAr": null,
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": 4.28
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.25
+      },
+      {
+        "labelEn": "Health Care Equipment & Svcs",
+        "labelAr": null,
+        "pct": 9.96
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.81
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.74
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.97
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.32
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.95
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.28
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.53
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev",
+        "labelAr": null,
+        "pct": 3.22
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 2.53
+      },
+      {
+        "labelEn": "Commercial & Professional Svcs",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Pharmaceuticals & Life Sciences",
+        "labelAr": null,
+        "pct": 1.32
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 1.17
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.86
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 98.81
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 1.19
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 109189332.42,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-07-16_13-12-00_En.pdf"
+}

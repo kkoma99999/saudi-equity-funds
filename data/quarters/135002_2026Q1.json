@@ -1,0 +1,67 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -3.07,
+  "ytdPct": -3.07,
+  "oneYearPct": -11.8,
+  "threeYearPct": -15.09,
+  "sinceInceptionPct": 26.008,
+  "navPerUnit": 12.6008,
+  "holdings": [
+    {
+      "nameEn": "Riyadh Cement Co.",
+      "nameAr": "أسمنت الرياض",
+      "weightPct": 49.14
+    },
+    {
+      "nameEn": "Dr. Soliman Abdel Kader Fakeeh Hospital Co",
+      "nameAr": null,
+      "weightPct": 16.43
+    },
+    {
+      "nameEn": "Tam Development Co.",
+      "nameAr": null,
+      "weightPct": 12.73
+    },
+    {
+      "nameEn": "Flynas Co.",
+      "nameAr": null,
+      "weightPct": 11.01
+    },
+    {
+      "nameEn": "The Power and Water Utility Co. for Jubail-Yanbu",
+      "nameAr": null,
+      "weightPct": 10.31
+    },
+    {
+      "nameEn": "Leaf Global Environmental Services Co.",
+      "nameAr": null,
+      "weightPct": 0.39
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 88.2
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 11.8
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 2033118.9925,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2026-04-14_12-46-23_Ar.pdf"
+}

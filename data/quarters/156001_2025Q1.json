@@ -1,0 +1,133 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 3.32,
+  "ytdPct": 3.32,
+  "oneYearPct": 3.97,
+  "threeYearPct": 31.83,
+  "sinceInceptionPct": 298.79,
+  "navPerUnit": 3987.87,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.63
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.47
+    },
+    {
+      "nameEn": "International Company for Water and Power Projects",
+      "nameAr": null,
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.29
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Arriyadh Development Co",
+      "nameAr": null,
+      "weightPct": 2.93
+    },
+    {
+      "nameEn": "Al Rajhi Co for Co-operative Insurance",
+      "nameAr": null,
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 2.75
+    },
+    {
+      "nameEn": "Arabian Centres Co.",
+      "nameAr": null,
+      "weightPct": 2.73
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال للتطوير العمراني",
+      "weightPct": 2.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 94.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 31.4
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 11.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 38669312.46,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2025-04-16_18-32-47_En.pdf"
+}

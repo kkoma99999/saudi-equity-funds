@@ -1,0 +1,72 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 4.09,
+  "ytdPct": 4.18,
+  "oneYearPct": 6.77,
+  "threeYearPct": null,
+  "sinceInceptionPct": 9.39,
+  "navPerUnit": 10.939,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 14.75
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "weightPct": 8.96
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "weightPct": 8.82
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "weightPct": 7.83
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 7.52
+    },
+    {
+      "nameEn": "Alujain Corporation",
+      "weightPct": 7.47
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 6.68
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Company",
+      "weightPct": 4.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 355721190.5,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2022-10-13_16-22-01_Ar.pdf"
+}

@@ -1,0 +1,179 @@
+{
+  "listingCode": "006013",
+  "internalId": "324",
+  "inceptionDate": "1997-11-01",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 6.7,
+  "ytdPct": 6.7,
+  "oneYearPct": -4.28,
+  "threeYearPct": 23.77,
+  "sinceInceptionPct": 12.53,
+  "navPerUnit": 142.0652,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AMERICANA",
+      "nameAr": "أمريكانا",
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIYAD REIT",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 4.26
+      },
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 95.74
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 11.05
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.14
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.46
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.38
+      },
+      {
+        "labelEn": "Real Estate Investment Trusts",
+        "labelAr": null,
+        "pct": 6.43
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 9.37
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 0.29
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.58
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.65
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 22.15
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 4.26
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 92.27
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 3.47
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 4.26
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 169000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-04-13_17-56-02_En.pdf"
+}

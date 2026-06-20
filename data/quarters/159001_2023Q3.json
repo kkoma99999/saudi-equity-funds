@@ -1,0 +1,72 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": 0.04,
+  "ytdPct": 20.67,
+  "oneYearPct": 15.11,
+  "threeYearPct": 98.4,
+  "sinceInceptionPct": 151.2,
+  "navPerUnit": 25.11965,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 13.99
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "weightPct": 6.86
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "Al Hammadi Co For Development and Investment",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "Middle East Healthcare Co",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "weightPct": 3.54
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 324020753.46,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2023-10-15_11-33-11_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -0.1,
+  "ytdPct": 23.09,
+  "oneYearPct": 40.38,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.0245,
+  "holdings": [
+    {
+      "nameEn": "Seera Holding",
+      "nameAr": null,
+      "weightPct": 8.59
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.03
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 5.94
+    },
+    {
+      "nameEn": "Ades Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "Arabian Drilling",
+      "nameAr": "الحفر العربية",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "TAM Development",
+      "nameAr": null,
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "Alhammadi Medical",
+      "nameAr": null,
+      "weightPct": 4.32
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 71928638.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-07-14_16-34-28_En.pdf"
+}

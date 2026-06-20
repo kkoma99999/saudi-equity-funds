@@ -1,0 +1,179 @@
+{
+  "listingCode": "006013",
+  "internalId": "324",
+  "inceptionDate": "1997-11-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 16.66,
+  "ytdPct": 24.48,
+  "oneYearPct": 23.26,
+  "threeYearPct": 24.11,
+  "sinceInceptionPct": 13.09,
+  "navPerUnit": 165.7386,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.84
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 7.16
+    },
+    {
+      "nameEn": "Americana Restaurants Internat",
+      "nameAr": null,
+      "weightPct": 6.92
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.52
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "Leejam Sports Co JSC",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "Sahara International Petrochem",
+      "nameAr": null,
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "nameAr": null,
+      "weightPct": 4.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.11
+      },
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 99.89
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11.63
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.59
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.66
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.63
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.53
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 17.06
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.47
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.36
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 2.68
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.03
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.41
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 9.33
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.11
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.89
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.11
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 196000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-07-13_16-48-13_En.pdf"
+}

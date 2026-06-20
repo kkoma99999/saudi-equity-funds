@@ -1,0 +1,133 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -5.95,
+  "ytdPct": -2.82,
+  "oneYearPct": -0.82,
+  "threeYearPct": 40.1,
+  "sinceInceptionPct": 275.08,
+  "navPerUnit": 3750.75,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.42
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "Arabian Centres Co.",
+      "nameAr": null,
+      "weightPct": 3.27
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال للتطوير العمراني",
+      "weightPct": 3.18
+    },
+    {
+      "nameEn": "Saudi Investment Bank/The",
+      "nameAr": null,
+      "weightPct": 2.86
+    },
+    {
+      "nameEn": "National Shipping Co of Saudi Arabia/The",
+      "nameAr": null,
+      "weightPct": 2.76
+    },
+    {
+      "nameEn": "Arriyadh Development Co",
+      "nameAr": null,
+      "weightPct": 2.69
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 97
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.1
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 11.6
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.1
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 37378284.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2025-07-14_17-26-57_En.pdf"
+}

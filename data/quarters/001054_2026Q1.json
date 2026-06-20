@@ -1,0 +1,134 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 8.05,
+  "ytdPct": 8.05,
+  "oneYearPct": -9.06,
+  "threeYearPct": -4.53,
+  "sinceInceptionPct": -5.51,
+  "navPerUnit": 9.4492,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.6
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.7
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Jarir Bookstore",
+      "nameAr": "جرير",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 95.4
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 4.6
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 21.2
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.6
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الإتصالات",
+        "pct": 15.2
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 23.4
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 10.7
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 4.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 32004239.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-04-14_15-20-56_Ar.pdf"
+}

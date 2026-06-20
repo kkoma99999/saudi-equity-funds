@@ -1,0 +1,82 @@
+{
+  "listingCode": "158006",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-11",
+  "returnPct": 19.56,
+  "ytdPct": 31.11,
+  "oneYearPct": 31.11,
+  "threeYearPct": 77.74,
+  "sinceInceptionPct": 141.58,
+  "navPerUnit": 24.1581,
+  "holdings": [
+    {
+      "nameEn": "SNB AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUDGET AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAHARAH AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACWA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EEC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZOUJAJ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 150774926.8,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2024-01-11_17-32-00_En.pdf"
+}

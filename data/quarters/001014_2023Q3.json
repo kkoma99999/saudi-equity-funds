@@ -1,0 +1,82 @@
+{
+  "listingCode": "001014",
+  "internalId": "321",
+  "inceptionDate": "1992-12-03",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -1.48,
+  "ytdPct": 14.09,
+  "oneYearPct": 7.44,
+  "threeYearPct": 83.58,
+  "sinceInceptionPct": null,
+  "navPerUnit": 33.76,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.91
+    },
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 10.49
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 8.96
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "ARAB NATIONAL BANK",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "SAUDI FRANSI BANK",
+      "nameAr": "الفرنسي السعودي",
+      "weightPct": 3.52
+    },
+    {
+      "nameEn": "Riyadh Cables Group",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 130108791.7,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-10-12_14-40-19_En.pdf"
+}

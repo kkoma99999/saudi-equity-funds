@@ -1,0 +1,117 @@
+{
+  "listingCode": "011167",
+  "internalId": "350",
+  "inceptionDate": "2024-12-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-19",
+  "returnPct": -7.36,
+  "ytdPct": -12.92,
+  "oneYearPct": -12.92,
+  "threeYearPct": null,
+  "sinceInceptionPct": -11.91,
+  "navPerUnit": 0.87,
+  "holdings": [
+    {
+      "nameEn": "AME COMPANY FOR MEDICAL SUPP",
+      "nameAr": null,
+      "weightPct": 8.16
+    },
+    {
+      "nameEn": "MOHAMMED HADI AL RASHEED AND",
+      "nameAr": null,
+      "weightPct": 7.46
+    },
+    {
+      "nameEn": "RIYADH CEMENT CO",
+      "nameAr": null,
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "ALWASAIL INDUSTRIAL CO",
+      "nameAr": null,
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "SAUDI AZM CO. FOR COMMUNICAT",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "NATIONAL ENVIORNMENTAL RECYC",
+      "nameAr": null,
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 30.37
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 14.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.2
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 12.61
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 8.55
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 8.16
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 7.72
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.1
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 155280000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2026-01-19_17-08-53_En.pdf"
+}

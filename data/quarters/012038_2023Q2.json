@@ -1,0 +1,72 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-26",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 9.36,
+  "ytdPct": 21.98,
+  "oneYearPct": 16.2,
+  "threeYearPct": 111.29,
+  "sinceInceptionPct": 140.33,
+  "navPerUnit": 24.0331,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Company",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Al-Nahdi Medical Co.",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Jarir Marketing Co.",
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 296960063.08,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-07-13_17-47-49_Ar.pdf"
+}

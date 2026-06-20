@@ -1,0 +1,117 @@
+{
+  "listingCode": "011044",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 7.43,
+  "ytdPct": 7.43,
+  "oneYearPct": -8.04,
+  "threeYearPct": 22.17,
+  "sinceInceptionPct": 11.9,
+  "navPerUnit": 16.33,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 17.66
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 8.76
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.82
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "POWER & WATER UTILITY CO FOR",
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 3.98
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 35.41
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 19.12
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 10.55
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 8.62
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 5.84
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4.95
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "الخدمات العامة",
+        "pct": 4.03
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 0.27
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1073720000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-04-13_17-07-17_Ar.pdf"
+}

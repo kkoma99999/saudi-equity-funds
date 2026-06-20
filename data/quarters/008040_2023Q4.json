@@ -1,0 +1,82 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 14.74,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.0182,
+  "holdings": [
+    {
+      "nameEn": "Saudi Airlines Catering",
+      "nameAr": "التموين",
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Saudi Research & Marketing",
+      "nameAr": null,
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Alkhorayef Water Power Tech",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Seera Holding",
+      "nameAr": null,
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "TAM Development",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Theeb Rent a Car",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 5.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 17996647.26,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-01-15_17-50-43_En.pdf"
+}

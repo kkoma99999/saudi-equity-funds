@@ -1,0 +1,168 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-09",
+  "returnPct": -1.59,
+  "ytdPct": -7.16,
+  "oneYearPct": -11.83,
+  "threeYearPct": 28.03,
+  "sinceInceptionPct": 52.23,
+  "navPerUnit": 15.2226,
+  "holdings": [
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 8.18
+    },
+    {
+      "nameEn": "Ades Holding Co",
+      "nameAr": null,
+      "weightPct": 6.78
+    },
+    {
+      "nameEn": "Zamil Indust",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Sisco",
+      "nameAr": "سيسكو",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "Amak",
+      "nameAr": "أماك",
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "SAL",
+      "nameAr": null,
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "Saudi Cable",
+      "nameAr": "الكابلات السعودية",
+      "weightPct": 3.98
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Mining",
+        "labelAr": null,
+        "pct": 13.22
+      },
+      {
+        "labelEn": "Oil & Gas Producers",
+        "labelAr": null,
+        "pct": 6.78
+      },
+      {
+        "labelEn": "Construction & Materials",
+        "labelAr": null,
+        "pct": 7.41
+      },
+      {
+        "labelEn": "Industrial Transportation",
+        "labelAr": null,
+        "pct": 9.83
+      },
+      {
+        "labelEn": "Industrial Metals",
+        "labelAr": null,
+        "pct": 9.24
+      },
+      {
+        "labelEn": "Electronic & Electrical Equip.",
+        "labelAr": null,
+        "pct": 10.94
+      },
+      {
+        "labelEn": "Household Goods",
+        "labelAr": null,
+        "pct": 6.49
+      },
+      {
+        "labelEn": "General Retailers",
+        "labelAr": null,
+        "pct": 8.63
+      },
+      {
+        "labelEn": "Food & Drug Retailers",
+        "labelAr": null,
+        "pct": 6.77
+      },
+      {
+        "labelEn": "Chemicals",
+        "labelAr": null,
+        "pct": 5.88
+      },
+      {
+        "labelEn": "Travel & Leisure",
+        "labelAr": null,
+        "pct": 3.72
+      },
+      {
+        "labelEn": "Food Producers",
+        "labelAr": null,
+        "pct": 1.93
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 4.96
+      },
+      {
+        "labelEn": "General Industrials",
+        "labelAr": null,
+        "pct": 1.84
+      },
+      {
+        "labelEn": "Software & Computer Services",
+        "labelAr": null,
+        "pct": 1.45
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 0.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.1
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 0.9
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 50960000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-10-09_20-39-09_En.pdf"
+}

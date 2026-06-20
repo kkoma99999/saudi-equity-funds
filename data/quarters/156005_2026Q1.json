@@ -1,0 +1,83 @@
+{
+  "listingCode": "156005",
+  "internalId": "367",
+  "inceptionDate": "2018-04-16",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 2.35,
+  "ytdPct": 2.35,
+  "oneYearPct": 0.49,
+  "threeYearPct": -10.11,
+  "sinceInceptionPct": 22.54,
+  "navPerUnit": 91.22,
+  "holdings": [
+    {
+      "nameEn": "Jadwa REIT Saudi Fund",
+      "weightPct": 20
+    },
+    {
+      "nameEn": "Al Rajhi REIT Fund",
+      "weightPct": 18.17
+    },
+    {
+      "nameEn": "Alinma Hospitality REIT Fund",
+      "weightPct": 9.91
+    },
+    {
+      "nameEn": "Bonyan REIT Fund",
+      "weightPct": 9.64
+    },
+    {
+      "nameEn": "SEDCO Capital REIT Fund",
+      "weightPct": 9.19
+    },
+    {
+      "nameEn": "AL Maather REIT Fund",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Taleem REIT Fund",
+      "weightPct": 7.49
+    },
+    {
+      "nameEn": "Alinma Retail REIT Fund",
+      "weightPct": 6.69
+    },
+    {
+      "nameEn": "Alkhabeer REIT Fund",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "AlAhli REIT Fund 1",
+      "weightPct": 3.65
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.02
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.98
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 9217126.9,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/367_5_2026-04-14_16-28-00_Ar.pdf"
+}

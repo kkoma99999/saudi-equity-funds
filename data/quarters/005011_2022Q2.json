@@ -1,0 +1,153 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-24",
+  "returnPct": -10.7,
+  "ytdPct": 4.45,
+  "oneYearPct": 12.27,
+  "threeYearPct": 52.73,
+  "sinceInceptionPct": 1276.17,
+  "navPerUnit": 13761.74,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.63
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 8.52
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.44
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "Yansab",
+      "nameAr": "شركة ينبع الوطنية للبتروكيماويات",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "Mobily",
+      "nameAr": "شركة اتحاد اتصالات",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 34.84
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 20.53
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمة الاتصالات",
+        "pct": 11.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.52
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 6.68
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4.04
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.17
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.05
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التامين",
+        "pct": 2.76
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 2.02
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "UAE",
+        "labelAr": "الامارات المتحدة",
+        "pct": 0
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 0
+      },
+      {
+        "labelEn": "Kuwait",
+        "labelAr": "الكويت",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 363053268.41,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2022-07-24_13-20-43_Ar.pdf"
+}

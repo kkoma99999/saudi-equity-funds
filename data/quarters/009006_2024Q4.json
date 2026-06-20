@@ -1,0 +1,122 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -2.21,
+  "ytdPct": -7.51,
+  "oneYearPct": -7.51,
+  "threeYearPct": 4.07,
+  "sinceInceptionPct": 9.69,
+  "navPerUnit": 205.16,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 17.73
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 8.96
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.26
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 5.67
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "nameAr": null,
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "DR. SOLIMAN ABDUL KADER FAKE",
+      "nameAr": null,
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "nameAr": null,
+      "weightPct": 3.96
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 45.89
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.04
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 11.19
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 5.72
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5.05
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 3.55
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 3.57
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.9
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 448940000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-01-14_19-37-18_En.pdf"
+}

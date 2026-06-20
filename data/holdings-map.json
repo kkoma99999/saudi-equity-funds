@@ -1,0 +1,2398 @@
+{
+ "saudi aramco": {
+  "nameEn": "Saudi Aramco",
+  "nameAr": "أرامكو السعودية"
+ },
+ "al rajhi bank": {
+  "nameEn": "Al Rajhi Bank",
+  "nameAr": "الراجحي"
+ },
+ "saudi national bank": {
+  "nameEn": "Saudi National Bank",
+  "nameAr": "الأهلي"
+ },
+ "stc": {
+  "nameEn": "STC",
+  "nameAr": "اس تي سي"
+ },
+ "riyad bank": {
+  "nameEn": "Riyad Bank",
+  "nameAr": "الرياض"
+ },
+ "ma'aden": {
+  "nameEn": "Ma'aden",
+  "nameAr": "معادن"
+ },
+ "dr sulaiman al habib medical group": {
+  "nameEn": "Dr Sulaiman Al Habib Medical Group",
+  "nameAr": "سليمان الحبيب"
+ },
+ "almarai": {
+  "nameEn": "Almarai",
+  "nameAr": "المراعي"
+ },
+ "etihad etisalat (mobily)": {
+  "nameEn": "Etihad Etisalat (Mobily)",
+  "nameAr": "إتحاد إتصالات"
+ },
+ "alinma bank": {
+  "nameEn": "Alinma Bank",
+  "nameAr": "الإنماء"
+ },
+ "sabic": {
+  "nameEn": "SABIC",
+  "nameAr": "سابك"
+ },
+ "saudi telecom company (stc)": {
+  "nameEn": "Saudi Telecom Company (STC)",
+  "nameAr": "الاتصالات السعودية"
+ },
+ "hulul": {
+  "nameEn": "Hulul",
+  "nameAr": "حلول"
+ },
+ "bank albilad": {
+  "nameEn": "Bank AlBilad",
+  "nameAr": "بنك البلاد"
+ },
+ "elm": {
+  "nameEn": "Elm",
+  "nameAr": "علم"
+ },
+ "retal urban development": {
+  "nameEn": "Retal Urban Development",
+  "nameAr": "رتال للتطوير العمراني"
+ },
+ "al nahdi medical": {
+  "nameEn": "Al Nahdi Medical",
+  "nameAr": "النهدي"
+ },
+ "al rajhi": {
+  "nameEn": "AL RAJHI",
+  "nameAr": "مصرف الراجحي"
+ },
+ "alinma": {
+  "nameEn": "ALINMA",
+  "nameAr": "مصرف الانماء"
+ },
+ "elm co.": {
+  "nameEn": "Elm Co.",
+  "nameAr": "شركة علم"
+ },
+ "solutions by stc": {
+  "nameEn": "Solutions by STC",
+  "nameAr": "شركة حلول"
+ },
+ "sabic agri-nutrients": {
+  "nameEn": "SABIC Agri-Nutrients",
+  "nameAr": "سابك للمغذيات"
+ },
+ "al hammadi": {
+  "nameEn": "Al Hammadi",
+  "nameAr": "الحمادي"
+ },
+ "riyad sar trading fund": {
+  "nameEn": "Riyad SAR Trading Fund",
+  "nameAr": "صندوق الرياض للمتاجرة بالريال"
+ },
+ "maaden": {
+  "nameEn": "Maaden",
+  "nameAr": "معادن"
+ },
+ "sulaiman al habib": {
+  "nameEn": "Sulaiman Al Habib",
+  "nameAr": "الحبيب"
+ },
+ "mouwasat": {
+  "nameEn": "MOUWASAT",
+  "nameAr": "المواساة"
+ },
+ "solutions": {
+  "nameEn": "SOLUTIONS",
+  "nameAr": "حلول"
+ },
+ "nadec": {
+  "nameEn": "NADEC",
+  "nameAr": "نادك"
+ },
+ "middle east": {
+  "nameEn": "MIDDLE EAST",
+  "nameAr": "الشرق الأوسط"
+ },
+ "sal logistics": {
+  "nameEn": "SAL LOGISTICS",
+  "nameAr": "سال اللوجستية"
+ },
+ "ades": {
+  "nameEn": "ADES",
+  "nameAr": "أديس"
+ },
+ "al arabiya": {
+  "nameEn": "AL ARABIYA",
+  "nameAr": "العربية"
+ },
+ "saudi kayan": {
+  "nameEn": "SAUDI KAYAN",
+  "nameAr": "الكيميائية السعودية"
+ },
+ "middle east integrated pipes": {
+  "nameEn": "MIDDLE EAST INTEGRATED PIPES",
+  "nameAr": "أنابيب الشرق المتكاملة للصناعة"
+ },
+ "saudi telecom (stc)": {
+  "nameEn": "Saudi Telecom (STC)",
+  "nameAr": "الاتصالات السعودية"
+ },
+ "east pipe integrated company": {
+  "nameEn": "East Pipe Integrated Company",
+  "nameAr": "أنابيب الشرق المتكاملة للصناعة"
+ },
+ "mobily": {
+  "nameEn": "Mobily",
+  "nameAr": "اتحاد الاتصالات"
+ },
+ "al marai": {
+  "nameEn": "Al Marai",
+  "nameAr": "المراعي"
+ },
+ "tawuniya": {
+  "nameEn": "Tawuniya",
+  "nameAr": "التعاونية"
+ },
+ "flynas": {
+  "nameEn": "flynas",
+  "nameAr": "طيران ناس"
+ },
+ "hmg (dr sulaiman al habib)": {
+  "nameEn": "HMG (Dr Sulaiman Al Habib)",
+  "nameAr": "الحبيب"
+ },
+ "al habib medical group": {
+  "nameEn": "Al Habib Medical Group",
+  "nameAr": "الحبيب"
+ },
+ "sulaiman al habib medical": {
+  "nameEn": "Sulaiman Al Habib Medical",
+  "nameAr": "سليمان الحبيب"
+ },
+ "jarir bookstore": {
+  "nameEn": "Jarir Bookstore",
+  "nameAr": "جرير"
+ },
+ "dr. sulaiman al habib medical services": {
+  "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+  "nameAr": "سليمان الحبيب"
+ },
+ "snb": {
+  "nameEn": "SNB",
+  "nameAr": "الأهلي السعودي"
+ },
+ "saudi fransi bank": {
+  "nameEn": "SAUDI FRANSI BANK",
+  "nameAr": "الفرنسي السعودي"
+ },
+ "sabb": {
+  "nameEn": "SABB",
+  "nameAr": "البنك البريطاني"
+ },
+ "ribl": {
+  "nameEn": "RIBL",
+  "nameAr": "بنك الرياض"
+ },
+ "arab national bank": {
+  "nameEn": "ARAB NATIONAL BANK",
+  "nameAr": "البنك العربي الوطني"
+ },
+ "jamjoom pharm.": {
+  "nameEn": "JAMJOOM PHARM.",
+  "nameAr": "جمجوم فارما"
+ },
+ "ades holding": {
+  "nameEn": "ADES Holding",
+  "nameAr": "أديس القابضة"
+ },
+ "banque saudi fransi": {
+  "nameEn": "Banque Saudi Fransi",
+  "nameAr": "البنك السعودي الفرنسي"
+ },
+ "sal saudi logistics services": {
+  "nameEn": "SAL Saudi Logistics Services",
+  "nameAr": "سال اللوجستية"
+ },
+ "mouwasat medical services": {
+  "nameEn": "Mouwasat Medical Services",
+  "nameAr": "المواساة"
+ },
+ "saudi awwal bank (sab)": {
+  "nameEn": "Saudi Awwal Bank (SAB)",
+  "nameAr": "البنك الأول"
+ },
+ "acwa power": {
+  "nameEn": "ACWA Power",
+  "nameAr": "اكوا بور"
+ },
+ "saudi electrical industries": {
+  "nameEn": "Saudi Electrical Industries",
+  "nameAr": "الصناعات الكهربائية"
+ },
+ "dar al arkan real estate dev.": {
+  "nameEn": "Dar Al Arkan Real Estate Dev.",
+  "nameAr": "دار الأركان"
+ },
+ "jabal omar development co.": {
+  "nameEn": "Jabal Omar Development Co.",
+  "nameAr": "جبل عمر"
+ },
+ "masar": {
+  "nameEn": "Masar",
+  "nameAr": "مسار"
+ },
+ "yamama cement co.": {
+  "nameEn": "Yamama Cement Co.",
+  "nameAr": "أسمنت اليمامة"
+ },
+ "al babtain power & telecommunication co": {
+  "nameEn": "Al Babtain Power & Telecommunication Co",
+  "nameAr": "البابطين"
+ },
+ "makkah construction and development co.": {
+  "nameEn": "Makkah Construction and Development Co.",
+  "nameAr": "مكة"
+ },
+ "taiba investments co.": {
+  "nameEn": "Taiba Investments Co.",
+  "nameAr": "طيبة"
+ },
+ "riyadh cement co.": {
+  "nameEn": "Riyadh Cement Co.",
+  "nameAr": "أسمنت الرياض"
+ },
+ "al inma bank": {
+  "nameEn": "Al Inma Bank",
+  "nameAr": "الإنماء"
+ },
+ "aldrees petroleum": {
+  "nameEn": "Aldrees Petroleum",
+  "nameAr": "اندريس"
+ },
+ "astra industrial group": {
+  "nameEn": "Astra Industrial Group",
+  "nameAr": "أسترا الصناعية"
+ },
+ "co-operative insurance": {
+  "nameEn": "Co-operative Insurance",
+  "nameAr": "التعاونية"
+ },
+ "bupa arabia": {
+  "nameEn": "Bupa Arabia",
+  "nameAr": "بوبا العربية"
+ },
+ "al drees petroleum": {
+  "nameEn": "Al Drees Petroleum",
+  "nameAr": "الدريس"
+ },
+ "dr. sulaiman al habib medical group": {
+  "nameEn": "Dr. Sulaiman Al Habib Medical Group",
+  "nameAr": "سليمان الحبيب"
+ },
+ "al tawuniya": {
+  "nameEn": "Al Tawuniya",
+  "nameAr": "التعاونية"
+ },
+ "dr. sulaiman al-habib medical group": {
+  "nameEn": "Dr. Sulaiman Al-Habib Medical Group",
+  "nameAr": "سليمان الحبيب"
+ },
+ "al mowasah medical investment": {
+  "nameEn": "Al Mowasah Medical Investment",
+  "nameAr": "المواساة"
+ },
+ "dallah healthcare": {
+  "nameEn": "Dallah Healthcare",
+  "nameAr": "دله الصحية"
+ },
+ "saudi chemical holding": {
+  "nameEn": "Saudi Chemical Holding",
+  "nameAr": "الكيميائية"
+ },
+ "ri'aya for health care": {
+  "nameEn": "Ri'aya for Health Care",
+  "nameAr": "رعاية"
+ },
+ "jamjoom pharma": {
+  "nameEn": "Jamjoom Pharma",
+  "nameAr": "جمجوم فارما"
+ },
+ "bank aljazira": {
+  "nameEn": "Bank Aljazira",
+  "nameAr": "بنك الجزيرة"
+ },
+ "alujain": {
+  "nameEn": "Alujain",
+  "nameAr": "اللجين"
+ },
+ "yamama cement": {
+  "nameEn": "Yamama Cement",
+  "nameAr": "اسمنت اليمامة"
+ },
+ "sasco": {
+  "nameEn": "SASCO",
+  "nameAr": "ساسكو"
+ },
+ "almadina cement": {
+  "nameEn": "Almadina Cement",
+  "nameAr": "اسمنت المدينة"
+ },
+ "nahdi medical": {
+  "nameEn": "Nahdi Medical",
+  "nameAr": "النهدي"
+ },
+ "aldrees": {
+  "nameEn": "Aldrees",
+  "nameAr": "الدريس"
+ },
+ "alkhorayef water & power": {
+  "nameEn": "Alkhorayef Water & Power",
+  "nameAr": "الخريف لتقنية المياه والطاقة"
+ },
+ "luberef": {
+  "nameEn": "Luberef",
+  "nameAr": "لوبريف"
+ },
+ "americana": {
+  "nameEn": "Americana",
+  "nameAr": "أمريكانا"
+ },
+ "dr. sulaiman al habib": {
+  "nameEn": "Dr. Sulaiman Al Habib",
+  "nameAr": "سليمان الحبيب"
+ },
+ "astra industrial": {
+  "nameEn": "Astra Industrial",
+  "nameAr": "استرا الصناعية"
+ },
+ "marafiq": {
+  "nameEn": "MARAFIQ",
+  "nameAr": "مرافق"
+ },
+ "arabian drilling co": {
+  "nameEn": "Arabian Drilling Co",
+  "nameAr": "الحفر العربية"
+ },
+ "al rajhi takaful": {
+  "nameEn": "Al Rajhi Takaful",
+  "nameAr": "تكافل الراجحي"
+ },
+ "jabal omar": {
+  "nameEn": "Jabal Omar",
+  "nameAr": "جبل عمر"
+ },
+ "extra": {
+  "nameEn": "Extra",
+  "nameAr": "إكسترا"
+ },
+ "saudi re": {
+  "nameEn": "Saudi Re",
+  "nameAr": "السعودية لإعادة التأمين"
+ },
+ "extra (united electronics)": {
+  "nameEn": "Extra (United Electronics)",
+  "nameAr": "إكسترا"
+ },
+ "saudi reinsurance co.": {
+  "nameEn": "Saudi Reinsurance Co.",
+  "nameAr": "إعادة السعودية"
+ },
+ "the company for cooperative insurance (tawuniya)": {
+  "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+  "nameAr": "التعاونية"
+ },
+ "theeb rent a car": {
+  "nameEn": "Theeb Rent a Car",
+  "nameAr": "ذيب لتأجير السيارات"
+ },
+ "almasane alkobra mining co. (amak)": {
+  "nameEn": "Almasane Alkobra Mining Co. (AMAK)",
+  "nameAr": "أماك"
+ },
+ "etihad etisalat": {
+  "nameEn": "Etihad Etisalat",
+  "nameAr": "اتحاد اتصالات"
+ },
+ "saudi tadawul group": {
+  "nameEn": "Saudi Tadawul Group",
+  "nameAr": "مجموعة تداول السعودية"
+ },
+ "electrical industries co": {
+  "nameEn": "Electrical Industries Co",
+  "nameAr": "الصناعات الكهربائية"
+ },
+ "flynas co": {
+  "nameEn": "Flynas Co",
+  "nameAr": "طيران ناس"
+ },
+ "arabian drilling": {
+  "nameEn": "ARABIAN DRILLING",
+  "nameAr": "الحفر العربية"
+ },
+ "jumjum fashion": {
+  "nameEn": "Jumjum Fashion",
+  "nameAr": "شركة جمجوم لتجارة الأزياء"
+ },
+ "bahri": {
+  "nameEn": "Bahri",
+  "nameAr": "البحري"
+ },
+ "al awwal bank": {
+  "nameEn": "Al Awwal Bank",
+  "nameAr": "البنك السعودي الأول"
+ },
+ "saudi investment bank": {
+  "nameEn": "Saudi Investment Bank",
+  "nameAr": "البنك السعودي للاستثمار"
+ },
+ "al-drees petroleum & industrial equipment": {
+  "nameEn": "Al-Drees Petroleum & Industrial Equipment",
+  "nameAr": "الدريس"
+ },
+ "elm company": {
+  "nameEn": "Elm Company",
+  "nameAr": "علم"
+ },
+ "saudi reinsurance company": {
+  "nameEn": "Saudi Reinsurance Company",
+  "nameAr": "الإعادة السعودية"
+ },
+ "atheeb telecommunication": {
+  "nameEn": "Atheeb Telecommunication",
+  "nameAr": "عذيب للإتصالات"
+ },
+ "yansab": {
+  "nameEn": "Yansab",
+  "nameAr": "شركة ينبع الوطنية للبتروكيماويات"
+ },
+ "cash": {
+  "nameEn": "Cash",
+  "nameAr": "النقد"
+ },
+ "saudi telecom company": {
+  "nameEn": "Saudi Telecom Company",
+  "nameAr": "شركة الاتصالات السعودية"
+ },
+ "jarir marketing company": {
+  "nameEn": "Jarir Marketing Company",
+  "nameAr": "شركة جرير للتسويق"
+ },
+ "yanbu national petrochemical company": {
+  "nameEn": "Yanbu National Petrochemical Company",
+  "nameAr": "شركة ينبع الوطنية للبتروكيماويات"
+ },
+ "saudi british bank": {
+  "nameEn": "Saudi British Bank",
+  "nameAr": "البنك السعودي البريطاني"
+ },
+ "arabian drilling company": {
+  "nameEn": "Arabian Drilling Company",
+  "nameAr": "شركة الحفر العربية"
+ },
+ "alkhorayef water and power technologies": {
+  "nameEn": "Alkhorayef Water and Power Technologies",
+  "nameAr": "الخريف لتقنية المياه والطاقة"
+ },
+ "al khareef water & energy technology": {
+  "nameEn": "Al Khareef Water & Energy Technology",
+  "nameAr": "الخريف لتقنية المياه والطاقة"
+ },
+ "saudi first bank": {
+  "nameEn": "Saudi First Bank",
+  "nameAr": "البنك السعودي الأول"
+ },
+ "arab technical construction co": {
+  "nameEn": "Arab Technical Construction Co",
+  "nameAr": "الشركة العربية للتعهدات الفنية"
+ },
+ "saudi automotive services co (sasco)": {
+  "nameEn": "Saudi Automotive Services Co (SASCO)",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "al drees petroleum & transport services": {
+  "nameEn": "Al Drees Petroleum & Transport Services",
+  "nameAr": "الدريس للخدمات البترولية والنقليات"
+ },
+ "saudi company for automotive services and equipment": {
+  "nameEn": "Saudi Company for Automotive Services and Equipment",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "arab internet and telecom services": {
+  "nameEn": "Arab Internet and Telecom Services",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "al-drees petroleum and transport services": {
+  "nameEn": "Al-Drees Petroleum and Transport Services",
+  "nameAr": "الدريس للخدمات البترولية والنقليات"
+ },
+ "arabian pipes company": {
+  "nameEn": "Arabian Pipes Company",
+  "nameAr": "العربية للأنابيب"
+ },
+ "saudi automotive services co.": {
+  "nameEn": "Saudi Automotive Services Co.",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "arabian internet and communications services co.": {
+  "nameEn": "Arabian Internet and Communications Services Co.",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "arabian pipes co.": {
+  "nameEn": "Arabian Pipes Co.",
+  "nameAr": "الشركة العربية للأنابيب"
+ },
+ "al-drees petroleum & transport co.": {
+  "nameEn": "Al-Drees Petroleum & Transport Co.",
+  "nameAr": "شركة الدريس للخدمات البترولية والنقليات"
+ },
+ "adis holding co.": {
+  "nameEn": "ADIS Holding Co.",
+  "nameAr": "شركة أديس القابضة"
+ },
+ "alkhorayef water & power technologies": {
+  "nameEn": "Alkhorayef Water & Power Technologies",
+  "nameAr": "شركة الخريف لتقنية المياه والطاقة"
+ },
+ "abdullah al othaim markets": {
+  "nameEn": "Abdullah Al Othaim Markets",
+  "nameAr": "شركة أسواق عبدالله العثيم"
+ },
+ "saudi automotive services co": {
+  "nameEn": "Saudi Automotive Services Co",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "arabian pipes": {
+  "nameEn": "Arabian Pipes",
+  "nameAr": "الشركة العربية للأنابيب"
+ },
+ "al-drees petroleum & transport services": {
+  "nameEn": "Al-Drees Petroleum & Transport Services",
+  "nameAr": "شركة الدريس للخدمات البترولية والنقليات"
+ },
+ "walaa cooperative insurance": {
+  "nameEn": "Walaa Cooperative Insurance",
+  "nameAr": "شركة ولاء للتأمين التعاوني"
+ },
+ "saudi arabia automotive services": {
+  "nameEn": "Saudi Arabia Automotive Services",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "um al qura for development and construction": {
+  "nameEn": "Um Al Qura for Development and Construction",
+  "nameAr": "شركة أم القرى للتنمية والإعمار"
+ },
+ "saudi arabian mining company (maaden)": {
+  "nameEn": "Saudi Arabian Mining Company (Maaden)",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "saudi arabian automotive services & equipment": {
+  "nameEn": "Saudi Arabian Automotive Services & Equipment",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "americana restaurants international plc": {
+  "nameEn": "Americana Restaurants International PLC",
+  "nameAr": "شركة أمريكانا للمطاعم العالمية بي إل سي"
+ },
+ "dr. sulaiman al habib medical services group": {
+  "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+  "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية"
+ },
+ "saudi automotive services company (sasco)": {
+  "nameEn": "Saudi Automotive Services Company (SASCO)",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "saudi national bank (snb)": {
+  "nameEn": "Saudi National Bank (SNB)",
+  "nameAr": "البنك الأهلي السعودي"
+ },
+ "al-drees petroleum & transport services co.": {
+  "nameEn": "Al-Drees Petroleum & Transport Services Co.",
+  "nameAr": "شركة الدريس للخدمات البترولية والنقليات"
+ },
+ "mobily (etihad etisalat co.)": {
+  "nameEn": "Mobily (Etihad Etisalat Co.)",
+  "nameAr": "شركة اتحاد إتصالات"
+ },
+ "saudi awwal bank": {
+  "nameEn": "Saudi Awwal Bank",
+  "nameAr": "البنك السعودي الأول"
+ },
+ "ma'aden (saudi arabian mining co.)": {
+  "nameEn": "Ma'aden (Saudi Arabian Mining Co.)",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "dr sulaiman al-habib medical group": {
+  "nameEn": "Dr Sulaiman Al-Habib Medical Group",
+  "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية"
+ },
+ "arabian internet and communications services": {
+  "nameEn": "Arabian Internet and Communications Services",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "saudi industrial investment group (siig)": {
+  "nameEn": "Saudi Industrial Investment Group (SIIG)",
+  "nameAr": "الشركة السعودية للصناعات الأساسية"
+ },
+ "tawuniya (co-operative insurance)": {
+  "nameEn": "Tawuniya (Co-operative Insurance)",
+  "nameAr": "شركة التعاونية للتأمين"
+ },
+ "jarir marketing": {
+  "nameEn": "Jarir Marketing",
+  "nameAr": "شركة جرير للتسويق"
+ },
+ "united electronics company (extra)": {
+  "nameEn": "United Electronics Company (eXtra)",
+  "nameAr": "الشركة المتحدة للإلكترونيات"
+ },
+ "al-khuraif for water technology & energy": {
+  "nameEn": "Al-Khuraif for Water Technology & Energy",
+  "nameAr": "الخريف لتقنية المياه والطاقة"
+ },
+ "seera group holding": {
+  "nameEn": "SEERA Group Holding",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "tanmiah food company": {
+  "nameEn": "Tanmiah Food Company",
+  "nameAr": "شركة التنمية الغذائية"
+ },
+ "seera group": {
+  "nameEn": "Seera Group",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "bank al-jazira": {
+  "nameEn": "Bank Al-Jazira",
+  "nameAr": "بنك الجزيرة"
+ },
+ "sira group holding": {
+  "nameEn": "Sira Group Holding",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "saudi industrial investment group": {
+  "nameEn": "Saudi Industrial Investment Group",
+  "nameAr": "المجموعة السعودية للاستثمار الصناعي"
+ },
+ "arabian drilling co.": {
+  "nameEn": "Arabian Drilling Co.",
+  "nameAr": "شركة الحفر العربية"
+ },
+ "al-kharif water and energy technology co.": {
+  "nameEn": "Al-Kharif Water and Energy Technology Co.",
+  "nameAr": "الخريف لتقنية المياه والطاقة"
+ },
+ "arab internet & communications services co.": {
+  "nameEn": "Arab Internet & Communications Services Co.",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "adis holding co": {
+  "nameEn": "Adis Holding Co",
+  "nameAr": "أديس القابضة"
+ },
+ "al-drees petroleum & transport services co": {
+  "nameEn": "Al-Drees Petroleum & Transport Services Co",
+  "nameAr": "شركة الدريس للخدمات البترولية والنقليات"
+ },
+ "arabian pipes co": {
+  "nameEn": "Arabian Pipes Co",
+  "nameAr": "الشركة العربية للأنابيب"
+ },
+ "arab internet & communications services co": {
+  "nameEn": "Arab Internet & Communications Services Co",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "etihad etisalat co (mobily)": {
+  "nameEn": "Etihad Etisalat Co (Mobily)",
+  "nameAr": "شركة اتحاد اتصالات"
+ },
+ "sira group holding co": {
+  "nameEn": "Sira Group Holding Co",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "sira holding group": {
+  "nameEn": "Sira Holding Group",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "al-kharif water & energy technology": {
+  "nameEn": "Al-Kharif Water & Energy Technology",
+  "nameAr": "شركة الخريف لتقنية المياه والطاقة"
+ },
+ "arab internet & communications services": {
+  "nameEn": "Arab Internet & Communications Services",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "mobile telecommunications co. saudi arabia (zain ksa)": {
+  "nameEn": "Mobile Telecommunications Co. Saudi Arabia (Zain KSA)",
+  "nameAr": "شركة إتحاد الاتصالات"
+ },
+ "saudi arabian mining co (ma'aden)": {
+  "nameEn": "Saudi Arabian Mining Co (Ma'aden)",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "wala'a insurance company": {
+  "nameEn": "Wala'a Insurance Company",
+  "nameAr": "شركة ولاء للتأمين التعاوني"
+ },
+ "aramco": {
+  "nameEn": "Aramco",
+  "nameAr": "أرامكو"
+ },
+ "united telecom": {
+  "nameEn": "United Telecom",
+  "nameAr": "شركة اتحاد إتصالات"
+ },
+ "saudi arabian mining (ma'aden)": {
+  "nameEn": "Saudi Arabian Mining (Ma'aden)",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "umm al qura for development & construction": {
+  "nameEn": "Umm Al Qura for Development & Construction",
+  "nameAr": "شركة أم القرى للتنمية والإعمار"
+ },
+ "saudi internet & telecom services": {
+  "nameEn": "Saudi Internet & Telecom Services",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "etihad etisalat co. (mobily)": {
+  "nameEn": "Etihad Etisalat Co. (Mobily)",
+  "nameAr": "شركة اتحاد إتصالات"
+ },
+ "united international transportation co.": {
+  "nameEn": "United International Transportation Co.",
+  "nameAr": "الشركة المتحدة الدولية للمواصلات"
+ },
+ "tamkeen human resources co.": {
+  "nameEn": "Tamkeen Human Resources Co.",
+  "nameAr": "شركة تمكين للموارد البشرية"
+ },
+ "saudi automotive services (sasco)": {
+  "nameEn": "Saudi Automotive Services (SASCO)",
+  "nameAr": "الشركة السعودية لخدمات السيارات والمعدات"
+ },
+ "saudi cement company": {
+  "nameEn": "Saudi Cement Company",
+  "nameAr": "شركة الأسمنت السعودية"
+ },
+ "arabian internet & communications services": {
+  "nameEn": "Arabian Internet & Communications Services",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "maharah human resources": {
+  "nameEn": "Maharah Human Resources",
+  "nameAr": "شركة مهارة للموارد البشرية"
+ },
+ "united international transportation": {
+  "nameEn": "United International Transportation",
+  "nameAr": "الشركة المتحدة الدولية للمواصلات"
+ },
+ "al-masane al-kobra for mining (amak)": {
+  "nameEn": "Al-Masane Al-Kobra for Mining (AMAK)",
+  "nameAr": "شركة المصانع الكبرى للتعدين"
+ },
+ "al babtain power & telecom": {
+  "nameEn": "Al Babtain Power & Telecom",
+  "nameAr": "شركة البابطين للطاقة والإتصالات"
+ },
+ "jarir marketing co": {
+  "nameEn": "Jarir Marketing Co",
+  "nameAr": "شركة جرير"
+ },
+ "sira holding": {
+  "nameEn": "Sira Holding",
+  "nameAr": "سيرا القابضة"
+ },
+ "ma'aden (saudi arabian mining company)": {
+  "nameEn": "Ma'aden (Saudi Arabian Mining Company)",
+  "nameAr": "شركة التعمين العربية السعودية"
+ },
+ "sabic agri-nutrients company": {
+  "nameEn": "SABIC Agri-Nutrients Company",
+  "nameAr": "شركة سابك للمغذيات الزراعية"
+ },
+ "al-masanea al-kobra for mining": {
+  "nameEn": "Al-Masanea Al-Kobra for Mining",
+  "nameAr": "شركة المصانع الكبرى للتعدين"
+ },
+ "al babtain power & telecommunication company": {
+  "nameEn": "Al Babtain Power & Telecommunication Company",
+  "nameAr": "شركة البابطين للطاقة والإتصالات"
+ },
+ "al drees": {
+  "nameEn": "Al Drees",
+  "nameAr": "الدريس"
+ },
+ "rasan information technology": {
+  "nameEn": "Rasan Information Technology",
+  "nameAr": "شركة رسن لتقنية المعلومات"
+ },
+ "budget saudi": {
+  "nameEn": "Budget Saudi",
+  "nameAr": "بدجت السعودية"
+ },
+ "riyadh cables group": {
+  "nameEn": "Riyadh Cables Group",
+  "nameAr": "كابلات الرياض"
+ },
+ "atheeb telecom": {
+  "nameEn": "Atheeb Telecom",
+  "nameAr": "عذيب للإتصالات"
+ },
+ "saudi basic industries (sabic)": {
+  "nameEn": "Saudi Basic Industries (SABIC)",
+  "nameAr": "الشركة السعودية للصناعات الأساسية"
+ },
+ "sahara international petrochemical (sipchem)": {
+  "nameEn": "Sahara International Petrochemical (Sipchem)",
+  "nameAr": "شركة الصحراء العالمية للبتروكيماويات"
+ },
+ "saudi arabian mining (maaden)": {
+  "nameEn": "Saudi Arabian Mining (Maaden)",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "alhammadi holding": {
+  "nameEn": "Alhammadi Holding",
+  "nameAr": "شركة الحمادي القابضة"
+ },
+ "arabian contracting services": {
+  "nameEn": "Arabian Contracting Services",
+  "nameAr": "الشركة العربية للتعهدات الفنية"
+ },
+ "leejam sports (fitness time)": {
+  "nameEn": "Leejam Sports (Fitness Time)",
+  "nameAr": "وقت اللياقة"
+ },
+ "alhammadi": {
+  "nameEn": "Alhammadi",
+  "nameAr": "الحمادي"
+ },
+ "al moammar (mis)": {
+  "nameEn": "Al Moammar (MIS)",
+  "nameAr": "الآمار"
+ },
+ "arabian internet & communications (solutions)": {
+  "nameEn": "Arabian Internet & Communications (Solutions)",
+  "nameAr": "العربية"
+ },
+ "adees": {
+  "nameEn": "Adees",
+  "nameAr": "اديس"
+ },
+ "al arabia": {
+  "nameEn": "Al Arabia",
+  "nameAr": "العربية"
+ },
+ "savola group": {
+  "nameEn": "Savola Group",
+  "nameAr": "مجموعة صافولا"
+ },
+ "saudi telecom co. (stc)": {
+  "nameEn": "Saudi Telecom Co. (STC)",
+  "nameAr": "اس تي سي"
+ },
+ "saudi arabian oil co. (saudi aramco)": {
+  "nameEn": "Saudi Arabian Oil Co. (Saudi Aramco)",
+  "nameAr": "أرامكو السعودية"
+ },
+ "aldrees petroleum and transport services": {
+  "nameEn": "Aldrees Petroleum and Transport Services",
+  "nameAr": "الدريس"
+ },
+ "saudi basic industries corp. (sabic)": {
+  "nameEn": "Saudi Basic Industries Corp. (SABIC)",
+  "nameAr": "سابك"
+ },
+ "riyadh cables": {
+  "nameEn": "Riyadh Cables",
+  "nameAr": "كابلات الرياض"
+ },
+ "amak": {
+  "nameEn": "Amak",
+  "nameAr": "أماك"
+ },
+ "east pipes": {
+  "nameEn": "East Pipes",
+  "nameAr": "أنابيب الشرق"
+ },
+ "saudi cable": {
+  "nameEn": "Saudi Cable",
+  "nameAr": "الكابلات السعودية"
+ },
+ "zamil industrial": {
+  "nameEn": "Zamil Industrial",
+  "nameAr": "الزامل للصناعة"
+ },
+ "al-drees": {
+  "nameEn": "Al-Drees",
+  "nameAr": "الدريس"
+ },
+ "saudi arabian oil co. (aramco)": {
+  "nameEn": "Saudi Arabian Oil Co. (Aramco)",
+  "nameAr": "شركة الزيت العربية السعودية"
+ },
+ "saudi basic industries corp (sabic)": {
+  "nameEn": "Saudi Basic Industries Corp (SABIC)",
+  "nameAr": "الشركة السعودية للصناعات الأساسية"
+ },
+ "sahara international petrochemical co": {
+  "nameEn": "Sahara International Petrochemical Co",
+  "nameAr": "شركة الصحراء العالمية للبتروكيماويات"
+ },
+ "arabian contracting services co": {
+  "nameEn": "Arabian Contracting Services Co",
+  "nameAr": "الشركة العربية للتعهدات الفنية"
+ },
+ "al-hammadi co for development and investment": {
+  "nameEn": "Al-Hammadi Co for Development and Investment",
+  "nameAr": "شركة الحمادي القابضة"
+ },
+ "nahdi medical co": {
+  "nameEn": "Nahdi Medical Co",
+  "nameAr": "شركة النهدي الطبية"
+ },
+ "saudi arabian oil co (aramco)": {
+  "nameEn": "Saudi Arabian Oil Co (Aramco)",
+  "nameAr": "شركة الزيت العربية السعودية"
+ },
+ "arabia internet & communications services": {
+  "nameEn": "Arabia Internet & Communications Services",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "al hammadi co for development and investment": {
+  "nameEn": "Al Hammadi Co for Development and Investment",
+  "nameAr": "شركة الحمادي القابضة"
+ },
+ "al khorayef": {
+  "nameEn": "Al Khorayef",
+  "nameAr": "الخريف"
+ },
+ "al-amar real estate": {
+  "nameEn": "Al-Amar Real Estate",
+  "nameAr": "الآمار"
+ },
+ "theeb automotive": {
+  "nameEn": "Theeb Automotive",
+  "nameAr": "ذيب"
+ },
+ "arabian centres": {
+  "nameEn": "Arabian Centres",
+  "nameAr": "العربية"
+ },
+ "al inma": {
+  "nameEn": "Al Inma",
+  "nameAr": "الإنماء"
+ },
+ "leejam sports": {
+  "nameEn": "Leejam Sports",
+  "nameAr": "وقت اللياقة"
+ },
+ "al amaar": {
+  "nameEn": "Al Amaar",
+  "nameAr": "الآمار"
+ },
+ "waqt al liyaqa": {
+  "nameEn": "Waqt Al Liyaqa",
+  "nameAr": "وقت اللياقة"
+ },
+ "al-drees petroleum & industrial": {
+  "nameEn": "Al-Drees Petroleum & Industrial",
+  "nameAr": "الدريس"
+ },
+ "fitness time": {
+  "nameEn": "Fitness Time",
+  "nameAr": "وقت اللياقة"
+ },
+ "americana restaurants": {
+  "nameEn": "Americana Restaurants",
+  "nameAr": "أمريكانا"
+ },
+ "al amaar real estate": {
+  "nameEn": "Al Amaar Real Estate",
+  "nameAr": "الآمار"
+ },
+ "ades holding company": {
+  "nameEn": "ADES Holding Company",
+  "nameAr": "اديس"
+ },
+ "leejam sports company": {
+  "nameEn": "Leejam Sports Company",
+  "nameAr": "وقت اللياقة"
+ },
+ "mbc group": {
+  "nameEn": "MBC Group",
+  "nameAr": "العربية"
+ },
+ "wqt al liyaqah": {
+  "nameEn": "Wqt Al Liyaqah",
+  "nameAr": "وقت اللياقة"
+ },
+ "tawuniya (company for cooperative insurance)": {
+  "nameEn": "Tawuniya (Company for Cooperative Insurance)",
+  "nameAr": "التعاونية"
+ },
+ "budget saudi company": {
+  "nameEn": "Budget Saudi Company",
+  "nameAr": "بدجت السعودية"
+ },
+ "al-drees petroleum and transport": {
+  "nameEn": "Al-Drees Petroleum and Transport",
+  "nameAr": "الدريس"
+ },
+ "the co-operative insurance company": {
+  "nameEn": "The Co-operative Insurance Company",
+  "nameAr": "التعاونية"
+ },
+ "bupa arabia for cooperative insurance": {
+  "nameEn": "Bupa Arabia for Cooperative Insurance",
+  "nameAr": "بوبا العربية"
+ },
+ "budget saudi arabia": {
+  "nameEn": "Budget Saudi Arabia",
+  "nameAr": "بدجت السعودية"
+ },
+ "alrajhi bank": {
+  "nameEn": "ALRAJHI BANK",
+  "nameAr": "مصرف الراجحي"
+ },
+ "aldrees petroleum & transport": {
+  "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+  "nameAr": "الدريس للخدمات البترولية و النقليات"
+ },
+ "sulaiman alhabib medical": {
+  "nameEn": "SULAIMAN ALHABIB MEDICAL",
+  "nameAr": "سليمان الحبيب للخدمات الطبية"
+ },
+ "tawuniya insurance": {
+  "nameEn": "TAWUNIYA INSURANCE",
+  "nameAr": "التعاونية للتأمين"
+ },
+ "maaden mining": {
+  "nameEn": "MAADEN MINING",
+  "nameAr": "التعدين العربية السعودية"
+ },
+ "almasane alkobra mining": {
+  "nameEn": "ALMASANE ALKOBRA MINING",
+  "nameAr": "المصانع الكبرى للتعدين"
+ },
+ "aldrees pertoleum & transport": {
+  "nameEn": "ALDREES PERTOLEUM & TRANSPORT",
+  "nameAr": "الدريس للخدمات البترولية و النقليات"
+ },
+ "saudi ground services": {
+  "nameEn": "SAUDI GROUND SERVICES",
+  "nameAr": "الخدمات الأرضية"
+ },
+ "united electronics": {
+  "nameEn": "UNITED ELECTRONICS",
+  "nameAr": "المتحدة للإلكترونيات"
+ },
+ "saudi reinsurance": {
+  "nameEn": "SAUDI REINSURANCE",
+  "nameAr": "السعودية لإعادة التأمين"
+ },
+ "saudi automotive srvc": {
+  "nameEn": "SAUDI AUTOMOTIVE SRVC",
+  "nameAr": "خدمات السيارات والمعدات"
+ },
+ "rasan info tech": {
+  "nameEn": "RASAN INFO TECH",
+  "nameAr": "رسن لتقنية المعلومات"
+ },
+ "lumi rental": {
+  "nameEn": "LUMI RENTAL",
+  "nameAr": "لومي للتأجير"
+ },
+ "etihad etisalat telecom": {
+  "nameEn": "ETIHAD ETISALAT TELECOM",
+  "nameAr": "اتحاد الاتصالات"
+ },
+ "moamar information system": {
+  "nameEn": "MOAMAR INFORMATION SYSTEM",
+  "nameAr": "المعمار لتقنية المعلومات"
+ },
+ "edarat communication & it": {
+  "nameEn": "EDARAT COMMUNICATION & IT",
+  "nameAr": "إدارة للاتصالات وتقنية المعلومات"
+ },
+ "arabian contracting srvc": {
+  "nameEn": "ARABIAN CONTRACTING SRVC",
+  "nameAr": "العربية للتشييدات البنية"
+ },
+ "saudi telecom co": {
+  "nameEn": "SAUDI TELECOM CO",
+  "nameAr": "الاتصالات السعودية"
+ },
+ "etihad etisalat co": {
+  "nameEn": "ETIHAD ETISALAT CO",
+  "nameAr": "اتحاد اتصالات"
+ },
+ "saudi arabian mining co": {
+  "nameEn": "SAUDI ARABIAN MINING CO",
+  "nameAr": "التعدين العربية السعودية"
+ },
+ "saudi arabian oil co": {
+  "nameEn": "SAUDI ARABIAN OIL CO",
+  "nameAr": "أرامكو السعودية"
+ },
+ "elm co": {
+  "nameEn": "ELM CO",
+  "nameAr": "علم"
+ },
+ "almarai co": {
+  "nameEn": "ALMARAI CO",
+  "nameAr": "المراعي"
+ },
+ "aldrees petroleum and transp": {
+  "nameEn": "ALDREES PETROLEUM AND TRANSP",
+  "nameAr": "الدريس للخدمات البترولية والنقليات"
+ },
+ "theeb rent a car co": {
+  "nameEn": "THEEB RENT A CAR CO",
+  "nameAr": "ذيب لتأجير السيارات"
+ },
+ "sabic agri-nutrients co": {
+  "nameEn": "SABIC AGRI-NUTRIENTS CO",
+  "nameAr": "سابك للمغذيات الزراعية"
+ },
+ "dr sulaiman al habib medical": {
+  "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+  "nameAr": "د. سليمان الحبيب الطبية"
+ },
+ "nahdi medical co.": {
+  "nameEn": "Nahdi Medical Co.",
+  "nameAr": "النهدي الطبية"
+ },
+ "alujain corporation": {
+  "nameEn": "Alujain Corporation",
+  "nameAr": "اللجين"
+ },
+ "saudi international petrochemical co. (sipchem)": {
+  "nameEn": "Saudi International Petrochemical Co. (Sipchem)",
+  "nameAr": "سبكيم العالمية"
+ },
+ "saudi arabia fertilizers co.": {
+  "nameEn": "Saudi Arabia Fertilizers Co.",
+  "nameAr": "الأسمدة العربية السعودية (سافكو)"
+ },
+ "abdullah al othaim markets company": {
+  "nameEn": "Abdullah Al Othaim Markets Company",
+  "nameAr": "أسواق عبدالله العثيم"
+ },
+ "arabian contracting services co.": {
+  "nameEn": "Arabian Contracting Services Co.",
+  "nameAr": "العربية للخدمات الإنشائية"
+ },
+ "saudi aramco base oil co.": {
+  "nameEn": "Saudi Aramco Base Oil Co.",
+  "nameAr": "أرامكو السعودية للزيوت الأساسية"
+ },
+ "alamar foods co.": {
+  "nameEn": "Alamar Foods Co.",
+  "nameAr": "أطعمة"
+ },
+ "abdullah al othaim markets co.": {
+  "nameEn": "Abdullah Al Othaim Markets Co.",
+  "nameAr": "أسواق عبدالله العثيم"
+ },
+ "saudi tadawul group holding co.": {
+  "nameEn": "Saudi Tadawul Group Holding Co.",
+  "nameAr": "مجموعة تداول السعودية"
+ },
+ "national gas and industrialization co.": {
+  "nameEn": "National Gas and Industrialization Co.",
+  "nameAr": "الغاز والتصنيع"
+ },
+ "acwa power co.": {
+  "nameEn": "ACWA Power Co.",
+  "nameAr": "أكوا باور"
+ },
+ "sal saudi logistics services co.": {
+  "nameEn": "SAL Saudi Logistics Services Co.",
+  "nameAr": "سال اللوجستية"
+ },
+ "ades holding co.": {
+  "nameEn": "Ades Holding Co.",
+  "nameAr": "أديس القابضة"
+ },
+ "saudi arabian oil co.": {
+  "nameEn": "Saudi Arabian Oil Co.",
+  "nameAr": "أرامكو السعودية"
+ },
+ "al-rajhi company for cooperative insurance": {
+  "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+  "nameAr": "تكافل الراجحي"
+ },
+ "saudi research and media group": {
+  "nameEn": "Saudi Research and Media Group",
+  "nameAr": "المجموعة السعودية للأبحاث والإعلام"
+ },
+ "al rajhi awaeed fund": {
+  "nameEn": "Al Rajhi Awaeed Fund",
+  "nameAr": "صندوق الراجحي عوائد"
+ },
+ "bawan company": {
+  "nameEn": "Bawan Company",
+  "nameAr": "بوان"
+ },
+ "saudi arabian mining co.": {
+  "nameEn": "Saudi Arabian Mining Co.",
+  "nameAr": "معادن"
+ },
+ "the national shipping co. of saudi arabia": {
+  "nameEn": "The National Shipping Co. of Saudi Arabia",
+  "nameAr": "الشركة الوطنية للنقل البحري"
+ },
+ "the company for cooperative insurance": {
+  "nameEn": "The Company for Cooperative Insurance",
+  "nameAr": "التعاونية"
+ },
+ "saudi arabian mining company": {
+  "nameEn": "Saudi Arabian Mining Company",
+  "nameAr": "معادن"
+ },
+ "the national shipping co. of saudi arabia (bahri)": {
+  "nameEn": "The National Shipping Co. of Saudi Arabia (Bahri)",
+  "nameAr": "البحري"
+ },
+ "saudi telecom": {
+  "nameEn": "Saudi Telecom",
+  "nameAr": "الاتصالات السعودية"
+ },
+ "saudi basic industries corp": {
+  "nameEn": "Saudi Basic Industries Corp",
+  "nameAr": "سابك"
+ },
+ "saudi research and marketing group": {
+  "nameEn": "Saudi Research and Marketing Group",
+  "nameAr": "الأبحاث والإعلام"
+ },
+ "saudi aramco base oil co. (luberef)": {
+  "nameEn": "Saudi Aramco Base Oil Co. (Luberef)",
+  "nameAr": "لوبريف"
+ },
+ "yamama cement company": {
+  "nameEn": "Yamama Cement Company",
+  "nameAr": "أسمنت اليمامة"
+ },
+ "middle east specialized cables co.": {
+  "nameEn": "Middle East Specialized Cables Co.",
+  "nameAr": "مسك"
+ },
+ "saudi airlines catering company": {
+  "nameEn": "Saudi Airlines Catering Company",
+  "nameAr": "التموين"
+ },
+ "aldrees petroleum and transport services co.": {
+  "nameEn": "Aldrees Petroleum and Transport Services Co.",
+  "nameAr": "الدريس"
+ },
+ "al rajhi company for cooperative insurance (al rajhi takaful)": {
+  "nameEn": "Al Rajhi Company for Cooperative Insurance (Al Rajhi Takaful)",
+  "nameAr": "تكافل الراجحي"
+ },
+ "obeikan glass co.": {
+  "nameEn": "Obeikan Glass Co.",
+  "nameAr": "زجاج"
+ },
+ "jabal omar development...": {
+  "nameEn": "Jabal Omar Development...",
+  "nameAr": "شركة جبل عمر للتطوير"
+ },
+ "makkah construction and...": {
+  "nameEn": "Makkah Construction and...",
+  "nameAr": "شركة مكة للإنشاء والتعمير"
+ },
+ "dr. sulaiman al habib...": {
+  "nameEn": "Dr. Sulaiman Al Habib...",
+  "nameAr": "شركة الدكتور سليمان الحبيب"
+ },
+ "national gas and...": {
+  "nameEn": "National Gas and...",
+  "nameAr": "National Gas and..."
+ },
+ "the national shipping co...": {
+  "nameEn": "The National Shipping Co...",
+  "nameAr": "الشركة الوطنية للنقل البحري"
+ },
+ "saudi international...": {
+  "nameEn": "Saudi International...",
+  "nameAr": "Saudi International..."
+ },
+ "saudi arabian mining...": {
+  "nameEn": "Saudi Arabian Mining...",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "saudi arabian mining": {
+  "nameEn": "Saudi Arabian Mining",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "al-rajhi company for...": {
+  "nameEn": "Al-Rajhi Company for...",
+  "nameAr": "Al-Rajhi Company for..."
+ },
+ "the national shipping co.": {
+  "nameEn": "The National Shipping Co.",
+  "nameAr": "الشركة الوطنية للنقل البحري"
+ },
+ "the company for...": {
+  "nameEn": "The Company for...",
+  "nameAr": "The Company for..."
+ },
+ "qnb-ksa_murabaha": {
+  "nameEn": "QNB-KSA_MURABAHA",
+  "nameAr": "QNB-KSA_MURABAHA"
+ },
+ "aldrees petroleum and...": {
+  "nameEn": "Aldrees Petroleum and...",
+  "nameAr": "شركة الدريس للخدمات البترولية"
+ },
+ "jabal omar development company": {
+  "nameEn": "Jabal Omar Development Company",
+  "nameAr": "جبل عمر للتطوير"
+ },
+ "middle east specialized cables co": {
+  "nameEn": "Middle East Specialized Cables Co",
+  "nameAr": "الشرق الأوسط للكابلات المتخصصة (مسك)"
+ },
+ "alkhorayef water and power technologies co.": {
+  "nameEn": "Alkhorayef Water and Power Technologies Co.",
+  "nameAr": "الخريف لتقنية المياه والطاقة"
+ },
+ "east pipes integrated company for industry": {
+  "nameEn": "East Pipes Integrated Company for Industry",
+  "nameAr": "أنابيب الشرق المتكاملة للصناعة"
+ },
+ "al hammadi company for development and investment": {
+  "nameEn": "Al Hammadi Company For Development and Investment",
+  "nameAr": "الحمادي للتنمية والاستثمار"
+ },
+ "national gas and industrialization co": {
+  "nameEn": "National Gas and Industrialization Co",
+  "nameAr": "الغاز والتصنيع الأهلية"
+ },
+ "the national shipping company of saudi arabia (bahri)": {
+  "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+  "nameAr": "البحري"
+ },
+ "saudi real estate co.": {
+  "nameEn": "Saudi Real Estate Co.",
+  "nameAr": "الشركة السعودية العقارية"
+ },
+ "the national shipping company of saudi arabia": {
+  "nameEn": "The National Shipping Company of Saudi Arabia",
+  "nameAr": "البحري"
+ },
+ "al rajhi aseed fund": {
+  "nameEn": "Al Rajhi Aseed Fund",
+  "nameAr": "صندوق الراجحي للعوائد"
+ },
+ "etihad etisalat company": {
+  "nameEn": "Etihad Etisalat Company",
+  "nameAr": "موبايلي"
+ },
+ "acwa power company": {
+  "nameEn": "ACWA Power Company",
+  "nameAr": "أكوا باور"
+ },
+ "saudi basic industries corporation": {
+  "nameEn": "Saudi Basic Industries Corporation",
+  "nameAr": "سابك"
+ },
+ "saudi basic industries corporation (sabic)": {
+  "nameEn": "Saudi Basic Industries Corporation (SABIC)",
+  "nameAr": "الشركات البتروكيماوية السعودية الأساسية"
+ },
+ "al tamweel": {
+  "nameEn": "Al Tamweel",
+  "nameAr": "التموين"
+ },
+ "yanbu cement": {
+  "nameEn": "Yanbu Cement",
+  "nameAr": "أسمينت ينبع"
+ },
+ "najran cement": {
+  "nameEn": "Najran Cement",
+  "nameAr": "سمنت نجران"
+ },
+ "tasnee": {
+  "nameEn": "Tasnee",
+  "nameAr": "تصنيع"
+ },
+ "albilad sar diversified fund": {
+  "nameEn": "AlBilad SAR Diversified Fund",
+  "nameAr": "صندوق البلاد المتنوع بالريال السعودي"
+ },
+ "saudi airlines catering": {
+  "nameEn": "Saudi Airlines Catering",
+  "nameAr": "التموين"
+ },
+ "tamween": {
+  "nameEn": "Tamween",
+  "nameAr": "التموين"
+ },
+ "mahara human resources": {
+  "nameEn": "Mahara Human Resources",
+  "nameAr": "مهارة"
+ },
+ "madinah cement": {
+  "nameEn": "Madinah Cement",
+  "nameAr": "أسمنت المدينة"
+ },
+ "al othaim markets": {
+  "nameEn": "Al Othaim Markets",
+  "nameAr": "أسواق عبدالله العثيم"
+ },
+ "spcc": {
+  "nameEn": "SPCC",
+  "nameAr": "سبسكو"
+ },
+ "al seif gallery": {
+  "nameEn": "Al Seif Gallery",
+  "nameAr": "السيف غالري"
+ },
+ "albilad diversified sar fund": {
+  "nameEn": "Albilad Diversified SAR Fund",
+  "nameAr": "صندوق البلاد المتنوع بالريال السعودي"
+ },
+ "sisco": {
+  "nameEn": "SISCO",
+  "nameAr": "سيسكو"
+ },
+ "tanmiya capital": {
+  "nameEn": "Tanmiya Capital",
+  "nameAr": "تنمية"
+ },
+ "saudi tawteen co": {
+  "nameEn": "Saudi Tawteen Co",
+  "nameAr": "التموين السعودية"
+ },
+ "siera": {
+  "nameEn": "SIERA",
+  "nameAr": "سيرا"
+ },
+ "united markets": {
+  "nameEn": "United Markets",
+  "nameAr": "أسواق ع العُليم"
+ },
+ "al hammadi company": {
+  "nameEn": "Al Hammadi Company",
+  "nameAr": "الحمادي"
+ },
+ "al-tamween": {
+  "nameEn": "Al-Tamween",
+  "nameAr": "التموين"
+ },
+ "saudi kayan petrochemical": {
+  "nameEn": "Saudi Kayan Petrochemical",
+  "nameAr": "كيان"
+ },
+ "saudi chemical company": {
+  "nameEn": "Saudi Chemical Company",
+  "nameAr": "الكيميائية"
+ },
+ "almunajem foods": {
+  "nameEn": "Almunajem Foods",
+  "nameAr": "التموين"
+ },
+ "budget saudi (united international transportation)": {
+  "nameEn": "Budget Saudi (United International Transportation)",
+  "nameAr": "بدجت"
+ },
+ "saudi chemical company holding": {
+  "nameEn": "Saudi Chemical Company Holding",
+  "nameAr": "الكيميائية"
+ },
+ "bank al-inma": {
+  "nameEn": "Bank Al-Inma",
+  "nameAr": "الإنماء"
+ },
+ "amlak international": {
+  "nameEn": "Amlak International",
+  "nameAr": "أملاك"
+ },
+ "aldrees petroleum and transport": {
+  "nameEn": "Aldrees Petroleum and Transport",
+  "nameAr": "الدريس"
+ },
+ "dr. sulaiman al habib medical": {
+  "nameEn": "Dr. Sulaiman Al Habib Medical",
+  "nameAr": "الحبيب"
+ },
+ "amlak international for finance": {
+  "nameEn": "Amlak International for Finance",
+  "nameAr": "أملاك"
+ },
+ "national medical care co (riaya)": {
+  "nameEn": "National Medical Care Co (Riaya)",
+  "nameAr": "الوطنية للرعاية الطبية"
+ },
+ "taiba investments": {
+  "nameEn": "Taiba Investments",
+  "nameAr": "طيبة"
+ },
+ "national company for education": {
+  "nameEn": "National Company for Education",
+  "nameAr": "الوطنية للتعليم"
+ },
+ "national company for learning and education": {
+  "nameEn": "National Company for Learning and Education",
+  "nameAr": "الوطنية للتعليم"
+ },
+ "smc healthcare": {
+  "nameEn": "SMC Healthcare",
+  "nameAr": "اس ام سي للرعاية الصحية"
+ },
+ "jadwa reit": {
+  "nameEn": "Jadwa REIT",
+  "nameAr": "جنوى ريت"
+ },
+ "banban reit": {
+  "nameEn": "Banban REIT",
+  "nameAr": "بنبان ريت"
+ },
+ "bonyan reit": {
+  "nameEn": "Bonyan REIT",
+  "nameAr": "بنيان ريت"
+ },
+ "al-inma hotel reit": {
+  "nameEn": "Al-Inma Hotel REIT",
+  "nameAr": "الإنماء ريت الفندقي"
+ },
+ "taaleem reit": {
+  "nameEn": "Taaleem REIT",
+  "nameAr": "تعليم ريت"
+ },
+ "sedco capital reit": {
+  "nameEn": "SEDCO Capital REIT",
+  "nameAr": "سدكو كابيتال ريت"
+ },
+ "amlak": {
+  "nameEn": "Amlak",
+  "nameAr": "أملاك"
+ },
+ "avalon pharma": {
+  "nameEn": "Avalon Pharma",
+  "nameAr": "أقالون فارما"
+ },
+ "theeb": {
+  "nameEn": "Theeb",
+  "nameAr": "ذيب"
+ },
+ "sabic agri-nutrients co.": {
+  "nameEn": "SABIC Agri-Nutrients Co.",
+  "nameAr": "شركة سابك للمغذيات الزراعية"
+ },
+ "east pipe integrated co for industry": {
+  "nameEn": "East Pipe Integrated Co for Industry",
+  "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة"
+ },
+ "tawuniya (cooperative insurance)": {
+  "nameEn": "Tawuniya (Cooperative Insurance)",
+  "nameAr": "الشركة التعاونية للتأمين"
+ },
+ "aldrees petroleum & transport services": {
+  "nameEn": "Aldrees Petroleum & Transport Services",
+  "nameAr": "شركة الدريس للخدمات البترولية و النقليات"
+ },
+ "al babtain power & telecommunication": {
+  "nameEn": "Al Babtain Power & Telecommunication",
+  "nameAr": "شركة البابطين للطاقة واإلتصالات"
+ },
+ "national shipping co (bahri)": {
+  "nameEn": "National Shipping Co (Bahri)",
+  "nameAr": "الشركة الوطنية السعودية للنقل البحري"
+ },
+ "makkah construction & development co": {
+  "nameEn": "Makkah Construction & Development Co",
+  "nameAr": "شركة مكة للإنشاء والتعمير"
+ },
+ "national gas & industrialization co (gasco)": {
+  "nameEn": "National Gas & Industrialization Co (GASCO)",
+  "nameAr": "شركة الغاز والتصنيع"
+ },
+ "saudi telecom co (stc)": {
+  "nameEn": "Saudi Telecom Co (STC)",
+  "nameAr": "شركة الإتصالات السعودية"
+ },
+ "catrion catering holding": {
+  "nameEn": "Catrion Catering Holding",
+  "nameAr": "شركة كاتريون للتموين القابضة"
+ },
+ "saudi arabian oil company (aramco)": {
+  "nameEn": "Saudi Arabian Oil Company (Aramco)",
+  "nameAr": "شركة الزيت العربية السعودية"
+ },
+ "almarai company": {
+  "nameEn": "Almarai Company",
+  "nameAr": "شركة المراعي"
+ },
+ "makkah construction and development company": {
+  "nameEn": "Makkah Construction and Development Company",
+  "nameAr": "شركة مكة للإنشاء والتعمير"
+ },
+ "national gas and industrialization company (gasco)": {
+  "nameEn": "National Gas and Industrialization Company (Gasco)",
+  "nameAr": "شركة الغاز والتصنيع"
+ },
+ "saudi arabian fertilizers company (sabic agri-nutrients)": {
+  "nameEn": "Saudi Arabian Fertilizers Company (SABIC Agri-Nutrients)",
+  "nameAr": "شركة سابك للمغذيات الزراعية"
+ },
+ "bahri (national shipping company)": {
+  "nameEn": "Bahri (National Shipping Company)",
+  "nameAr": "الشركة الوطنية السعودية للنقل البحري"
+ },
+ "bahri (national shipping company of saudi arabia)": {
+  "nameEn": "Bahri (National Shipping Company of Saudi Arabia)",
+  "nameAr": "الشركة الوطنية السعودية للنقل البحري"
+ },
+ "saudia dairy & foodstuff company (sadafco)": {
+  "nameEn": "Saudia Dairy & Foodstuff Company (SADAFCO)",
+  "nameAr": "الشركة السعودية لمنتجات الألبان والأغذية"
+ },
+ "yanbu national petrochemical company (yansab)": {
+  "nameEn": "Yanbu National Petrochemical Company (Yansab)",
+  "nameAr": "شركة ينبع الوطنية للبتروكيماويات"
+ },
+ "saudi arabian oil co (saudi aramco)": {
+  "nameEn": "Saudi Arabian Oil Co (Saudi Aramco)",
+  "nameAr": "شركة الزيت العربية السعودية"
+ },
+ "etihad etisalat company (mobily)": {
+  "nameEn": "Etihad Etisalat Company (Mobily)",
+  "nameAr": "إتحاد الإتصالات"
+ },
+ "sadafco": {
+  "nameEn": "SADAFCO",
+  "nameAr": "الشركة السعودية لمنتجات الألبان والأغذية"
+ },
+ "natpet": {
+  "nameEn": "Natpet",
+  "nameAr": "شركة ينبع الوطنية للبتروكيماويات"
+ },
+ "national shipping company of saudi arabia": {
+  "nameEn": "National Shipping Company of Saudi Arabia",
+  "nameAr": "الشركة الوطنية السعودية للنقل البحري"
+ },
+ "mobily (etihad etisalat)": {
+  "nameEn": "Mobily (Etihad Etisalat)",
+  "nameAr": "إتحاد الاتصالات"
+ },
+ "seira holding group": {
+  "nameEn": "Seira Holding Group",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "national shipping co of saudi arabia": {
+  "nameEn": "NATIONAL SHIPPING CO OF SAUDI ARABIA",
+  "nameAr": "الشركة الوطنية السعودية للنقل البحري"
+ },
+ "bank alnama": {
+  "nameEn": "BANK ALNAMA",
+  "nameAr": "مصرف الإنماء"
+ },
+ "united electronics co": {
+  "nameEn": "United Electronics Co",
+  "nameAr": "شركة الإلكترونيات المتحدة"
+ },
+ "saudi cement co": {
+  "nameEn": "Saudi Cement Co",
+  "nameAr": "شركة الأسمنت السعودية"
+ },
+ "national glass & ceramics co": {
+  "nameEn": "National Glass & Ceramics Co",
+  "nameAr": "شركة الصناعات الزجاجية الوطنية"
+ },
+ "nama chemicals": {
+  "nameEn": "Nama Chemicals",
+  "nameAr": "نماء للكيماويات"
+ },
+ "um al-qura cement": {
+  "nameEn": "Um Al-Qura Cement",
+  "nameAr": "شركة اسمنت ام القرى"
+ },
+ "al khraif water & energy technology": {
+  "nameEn": "Al Khraif Water & Energy Technology",
+  "nameAr": "شركة الخريف لتقنية المياه والطاقة"
+ },
+ "united international holding": {
+  "nameEn": "United International Holding",
+  "nameAr": "الشركة المتحدة الدولية القابضة"
+ },
+ "etihad atheeb telecommunications": {
+  "nameEn": "Etihad Atheeb Telecommunications",
+  "nameAr": "شركة إتحاد عذيب للإتصالات"
+ },
+ "al-khurrayef water & power tech": {
+  "nameEn": "Al-Khurrayef Water & Power Tech",
+  "nameAr": "شركة الخريف لتقنية المياه والطاقة"
+ },
+ "al-ahli takaful (cooperative insurance)": {
+  "nameEn": "Al-Ahli Takaful (Cooperative Insurance)",
+  "nameAr": "الشركة التعاونية للتأمين"
+ },
+ "adiss holding": {
+  "nameEn": "Adiss Holding",
+  "nameAr": "شركة أديس القابضة"
+ },
+ "jahiz international": {
+  "nameEn": "Jahiz International",
+  "nameAr": "شركة جاهز الدولية لتقنية نظم المعلومات"
+ },
+ "marafiq (power and water utility for jubail and yanbu)": {
+  "nameEn": "Marafiq (Power and Water Utility for Jubail and Yanbu)",
+  "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع"
+ },
+ "bawan": {
+  "nameEn": "Bawan",
+  "nameAr": "شركة بوان"
+ },
+ "etihad telecom": {
+  "nameEn": "Etihad Telecom",
+  "nameAr": "شركة إتحاد إتصالات"
+ },
+ "nofoth": {
+  "nameEn": "NOFOTH",
+  "nameAr": "شركة نفوذ للمنتجات الغذائية"
+ },
+ "academy of learning": {
+  "nameEn": "ACADEMY OF LEARNING",
+  "nameAr": "شركة أكاديمية التعلم"
+ },
+ "ame": {
+  "nameEn": "AME",
+  "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية"
+ },
+ "anmat": {
+  "nameEn": "ANMAT",
+  "nameAr": "شركة أنماط التقنية للتجارة"
+ },
+ "gas": {
+  "nameEn": "GAS",
+  "nameAr": "جاز"
+ },
+ "edarat": {
+  "nameEn": "EDARAT",
+  "nameAr": "شركة إدارات للاتصالات وتقنية المعلومات"
+ },
+ "tharwah": {
+  "nameEn": "THARWAH",
+  "nameAr": "شركة الثروة البشرية"
+ },
+ "adeer": {
+  "nameEn": "ADEER",
+  "nameAr": "شركة أدير العقارية"
+ },
+ "jamjoom fashion": {
+  "nameEn": "JAMJOOM FASHION",
+  "nameAr": "شركة جمجوم فاشن للتجارة"
+ },
+ "tadweeer": {
+  "nameEn": "TADWEEER",
+  "nameAr": "شركة تدوير البيئة الأهلية"
+ },
+ "al drees petroleum and transport services": {
+  "nameEn": "Al Drees Petroleum and Transport Services",
+  "nameAr": "شركة الدريس للخدمات البترولية والنقليات"
+ },
+ "national medical care company": {
+  "nameEn": "National Medical Care Company",
+  "nameAr": "الشركة الوطنية للرعاية الطبية"
+ },
+ "rasan information technology co.": {
+  "nameEn": "Rasan Information Technology Co.",
+  "nameAr": "شركة رسن لتقنية المعلومات"
+ },
+ "quara": {
+  "nameEn": "Quara",
+  "nameAr": "شركة كوارا للتمويل"
+ },
+ "saudi telecom co.": {
+  "nameEn": "Saudi Telecom Co.",
+  "nameAr": "شركة الاتصالات السعودية"
+ },
+ "etihad etisalat co.": {
+  "nameEn": "Etihad Etisalat Co.",
+  "nameAr": "شركة إتحاد إتصالات"
+ },
+ "dr sulaiman al habib": {
+  "nameEn": "Dr Sulaiman Al Habib",
+  "nameAr": "سليمان الحبيب"
+ },
+ "al-tawuniya": {
+  "nameEn": "Al-Tawuniya",
+  "nameAr": "التعاونية"
+ },
+ "rasan": {
+  "nameEn": "Rasan",
+  "nameAr": "رسن"
+ },
+ "al masaar": {
+  "nameEn": "Al Masaar",
+  "nameAr": "المسار الشامل"
+ },
+ "al-nahdi medical": {
+  "nameEn": "Al-Nahdi Medical",
+  "nameAr": "النهدي"
+ },
+ "al maarakez": {
+  "nameEn": "Al Maarakez",
+  "nameAr": "المراكز"
+ },
+ "adir": {
+  "nameEn": "Adir",
+  "nameAr": "أدير"
+ },
+ "al massar al shamil": {
+  "nameEn": "Al Massar Al Shamil",
+  "nameAr": "المسار الشامل"
+ },
+ "ladn": {
+  "nameEn": "Ladn",
+  "nameAr": "لدن"
+ },
+ "al-afaq educational": {
+  "nameEn": "Al-Afaq Educational",
+  "nameAr": "الأفق التعليمية"
+ },
+ "nufuuz": {
+  "nameEn": "Nufuuz",
+  "nameAr": "نفوذ"
+ },
+ "miral": {
+  "nameEn": "Miral",
+  "nameAr": "ميرال"
+ },
+ "idarat": {
+  "nameEn": "Idarat",
+  "nameAr": "إدارات"
+ },
+ "united mining": {
+  "nameEn": "United Mining",
+  "nameAr": "المتحدة للتعدين"
+ },
+ "asaq": {
+  "nameEn": "Asaq",
+  "nameAr": "عسق"
+ },
+ "rial": {
+  "nameEn": "Rial",
+  "nameAr": "ريال"
+ },
+ "al-khuzama": {
+  "nameEn": "Al-Khuzama",
+  "nameAr": "الخزامى"
+ },
+ "al awwal murabaha fund": {
+  "nameEn": "Al Awwal Murabaha Fund",
+  "nameAr": "استثمار في صندوق مرابحات الأول"
+ },
+ "al muwasaa medical": {
+  "nameEn": "Al Muwasaa Medical",
+  "nameAr": "المواساة"
+ },
+ "sal saudi logistics": {
+  "nameEn": "SAL Saudi Logistics",
+  "nameAr": "سال"
+ },
+ "tasheel": {
+  "nameEn": "Tasheel",
+  "nameAr": "تسهيل"
+ },
+ "itqan murabaha and sukuk fund": {
+  "nameEn": "Itqan Murabaha and Sukuk Fund",
+  "nameAr": "صندوق اتقان للمرابحات والصكوك"
+ },
+ "alinma hotel reit": {
+  "nameEn": "Alinma Hotel REIT",
+  "nameAr": "الإنماء ريت الفندقي"
+ },
+ "al rajhi fund": {
+  "nameEn": "Al Rajhi Fund",
+  "nameAr": "الراجحي"
+ },
+ "al-tawuniya fund": {
+  "nameEn": "Al-Tawuniya Fund",
+  "nameAr": "التعاونية"
+ },
+ "al khabeer growth and income fund": {
+  "nameEn": "Al Khabeer Growth and Income Fund",
+  "nameAr": "الخبير للنمو و الدخل"
+ },
+ "al nahdi fund": {
+  "nameEn": "Al Nahdi Fund",
+  "nameAr": "النهدي"
+ },
+ "extra fund": {
+  "nameEn": "eXtra Fund",
+  "nameAr": "اكسترا"
+ },
+ "al khuraif fund": {
+  "nameEn": "Al Khuraif Fund",
+  "nameAr": "الخريف"
+ },
+ "middle east paper company (mepco)": {
+  "nameEn": "Middle East Paper Company (MEPCO)",
+  "nameAr": "شركة الشرق الأوسط لصناعة وإنتاج الورق"
+ },
+ "catrion / saudi airlines catering": {
+  "nameEn": "Catrion / Saudi Airlines Catering",
+  "nameAr": "الشركة السعودية للخطوط للتموين"
+ },
+ "methanol chemicals company (chemanol)": {
+  "nameEn": "Methanol Chemicals Company (Chemanol)",
+  "nameAr": "شركة كيمائيات الميثانول"
+ },
+ "arabian internet & communications services (solutions by stc)": {
+  "nameEn": "Arabian Internet & Communications Services (Solutions by STC)",
+  "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات"
+ },
+ "city cement": {
+  "nameEn": "City Cement",
+  "nameAr": "اسمنت المدينة"
+ },
+ "national gas & industrialization": {
+  "nameEn": "National Gas & Industrialization",
+  "nameAr": "شركة الغاز"
+ },
+ "riyadh cement": {
+  "nameEn": "Riyadh Cement",
+  "nameAr": "اسمنت الرياض"
+ },
+ "bindawood holding": {
+  "nameEn": "BinDawood Holding",
+  "nameAr": "شركة بن داوود القابضة"
+ },
+ "national medical care": {
+  "nameEn": "National Medical Care",
+  "nameAr": "الشركة الوطنية للرعاية الطبية"
+ },
+ "saudi industrial services (sisco)": {
+  "nameEn": "Saudi Industrial Services (SISCO)",
+  "nameAr": "الشركة السعودية للخدمات الصناعية"
+ },
+ "almoammar information systems (mis)": {
+  "nameEn": "Almoammar Information Systems (MIS)",
+  "nameAr": "شركة المعمر لأنظمة المعلومات"
+ },
+ "arabian contracting services (al arabia)": {
+  "nameEn": "Arabian Contracting Services (Al Arabia)",
+  "nameAr": "الشركة العربية للتعهدات الفنية"
+ },
+ "srmg": {
+  "nameEn": "SRMG",
+  "nameAr": "المجموعة السعودية للأبحاث والإعلام"
+ },
+ "maharah human resources company": {
+  "nameEn": "Maharah Human Resources Company",
+  "nameAr": "مهارة"
+ },
+ "al moammar information systems (mis)": {
+  "nameEn": "Al Moammar Information Systems (MIS)",
+  "nameAr": "المعمر"
+ },
+ "mouwasat medical services company": {
+  "nameEn": "Mouwasat Medical Services Company",
+  "nameAr": "المواساة"
+ },
+ "zamil industrial investment company": {
+  "nameEn": "Zamil Industrial Investment Company",
+  "nameAr": "الزامل"
+ },
+ "al madinah cement company": {
+  "nameEn": "Al Madinah Cement Company",
+  "nameAr": "اسمنت المدينة"
+ },
+ "mediterranean & gulf insurance (medgulf)": {
+  "nameEn": "Mediterranean & Gulf Insurance (MedGulf)",
+  "nameAr": "شركة المتوسط والخليج للتأمين (ميد غلف)"
+ },
+ "saudi paper manufacturing company": {
+  "nameEn": "Saudi Paper Manufacturing Company",
+  "nameAr": "الشركة السعودية لصناعة الورق"
+ },
+ "saudi research & media group (srmg)": {
+  "nameEn": "Saudi Research & Media Group (SRMG)",
+  "nameAr": "المجموعة السعودية للأبحاث"
+ },
+ "arabian oil company": {
+  "nameEn": "Arabian Oil Company",
+  "nameAr": "شركة الزيت العربية السعودية"
+ },
+ "the national company for insurance": {
+  "nameEn": "The National Company for Insurance",
+  "nameAr": "الشركة الوطنية للتأمين"
+ },
+ "yamamah cement company": {
+  "nameEn": "Yamamah Cement Company",
+  "nameAr": "شركة اسمنت اليمامة"
+ },
+ "etihad atheeb telecom (go telecom)": {
+  "nameEn": "Etihad Atheeb Telecom (GO Telecom)",
+  "nameAr": "شركة إتحاد عذيب للإتصالات"
+ },
+ "national agricultural development company (nadec)": {
+  "nameEn": "National Agricultural Development Company (NADEC)",
+  "nameAr": "الشركة الوطنية للتنمية الزراعية"
+ },
+ "al jouf agricultural development company": {
+  "nameEn": "Al Jouf Agricultural Development Company",
+  "nameAr": "شركة الجوف الزراعية"
+ },
+ "catrion catering holding company": {
+  "nameEn": "Catrion Catering Holding Company",
+  "nameAr": "شركة كاتريون للتموين القابضة"
+ },
+ "national medical care company (care)": {
+  "nameEn": "National Medical Care Company (Care)",
+  "nameAr": "الشركة الوطنية للرعاية الطبية"
+ },
+ "fawaz abdulaziz alhokair & co (cenomi retail)": {
+  "nameEn": "Fawaz Abdulaziz Alhokair & Co (Cenomi Retail)",
+  "nameAr": "شركة فواز عبدالعزيز الحكير وشركاه"
+ },
+ "etihad atheeb telecommunication": {
+  "nameEn": "Etihad Atheeb Telecommunication",
+  "nameAr": "شركة إتحاد عذيب للإتصالات"
+ },
+ "saudi arabian mining company (ma'aden)": {
+  "nameEn": "Saudi Arabian Mining Company (Ma'aden)",
+  "nameAr": "شركة التعدين العربية السعودية"
+ },
+ "al madina cement": {
+  "nameEn": "Al Madina Cement",
+  "nameAr": "شركة اسمنت المدينة"
+ },
+ "fawaz abdulaziz alhokair & co.": {
+  "nameEn": "Fawaz Abdulaziz Alhokair & Co.",
+  "nameAr": "شركة فواز عبدالعزيز الحكير وشركاه"
+ },
+ "sira group": {
+  "nameEn": "Sira Group",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "adis": {
+  "nameEn": "Adis",
+  "nameAr": "اديس"
+ },
+ "al mawasah": {
+  "nameEn": "Al Mawasah",
+  "nameAr": "المواساة"
+ },
+ "al zamil": {
+  "nameEn": "Al Zamil",
+  "nameAr": "الزامل"
+ },
+ "sira": {
+  "nameEn": "Sira",
+  "nameAr": "سيرا"
+ },
+ "al-babtain": {
+  "nameEn": "Al-Babtain",
+  "nameAr": "البابطين"
+ },
+ "saudi paper manufacturing": {
+  "nameEn": "Saudi Paper Manufacturing",
+  "nameAr": "الشركة السعودية لصناعة الورق"
+ },
+ "mediterranean and gulf insurance (medgulf)": {
+  "nameEn": "Mediterranean and Gulf Insurance (MedGulf)",
+  "nameAr": "شركة المتوسط والخليج للتأمين"
+ },
+ "al mowasah medical services": {
+  "nameEn": "Al Mowasah Medical Services",
+  "nameAr": "شركة المواساة للخدمات الطبية"
+ },
+ "middle east specialized cables (mesc)": {
+  "nameEn": "Middle East Specialized Cables (MESC)",
+  "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة"
+ },
+ "bank alinma": {
+  "nameEn": "Bank AlInma",
+  "nameAr": "مصرف الإنماء"
+ },
+ "medina cement": {
+  "nameEn": "Medina Cement",
+  "nameAr": "شركة اسمنت المدينة"
+ },
+ "siera holding group": {
+  "nameEn": "Siera Holding Group",
+  "nameAr": "مجموعة سيرا القابضة"
+ },
+ "tawuniya (national company for cooperative insurance)": {
+  "nameEn": "Tawuniya (National Company for Cooperative Insurance)",
+  "nameAr": "الشركة الوطنية للتأمين"
+ },
+ "city cement company": {
+  "nameEn": "City Cement Company",
+  "nameAr": "شركة أسمنت المدينة"
+ },
+ "nadec (national agricultural development company)": {
+  "nameEn": "NADEC (National Agricultural Development Company)",
+  "nameAr": "الشركة الوطنية للتنمية الزراعية"
+ },
+ "al muwasaa medical services": {
+  "nameEn": "Al Muwasaa Medical Services",
+  "nameAr": "شركة المواساة للخدمات الطبية"
+ },
+ "east pipes integrated company": {
+  "nameEn": "East Pipes Integrated Company",
+  "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة"
+ },
+ "umm al qura for development and construction": {
+  "nameEn": "Umm Al Qura For Development And Construction",
+  "nameAr": "شركة أم القرى للتنمية والإعمار"
+ },
+ "catering": {
+  "nameEn": "Catering",
+  "nameAr": "شركة كاتريون للتموين القابضة"
+ },
+ "fawaz abdulaziz alhokair": {
+  "nameEn": "Fawaz Abdulaziz Alhokair",
+  "nameAr": "شركة فواز الحكير عبدالعزيز وشركاه"
+ },
+ "catrion group": {
+  "nameEn": "Catrion Group",
+  "nameAr": "شركة كاتريون للتموين القابضة"
+ },
+ "fawaz abdulaziz al hokair & co": {
+  "nameEn": "Fawaz Abdulaziz Al Hokair & Co",
+  "nameAr": "شركة فواز عبدالعزيز الحكير وشركاه"
+ },
+ "national agricultural development co": {
+  "nameEn": "National Agricultural Development Co",
+  "nameAr": "الشركة الوطنية للتنمية الزراعية"
+ },
+ "al mouwasat medical services": {
+  "nameEn": "Al Mouwasat Medical Services",
+  "nameAr": "المواساة للخدمات الطبية"
+ },
+ "middle east specialized cables company": {
+  "nameEn": "Middle East Specialized Cables Company",
+  "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة"
+ },
+ "azm saudi for telecommunications and it": {
+  "nameEn": "Azm Saudi for Telecommunications and IT",
+  "nameAr": "شركة عزم السعودية للاتصالات وتقنية المعلومات"
+ },
+ "national environment recycling co.": {
+  "nameEn": "National Environment Recycling Co.",
+  "nameAr": "شركة تدوير البيئة الأهلية"
+ },
+ "asas makin for development and real estate investment": {
+  "nameEn": "Asas Makin for Development and Real Estate Investment",
+  "nameAr": "شركة أساس مكين للتطوير والاستثمار العقاري"
+ },
+ "gas arabian services co.": {
+  "nameEn": "Gas Arabian Services Co.",
+  "nameAr": "شركة جاز العربية للخدمات"
+ },
+ "komel": {
+  "nameEn": "Komel",
+  "nameAr": "شركة كومل"
+ },
+ "united mining industries": {
+  "nameEn": "United Mining Industries",
+  "nameAr": "شركة المتحدة للصناعات التعدينية"
+ },
+ "etihad atheeb telecom": {
+  "nameEn": "Etihad Atheeb Telecom",
+  "nameAr": "إتحاد عذيب للاتصالات"
+ },
+ "fourth milling company": {
+  "nameEn": "Fourth Milling Company",
+  "nameAr": "المطاحن الرابعة"
+ },
+ "adir real estate company": {
+  "nameEn": "Adir Real Estate Company",
+  "nameAr": "أدير العقارية"
+ },
+ "retal": {
+  "nameEn": "Retal",
+  "nameAr": "ريتال"
+ },
+ "al masane al kobra for mining": {
+  "nameEn": "Al Masane Al Kobra for Mining",
+  "nameAr": "المصانع الكبرى للتعدين"
+ },
+ "saudi steel pipe company": {
+  "nameEn": "Saudi Steel Pipe Company",
+  "nameAr": "الشركة السعودية لانابيب الصلب"
+ },
+ "middle east paper manufacturing company": {
+  "nameEn": "Middle East Paper Manufacturing Company",
+  "nameAr": "الشرق الاوسط لصناعة وانتاج الورق"
+ },
+ "national iron & steel company": {
+  "nameEn": "National Iron & Steel Company",
+  "nameAr": "شركة وطني للحديد والصلب"
+ },
+ "knowledge economic city": {
+  "nameEn": "Knowledge Economic City",
+  "nameAr": "مدينة المعرفة الاقتصادية"
+ },
+ "local murabaha": {
+  "nameEn": "Local Murabaha",
+  "nameAr": "مرابحة محلية"
+ },
+ "cash and equivalents": {
+  "nameEn": "Cash and Equivalents",
+  "nameAr": "النقد ومايعادله"
+ },
+ "al andiyah sports company": {
+  "nameEn": "Al Andiyah Sports Company",
+  "nameAr": "شركة الأندية للرياضة"
+ },
+ "al masaar al shamil for education": {
+  "nameEn": "Al Masaar Al Shamil for Education",
+  "nameAr": "شركة المسار الشامل للتعليم"
+ },
+ "nas air": {
+  "nameEn": "Nas Air",
+  "nameAr": "شركة طيران ناس"
+ },
+ "united international holding company": {
+  "nameEn": "United International Holding Company",
+  "nameAr": "الشركة المتحدة الدولية القابضة"
+ },
+ "shary for commerce": {
+  "nameEn": "Shary for Commerce",
+  "nameAr": "شركة شري للتجارة"
+ },
+ "saleh abdullah al rashid and sons": {
+  "nameEn": "Saleh Abdullah Al Rashid and Sons",
+  "nameAr": "شركة صالح عبدالعزيز الراشد وأوالده"
+ },
+ "advanced mining industries": {
+  "nameEn": "Advanced Mining Industries",
+  "nameAr": "شركة المصانع الكبرى للتعدين"
+ },
+ "adis holding": {
+  "nameEn": "Adis Holding",
+  "nameAr": "شركة أديس القابضة"
+ },
+ "aldrees petroleum and transportation": {
+  "nameEn": "Aldrees Petroleum And Transportation",
+  "nameAr": "شركة الدريس للخدمات البترولية والنقليات"
+ },
+ "united international transportation co": {
+  "nameEn": "United International Transportation Co",
+  "nameAr": "الشركة المتحدة الدولية للمواصلات"
+ },
+ "co for cooperative insurance (tawuniya)": {
+  "nameEn": "Co For Cooperative Insurance (Tawuniya)",
+  "nameAr": "شركة التأمين للتأمين التعاوني"
+ },
+ "al hassan ghazi ibrahim shaker co": {
+  "nameEn": "Al Hassan Ghazi Ibrahim Shaker Co",
+  "nameAr": "شركة الحسن غازي إبراهيم شاكر"
+ },
+ "saudi re for cooperative reinsurance": {
+  "nameEn": "Saudi Re For Cooperative Reinsurance",
+  "nameAr": "الشركة السعودية لإعادة التأمين التعاوني"
+ },
+ "riyadh cables group co": {
+  "nameEn": "Riyadh Cables Group Co",
+  "nameAr": "شركة مجموعة كابلات الرياض"
+ },
+ "tawuniya (the co-operative insurance)": {
+  "nameEn": "Tawuniya (The Co-operative Insurance)",
+  "nameAr": "شركة التعاونية للتأمين"
+ },
+ "bank al-awwal": {
+  "nameEn": "Bank Al-Awwal",
+  "nameAr": "البنك السعودي الأول"
+ },
+ "al-drees petroleum & logistics services": {
+  "nameEn": "Al-Drees Petroleum & Logistics Services",
+  "nameAr": "شركة الدريس للخدمات البترولية والتقليات"
+ },
+ "saudi reinsurance company (saudi re)": {
+  "nameEn": "Saudi Reinsurance Company (Saudi Re)",
+  "nameAr": "الشركة السعودية لإعادة التأمين التعاوني"
+ },
+ "al-mawared for recruitment": {
+  "nameEn": "Al-Mawared for Recruitment",
+  "nameAr": "شركة الموارد للاستقدام"
+ },
+ "al-mawarid for using": {
+  "nameEn": "Al-Mawarid for Using",
+  "nameAr": "الموارد للاستخدام"
+ },
+ "mesc (middle east specialized cables)": {
+  "nameEn": "MESC (Middle East Specialized Cables)",
+  "nameAr": "الشرق الأوسط للكابلات المتخصصة"
+ },
+ "co for cooperative insurance": {
+  "nameEn": "CO FOR COOPERATIVE INSURANCE",
+  "nameAr": "التعاونية للتأمين"
+ },
+ "saudi re for cooperative rei": {
+  "nameEn": "SAUDI RE FOR COOPERATIVE REI",
+  "nameAr": "الإعادة السعودية"
+ },
+ "tadawul (saudi exchange)": {
+  "nameEn": "Tadawul (Saudi Exchange)",
+  "nameAr": "تداول"
+ },
+ "samsco": {
+  "nameEn": "SAMSCO",
+  "nameAr": "سماسكو"
+ },
+ "advanced": {
+  "nameEn": "Advanced",
+  "nameAr": "المتقدمة"
+ },
+ "al-drees petroleum": {
+  "nameEn": "Al-Drees Petroleum",
+  "nameAr": "الدريس"
+ },
+ "zamil industrial investment": {
+  "nameEn": "Zamil Industrial Investment",
+  "nameAr": "الزامل للصناعة"
+ },
+ "advanced petrochemical": {
+  "nameEn": "Advanced Petrochemical",
+  "nameAr": "المتقدمة"
+ },
+ "national shipping company of saudi arabia (bahri)": {
+  "nameEn": "National Shipping Company of Saudi Arabia (Bahri)",
+  "nameAr": "الشركة الوطنية السعودية للنقل البحري"
+ },
+ "united international transportation (budget saudi)": {
+  "nameEn": "United International Transportation (Budget Saudi)",
+  "nameAr": "المتحدة الدولية للمواصلات (بدجت السعودية)"
+ },
+ "idarat for telecommunications and it": {
+  "nameEn": "Idarat for Telecommunications and IT",
+  "nameAr": "شركة إدارات للاتصالات وتقنية المعلومات"
+ },
+ "saudi gas and industrialization co": {
+  "nameEn": "Saudi Gas and Industrialization Co",
+  "nameAr": "شركة الغاز والتصنيع الأهلية"
+ },
+ "mahara human resources co": {
+  "nameEn": "Mahara Human Resources Co",
+  "nameAr": "شركة مهارة للموارد البشرية"
+ },
+ "al-yamama steel industries co": {
+  "nameEn": "Al-Yamama Steel Industries Co",
+  "nameAr": "شركة اليمامة للصناعات الحديدية"
+ },
+ "tam murabaha and savings fund": {
+  "nameEn": "TAM Murabaha and Savings Fund",
+  "nameAr": "صندوق تام للمرابحة والادخار"
+ },
+ "mis": {
+  "nameEn": "MIS",
+  "nameAr": "ام آي اس"
+ },
+ "sulaiman al habib medical services": {
+  "nameEn": "Sulaiman Al Habib Medical Services",
+  "nameAr": "سليمان الحبيب"
+ }
+}

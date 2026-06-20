@@ -1,0 +1,153 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -1.76,
+  "ytdPct": 14.43,
+  "oneYearPct": 10.09,
+  "threeYearPct": 86.28,
+  "sinceInceptionPct": null,
+  "navPerUnit": 17.7366,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.56
+    },
+    {
+      "nameEn": "SAUDI TELECOM",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 11.93
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 9.55
+    },
+    {
+      "nameEn": "ALKHORAYEF WATER & POWER",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "ALHABIB MEDICAL",
+      "nameAr": null,
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "BUPA ARABIA",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 3.53
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.43
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION",
+      "nameAr": null,
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24.2
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 15.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.2
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 0.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 306496722.63,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-10-12_17-16-06_En.pdf"
+}

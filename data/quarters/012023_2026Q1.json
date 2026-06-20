@@ -1,0 +1,134 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 8.2,
+  "ytdPct": 8.2,
+  "oneYearPct": 3.24,
+  "threeYearPct": 20.03,
+  "sinceInceptionPct": 99.489,
+  "navPerUnit": 19.9489,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 18.9
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Company",
+      "nameAr": null,
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Zamil Industrial Investment Co.",
+      "nameAr": null,
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 4.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 85
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 15
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "مواد أساسية",
+        "pct": 61
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "طاقة",
+        "pct": 15
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "مالية",
+        "pct": 9
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "صناعة",
+        "pct": 8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية معلومات",
+        "pct": 2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "خدمات",
+        "pct": 3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 85
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 15
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 58814601.63,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_16-42-24_Ar.pdf"
+}

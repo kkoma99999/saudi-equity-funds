@@ -1,0 +1,173 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 6.13,
+  "ytdPct": 6.13,
+  "oneYearPct": 7.39,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.6181,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 9.99
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.91
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.68
+    },
+    {
+      "nameEn": "ARABIAN PIPES",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 7.22
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "ARABIAN CONTRACTING SRVC",
+      "nameAr": "العربية للتشييدات البنية",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "ALDREES PERTOLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.02
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "LEEJAM SPORTS",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18.89
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 9.86
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.53
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.47
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.22
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.31
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.04
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3.98
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Commercial Services",
+        "labelAr": null,
+        "pct": 3.37
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 2.73
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 2.03
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 1.43
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 97.97
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 2.03
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 257751162.58,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-04-16_16-48-04_En.pdf"
+}

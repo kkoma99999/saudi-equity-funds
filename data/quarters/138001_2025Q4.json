@@ -1,0 +1,143 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.74,
+  "ytdPct": -18.09,
+  "oneYearPct": -18.09,
+  "threeYearPct": 31.98,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.1728,
+  "holdings": [
+    {
+      "nameEn": "Time Deposits (Wadi'a Ajal)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Adir Real Estate",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecom",
+      "nameAr": "إتحاد عذيب للاتصالات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Dawaa Medical",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Deib",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Mataheen Al Rabia (Fourth Mills)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Time Deposits",
+        "labelAr": null,
+        "pct": 13.45
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 13.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.11
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9.12
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 7.75
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 4.46
+      },
+      {
+        "labelEn": "Consumer Goods Retail & Distribution",
+        "labelAr": null,
+        "pct": 8.69
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.83
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 4.22
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.46
+      },
+      {
+        "labelEn": "Other sectors",
+        "labelAr": null,
+        "pct": 18.41
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2215834,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2026-01-14_09-49-17_En.pdf"
+}

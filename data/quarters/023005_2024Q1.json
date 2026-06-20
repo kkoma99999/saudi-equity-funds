@@ -1,0 +1,117 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-18",
+  "returnPct": 9.41,
+  "ytdPct": 9.41,
+  "oneYearPct": 22.09,
+  "threeYearPct": 41.31,
+  "sinceInceptionPct": 87.96,
+  "navPerUnit": 18.7964,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 11.8
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "nameAr": null,
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Natural Gas Distribution Co",
+      "nameAr": null,
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Yansab",
+      "nameAr": "شركة ينبع الوطنية للبتروكيماويات",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Tanmiah Food",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 24.1
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Food & Beverage",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 9.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 7.4
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 15.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 13.7
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 90462855.12,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2024-04-18_17-10-56_En.pdf"
+}

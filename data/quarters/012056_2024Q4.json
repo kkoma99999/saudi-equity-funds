@@ -1,0 +1,87 @@
+{
+  "listingCode": "012056",
+  "internalId": "351",
+  "inceptionDate": "2023-08-16",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-20",
+  "returnPct": -3.71,
+  "ytdPct": 28.38,
+  "oneYearPct": 28.38,
+  "threeYearPct": null,
+  "sinceInceptionPct": 48.286,
+  "navPerUnit": 14.8286,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Makkah Construction and Development",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Taiba Investments Co.",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "The National Shipping Co.",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "ADNOC Drilling Company",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Real Estate Co.",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Al Rajhi Private Fund 6",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 84
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 7
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 567858617.84,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-01-20_08-35-13_Ar.pdf"
+}

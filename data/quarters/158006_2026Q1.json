@@ -1,0 +1,128 @@
+{
+  "listingCode": "158006",
+  "internalId": "1061",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 6.09,
+  "ytdPct": 6.09,
+  "oneYearPct": -3.97,
+  "threeYearPct": 46.02,
+  "sinceInceptionPct": 191.92,
+  "navPerUnit": 26.9731,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "بنك الراجحي",
+      "weightPct": 19.9
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Tawuniya (Co-operative Insurance)",
+      "nameAr": "شركة التعاونية للتأمين",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "شركة أكوا باور",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الانماء",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بويا العربية للتأمين التعاوني",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Logistics Services",
+      "nameAr": "شركة الدريس للخدمات البترولية والتقليات",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Riyadh Cables Group",
+      "nameAr": "شركة مجموعة كابلات الرياض",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Bank Al-Awwal",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "القطاع المالي",
+        "pct": 49.98
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "القطاع الصناعي",
+        "pct": 14.79
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الكمالية",
+        "pct": 6.52
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "الخدمات العامة",
+        "pct": 5.44
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.97
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": "التقنية",
+        "pct": 2.68
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الاتصالات",
+        "pct": 2.17
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 1.98
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 96.03
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 176079797.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1061_5_2026-04-14_09-51-49_Ar.pdf"
+}

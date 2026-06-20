@@ -1,0 +1,122 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-22",
+  "returnPct": -9.39,
+  "ytdPct": -14.56,
+  "oneYearPct": 37.48,
+  "threeYearPct": -7.17,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.8164,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyad Cement",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "DR. SULAIMAN AL HABIB",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": null
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "HARAFIQ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BMK Saudi Freestyle Equity Fund",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11.75
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 16.13
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 22.2
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "NOMU",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 1.7
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 6121788.6881,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2025-10-22_12-41-44_En.pdf"
+}

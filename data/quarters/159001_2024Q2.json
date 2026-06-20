@@ -1,0 +1,138 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-21",
+  "returnPct": -3.34,
+  "ytdPct": 8.92,
+  "oneYearPct": 27.68,
+  "threeYearPct": 76.01,
+  "sinceInceptionPct": 220.59,
+  "navPerUnit": 32.05864,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 16.76
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 7.52
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Catrion Catering Holding Co",
+      "weightPct": 4.02
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "Arabian Internet & Communications Services",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 3.78
+    },
+    {
+      "nameEn": "Ades Holding Co",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 3.46
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 27.61
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 11.93
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "معدات الرعاية الصحية والخدمات",
+        "pct": 9.89
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 9.06
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 7.63
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 6.55
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.43
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 4.02
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجارة التجزئة",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Cash, Expenses And Cash Equivalents",
+        "labelAr": "النقد والمصروفات والنقد المعادل",
+        "pct": 2.61
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 2.35
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة الغذاء والسلع الأساسية",
+        "pct": 1.58
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 494880971.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2024-07-21_14-29-06_Ar.pdf"
+}

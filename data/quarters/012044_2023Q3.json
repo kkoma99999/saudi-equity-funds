@@ -1,0 +1,138 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": -2.35,
+  "ytdPct": 12.86,
+  "oneYearPct": 3.72,
+  "threeYearPct": 49.76,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.4868,
+  "holdings": [
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 10.3
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.3
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Dar Alarkan Real Estate Development Company",
+      "nameAr": null,
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Company",
+      "nameAr": "أسواق عبدالله العثيم",
+      "weightPct": 2.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Telecoms",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 52157192.5,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2023-10-15_11-07-53_En.pdf"
+}

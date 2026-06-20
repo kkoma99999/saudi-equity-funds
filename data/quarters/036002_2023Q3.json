@@ -1,0 +1,41 @@
+{
+  "listingCode": "036002",
+  "internalId": "336",
+  "inceptionDate": "2019-05-10",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": 0.95,
+  "ytdPct": 16.5,
+  "oneYearPct": 9.37,
+  "threeYearPct": 27,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.1424,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Fund",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 63
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 20
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3388908,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/336_5_2023-10-12_11-12-54_En.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-12",
+  "returnPct": 5.15,
+  "ytdPct": 5.15,
+  "oneYearPct": -10.72,
+  "threeYearPct": 101.37,
+  "sinceInceptionPct": 124.63,
+  "navPerUnit": 22.4632,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.83
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 9.62
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 7.26
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "Arabian Drilling Company",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "Al-Khuraif for Water Technology & Energy",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "SEERA Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Tanmiah Food Company",
+      "nameAr": "شركة التنمية الغذائية",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 31.15
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 23.25
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 10.44
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 9.13
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمة الاتصالات",
+        "pct": 7.68
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 4.59
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 4.46
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 4.17
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.35
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1.78
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 484763456.49,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2023-04-12_12-44-44_Ar.pdf"
+}

@@ -1,0 +1,122 @@
+{
+  "listingCode": "139001",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-14",
+  "returnPct": 2.84,
+  "ytdPct": 2.84,
+  "oneYearPct": -0.82,
+  "threeYearPct": 6.04,
+  "sinceInceptionPct": 11.65,
+  "navPerUnit": 30.9,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.5
+    },
+    {
+      "nameEn": "Almarai Co JSC",
+      "nameAr": null,
+      "weightPct": 9.36
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.14
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.62
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 7.21
+    },
+    {
+      "nameEn": "Astra Industrial Group Co",
+      "nameAr": null,
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "Nice One Beauty Digital Marketing Co",
+      "nameAr": null,
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 4.35
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 37.37
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 20.09
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 9.4
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 9.36
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.62
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Consumer Disc Dist & Retail",
+        "labelAr": null,
+        "pct": 4.82
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.19
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 1.05
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 79400000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2025-04-14_15-48-16_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "030034",
+  "internalId": "356",
+  "inceptionDate": "2024-11-11",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-04",
+  "returnPct": 0.6,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 0.6,
+  "navPerUnit": 100.603,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARABIAN OIL COMPANY",
+      "nameAr": null,
+      "weightPct": 7.62
+    },
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "SAVOLA GROUP",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 3.24
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.12
+    },
+    {
+      "nameEn": "SAUDI AIRLINES CATERING CO",
+      "nameAr": null,
+      "weightPct": 2.53
+    },
+    {
+      "nameEn": "SAUDI DAIRY & FOODSTUFF CO",
+      "nameAr": null,
+      "weightPct": 2.47
+    },
+    {
+      "nameEn": "YANBU NATIONAL PETROCHEMICAL",
+      "nameAr": null,
+      "weightPct": 2.34
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 2.29
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 773417503.42,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/356_5_2025-02-04_15-27-50_En.pdf"
+}

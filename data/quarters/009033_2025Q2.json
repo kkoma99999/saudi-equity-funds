@@ -1,0 +1,133 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -1.85,
+  "ytdPct": -6.77,
+  "oneYearPct": 0.21,
+  "threeYearPct": 8.6,
+  "sinceInceptionPct": 10.57,
+  "navPerUnit": 20.57,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 13.51
+    },
+    {
+      "nameEn": "MIDDLE EAST SPECIALIZED CABL",
+      "nameAr": null,
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "BAWAN CO",
+      "nameAr": null,
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "nameAr": null,
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "CATRION CATERING HOLDING CO",
+      "nameAr": null,
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "ALMAWARID MANPOWER CO",
+      "nameAr": null,
+      "weightPct": 4.02
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 91.02
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8.98
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 32.53
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 15.23
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.45
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 11.14
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8.98
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 8.44
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.39
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.17
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 1.67
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 226280000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-07-14_16-35-31_En.pdf"
+}

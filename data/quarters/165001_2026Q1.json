@@ -1,0 +1,163 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-02",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 5.32,
+  "ytdPct": 5.32,
+  "oneYearPct": -14.5,
+  "threeYearPct": -5.96,
+  "sinceInceptionPct": -5.44,
+  "navPerUnit": 9.456,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 14.52
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.13
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Group",
+      "nameAr": null,
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Bjaz",
+      "nameAr": null,
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "Tasheel Health",
+      "nameAr": null,
+      "weightPct": 4.01
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 3.65
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "Banks",
+        "pct": 24
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 23
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "Insurance",
+        "pct": 7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "Software & Services",
+        "pct": 7
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "Telecommunication Services",
+        "pct": 5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "Capital Goods",
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 5
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "Health Care Equipment & Svc",
+        "pct": 4
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "Financial Services",
+        "pct": 4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "Transportation",
+        "pct": 3
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": "Commercial & Professional Svc",
+        "pct": 3
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "Retailing",
+        "pct": 1
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "Food & Beverages",
+        "pct": 1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "Consumer Services",
+        "pct": 1
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4955499.93,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3523_5_2026-04-14_10-47-31_Ar.pdf"
+}

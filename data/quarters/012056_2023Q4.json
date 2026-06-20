@@ -1,0 +1,113 @@
+{
+  "listingCode": "012056",
+  "internalId": "351",
+  "inceptionDate": "2023-08-16",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 14.64,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 15.508,
+  "navPerUnit": 11.5508,
+  "holdings": [
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 9.53
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "weightPct": 9.23
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 8.92
+    },
+    {
+      "nameEn": "Jabal Omar Development Company",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "weightPct": 8.49
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Company",
+      "weightPct": 7.72
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "weightPct": 7.03
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services Co.",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "Taiba Investments Co.",
+      "weightPct": 4.83
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 7
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 5
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 16
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 30
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقار",
+        "pct": 23
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 9
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 10
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 133489407.44,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-01-15_14-11-30_Ar.pdf"
+}

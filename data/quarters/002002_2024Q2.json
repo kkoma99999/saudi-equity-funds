@@ -1,0 +1,82 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-04",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": 0.76,
+  "ytdPct": 8.01,
+  "oneYearPct": 23.21,
+  "threeYearPct": 64.13,
+  "sinceInceptionPct": 900.13,
+  "navPerUnit": 1000.1341,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "الراجحي",
+      "weightPct": 16.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "MA'ADEN",
+      "nameAr": "معادن",
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "Saudi Reinsurance Co.",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 3.19
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 3.13
+    },
+    {
+      "nameEn": "Theeb Rent a Car",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 2.97
+    },
+    {
+      "nameEn": "Yamama Cement Co.",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 2.95
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 720388188.85,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2024-07-14_19-56-38_Ar.pdf"
+}

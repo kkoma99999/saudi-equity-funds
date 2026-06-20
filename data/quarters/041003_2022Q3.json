@@ -1,0 +1,128 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-10",
+  "returnPct": 0.45,
+  "ytdPct": 2.93,
+  "oneYearPct": 2.37,
+  "threeYearPct": 47.69,
+  "sinceInceptionPct": 302.32,
+  "navPerUnit": 402.3167,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 14.18
+    },
+    {
+      "nameEn": "Aramco",
+      "weightPct": 13.22
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 9.56
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "SABIC Agri",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 3.41
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 2.93
+    },
+    {
+      "nameEn": "BSFR",
+      "weightPct": 2.78
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 89.85
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 10.15
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 38.84
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 15.17
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 10.63
+      },
+      {
+        "labelEn": "Consumer Disc.",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 7.23
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 6.27
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": "العقارات وصناديق الاستثمار العقاري",
+        "pct": 5.61
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 2.34
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.15
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 1.61
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 10.15
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 919386597.34,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2022-10-10_14-15-07_Ar.pdf"
+}

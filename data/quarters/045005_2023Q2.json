@@ -1,0 +1,133 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-05-17",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 16.59,
+  "ytdPct": 23.4,
+  "oneYearPct": 26.06,
+  "threeYearPct": 115.12,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.78,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 14.6
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Tanmiah",
+      "nameAr": null,
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Cenomi Centers",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Fitness Time",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Awpt",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 4.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 14.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.3
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 13.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 12.1
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 7.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.7
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 186894973.45,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2023-07-12_13-54-40_En.pdf"
+}

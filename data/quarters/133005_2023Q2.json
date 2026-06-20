@@ -1,0 +1,79 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-11",
+  "returnPct": 17.16,
+  "ytdPct": 32.54,
+  "oneYearPct": 37.34,
+  "threeYearPct": null,
+  "sinceInceptionPct": 236.75,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "BinDawood Holding",
+      "nameAr": "شركة بن داوود القابضة",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "National Medical Care",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 3.49
+    },
+    {
+      "nameEn": "Catrion / Saudi Airlines Catering",
+      "nameAr": "الشركة السعودية للخطوط للتموين",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Leejam Sports",
+      "nameAr": "شركة لجام للرياضة",
+      "weightPct": 3.03
+    },
+    {
+      "nameEn": "eXtra (United Electronics)",
+      "nameAr": "الشركة المتحدة للإلكترونيات",
+      "weightPct": 2.67
+    },
+    {
+      "nameEn": "Saudi Industrial Services (SISCO)",
+      "nameAr": "الشركة السعودية للخدمات الصناعية",
+      "weightPct": 2.59
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2023-07-11_11-42-29_Ar.pdf"
+}

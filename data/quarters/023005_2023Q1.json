@@ -1,0 +1,127 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-10",
+  "returnPct": 9.17,
+  "ytdPct": 9.17,
+  "oneYearPct": -13.87,
+  "threeYearPct": 78.26,
+  "sinceInceptionPct": 53.95,
+  "navPerUnit": 15.3954,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.1
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co",
+      "nameAr": null,
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "National Environment Recycling Co",
+      "nameAr": null,
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Yanbu National Petrochemicals",
+      "nameAr": null,
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "National Medical Care",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Al Rajhi Company For Co operative",
+      "nameAr": null,
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 27
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 16.6
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 18.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 10.1
+      },
+      {
+        "labelEn": "Food & Beverage",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.1
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 85546516.37,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2023-04-10_16-19-28_En.pdf"
+}

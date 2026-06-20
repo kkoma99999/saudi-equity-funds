@@ -1,0 +1,88 @@
+{
+  "listingCode": "001056",
+  "internalId": "321",
+  "inceptionDate": "2021-11-14",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -6.69,
+  "ytdPct": -1.6,
+  "oneYearPct": 17.66,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.85,
+  "holdings": [
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "SAUDI CHEMICAL",
+      "nameAr": null,
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "SAL SAUDI LOGISTICS",
+      "nameAr": "سال",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "EAST PIPES INTEG.",
+      "nameAr": null,
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 6.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 271475179.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-10-14_11-22-28_En.pdf"
+}

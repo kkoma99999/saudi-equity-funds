@@ -1,0 +1,127 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 14.14,
+  "ytdPct": 17.88,
+  "oneYearPct": 13.3,
+  "threeYearPct": 121.5,
+  "sinceInceptionPct": null,
+  "navPerUnit": 477.78,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 12
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "Al Ahli Bank (NCB)",
+      "nameAr": null,
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "Sira",
+      "nameAr": "سيرا",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Bank Al-Riyadh",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "East Pipes (Anabib Al-Sharq)",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Ri'aya",
+      "nameAr": null,
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 34.7
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 18.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Public Utilities",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 11.17
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 31660755,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-07-12_16-28-31_En.pdf"
+}

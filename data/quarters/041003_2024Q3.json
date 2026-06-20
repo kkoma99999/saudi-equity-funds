@@ -1,0 +1,128 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-10",
+  "returnPct": 1.81,
+  "ytdPct": 8.09,
+  "oneYearPct": 18.88,
+  "threeYearPct": 18.52,
+  "sinceInceptionPct": 365.78,
+  "navPerUnit": 465.7792,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 15.8
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Aramco",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Arabian Centres",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "ALTAYYAR",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98.41
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1.59
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 43.33
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 12.54
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": "العقارات وصناديق الريت",
+        "pct": 10.02
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 7.12
+      },
+      {
+        "labelEn": "Consumer",
+        "labelAr": "المستهلك",
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.55
+      },
+      {
+        "labelEn": "F&B",
+        "labelAr": "الغذاء والمشروبات",
+        "pct": 5.02
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.19
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 4.14
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1.59
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1074292921.72,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2024-10-10_13-34-01_Ar.pdf"
+}

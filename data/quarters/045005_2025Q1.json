@@ -1,0 +1,148 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -1.08,
+  "ytdPct": -1.08,
+  "oneYearPct": -3.61,
+  "threeYearPct": 53.24,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.06,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.9
+    },
+    {
+      "nameEn": "Acwa Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Sulaiman Alhabib",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Solutions",
+      "nameAr": "حلول",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Ades",
+      "nameAr": "أديس",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Awpt",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 18
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 17.4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": null,
+        "pct": 1.1
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 227344567.78,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2025-04-16_17-37-01_En.pdf"
+}

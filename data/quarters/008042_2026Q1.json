@@ -1,0 +1,154 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -3.28,
+  "ytdPct": -3.28,
+  "oneYearPct": -12.07,
+  "threeYearPct": null,
+  "sinceInceptionPct": 37.327,
+  "navPerUnit": 13.7327,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.74
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 7.84
+    },
+    {
+      "nameEn": "ALMASANE ALKOBRA MINING",
+      "nameAr": "المصانع الكبرى للتعدين",
+      "weightPct": 6.01
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.72
+    },
+    {
+      "nameEn": "FLYNAS CO",
+      "nameAr": "شركة طيران ناس",
+      "weightPct": 5.62
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "SAUDI GROUND SERVICES",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "SAUDI REINSURANCE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 4.01
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.74
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 3.26
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 18.74
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.35
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 14.29
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 11.68
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.89
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.07
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 3.86
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 2.26
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.86
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الادوية",
+        "pct": 1.54
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 244303333.62,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2026-04-14_16-50-47_Ar.pdf"
+}

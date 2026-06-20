@@ -1,0 +1,123 @@
+{
+  "listingCode": "041004",
+  "internalId": "360",
+  "inceptionDate": "2024-11-27",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 2.03,
+  "ytdPct": 5.96,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.5963,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM ORD",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE COMPANY",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AL BABTAIN",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL HOLDING",
+      "nameAr": "الشركة المتحدة الدولية القابضة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "BANK ALJAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AMERICANA RESTAURANTS INT ORD",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 95.5
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 4.5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 47.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Comm. Services",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 4.5
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 11170160.41,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2025-10-14_13-30-50_En.pdf"
+}

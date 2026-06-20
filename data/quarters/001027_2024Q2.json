@@ -1,0 +1,93 @@
+{
+  "listingCode": "001027",
+  "internalId": "321",
+  "inceptionDate": "2000-12-31",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -4.94,
+  "ytdPct": -1.83,
+  "oneYearPct": 11.29,
+  "threeYearPct": 42.75,
+  "sinceInceptionPct": 995.01,
+  "navPerUnit": 106.42,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 18.05
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.85
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي",
+      "weightPct": 8.88
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "Saudi Awwal Bank (SAB)",
+      "nameAr": "البنك الأول",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "Mouwasat Medical Services",
+      "nameAr": "المواساة",
+      "weightPct": 3.48
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services",
+      "nameAr": "سال اللوجستية",
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "حلول",
+      "weightPct": 3.18
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 868414044.33,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2024-07-14_13-21-51_Ar.pdf"
+}

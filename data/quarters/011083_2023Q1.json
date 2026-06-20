@@ -1,0 +1,112 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 20.68,
+  "ytdPct": 20.68,
+  "oneYearPct": 11.26,
+  "threeYearPct": 38.5,
+  "sinceInceptionPct": 10.56,
+  "navPerUnit": 4.36,
+  "holdings": [
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "weightPct": 8.97
+    },
+    {
+      "nameEn": "EAST PIPES INTEGRATED CO FOR",
+      "weightPct": 7.87
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 7.41
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 6.45
+    },
+    {
+      "nameEn": "NATIONAL CO FOR GLASS IN/THE",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 5.97
+    },
+    {
+      "nameEn": "NATIONAL CO FOR LEARNING & E",
+      "weightPct": 5.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 19.94
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 18.96
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 15.55
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 13.69
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 12.17
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 7.34
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 5.97
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "CASH",
+        "pct": 4.11
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 2.28
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 160400000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-04-13_17-20-13_Ar.pdf"
+}

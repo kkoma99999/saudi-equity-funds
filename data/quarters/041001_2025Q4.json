@@ -1,0 +1,137 @@
+{
+  "listingCode": "041001",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.06,
+  "ytdPct": -2.41,
+  "oneYearPct": -2.41,
+  "threeYearPct": 23.51,
+  "sinceInceptionPct": null,
+  "navPerUnit": 460.4915,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AlMarai Co",
+      "nameAr": "المراعي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 52.9
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 7.6
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "CASH/OTHERS",
+        "labelAr": null,
+        "pct": 0.6
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1077070706.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2026-01-14_11-03-10_En.pdf"
+}

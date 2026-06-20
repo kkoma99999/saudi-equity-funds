@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -0.47,
+  "ytdPct": 5.93,
+  "oneYearPct": 5.93,
+  "threeYearPct": 32.35,
+  "sinceInceptionPct": 168.34,
+  "navPerUnit": 26.83445,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Leejam Sports Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Water and Power Technologies Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Shaker Group",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "United Electronics Co (Extra)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Pipes Co",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Care (Medical Union Pharmaceuticals)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 220475033.07,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-01-14_15-43-27_En.pdf"
+}

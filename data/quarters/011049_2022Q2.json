@@ -1,0 +1,97 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -10.85,
+  "ytdPct": 8.7,
+  "oneYearPct": 17.12,
+  "threeYearPct": 13.51,
+  "sinceInceptionPct": 10.05,
+  "navPerUnit": 2.04,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 9.06
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.18
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 7.84
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 7.47
+    },
+    {
+      "nameEn": "EMIRATES TELECOM GROUP CO",
+      "nameAr": null,
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 5.08
+    },
+    {
+      "nameEn": "ACWA POWER CO",
+      "nameAr": null,
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "EMAAR DEVELOPMENT PJSC",
+      "nameAr": null,
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "QASSIM CEMENT/THE",
+      "nameAr": null,
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "nameAr": null,
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 78.6
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 15.15
+      },
+      {
+        "labelEn": "KUWAIT",
+        "labelAr": null,
+        "pct": 3.29
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 2.96
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 155630000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2022-07-20_22-59-58_En.pdf"
+}

@@ -1,0 +1,142 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -3.41,
+  "ytdPct": 8.39,
+  "oneYearPct": 8.39,
+  "threeYearPct": 62.73,
+  "sinceInceptionPct": null,
+  "navPerUnit": 1.99,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 14.39
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 9.27
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 8.01
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "CENOMI CENTERS",
+      "nameAr": null,
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 4.97
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "HERFY FOODS",
+      "nameAr": null,
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 3.63
+    },
+    {
+      "nameEn": "LUMI",
+      "nameAr": null,
+      "weightPct": 3.32
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 14.39
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 11.27
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 10.93
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 10.56
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.34
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 9.27
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 7.47
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 6.28
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.16
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.63
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.51
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.01
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5640000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2025-01-14_18-30-41_En.pdf"
+}

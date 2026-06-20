@@ -1,0 +1,158 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -5.21,
+  "ytdPct": -6.07,
+  "oneYearPct": -7.03,
+  "threeYearPct": 20.4,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.38,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 3.46
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 3.32
+    },
+    {
+      "nameEn": "MASAR",
+      "nameAr": "مسار",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 3.07
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Usufruct Rights",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18.63
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 6.78
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6.75
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.64
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.53
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.83
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.65
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.47
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.39
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.07
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.94
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 1.14
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 18700000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2026-01-20_17-32-52_En.pdf"
+}

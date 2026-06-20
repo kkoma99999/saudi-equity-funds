@@ -1,0 +1,154 @@
+{
+  "listingCode": "004017",
+  "internalId": "324",
+  "inceptionDate": "2005-11-30",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -13.21,
+  "ytdPct": 4.84,
+  "oneYearPct": 15.49,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.3298,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 16.16
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 6.91
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.25
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 3.32
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": 3.27
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "DR. SULAIMAN AL HABIB (HMC)",
+      "nameAr": null,
+      "weightPct": 3.02
+    },
+    {
+      "nameEn": "UNKNOWN (10th holding not legible in PDF)",
+      "nameAr": null,
+      "weightPct": 2.99
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 19.83
+      },
+      {
+        "labelEn": "Saudi Arabia equities",
+        "labelAr": null,
+        "pct": 80.17
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 42.22
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 19.83
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.15
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.71
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.23
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.37
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 0.86
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.85
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 0.71
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 0.68
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.44
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 33416358.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-07-20_19-45-11_En.pdf"
+}

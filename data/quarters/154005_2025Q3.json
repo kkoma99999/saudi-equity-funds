@@ -1,0 +1,159 @@
+{
+  "listingCode": "154005",
+  "internalId": "365",
+  "inceptionDate": "2024-01-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-13",
+  "returnPct": 2.9,
+  "ytdPct": 3.8,
+  "oneYearPct": 7.8,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.0533,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.7
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.15
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transp",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Taiba Investments",
+      "nameAr": "طيبة",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Al Masane Al Kobra Mining",
+      "nameAr": null,
+      "weightPct": 2.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.3
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 37
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 13.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.1
+      },
+      {
+        "labelEn": "Consumer Dis.",
+        "labelAr": null,
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Communication",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Con Staples",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "IT",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 37935179,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/365_5_2025-10-13_16-48-36_En.pdf"
+}

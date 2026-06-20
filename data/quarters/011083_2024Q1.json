@@ -1,0 +1,107 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 12.32,
+  "ytdPct": 12.32,
+  "oneYearPct": 60.66,
+  "threeYearPct": 38.62,
+  "sinceInceptionPct": 13.23,
+  "navPerUnit": 7,
+  "holdings": [
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "AL BABTAIN POWER & TELECOMMU",
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 5.78
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPO",
+      "weightPct": 5.35
+    },
+    {
+      "nameEn": "LEEJAM SPORTS CO JSC",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "EAST PIPES INTEGRATED CO FOR",
+      "weightPct": 4.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 26.55
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 15.27
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 14.88
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 13.54
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 11.27
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 9.18
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 5.78
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 3.52
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1328990000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-04-21_18-02-27_Ar.pdf"
+}

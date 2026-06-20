@@ -1,0 +1,164 @@
+{
+  "listingCode": "102010",
+  "internalId": "347",
+  "inceptionDate": "2015-09-14",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 11.51,
+  "ytdPct": 15.38,
+  "oneYearPct": 12.12,
+  "threeYearPct": 102.54,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.9,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 12.09
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.12
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corporation",
+      "nameAr": "سابك",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "KASB Money Market Fund",
+      "nameAr": null,
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "Sahara International Petrochemical Co",
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 3.67
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies Co",
+      "nameAr": null,
+      "weightPct": 3.66
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 3.9
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 23.9
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 17.1
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": null,
+        "pct": 1.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 27220299,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2023-07-13_15-25-53_En.pdf"
+}

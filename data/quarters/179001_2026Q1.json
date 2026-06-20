@@ -1,0 +1,163 @@
+{
+  "listingCode": "179001",
+  "internalId": "8067",
+  "inceptionDate": "2025-09-16",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-13",
+  "returnPct": 4.02,
+  "ytdPct": 4.02,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1.21,
+  "navPerUnit": 10.1208,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.4
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ALMASAR ALSHAMIL",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Almasane Alkobra Mining Co.",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "nameAr": "معادن",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Middle East Specialized Co.",
+      "nameAr": null,
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "National Medical Care Co.",
+      "nameAr": null,
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 27.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلكين",
+        "pct": 6
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "الخدمات المالية المتنوعة",
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": "الأدوية والتكنولوجيا الحيوية",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 2.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 73696958,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/8067_5_2026-04-13_15-56-01_Ar.pdf"
+}

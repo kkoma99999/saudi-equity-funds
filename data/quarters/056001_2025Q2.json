@@ -1,0 +1,164 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-10",
+  "returnPct": -7.87,
+  "ytdPct": -6.17,
+  "oneYearPct": -6.2,
+  "threeYearPct": 16.53,
+  "sinceInceptionPct": null,
+  "navPerUnit": 17.7304,
+  "holdings": [
+    {
+      "nameEn": "cash",
+      "nameAr": "النقد",
+      "weightPct": 13.25
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "Quara",
+      "nameAr": "شركة كوارا للتمويل",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "ADES Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Rasan Information Technology Co.",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 3.83
+    },
+    {
+      "nameEn": "EQUIPMENT HOUSE",
+      "nameAr": null,
+      "weightPct": 3.64
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 16.63
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 13.25
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.47
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 10.58
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 8.34
+      },
+      {
+        "labelEn": "Consumer Goods",
+        "labelAr": null,
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.97
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.58
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.36
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Industrial",
+        "labelAr": null,
+        "pct": 3.83
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.83
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.99
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2.58
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 1.38
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.11
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 0.66
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2025-07-10_12-38-19_En.pdf"
+}

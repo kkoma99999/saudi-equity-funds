@@ -1,0 +1,179 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -3.65,
+  "ytdPct": -3.65,
+  "oneYearPct": -10.17,
+  "threeYearPct": 32.72,
+  "sinceInceptionPct": 482.95,
+  "navPerUnit": 58.2952,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 8.74
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 7.53
+    },
+    {
+      "nameEn": "Saudi Reinsurance Company",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 7.17
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.99
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.23
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.77
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 18
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 16.48
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 11.68
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 8.33
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.4
+      },
+      {
+        "labelEn": "Software and Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 6.48
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 3.69
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.77
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 2.75
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 1.97
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.51
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.47
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 0.98
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 0.62
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 96.23
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.77
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1140460000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2025-04-16_18-20-41_Ar.pdf"
+}

@@ -1,0 +1,149 @@
+{
+  "listingCode": "102010",
+  "internalId": "347",
+  "inceptionDate": "2015-09-14",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.18,
+  "ytdPct": 1.18,
+  "oneYearPct": -15.3,
+  "threeYearPct": 4.64,
+  "sinceInceptionPct": 77.3,
+  "navPerUnit": 17.73,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 22.59
+    },
+    {
+      "nameEn": "Internet and Communications Services Co",
+      "nameAr": null,
+      "weightPct": 13.39
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 12.57
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 10.15
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services Group",
+      "nameAr": null,
+      "weightPct": 8.08
+    },
+    {
+      "nameEn": "Al Hammadi Company For Development and Investment",
+      "nameAr": "الحمادي للتنمية والاستثمار",
+      "weightPct": 7.44
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction Co.",
+      "nameAr": null,
+      "weightPct": 6.44
+    },
+    {
+      "nameEn": "Saudi Cable Company",
+      "nameAr": null,
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 5.32
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "Software & Services",
+        "pct": 11.2
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "Diversified Financials",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "Food & Beverages",
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": "Health Care Equipment & SVC",
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": "Commercial & Professional SVC",
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "Capital Goods",
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 8.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "Transportation",
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": "Real Estate Mgmt & Development",
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "Insurance",
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "Telecommunication Services",
+        "pct": 10.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 13.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4676302,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/347_5_2026-04-14_18-06-48_Ar.pdf"
+}

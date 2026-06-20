@@ -1,0 +1,103 @@
+{
+  "listingCode": "012065",
+  "internalId": "351",
+  "inceptionDate": "2024-07-30",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": 0.74,
+  "ytdPct": 0.74,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.71,
+  "navPerUnit": 10.3708,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.4
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات موبايلي",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2310985208.86,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-04-15_14-47-50_Ar.pdf"
+}

@@ -1,0 +1,117 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 14.11,
+  "ytdPct": 19.71,
+  "oneYearPct": -0.17,
+  "threeYearPct": 94.14,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.12,
+  "holdings": [
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 19.05
+    },
+    {
+      "nameEn": "ACADEMY OF LEARNING",
+      "nameAr": "شركة أكاديمية التعلم",
+      "weightPct": 8.86
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "TIBBIYAH",
+      "nameAr": null,
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "Sure",
+      "nameAr": null,
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "WATANI STEEL",
+      "nameAr": null,
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "OBEIKAN GLASS",
+      "nameAr": null,
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "BANAN",
+      "nameAr": null,
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 4.23
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 29.14
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11.95
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 4.54
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 4.34
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.84
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.87
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.4
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 21400000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2023-07-13_15-38-35_En.pdf"
+}

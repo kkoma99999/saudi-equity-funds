@@ -1,0 +1,123 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.12,
+  "ytdPct": -13.19,
+  "oneYearPct": -13.19,
+  "threeYearPct": -7.06,
+  "sinceInceptionPct": null,
+  "navPerUnit": 8.75,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.3
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 14.2
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 2.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 23.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.7
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 11.6
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Consumer Discr. Dist. & Retail",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 29633817.95,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2026-01-14_18-31-45_En.pdf"
+}

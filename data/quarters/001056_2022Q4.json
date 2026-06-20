@@ -1,0 +1,82 @@
+{
+  "listingCode": "001056",
+  "internalId": "321",
+  "inceptionDate": "2021-10-24",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -0.31,
+  "ytdPct": 27.6,
+  "oneYearPct": 27.6,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.028434,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 10
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "TANMIAH",
+      "nameAr": null,
+      "weightPct": 10
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Aldawaa",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Care",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Al Hammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 158260774.47,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-01-12_16-10-50_En.pdf"
+}

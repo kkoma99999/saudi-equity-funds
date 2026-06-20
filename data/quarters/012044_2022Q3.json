@@ -1,0 +1,118 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 2.3,
+  "ytdPct": -0.26,
+  "oneYearPct": 2.92,
+  "threeYearPct": 57.23,
+  "sinceInceptionPct": 58.96,
+  "navPerUnit": 15.8961,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.79
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 12.74
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.22
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.36
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس",
+      "weightPct": 2.89
+    },
+    {
+      "nameEn": "Arabian Cement Co",
+      "nameAr": null,
+      "weightPct": 2.59
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 41
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 23
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Telecoms",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 50155058.37,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2022-10-13_16-21-19_En.pdf"
+}

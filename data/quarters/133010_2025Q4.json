@@ -1,0 +1,82 @@
+{
+  "listingCode": "133010",
+  "internalId": "358",
+  "inceptionDate": "2025-06-05",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -8.06,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 8.8081,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.82
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 18.05
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 18.26
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 14.56
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.31
+      },
+      {
+        "labelEn": "Commercial",
+        "labelAr": null,
+        "pct": 10.22
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 10.36
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 1.55
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 7.25
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 2.61
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 49666591.92,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/358_5_2026-01-14_17-36-17_En.pdf"
+}

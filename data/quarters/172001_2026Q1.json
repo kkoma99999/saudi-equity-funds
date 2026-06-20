@@ -1,0 +1,159 @@
+{
+  "listingCode": "172001",
+  "internalId": "6206",
+  "inceptionDate": "2025-06-25",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-08",
+  "returnPct": 6.05,
+  "ytdPct": 6.05,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -3.73,
+  "navPerUnit": 9.627,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "BAHRI",
+      "nameAr": "البحري",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SABIC AGRI NUTRIENTS",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 1
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 26.39
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 20.34
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 15.61
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11.98
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 4.03
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.81
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.71
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": "التوزيع والتجزئة",
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "المعدات والخدمات الصحية",
+        "pct": 2.02
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 1.73
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 1.21
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 1
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 5.06
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 5254227.41,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/6206_5_2026-04-08_16-53-15_Ar.pdf"
+}

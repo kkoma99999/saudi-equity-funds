@@ -1,0 +1,153 @@
+{
+  "listingCode": "046786",
+  "internalId": "340",
+  "inceptionDate": "2009-01-06",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-03-31",
+  "returnPct": 4.84,
+  "ytdPct": 4.84,
+  "oneYearPct": -10.26,
+  "threeYearPct": 121.23,
+  "sinceInceptionPct": null,
+  "navPerUnit": 706.576,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCHEMICAL CO.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSPORT SERVICES CO.",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI BRITISH BANK",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPORTATION CO.",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 1.5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 54582095.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/340_5_2023-10-11_16-43-28_En.pdf"
+}

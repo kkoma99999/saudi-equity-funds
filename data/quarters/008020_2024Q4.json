@@ -1,0 +1,158 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-13",
+  "returnPct": -4.08,
+  "ytdPct": 8.76,
+  "oneYearPct": 8.76,
+  "threeYearPct": 61.02,
+  "sinceInceptionPct": null,
+  "navPerUnit": 22.3041,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.13
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 9.08
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 7.89
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.46
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "ALHASSAN GHAZI SHAKER",
+      "nameAr": null,
+      "weightPct": 3.58
+    },
+    {
+      "nameEn": "ARAMCO BASE OIL",
+      "nameAr": null,
+      "weightPct": 3.33
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.21
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.89
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.54
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.38
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.22
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.64
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.58
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.65
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.63
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 2.54
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.77
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 0.96
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 0.85
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 212029905.83,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-01-13_19-24-36_En.pdf"
+}

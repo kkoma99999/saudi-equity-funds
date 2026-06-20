@@ -1,0 +1,109 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 8.59,
+  "ytdPct": 8.59,
+  "oneYearPct": -12.04,
+  "threeYearPct": 50,
+  "sinceInceptionPct": 146.1,
+  "navPerUnit": 24.61,
+  "holdings": [
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 15.3
+    },
+    {
+      "nameEn": "Dar Al Arkan Real Estate Dev.",
+      "nameAr": "دار الأركان",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "nameAr": "جبل عمر",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Masar",
+      "nameAr": "مسار",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Yamama Cement Co.",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommunication Co",
+      "nameAr": "البابطين",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Taiba Investments Co.",
+      "nameAr": "طيبة",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Riyadh Cement Co.",
+      "nameAr": "أسمنت الرياض",
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 21.3
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 33
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 36.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 33863764.66,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-04-14_15-19-04_Ar.pdf"
+}

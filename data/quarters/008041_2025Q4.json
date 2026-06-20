@@ -1,0 +1,153 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -6.57,
+  "ytdPct": -8.09,
+  "oneYearPct": -8.09,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.0633,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 10.16
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.42
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 6.38
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "United Electronics",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 5.88
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 5.83
+    },
+    {
+      "nameEn": "Arabian Centers",
+      "nameAr": null,
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Al Drees Petroleum & Transport Services",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.14
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.11
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 11.17
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10.71
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 10.16
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.96
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Staples",
+        "labelAr": null,
+        "pct": 6.38
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.88
+      },
+      {
+        "labelEn": "Food & Beverages Production",
+        "labelAr": null,
+        "pct": 5.06
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.14
+      },
+      {
+        "labelEn": "Public Utilities",
+        "labelAr": null,
+        "pct": 2.11
+      },
+      {
+        "labelEn": "Real Estate Investment Trusts",
+        "labelAr": null,
+        "pct": 1.92
+      },
+      {
+        "labelEn": "Diversified Real Estate Investment Funds",
+        "labelAr": null,
+        "pct": 1.19
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 95.18
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 4.82
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 40504615.45,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2026-01-14_18-20-54_En.pdf"
+}

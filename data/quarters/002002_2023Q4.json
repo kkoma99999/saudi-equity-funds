@@ -1,0 +1,153 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-03",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 12.92,
+  "ytdPct": 45.35,
+  "oneYearPct": 45.35,
+  "threeYearPct": 99.12,
+  "sinceInceptionPct": 826.01,
+  "navPerUnit": 926.0064,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 11.82
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "Al Rajhi Takaful",
+      "nameAr": "تكافل الراجحي",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.32
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "Saudi Re",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 3.14
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 15.66
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 15.08
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 14.91
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 13.31
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "التجزئة",
+        "pct": 9.62
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 5.48
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 4.64
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرامج والخدمات",
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 2.94
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 2.09
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الإتصالات",
+        "pct": 1.87
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 1.57
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 649561013.04,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2024-01-14_16-13-00_Ar.pdf"
+}

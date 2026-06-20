@@ -1,0 +1,82 @@
+{
+  "listingCode": "158006",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 8.7,
+  "ytdPct": 13.42,
+  "oneYearPct": 0.08,
+  "threeYearPct": 89.57,
+  "sinceInceptionPct": 108.99,
+  "navPerUnit": 20.8993,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MOUWASAT AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ARABIAND AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RESEARCH AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "JARIR AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APPC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ATAA AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 131593843.89,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2023-07-12_19-30-57_En.pdf"
+}

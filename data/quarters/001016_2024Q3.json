@@ -1,0 +1,88 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -0.39,
+  "ytdPct": 0.54,
+  "oneYearPct": 18.53,
+  "threeYearPct": 44.01,
+  "sinceInceptionPct": 1756,
+  "navPerUnit": 18.56,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 22.82
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.79
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 7.11
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 4.15
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "SAL LOGISTICS",
+      "nameAr": "سال اللوجستية",
+      "weightPct": 4.01
+    },
+    {
+      "nameEn": "AL ARABIYA",
+      "nameAr": "العربية",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "الانماء",
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "SAUDI KAYAN",
+      "nameAr": "الكيميائية السعودية",
+      "weightPct": 3.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 802306911.43,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2024-10-14_11-07-00_Ar.pdf"
+}

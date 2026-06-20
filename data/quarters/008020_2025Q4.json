@@ -1,0 +1,168 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -7.75,
+  "ytdPct": -10.32,
+  "oneYearPct": -10.32,
+  "threeYearPct": 29.05,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.003,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.53
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 7.23
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.07
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر للتطوير",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Nas Air",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Middle East Pharmaceutical Industries",
+      "nameAr": "شركة الشرق الأوسط للصناعات الدوائية",
+      "weightPct": 3.44
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 24.6
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.79
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 9.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.68
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 7.23
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 6.89
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 5.09
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 5
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": "الأدوية",
+        "pct": 4.76
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 4.53
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 2.88
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "المرافق العامة",
+        "pct": 2.41
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Real Estate Investment Trusts",
+        "labelAr": "الصناديق العقارية",
+        "pct": 1.43
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية",
+        "pct": 1.38
+      },
+      {
+        "labelEn": "Household Products",
+        "labelAr": "المنتجات المنزلية",
+        "pct": 1.15
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 175330967.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2026-01-14_18-06-39_En.pdf"
+}

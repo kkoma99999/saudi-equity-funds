@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 2.42,
+  "ytdPct": 7.82,
+  "oneYearPct": 23,
+  "threeYearPct": 33.07,
+  "sinceInceptionPct": 25.6,
+  "navPerUnit": 1.256,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Almunajem Foods",
+      "nameAr": "التموين",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Budget Saudi (United International Transportation)",
+      "nameAr": "بدجت",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical",
+      "nameAr": "كيان",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Saudi Chemical Company Holding",
+      "nameAr": "الكيميائية",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1080386763,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2024-10-14_16-16-02_Ar.pdf"
+}

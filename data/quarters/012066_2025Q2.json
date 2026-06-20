@@ -1,0 +1,82 @@
+{
+  "listingCode": "012066",
+  "internalId": "351",
+  "inceptionDate": "2024-09-07",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-20",
+  "returnPct": -1.4,
+  "ytdPct": -6.8,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -11.95,
+  "navPerUnit": 8.805,
+  "holdings": [
+    {
+      "nameEn": "Saudi International Petrochemical Company",
+      "weightPct": 15.3
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 12.5
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 11.1
+    },
+    {
+      "nameEn": "MUR 1",
+      "weightPct": 10.9
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Company",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corporation",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Advanced Petrochemical Company",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "ADNOC Gas PLC",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Company",
+      "weightPct": 6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 90
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 471101622.87,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-07-20_17-43-28_Ar.pdf"
+}

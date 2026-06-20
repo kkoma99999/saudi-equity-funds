@@ -1,0 +1,117 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": "2015-01-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-19",
+  "returnPct": -11.59,
+  "ytdPct": -12.83,
+  "oneYearPct": -12.83,
+  "threeYearPct": 5.26,
+  "sinceInceptionPct": 10.43,
+  "navPerUnit": 2.98,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 20.63
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 4.13
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "FLYNAS CO SJSC",
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "weightPct": 3.66
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 36.76
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 20.73
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 8.25
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الاختيارية",
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 6.3
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.21
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4.35
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.91
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الأساسية",
+        "pct": 3.66
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 586730000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-01-19_15-13-06_Ar.pdf"
+}

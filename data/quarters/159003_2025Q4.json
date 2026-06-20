@@ -1,0 +1,72 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -8.48,
+  "ytdPct": -8.59,
+  "oneYearPct": -8.59,
+  "threeYearPct": null,
+  "sinceInceptionPct": 35.965,
+  "navPerUnit": 13.5965,
+  "holdings": [
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 9.41
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 9.36
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "weightPct": 8.19
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "National Medical Care Co",
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "Saudi Re for Cooperative Reinsurance",
+      "weightPct": 6.12
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transportation",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "Flynas Co SJSC",
+      "weightPct": 5.37
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 780010636.6,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2026-01-14_17-13-36_Ar.pdf"
+}

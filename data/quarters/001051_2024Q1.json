@@ -1,0 +1,82 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-05-15",
+  "returnPct": 18.57,
+  "ytdPct": 18.57,
+  "oneYearPct": 43.25,
+  "threeYearPct": 32.99,
+  "sinceInceptionPct": null,
+  "navPerUnit": 23.5,
+  "holdings": [
+    {
+      "nameEn": "YAMAMAH STEEL",
+      "nameAr": null,
+      "weightPct": 10.75
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 10.23
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 9.68
+    },
+    {
+      "nameEn": "Arabian Pipes Co.",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 9.25
+    },
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 8.69
+    },
+    {
+      "nameEn": "DAR ALARKAN",
+      "nameAr": null,
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "CERAMIC",
+      "nameAr": null,
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Saudi Steel Pipe Co.",
+      "nameAr": null,
+      "weightPct": 4.44
+    },
+    {
+      "nameEn": "YAMAMAH CEMENT",
+      "nameAr": null,
+      "weightPct": 4.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 13368674.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-05-15_11-26-15_En.pdf"
+}

@@ -1,0 +1,117 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-05-02",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 12.99,
+  "ytdPct": 12.99,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.221,
+  "holdings": [
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 8.22
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 8.14
+    },
+    {
+      "nameEn": "WALAA",
+      "nameAr": null,
+      "weightPct": 7.61
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 7.48
+    },
+    {
+      "nameEn": "SAL",
+      "nameAr": null,
+      "weightPct": 7.45
+    },
+    {
+      "nameEn": "2P",
+      "nameAr": null,
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 4.68
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.51
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.39
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 8.22
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 8.14
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.61
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.45
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.61
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 59277495.5,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3023_5_2024-04-21_16-49-40_En.pdf"
+}

@@ -1,0 +1,88 @@
+{
+  "listingCode": "001056",
+  "internalId": "321",
+  "inceptionDate": "2021-11-14",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -8.71,
+  "ytdPct": -3.59,
+  "oneYearPct": -16.55,
+  "threeYearPct": 43.81,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.86,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.1
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 10.8
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "EAST PIPES INTEG.",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "ANB",
+      "nameAr": null,
+      "weightPct": 5.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 210138431.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-07-14_13-46-26_En.pdf"
+}

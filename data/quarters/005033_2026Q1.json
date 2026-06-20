@@ -1,0 +1,179 @@
+{
+  "listingCode": "005033",
+  "internalId": "325",
+  "inceptionDate": "2025-12-18",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-13",
+  "returnPct": 3.83,
+  "ytdPct": 3.83,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 4.79,
+  "navPerUnit": 10.4787,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.31
+    },
+    {
+      "nameEn": "Saudi Telecom Company (stc)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.85
+    },
+    {
+      "nameEn": "Ma'aden (Saudi Arabian Mining Company)",
+      "nameAr": "شركة التعمين العربية السعودية",
+      "weightPct": 7.36
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة اتحاد اتصالات",
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Company",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "Al-Masanea Al-Kobra for Mining",
+      "nameAr": "شركة المصانع الكبرى للتعدين",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 3.36
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommunication Company",
+      "nameAr": "شركة البابطين للطاقة والإتصالات",
+      "weightPct": 3.15
+    },
+    {
+      "nameEn": "Jarir Marketing Company",
+      "nameAr": "شركة جرير",
+      "weightPct": 2.96
+    },
+    {
+      "nameEn": "SIRA Holding",
+      "nameAr": "سيرا القابضة",
+      "weightPct": 2.84
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.68
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 0.32
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 23.35
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 18.11
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 16.91
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 8.77
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.09
+      },
+      {
+        "labelEn": "Retailing & Distribution of Discretionary Goods",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 7.11
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 4.64
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.02
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.27
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 1.06
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 1.05
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 0.39
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Staples",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 0.37
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 0.32
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 0.19
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 12139032.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2026-04-13_14-15-50_Ar.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "008001",
+  "internalId": "327",
+  "inceptionDate": "1992-04-01",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-05-23",
+  "returnPct": 1.55,
+  "ytdPct": 1.55,
+  "oneYearPct": -11.92,
+  "threeYearPct": 101.63,
+  "sinceInceptionPct": null,
+  "navPerUnit": 171.5224,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.39
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 12.62
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 9.43
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 9.36
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.93
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 4.48
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies Company",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 2.85
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 45.72
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.38
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.75
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 6.69
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.87
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.84
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.53
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.7
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 146177214.24,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-05-23_14-17-47_En.pdf"
+}

@@ -1,0 +1,168 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -3.23,
+  "ytdPct": 5.04,
+  "oneYearPct": 14.92,
+  "threeYearPct": 55.9,
+  "sinceInceptionPct": null,
+  "navPerUnit": 65.821,
+  "holdings": [
+    {
+      "nameEn": "VALUE Money Market Fund",
+      "nameAr": null,
+      "weightPct": 24.51
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 7.45
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services Co.",
+      "nameAr": "سال اللوجستية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co.",
+      "nameAr": "العربية للخدمات الإنشائية",
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Saudi Manpower Solutions Co.",
+      "nameAr": null,
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Arabian Internet and...",
+      "nameAr": null,
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Maharah Human Resources Co.",
+      "nameAr": null,
+      "weightPct": 3.05
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 2.98
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 2.64
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.7
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 24.51
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 12.71
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.15
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 1.36
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 3.88
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.16
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": null,
+        "pct": 6.71
+      },
+      {
+        "labelEn": "Consumer Service",
+        "labelAr": null,
+        "pct": 4.38
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.06
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 7.13
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.34
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.71
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9099963,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2024-11-17_11-01-45_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 5.91,
+  "ytdPct": 14.9,
+  "oneYearPct": 14.9,
+  "threeYearPct": 27.05,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.81,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.94
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 11.99
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 6.67
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 10.8
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "ALHABEEB",
+      "nameAr": null,
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "EXTRA",
+      "nameAr": "إكسترا",
+      "weightPct": 3.21
+    },
+    {
+      "nameEn": "SAUDI BUDGET",
+      "nameAr": null,
+      "weightPct": 3.16
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 43916374.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-01-14_13-14-06_En.pdf"
+}

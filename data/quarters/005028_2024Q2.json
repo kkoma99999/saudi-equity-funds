@@ -1,0 +1,153 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": -3.38,
+  "ytdPct": -2.74,
+  "oneYearPct": 0.31,
+  "threeYearPct": 7.98,
+  "sinceInceptionPct": 77.3,
+  "navPerUnit": 9.9193,
+  "holdings": [
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "ADES Holding Co",
+      "nameAr": null,
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer",
+      "nameAr": null,
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.13
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3.65
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 40.58
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 10.43
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.95
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": null,
+        "pct": 6.92
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.41
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.99
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.65
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.59
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.45
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 2.25
+      },
+      {
+        "labelEn": "Media And Entertainment",
+        "labelAr": null,
+        "pct": 1.38
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.89
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 46240756.14,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2024-07-11_17-25-36_En.pdf"
+}

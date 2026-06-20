@@ -1,0 +1,127 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.06,
+  "ytdPct": -2.41,
+  "oneYearPct": -2.41,
+  "threeYearPct": 23.51,
+  "sinceInceptionPct": 360.49,
+  "navPerUnit": 460.4915,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 20.2
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Aramco",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "AlMarai Co",
+      "weightPct": 2.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 52.9
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 7.6
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Cash / Others",
+        "labelAr": "نقد وأخرى",
+        "pct": 0.6
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1077070706.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2026-01-14_11-03-48_Ar.pdf"
+}

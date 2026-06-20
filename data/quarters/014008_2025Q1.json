@@ -1,0 +1,25 @@
+{
+  "listingCode": "014008",
+  "internalId": "352",
+  "inceptionDate": "2012-06-03",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 0.59,
+  "ytdPct": 0.59,
+  "oneYearPct": 2.84,
+  "threeYearPct": 14.3,
+  "sinceInceptionPct": 143.24,
+  "navPerUnit": 2.254,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 42506552,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/352_5_2025-04-16_15-33-30_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "478001",
+  "internalId": "8207",
+  "inceptionDate": "2025-11-11",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 5.26,
+  "ytdPct": 5.26,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 5.17,
+  "navPerUnit": 10.52,
+  "holdings": [
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 17
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي",
+      "weightPct": 16.8
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك الفرنسي",
+      "weightPct": 11.4
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 11.4
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Idarat for Telecommunications and IT",
+      "nameAr": "شركة إدارات للاتصالات وتقنية المعلومات",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Gas and Industrialization Co",
+      "nameAr": "شركة الغاز والتصنيع الأهلية",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Mahara Human Resources Co",
+      "nameAr": "شركة مهارة للموارد البشرية",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Sira Holding Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.4
+    },
+    {
+      "nameEn": "Al-Yamama Steel Industries Co",
+      "nameAr": "شركة اليمامة للصناعات الحديدية",
+      "weightPct": 2.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 509170400.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/8207_5_2026-04-14_17-40-41_Ar.pdf"
+}

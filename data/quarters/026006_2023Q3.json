@@ -1,0 +1,128 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-11",
+  "returnPct": 3.81,
+  "ytdPct": 18.89,
+  "oneYearPct": 11.14,
+  "threeYearPct": 50.08,
+  "sinceInceptionPct": null,
+  "navPerUnit": 222.6964,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 12.39
+    },
+    {
+      "nameEn": "ELM CO.",
+      "nameAr": "شركة علم",
+      "weightPct": 9.74
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.23
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 7.59
+    },
+    {
+      "nameEn": "SAUDI TELECOM",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.15
+    },
+    {
+      "nameEn": "SAUDI ARAMCO BASE OIL CO.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "BANK ALJAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING COMPANY",
+      "nameAr": "معادن",
+      "weightPct": 4.77
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": null,
+        "pct": 30.5
+      },
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": null,
+        "pct": 23.3
+      },
+      {
+        "labelEn": "SOFTWARE & SERVICES",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "ENERGY",
+        "labelAr": null,
+        "pct": 9.2
+      },
+      {
+        "labelEn": "TELECOMMUNICATION SERVICES",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "TRANSPORTATION",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "COMMERCIAL & PROFESSIONAL SVC",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "PHARMA, BIOTECH & LIFE SCIENCE",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "RETAILING",
+        "labelAr": null,
+        "pct": 2.4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4828524.66,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/332_5_2023-10-11_13-11-05_En.pdf"
+}

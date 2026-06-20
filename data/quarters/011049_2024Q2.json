@@ -1,0 +1,92 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -6.14,
+  "ytdPct": -3.83,
+  "oneYearPct": 5.77,
+  "threeYearPct": 13.46,
+  "sinceInceptionPct": 10.3,
+  "navPerUnit": 2.41,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 10.78
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.13
+    },
+    {
+      "nameEn": "SAVOLA",
+      "nameAr": null,
+      "weightPct": 6.28
+    },
+    {
+      "nameEn": "EMAAR DEVELOPMENT PJSC",
+      "nameAr": null,
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "LUMI RENTAL CO",
+      "nameAr": null,
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "JAHEZ INTERNATIONAL CO",
+      "nameAr": null,
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "DUBAI ISLAMIC BANK",
+      "nameAr": null,
+      "weightPct": 3.89
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 83.27
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 13.12
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 3.6
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 139310000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-07-14_19-14-43_En.pdf"
+}

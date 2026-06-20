@@ -1,0 +1,87 @@
+{
+  "listingCode": "012056",
+  "internalId": "351",
+  "inceptionDate": "2023-08-16",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-13",
+  "returnPct": -9.07,
+  "ytdPct": -15.12,
+  "oneYearPct": -15.12,
+  "threeYearPct": null,
+  "sinceInceptionPct": 25.868,
+  "navPerUnit": 12.5868,
+  "holdings": [
+    {
+      "nameEn": "The National Shipping Co.",
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Umm Al Qura for Real Estate Dev.",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Services",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "ADNOC Drilling Company",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co.",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 93
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 4
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 547591862.38,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-01-13_18-41-33_Ar.pdf"
+}

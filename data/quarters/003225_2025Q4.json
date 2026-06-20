@@ -1,0 +1,123 @@
+{
+  "listingCode": "003225",
+  "internalId": "323",
+  "inceptionDate": "2025-08-25",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-15",
+  "returnPct": -7.19,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.21,
+  "holdings": [
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 3.19
+    },
+    {
+      "nameEn": "Naba Alsaha",
+      "nameAr": null,
+      "weightPct": 3.21
+    },
+    {
+      "nameEn": "ASG",
+      "nameAr": null,
+      "weightPct": 3.42
+    },
+    {
+      "nameEn": "Jamjoom Fashion",
+      "nameAr": "شركة جمجوم فاشن للتجارة",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "Nofoth",
+      "nameAr": "شركة نفوذ للمنتجات الغذائية",
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 3.83
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "Gas Arabian",
+      "nameAr": null,
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "Saudi Azm",
+      "nameAr": null,
+      "weightPct": 5.16
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.43
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.16
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.1
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.45
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.28
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 4.04
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.81
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.74
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 20052991.8,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2026-01-15_10-32-51_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "001014",
+  "internalId": "321",
+  "inceptionDate": "1992-12-03",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-05-15",
+  "returnPct": 5.51,
+  "ytdPct": 5.51,
+  "oneYearPct": 33.75,
+  "threeYearPct": 87.6,
+  "sinceInceptionPct": null,
+  "navPerUnit": 41.04,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 11.52
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.75
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 10.01
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "nameAr": null,
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "ALMOUWSAT",
+      "nameAr": null,
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 3.62
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 150706673.49,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-05-15_11-10-54_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "158018",
+  "internalId": "1061",
+  "inceptionDate": "2024-02-06",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-23",
+  "returnPct": 0.6,
+  "ytdPct": 0.6,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 10.38,
+  "navPerUnit": 10.2831,
+  "holdings": [
+    {
+      "nameEn": "Budget Saudi Arabia (BUDGET AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Company for Cooperative Insurance Tawuniya (TAWUNIYA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Cement Company (ARCCI AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Astra Industrial Group (ASTRA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Company (EIC AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Leejam Sports Company (LEEJAM AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Eat and Drink Company (EAT AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Pipes Company (APCO AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Cenomi Centers (CENOMICE AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Aljazira (BJAZ AB)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 108075201.56,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-04-23_18-10-12_En.pdf"
+}

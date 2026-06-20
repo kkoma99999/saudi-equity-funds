@@ -1,0 +1,148 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-16",
+  "returnPct": 0.52,
+  "ytdPct": 15.59,
+  "oneYearPct": 15.59,
+  "threeYearPct": 74.36,
+  "sinceInceptionPct": 240.2264,
+  "navPerUnit": 34.02264,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 18.35
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 7.56
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "weightPct": 5.59
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "Sasco",
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transport",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 3.36
+    },
+    {
+      "nameEn": "Almunajem Foods Co",
+      "weightPct": 3.17
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 25.91
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 13.61
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 13.28
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 8.42
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution",
+        "labelAr": "توزيع السلع الاستهلاكية التقديرية",
+        "pct": 8.09
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.59
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 4.42
+      },
+      {
+        "labelEn": "Consumer Staples Distribution",
+        "labelAr": "توزيع السلع الاستهلاكية الأساسية",
+        "pct": 3.17
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.06
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Cash and cash equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.81
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": "الأغذية والمشروبات والتبغ",
+        "pct": 2.59
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 2.57
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 2.52
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 0.95
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 520568441.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-01-16_17-19-04_Ar.pdf"
+}

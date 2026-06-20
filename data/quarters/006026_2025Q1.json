@@ -1,0 +1,148 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -7.41,
+  "ytdPct": -7.41,
+  "oneYearPct": -6.06,
+  "threeYearPct": 12.47,
+  "sinceInceptionPct": 51.82,
+  "navPerUnit": 15.182,
+  "holdings": [
+    {
+      "nameEn": "Ades Holding Co",
+      "nameAr": null,
+      "weightPct": 9.56
+    },
+    {
+      "nameEn": "Chemical",
+      "nameAr": null,
+      "weightPct": 9.44
+    },
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 8.12
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 7.14
+    },
+    {
+      "nameEn": "Zoujaj",
+      "nameAr": null,
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Tanmiah",
+      "nameAr": null,
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Al Mawarid Manpower Co",
+      "nameAr": null,
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 3.89
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 33.25
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.56
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 17.39
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 11.91
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology & Life Sciences",
+        "labelAr": null,
+        "pct": 1.75
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9.44
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.02
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 1.47
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.05
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 7.25
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.99
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 95.54
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 1.47
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.99
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 53550000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-04-16_18-15-35_En.pdf"
+}

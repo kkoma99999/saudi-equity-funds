@@ -1,0 +1,122 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-07",
+  "returnPct": -7.93,
+  "ytdPct": -3.16,
+  "oneYearPct": -2.18,
+  "threeYearPct": 13.29,
+  "sinceInceptionPct": 76.41,
+  "navPerUnit": 17.6408,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.1
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Arabian Internet and Communication Services Co",
+      "nameAr": null,
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "nameAr": null,
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "Dr Sulaiman Al Habib Medical Services Group Co",
+      "nameAr": null,
+      "weightPct": 2.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.4
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 13.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 96884715.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2025-07-07_12-40-20_En.pdf"
+}

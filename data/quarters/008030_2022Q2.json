@@ -1,0 +1,164 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -3.21,
+  "ytdPct": 14,
+  "oneYearPct": 14.09,
+  "threeYearPct": 72.44,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.7637,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 17
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 13
+    },
+    {
+      "nameEn": "Dr Sulaiman Al Habib Medical",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Arabian Contracting Services",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Arabian Internet & Communications",
+      "nameAr": null,
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 108638476.6,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2022-07-20_14-07-32_En.pdf"
+}

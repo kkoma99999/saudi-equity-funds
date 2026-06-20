@@ -1,0 +1,123 @@
+{
+  "listingCode": "139005",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 8.42,
+  "ytdPct": 8.42,
+  "oneYearPct": -2.3,
+  "threeYearPct": 8.94,
+  "sinceInceptionPct": 10.47,
+  "navPerUnit": 30.64,
+  "holdings": [
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 9.9
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 9.35
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.48
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 7.47
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "National Industrialization C",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.64
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 88.44
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 11.56
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "مواد",
+        "pct": 32.56
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "بنوك",
+        "pct": 25.94
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "طاقة",
+        "pct": 10
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": "الغذاء والمشروبات والتبغ",
+        "pct": 7.47
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 7.06
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "تأمين",
+        "pct": 4.82
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 0.59
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 68789098.92,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/622_5_2026-04-14_11-53-23_Ar.pdf"
+}

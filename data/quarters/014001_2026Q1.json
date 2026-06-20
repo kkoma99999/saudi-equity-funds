@@ -1,0 +1,93 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.88,
+  "ytdPct": -1.88,
+  "oneYearPct": -17.32,
+  "threeYearPct": 9.38,
+  "sinceInceptionPct": 2.3,
+  "navPerUnit": 1.023,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.8
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": "الحبيب",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": "الدريس",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "National Company for Learning and Education",
+      "nameAr": "الوطنية للتعليم",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Amlak International for Finance",
+      "nameAr": "أملاك",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "National Medical Care Co (Riaya)",
+      "nameAr": "رعاية",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 4
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 813300645,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2026-04-14_16-45-23_Ar.pdf"
+}

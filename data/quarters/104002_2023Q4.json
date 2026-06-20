@@ -1,0 +1,71 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-11",
+  "returnPct": 11.3,
+  "ytdPct": 41.78,
+  "oneYearPct": 41.78,
+  "threeYearPct": 133.83,
+  "sinceInceptionPct": null,
+  "navPerUnit": 43.7522,
+  "holdings": [
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Seisco",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Awwal Murabaha Fund",
+      "nameAr": "استثمار في صندوق مرابحات الأول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5979231.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2024-01-11_13-54-41_En.pdf"
+}

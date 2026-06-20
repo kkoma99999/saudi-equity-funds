@@ -1,0 +1,138 @@
+{
+  "listingCode": "041004",
+  "internalId": "360",
+  "inceptionDate": "2024-11-27",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-13",
+  "returnPct": 1.39,
+  "ytdPct": 1.39,
+  "oneYearPct": -12,
+  "threeYearPct": null,
+  "sinceInceptionPct": -4.71,
+  "navPerUnit": 9.5294,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 26.4
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Saudi Tadawul Ord",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Riyad Cables Group Ord",
+      "nameAr": null,
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Etihad Etisalat Ord",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Al Moammar Information Systems Co",
+      "nameAr": null,
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Catrion Catering Holding",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "AlMarai Co",
+      "nameAr": "المراعي",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 41.6
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعية",
+        "pct": 21.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الاختيارية",
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الخام",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 0.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 10012095.18,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2026-04-13_10-03-20_Ar.pdf"
+}

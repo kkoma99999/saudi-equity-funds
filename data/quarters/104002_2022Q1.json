@@ -1,0 +1,97 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 1,
+  "year": 2022,
+  "asOf": "2022-04-10",
+  "returnPct": 14.31,
+  "ytdPct": 14.31,
+  "oneYearPct": 45.42,
+  "threeYearPct": 79,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.0372,
+  "holdings": [
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Asij",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jazan",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jawf Water",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 63.06
+      },
+      {
+        "labelEn": "Murabaha Investments",
+        "labelAr": null,
+        "pct": 16.67
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.81
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 1.47
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": null,
+        "pct": 3.67
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 5.08
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.67
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 5.57
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4186995.73,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2022-04-10_16-12-35_En.pdf"
+}

@@ -1,0 +1,87 @@
+{
+  "listingCode": "133010",
+  "internalId": "358",
+  "inceptionDate": "2025-06-05",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -4.66,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.5803,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.66
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 7.36
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 11.61
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 17.54
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 12.58
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.31
+      },
+      {
+        "labelEn": "Commercial",
+        "labelAr": null,
+        "pct": 9.05
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 11.18
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 3.89
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4.94
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 59800232.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/358_5_2025-10-14_16-55-53_En.pdf"
+}

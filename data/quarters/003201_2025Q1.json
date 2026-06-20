@@ -1,0 +1,132 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-13",
+  "returnPct": 2.93,
+  "ytdPct": 2.93,
+  "oneYearPct": 3.68,
+  "threeYearPct": 32.07,
+  "sinceInceptionPct": null,
+  "navPerUnit": 380.04,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.4
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.93
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "Saudi Ground Services (SGS)",
+      "nameAr": null,
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "Fakeeh Care",
+      "nameAr": null,
+      "weightPct": 3.14
+    },
+    {
+      "nameEn": "CARE (Al Riyada for Healthcare)",
+      "nameAr": null,
+      "weightPct": 3.06
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 2.95
+    },
+    {
+      "nameEn": "AXA Cooperative Insurance",
+      "nameAr": null,
+      "weightPct": 2.85
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.92
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11.85
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.79
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.86
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.59
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.26
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.09
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.93
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 1.43
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.36
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 158671823,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2025-04-13_16-18-20_En.pdf"
+}

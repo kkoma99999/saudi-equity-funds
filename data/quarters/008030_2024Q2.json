@@ -1,0 +1,153 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": 1.62,
+  "ytdPct": 16.91,
+  "oneYearPct": 37.09,
+  "threeYearPct": 98.86,
+  "sinceInceptionPct": null,
+  "navPerUnit": 22.2465,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 9.89
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 8.87
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.01
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "Arabian Drilling",
+      "nameAr": "الحفر العربية",
+      "weightPct": 4.36
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 4.11
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 16.93
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 14.49
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 14.39
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 13.64
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.46
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.39
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.42
+      },
+      {
+        "labelEn": "Pharma & Biotech",
+        "labelAr": null,
+        "pct": 4.11
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.22
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.69
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.04
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev",
+        "labelAr": null,
+        "pct": 0.46
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 258820577.99,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-07-14_16-32-01_En.pdf"
+}

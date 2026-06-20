@@ -1,0 +1,137 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-09",
+  "returnPct": -4.04,
+  "ytdPct": 0.003,
+  "oneYearPct": 3.55,
+  "threeYearPct": 41.46,
+  "sinceInceptionPct": null,
+  "navPerUnit": 607.49,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 12.38
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co. (Aramco)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "SNB (Saudi National Bank)",
+      "nameAr": null,
+      "weightPct": 5.29
+    },
+    {
+      "nameEn": "SGS",
+      "nameAr": null,
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4.33
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "Maharah",
+      "nameAr": null,
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "ANB (Arab National Bank)",
+      "nameAr": null,
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 3.59
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.19
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.15
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.77
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 7.11
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.06
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.36
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.93
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.42
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 3.82
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 1.49
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 77837748,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2025-07-09_09-10-43_En.pdf"
+}

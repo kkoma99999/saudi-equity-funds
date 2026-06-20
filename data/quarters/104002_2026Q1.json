@@ -1,0 +1,76 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-09",
+  "returnPct": -0.12,
+  "ytdPct": -0.12,
+  "oneYearPct": -14.27,
+  "threeYearPct": 21.15,
+  "sinceInceptionPct": 324.617,
+  "navPerUnit": 42.4617,
+  "holdings": [
+    {
+      "nameEn": "Al Awwal Murabaha Fund",
+      "nameAr": "استثمار في صندوق مرابحات الأول",
+      "weightPct": 23.5
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا",
+      "weightPct": 13.6
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 12.8
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونيه",
+      "weightPct": 11.9
+    },
+    {
+      "nameEn": "Al Muwasaa Medical",
+      "nameAr": "المواساة",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Al Marai",
+      "nameAr": "المراعي",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "SAL Saudi Logistics",
+      "nameAr": "سال",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "معادن",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Tasheel",
+      "nameAr": "تسهيل",
+      "weightPct": 5.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 14645271.46,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/349_5_2026-04-09_16-19-31_Ar.pdf"
+}

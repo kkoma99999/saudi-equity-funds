@@ -1,0 +1,143 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-18",
+  "returnPct": 0.65,
+  "ytdPct": 0.65,
+  "oneYearPct": 14.25,
+  "threeYearPct": 25.49,
+  "sinceInceptionPct": 85.9,
+  "navPerUnit": 10.2658,
+  "holdings": [
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "ADES Holding Co",
+      "nameAr": null,
+      "weightPct": 6.34
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer",
+      "nameAr": null,
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 4.38
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 4.04
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 41.98
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": null,
+        "pct": 10.73
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 10.16
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.56
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.34
+      },
+      {
+        "labelEn": "Real Estate & Dev",
+        "labelAr": null,
+        "pct": 5.41
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 4.79
+      },
+      {
+        "labelEn": "Cements",
+        "labelAr": null,
+        "pct": 3.37
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.26
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 3.15
+      },
+      {
+        "labelEn": "Food & Staples",
+        "labelAr": null,
+        "pct": 2.39
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.87
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 25725161.36,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2024-04-18_14-41-37_En.pdf"
+}

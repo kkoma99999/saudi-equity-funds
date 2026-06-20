@@ -1,0 +1,163 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-03-31",
+  "returnPct": 5.26,
+  "ytdPct": 5.26,
+  "oneYearPct": 4.36,
+  "threeYearPct": 48.73,
+  "sinceInceptionPct": null,
+  "navPerUnit": 51.922,
+  "holdings": [
+    {
+      "nameEn": "KASB Money Market Fund",
+      "nameAr": null,
+      "weightPct": 24.4
+    },
+    {
+      "nameEn": "Jazira Capital",
+      "nameAr": null,
+      "weightPct": 12.71
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 3.53
+    },
+    {
+      "nameEn": "The Power and Water Utility Company for Jubail and...",
+      "nameAr": null,
+      "weightPct": 3.41
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services Group",
+      "nameAr": null,
+      "weightPct": 3.11
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 2.96
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Aldawaa Medical Services Co.",
+      "nameAr": null,
+      "weightPct": 2.7
+    },
+    {
+      "nameEn": "Al Moammar Information Systems Co.",
+      "nameAr": null,
+      "weightPct": 2.68
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 13.95
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 24.4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 10.68
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.21
+      },
+      {
+        "labelEn": "Consumer Service",
+        "labelAr": null,
+        "pct": 6.31
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.57
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.53
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 2.51
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.38
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.21
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.15
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.88
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 0.92
+      },
+      {
+        "labelEn": "Technology Hardware & Equipment",
+        "labelAr": null,
+        "pct": 0.47
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.39
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9955536,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2023-07-13_15-36-09_En.pdf"
+}

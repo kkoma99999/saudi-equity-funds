@@ -1,0 +1,107 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 1,
+  "year": 2022,
+  "asOf": "2022-04-14",
+  "returnPct": 19.57,
+  "ytdPct": 19.57,
+  "oneYearPct": 21.65,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.3714,
+  "holdings": [
+    {
+      "nameEn": "Mobily",
+      "nameAr": "موبايلي",
+      "weightPct": 10.54
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.32
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البالد",
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "BAHRI",
+      "nameAr": "البحري",
+      "weightPct": 6.31
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "Arabian Cement",
+      "nameAr": "أسمنت العربية",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": "أسمنت السعودية",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "Al-Akaria",
+      "nameAr": "العقارية",
+      "weightPct": 3.91
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financial",
+        "labelAr": null,
+        "pct": 10.32
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 24.16
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.34
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 22.8
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Industrial",
+        "labelAr": null,
+        "pct": 3.91
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 38615773,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2022-04-14_14-29-03_En.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "006013",
+  "internalId": "324",
+  "inceptionDate": "1997-11-07",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 7.21,
+  "ytdPct": 15.71,
+  "oneYearPct": 11.24,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1972.84,
+  "navPerUnit": 148.04,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 13.93
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.26
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 11.57
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "Bawan Co",
+      "nameAr": null,
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Riyad Fund REIT",
+      "nameAr": null,
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "Arabian Internet and Communication Services Co",
+      "nameAr": null,
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "AL Hammadi Development And Investment Co",
+      "nameAr": null,
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "Arabian Cement",
+      "nameAr": null,
+      "weightPct": 3.66
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 20.67
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.22
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 11.06
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9.84
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Mutual Fund",
+        "labelAr": null,
+        "pct": 7.57
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 3.82
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.62
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 3.28
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 178514633.66,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-10-13_15-20-22_En.pdf"
+}

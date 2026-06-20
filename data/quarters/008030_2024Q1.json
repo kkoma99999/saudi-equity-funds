@@ -1,0 +1,133 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 15.05,
+  "ytdPct": 15.05,
+  "oneYearPct": 51.85,
+  "threeYearPct": 118.44,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.8918,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 9.71
+    },
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 7.89
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 7.09
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.36
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "Perfect Presentation",
+      "nameAr": null,
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.34
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Marafiq Utility",
+      "nameAr": null,
+      "weightPct": 4.54
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 18.05
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 16.43
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 13.67
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.68
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 11.91
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.22
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.98
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.59
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.98
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.68
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 203376192.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-04-21_17-21-47_En.pdf"
+}

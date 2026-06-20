@@ -1,0 +1,123 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 16.24,
+  "ytdPct": 72.61,
+  "oneYearPct": 72.61,
+  "threeYearPct": 39.53,
+  "sinceInceptionPct": 12.6,
+  "navPerUnit": 6.23,
+  "holdings": [
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 8.61
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "weightPct": 6.83
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPO",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 6.52
+    },
+    {
+      "nameEn": "EAST PIPES INTEGRATED CO FOR",
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 5.79
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "SASCO",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 4.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 82.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 17.3
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 22.18
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 16.68
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 10.08
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 9.61
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.61
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 6.52
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 4.77
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 4.25
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 17.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 508620000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-01-14_15-27-51_Ar.pdf"
+}

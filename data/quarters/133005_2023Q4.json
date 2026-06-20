@@ -1,0 +1,79 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-16",
+  "returnPct": 10.17,
+  "ytdPct": 51.64,
+  "oneYearPct": 51.64,
+  "threeYearPct": null,
+  "sinceInceptionPct": 285.28,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "eXtra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Almoammar Information Systems (MIS)",
+      "nameAr": "شركة المعمر لأنظمة المعلومات",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Catrion Catering Holding",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Almunajem Foods",
+      "nameAr": "شركة المنجم للأغذية",
+      "weightPct": 3.75
+    },
+    {
+      "nameEn": "Leejam Sports",
+      "nameAr": "شركة لجام للرياضة",
+      "weightPct": 3.73
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "National Medical Care",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 3.64
+    },
+    {
+      "nameEn": "SRMG",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 3.38
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 3.31
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2024-01-16_19-30-16_Ar.pdf"
+}

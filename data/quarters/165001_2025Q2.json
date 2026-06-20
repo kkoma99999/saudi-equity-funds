@@ -1,0 +1,153 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-02",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -11.21,
+  "ytdPct": -13.07,
+  "oneYearPct": -10.77,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.8201,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "FITNESS TIME",
+      "nameAr": "وقت اللياقة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Nice One",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "JAMJOOM PHARMA",
+      "nameAr": "جمجوم فارما",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5306935.16,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2025-07-14_16-00-44_En.pdf"
+}

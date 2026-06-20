@@ -1,0 +1,143 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 2.2,
+  "ytdPct": 16.31,
+  "oneYearPct": 17.77,
+  "threeYearPct": 90,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.1114,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Bupa",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Abdullah Al Othaim",
+      "nameAr": null,
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Bank Al Jazira",
+      "nameAr": null,
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 39
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Food Retailing",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 293156645.91,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2022-10-13_17-50-44_En.pdf"
+}

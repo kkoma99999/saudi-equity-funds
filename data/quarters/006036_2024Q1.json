@@ -1,0 +1,174 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 8.37,
+  "ytdPct": 8.37,
+  "oneYearPct": 53.81,
+  "threeYearPct": 31.49,
+  "sinceInceptionPct": 16.53,
+  "navPerUnit": 64.8966,
+  "holdings": [
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 9.23
+    },
+    {
+      "nameEn": "ADES Holding Company",
+      "nameAr": "اديس",
+      "weightPct": 9.21
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 8.97
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 8.46
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "Leejam Sports Company",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 7.85
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 7.35
+    },
+    {
+      "nameEn": "MBC Group",
+      "nameAr": "العربية",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 3.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.73
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.27
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 18.18
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 12.04
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 10.37
+      },
+      {
+        "labelEn": "Software and Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 9.23
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 8.36
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 7.35
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.02
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 4.44
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.74
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 3.73
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 2.56
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.27
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 95.11
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 1.62
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.27
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1197350000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2024-04-21_15-20-16_Ar.pdf"
+}

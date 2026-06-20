@@ -1,0 +1,128 @@
+{
+  "listingCode": "158016",
+  "internalId": "1061",
+  "inceptionDate": "2024-05-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.18,
+  "ytdPct": -14.76,
+  "oneYearPct": -14.76,
+  "threeYearPct": null,
+  "sinceInceptionPct": -6.47,
+  "navPerUnit": 8.712,
+  "holdings": [
+    {
+      "nameEn": "Advanced Petrochemical Company",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Company",
+      "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Moammar Information Systems (Almawared Manpower Co)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "United International Transportation Company",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Reinsurance Company",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Company",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Acwa Power Company",
+      "nameAr": "أكوا باور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyadh Cables Group Company",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 41.77
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 11.72
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 16.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.43
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.24
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.19
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 0.82
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98.26
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 168574309.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2026-01-14_14-47-46_En.pdf"
+}

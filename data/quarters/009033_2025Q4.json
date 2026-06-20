@@ -1,0 +1,138 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-19",
+  "returnPct": -8.72,
+  "ytdPct": -13.38,
+  "oneYearPct": -13.38,
+  "threeYearPct": 13.77,
+  "sinceInceptionPct": 9.63,
+  "navPerUnit": 18.63,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 17.48
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "nameAr": null,
+      "weightPct": 7.08
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "FLYNAS CO SJSC",
+      "nameAr": null,
+      "weightPct": 5.35
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 5.11
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.97
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "nameAr": null,
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 3.77
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 94.78
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.22
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 22.04
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 20.66
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.67
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 9.97
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 8.81
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.22
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 5.11
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 3.24
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 0.28
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 167520000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2026-01-19_15-41-44_En.pdf"
+}

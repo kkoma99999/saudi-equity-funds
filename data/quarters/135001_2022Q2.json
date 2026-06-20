@@ -1,0 +1,108 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-14",
+  "returnPct": 0.59,
+  "ytdPct": 22.11,
+  "oneYearPct": 32.88,
+  "threeYearPct": 63.82,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.8877,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 24.58
+    },
+    {
+      "nameEn": "SICO Capital Money Market Fund",
+      "nameAr": null,
+      "weightPct": 24.58
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.41
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 2.44
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 2.23
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 1.75
+    },
+    {
+      "nameEn": "Watani Iron Steel",
+      "nameAr": null,
+      "weightPct": 1.73
+    },
+    {
+      "nameEn": "SAIB",
+      "nameAr": null,
+      "weightPct": 1.31
+    },
+    {
+      "nameEn": "TIBBIYAH",
+      "nameAr": null,
+      "weightPct": 1.24
+    },
+    {
+      "nameEn": "Retal Urban Development Co",
+      "nameAr": null,
+      "weightPct": 1.08
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 49.16
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials - Banks",
+        "labelAr": null,
+        "pct": 9.41
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.24
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.41
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 1.85
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.08
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 44798089,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2022-07-14_16-56-12_En.pdf"
+}

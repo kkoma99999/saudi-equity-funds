@@ -1,0 +1,75 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 9.28,
+  "ytdPct": 33.1,
+  "oneYearPct": 33.1,
+  "threeYearPct": 79.36,
+  "sinceInceptionPct": 156.99,
+  "navPerUnit": 25.6986,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 12.2
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.52
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 6.42
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "weightPct": 4.38
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "weightPct": 3.67
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "weightPct": 3.56
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 3.52
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 427688443.59,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-01-15_13-51-10_Ar.pdf"
+}

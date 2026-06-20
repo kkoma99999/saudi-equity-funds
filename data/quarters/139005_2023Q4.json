@@ -1,0 +1,127 @@
+{
+  "listingCode": "139005",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-11",
+  "returnPct": 11.77,
+  "ytdPct": 22.25,
+  "oneYearPct": 22.25,
+  "threeYearPct": 23.1,
+  "sinceInceptionPct": 12.05,
+  "navPerUnit": 27.81,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.75
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.96
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "nameAr": null,
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "Ades Holding Co",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 3.87
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 27.76
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 18.07
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.02
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.94
+      },
+      {
+        "labelEn": "Health Care Equip & Services",
+        "labelAr": null,
+        "pct": 5.26
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 3.87
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.59
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.43
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.31
+      },
+      {
+        "labelEn": "Consumer Stp Dist & Retail",
+        "labelAr": null,
+        "pct": 2.98
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 46900000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2024-01-11_12-02-14_En.pdf"
+}

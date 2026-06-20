@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2006-01-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -13.76,
+  "ytdPct": -0.37,
+  "oneYearPct": 1.7,
+  "threeYearPct": 53.97,
+  "sinceInceptionPct": -9.98,
+  "navPerUnit": 0.9002,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17
+    },
+    {
+      "nameEn": "Maharah Human Resources",
+      "nameAr": "مهارة",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Al Tamweel",
+      "nameAr": "التموين",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Al Rajhi Takaful",
+      "nameAr": "الراجحي تكافل",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Najran Cement",
+      "nameAr": "سمنت نجران",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Tasnee",
+      "nameAr": "تصنيع",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 530799264,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2022-07-20_14-54-16_Ar.pdf"
+}

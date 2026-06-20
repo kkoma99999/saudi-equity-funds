@@ -1,0 +1,107 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-19",
+  "returnPct": -9.59,
+  "ytdPct": -15.71,
+  "oneYearPct": -15.71,
+  "threeYearPct": -2.9,
+  "sinceInceptionPct": 8.83,
+  "navPerUnit": 172.92,
+  "holdings": [
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 11.26
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "nameAr": null,
+      "weightPct": 9.55
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 8.93
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 8.28
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 7.77
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "NATIONAL CO FOR LEARNING & E",
+      "nameAr": null,
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "SAUDI RE FOR COOPERATIVE REI",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "SAUDI CHEMICAL CO HOLDING",
+      "nameAr": null,
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "JAMJOOM PHARMACEUTICALS FACT",
+      "nameAr": null,
+      "weightPct": 5.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "HEALTH CARE",
+        "labelAr": null,
+        "pct": 45.43
+      },
+      {
+        "labelEn": "CONSUMER DISCRETIONARY",
+        "labelAr": null,
+        "pct": 16.01
+      },
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": null,
+        "pct": 13.67
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 10.77
+      },
+      {
+        "labelEn": "INDUSTRIALS",
+        "labelAr": null,
+        "pct": 8.93
+      },
+      {
+        "labelEn": "INFORMATION TECHNOLOGY",
+        "labelAr": null,
+        "pct": 5.19
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 228120000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2026-01-19_16-35-15_En.pdf"
+}

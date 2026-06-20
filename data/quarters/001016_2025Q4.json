@@ -1,0 +1,123 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -8.45,
+  "ytdPct": -6.81,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1589,
+  "navPerUnit": 16.89,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 28.6
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 2.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 33.5
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الإتصالات",
+        "pct": 13.2
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 21.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 681770929.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-01-14_18-10-39_Ar.pdf"
+}

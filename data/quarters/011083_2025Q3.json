@@ -1,0 +1,112 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": -1.83,
+  "ytdPct": -8.34,
+  "oneYearPct": -8.27,
+  "threeYearPct": 17.1,
+  "sinceInceptionPct": 11.22,
+  "navPerUnit": 6.21,
+  "holdings": [
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 8.71
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 6.94
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "weightPct": 6.09
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 4.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 33.06
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 14.2
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 12.72
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الخام",
+        "pct": 9.83
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 8.95
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.94
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.77
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4.5
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1311390000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-10-15_08-56-13_Ar.pdf"
+}

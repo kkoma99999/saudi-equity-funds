@@ -1,0 +1,128 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-06",
+  "returnPct": 0.73,
+  "ytdPct": 0.73,
+  "oneYearPct": -15.58,
+  "threeYearPct": 60.66,
+  "sinceInceptionPct": 275.54,
+  "navPerUnit": 375.5407,
+  "holdings": [
+    {
+      "nameEn": "Aramco",
+      "weightPct": 14.1
+    },
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 13.7
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Sipchem",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "BSFR",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.88
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.12
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 42.75
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 14.41
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 13.59
+      },
+      {
+        "labelEn": "Consumer",
+        "labelAr": "المستهلك",
+        "pct": 6.59
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 5.58
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 4.72
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.88
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 2.86
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": "العقارات وصناديق الاستثمار العقاري",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.12
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 863010871.52,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2023-04-06_12-51-15_Ar.pdf"
+}

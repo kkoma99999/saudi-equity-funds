@@ -1,0 +1,108 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 3.04,
+  "ytdPct": -3.78,
+  "oneYearPct": -4.96,
+  "threeYearPct": 66.03,
+  "sinceInceptionPct": 81.05,
+  "navPerUnit": 18.105,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.4
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "nameAr": "صندوق الراجحي للعوائد",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "The National Shipping Co.",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "QNB-KSA_MURABAHA",
+      "nameAr": "QNB-KSA_MURABAHA",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "National Gas and...",
+      "nameAr": "National Gas and...",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "The Company for...",
+      "nameAr": "The Company for...",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Al-Rajhi Company for...",
+      "nameAr": "Al-Rajhi Company for...",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 7
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 97
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 1
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 3306153250.91,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_17-02-39_Ar.pdf"
+}

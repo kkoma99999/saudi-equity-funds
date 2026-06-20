@@ -1,0 +1,189 @@
+{
+  "listingCode": "006013",
+  "internalId": "324",
+  "inceptionDate": "1997-11-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.67,
+  "ytdPct": -15.96,
+  "oneYearPct": -15.96,
+  "threeYearPct": 27.8,
+  "sinceInceptionPct": 2309.04,
+  "navPerUnit": 157.759,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.97
+    },
+    {
+      "nameEn": "SAUDI RE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "BUPA ARABIA",
+      "nameAr": "بوبا العربية",
+      "weightPct": 2.96
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.87
+      },
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 97.13
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.54
+      },
+      {
+        "labelEn": "Non-Life Insurance",
+        "labelAr": null,
+        "pct": 8.68
+      },
+      {
+        "labelEn": "Software & Computer Services",
+        "labelAr": null,
+        "pct": 7.19
+      },
+      {
+        "labelEn": "General Retailers",
+        "labelAr": null,
+        "pct": 8.95
+      },
+      {
+        "labelEn": "Mobile Telecommunications",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 4.38
+      },
+      {
+        "labelEn": "Travel & Leisure",
+        "labelAr": null,
+        "pct": 7.43
+      },
+      {
+        "labelEn": "Fixed Line Telecommunications",
+        "labelAr": null,
+        "pct": 3.66
+      },
+      {
+        "labelEn": "Life Insurance",
+        "labelAr": null,
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Construction & Materials",
+        "labelAr": null,
+        "pct": 5.89
+      },
+      {
+        "labelEn": "Industrial Transportation",
+        "labelAr": null,
+        "pct": 2.44
+      },
+      {
+        "labelEn": "Food Producers",
+        "labelAr": null,
+        "pct": 4.04
+      },
+      {
+        "labelEn": "Electronic & Electrical Equipment",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Chemicals",
+        "labelAr": null,
+        "pct": 2.34
+      },
+      {
+        "labelEn": "Pharmaceuticals & Biotech",
+        "labelAr": null,
+        "pct": 2.03
+      },
+      {
+        "labelEn": "Healthcare Equipment & Services",
+        "labelAr": null,
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Real Estate & Investment Services",
+        "labelAr": null,
+        "pct": 2.04
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.87
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.13
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.87
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 142600000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2026-01-14_12-15-16_En.pdf"
+}

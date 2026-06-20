@@ -1,0 +1,117 @@
+{
+  "listingCode": "139001",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-10",
+  "returnPct": -0.41,
+  "ytdPct": 6.86,
+  "oneYearPct": 19.28,
+  "threeYearPct": 11.16,
+  "sinceInceptionPct": 11.73,
+  "navPerUnit": 29.47,
+  "holdings": [
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 10.07
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.83
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 8.32
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommu",
+      "nameAr": null,
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "Bupa Arabia For Cooperative",
+      "nameAr": null,
+      "weightPct": 4.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 22.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 19.98
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 12.69
+      },
+      {
+        "labelEn": "Food, Beverage and Tobacco",
+        "labelAr": null,
+        "pct": 10.07
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.43
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.14
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Health Care Equip & Services",
+        "labelAr": null,
+        "pct": 3.27
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 36000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2024-10-10_08-42-45_En.pdf"
+}

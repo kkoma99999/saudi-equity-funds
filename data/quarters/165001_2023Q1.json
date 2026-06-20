@@ -1,0 +1,112 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-18",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-11",
+  "returnPct": 0.55,
+  "ytdPct": 0.55,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.055,
+  "holdings": [
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS (سابك للمغذيات الزراعية)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi (مصرف الراجحي)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC (سابك)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM (سبكيم)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "NAQE (نقي)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Seif Gallery (السيف غاليري)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AMAK (اماك)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jouf Cement (اسمنت الجوف)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Ceramics (الخزف السعودي)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma (مصرف الانماء)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials (المواد الاساسية)",
+        "labelAr": null,
+        "pct": 41
+      },
+      {
+        "labelEn": "Banks (البنوك)",
+        "labelAr": null,
+        "pct": 26
+      },
+      {
+        "labelEn": "Food & Beverages (انتاج الأغذية)",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Capital Goods (السلع الرأس مالية)",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Retailing (تجزئة السلع الكمالية)",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Telecommunication Services (الاتصالات)",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Energy (الطاقة)",
+        "labelAr": null,
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5057554.35,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2023-04-11_15-00-11_En.pdf"
+}

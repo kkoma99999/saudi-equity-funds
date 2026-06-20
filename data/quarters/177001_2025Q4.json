@@ -1,0 +1,149 @@
+{
+  "listingCode": "177001",
+  "internalId": "7066",
+  "inceptionDate": "2025-04-29",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-11",
+  "returnPct": -7.88,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.0024,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.23
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.48
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "National Medical Care Co",
+      "nameAr": null,
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "Saudi National Shipping Co (Bahri)",
+      "nameAr": null,
+      "weightPct": 3.83
+    },
+    {
+      "nameEn": "Al Mouwasat Medical Services",
+      "nameAr": "المواساة للخدمات الطبية",
+      "weightPct": 3.31
+    },
+    {
+      "nameEn": "Mahara Human Resources",
+      "nameAr": "مهارة",
+      "weightPct": 3.29
+    },
+    {
+      "nameEn": "United International Transportation (Budget Saudi)",
+      "nameAr": "المتحدة الدولية للمواصلات (بدجت السعودية)",
+      "weightPct": 3.28
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 3.02
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 96
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 34
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 20
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 71648061,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/7066_5_2026-01-11_20-49-45_En.pdf"
+}

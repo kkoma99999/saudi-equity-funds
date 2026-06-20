@@ -1,0 +1,93 @@
+{
+  "listingCode": "012002",
+  "internalId": "351",
+  "inceptionDate": "1992-08-05",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 13.48,
+  "ytdPct": 31.75,
+  "oneYearPct": 31.75,
+  "threeYearPct": 101.2,
+  "sinceInceptionPct": 1081.7897,
+  "navPerUnit": 1181.7897,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.92
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة د. سليمان الحبيب",
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "العربية للحفر",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services Co.",
+      "nameAr": "سال اللوجستية",
+      "weightPct": 3.68
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 962840193.77,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-01-15_13-02-25_Ar.pdf"
+}

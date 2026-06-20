@@ -1,0 +1,148 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": -4.46,
+  "ytdPct": -4.46,
+  "oneYearPct": -5.31,
+  "threeYearPct": -2.12,
+  "sinceInceptionPct": 111.49,
+  "navPerUnit": 18.3483,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 12
+    },
+    {
+      "nameEn": "National Industrialization Co.",
+      "nameAr": null,
+      "weightPct": 11.9
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.7
+    },
+    {
+      "nameEn": "Arriyadh Development Co.",
+      "nameAr": null,
+      "weightPct": 2.5
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 2.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 16
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 15
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 61721927.31,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2025-04-15_14-19-09_En.pdf"
+}

@@ -1,0 +1,93 @@
+{
+  "listingCode": "167004",
+  "internalId": "3923",
+  "inceptionDate": "2025-01-28",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 0.79,
+  "ytdPct": 0.79,
+  "oneYearPct": -8.83,
+  "threeYearPct": null,
+  "sinceInceptionPct": -11.61,
+  "navPerUnit": 8.839064,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.37
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 7.74
+    },
+    {
+      "nameEn": "SIRA",
+      "nameAr": "سيرا",
+      "weightPct": 7.08
+    },
+    {
+      "nameEn": "Advanced Petrochemical",
+      "nameAr": "المتقدمة",
+      "weightPct": 6.38
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.01
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Al-Drees Petroleum",
+      "nameAr": "الدريس",
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "Zamil Industrial Investment",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 95.48
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 4.52
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 181181061.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3923_5_2026-04-14_17-16-54_Ar.pdf"
+}

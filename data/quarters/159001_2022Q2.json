@@ -1,0 +1,133 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-08-17",
+  "returnPct": -10.69,
+  "ytdPct": 10.81,
+  "oneYearPct": 18.71,
+  "threeYearPct": 103.07,
+  "sinceInceptionPct": 116.22,
+  "navPerUnit": 21.62164,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 17.82
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Bank Al Jazira",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "weightPct": 3.83
+    },
+    {
+      "nameEn": "Aldawaa Medical Services Co",
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 32.76
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 25.97
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلكين",
+        "pct": 7.17
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "معدات الرعاية الصحية والخدمات",
+        "pct": 6.83
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة الغذاء والسلع الأساسية",
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.74
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "التجزئة",
+        "pct": 4.76
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 3.12
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.93
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.48
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 2.23
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.21
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 157149973.79,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2022-08-17_16-33-30_Ar.pdf"
+}

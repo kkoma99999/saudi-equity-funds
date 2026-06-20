@@ -1,0 +1,93 @@
+{
+  "listingCode": "012002",
+  "internalId": "351",
+  "inceptionDate": "1992-08-05",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -11.39,
+  "ytdPct": 7.35,
+  "oneYearPct": 19.42,
+  "threeYearPct": 89.26,
+  "sinceInceptionPct": 837.0871,
+  "navPerUnit": 937.0871,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.61
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.32
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co. (Aramco)",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "Alujain Corporation",
+      "nameAr": "اللجين",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co. (Sipchem)",
+      "nameAr": "سبكيم العالمية",
+      "weightPct": 5.21
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 4.28
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 640719978.78,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2022-07-20_11-46-16_Ar.pdf"
+}

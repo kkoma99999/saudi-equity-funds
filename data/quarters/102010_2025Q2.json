@@ -1,0 +1,154 @@
+{
+  "listingCode": "102010",
+  "internalId": "347",
+  "inceptionDate": "2015-09-14",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-13",
+  "returnPct": -6.43,
+  "ytdPct": -5.78,
+  "oneYearPct": -5.44,
+  "threeYearPct": 13.92,
+  "sinceInceptionPct": null,
+  "navPerUnit": 19.5823,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.25
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.51
+    },
+    {
+      "nameEn": "Flynas Co.",
+      "nameAr": null,
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 7.32
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction Co.",
+      "nameAr": null,
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "Derayah Financial Co.",
+      "nameAr": null,
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Yamama Saudi Cement Company",
+      "nameAr": null,
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "Al Mawarid Manpower Co.",
+      "nameAr": null,
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "Al Hammadi Company For Development and Investment",
+      "nameAr": "الحمادي للتنمية والاستثمار",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co",
+      "nameAr": null,
+      "weightPct": 4.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.1
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 22.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 13.4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": null,
+        "pct": 6.3
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2704778.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2025-07-13_17-57-37_En.pdf"
+}

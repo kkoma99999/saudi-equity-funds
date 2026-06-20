@@ -1,0 +1,128 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 10.76,
+  "ytdPct": 10.76,
+  "oneYearPct": 42.01,
+  "threeYearPct": 95.46,
+  "sinceInceptionPct": 145.14,
+  "navPerUnit": 18.73,
+  "holdings": [
+    {
+      "nameEn": "Al Andalus Property",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Waqt al Liyaqa (Fit Time)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alef Education",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services",
+      "nameAr": "سال اللوجستية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi German Health",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Hafiza for Education",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Dawaa Medical",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 39
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2153904,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2024-04-21_10-07-44_En.pdf"
+}

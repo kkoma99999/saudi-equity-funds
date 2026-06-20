@@ -1,0 +1,82 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 8.43,
+  "ytdPct": 33.87,
+  "oneYearPct": 48.43,
+  "threeYearPct": 34.14,
+  "sinceInceptionPct": null,
+  "navPerUnit": 26.54,
+  "holdings": [
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 9.17
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "PIPES",
+      "nameAr": null,
+      "weightPct": 7.66
+    },
+    {
+      "nameEn": "DAR ALARKAN",
+      "nameAr": null,
+      "weightPct": 7.32
+    },
+    {
+      "nameEn": "Saudi Steel Pipe Co.",
+      "nameAr": null,
+      "weightPct": 6.52
+    },
+    {
+      "nameEn": "YAMAMAH STEEL",
+      "nameAr": null,
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "YAMAMAH CEMENT",
+      "nameAr": null,
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "MAKKAH CO.",
+      "nameAr": null,
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 4.81
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 32531833.41,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-10-14_11-19-15_En.pdf"
+}

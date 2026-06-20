@@ -1,0 +1,132 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-15",
+  "returnPct": -8.56,
+  "ytdPct": -8.86,
+  "oneYearPct": -8.86,
+  "threeYearPct": 42.43,
+  "sinceInceptionPct": null,
+  "navPerUnit": 336.5,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.52
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.79
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "Saudi Ground Services (SGS)",
+      "nameAr": null,
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Almasane Alkobra (AMAK)",
+      "nameAr": null,
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Solutions by stc",
+      "nameAr": "شركة حلول",
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Jabal Omar Development Co",
+      "nameAr": null,
+      "weightPct": 2.64
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 2.61
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.64
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10.13
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.35
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.84
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.33
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.24
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.29
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.22
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.95
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 143502447,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2026-01-15_10-26-38_En.pdf"
+}

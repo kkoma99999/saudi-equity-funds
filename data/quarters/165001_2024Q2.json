@@ -1,0 +1,137 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-02",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -4.38,
+  "ytdPct": -1,
+  "oneYearPct": -0.28,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.005,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ADVANCED",
+      "nameAr": "المتقدمة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAL",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 19.72
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 15.81
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 18.97
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 6.44
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 9.34
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.47
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 17.93
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.08
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 7.76
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 4.65
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 6307439.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2024-07-14_17-00-42_En.pdf"
+}

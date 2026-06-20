@@ -1,0 +1,88 @@
+{
+  "listingCode": "133010",
+  "internalId": "358",
+  "inceptionDate": "2025-06-05",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.51,
+  "ytdPct": -1.51,
+  "oneYearPct": -13.57,
+  "threeYearPct": null,
+  "sinceInceptionPct": -13.25,
+  "navPerUnit": 8.6748,
+  "holdings": [
+    {
+      "nameEn": "Azm Saudi for Telecommunications and IT",
+      "nameAr": "شركة عزم السعودية للاتصالات وتقنية المعلومات",
+      "weightPct": 8.49
+    },
+    {
+      "nameEn": "National Environment Recycling Co.",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 7.81
+    },
+    {
+      "nameEn": "Asas Makin for Development and Real Estate Investment",
+      "nameAr": "شركة أساس مكين للتطوير والاستثمار العقاري",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "Gas Arabian Services Co.",
+      "nameAr": "شركة جاز العربية للخدمات",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Miral",
+      "nameAr": "شركة ميرال للعيادات الطبية",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "Komel",
+      "nameAr": "شركة كومل",
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "Idarat",
+      "nameAr": "شركة إدارات للاتصالات وتقنية المعلومات",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "United Mining Industries",
+      "nameAr": "شركة المتحدة للصناعات التعدينية",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 3.18
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 48116079.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2026-04-14_17-04-36_Ar.pdf"
+}

@@ -1,0 +1,107 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": "2015-01-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 5.37,
+  "ytdPct": 15.85,
+  "oneYearPct": 16.28,
+  "threeYearPct": 28.47,
+  "sinceInceptionPct": 13.77,
+  "navPerUnit": 2.72,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 16.12
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMENT",
+      "weightPct": 7.54
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 5.79
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "MIDDLE EAST PAPER CO",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "ALMUNAJEM FOODS CO",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 4.15
+    },
+    {
+      "nameEn": "AL-DAWAA MEDICAL SERVICES CO",
+      "weightPct": 3.94
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 33.12
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 24.36
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 11.39
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 8.26
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.54
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 9.06
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 494230000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-10-13_18-22-29_Ar.pdf"
+}

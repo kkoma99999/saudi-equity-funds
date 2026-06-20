@@ -1,0 +1,143 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 3.51,
+  "ytdPct": 19.4,
+  "oneYearPct": 33.42,
+  "threeYearPct": 52.2,
+  "sinceInceptionPct": 291.46,
+  "navPerUnit": 3914.6,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "International Company for Water and Power Projects",
+      "nameAr": null,
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "Al Rajhi Co for Co-operative Insurance",
+      "nameAr": null,
+      "weightPct": 3.52
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunication Co",
+      "nameAr": null,
+      "weightPct": 2.98
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.89
+    },
+    {
+      "nameEn": "Arabian Centres Co.",
+      "nameAr": null,
+      "weightPct": 2.75
+    },
+    {
+      "nameEn": "Saudi Chemical Co",
+      "nameAr": null,
+      "weightPct": 2.65
+    },
+    {
+      "nameEn": "Saudi British Bank/The",
+      "nameAr": null,
+      "weightPct": 2.46
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 97.2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.2
+      },
+      {
+        "labelEn": "IPO",
+        "labelAr": null,
+        "pct": 2.6
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 20.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 27158684.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2024-10-14_17-14-10_En.pdf"
+}

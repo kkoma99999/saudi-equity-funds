@@ -1,0 +1,159 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -0.5,
+  "ytdPct": 15.17,
+  "oneYearPct": 10.33,
+  "threeYearPct": 32.69,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.4888,
+  "holdings": [
+    {
+      "nameEn": "cash",
+      "nameAr": "النقد",
+      "weightPct": 10.75
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies Co.",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 7.75
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.87
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "EQUIPMENT HOUSE",
+      "nameAr": null,
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "Saudia Dairy and Foodstuff Co",
+      "nameAr": null,
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 4.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 15.53
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 12.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 11.24
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.83
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 7.05
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.41
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5.23
+      },
+      {
+        "labelEn": "Industrial",
+        "labelAr": null,
+        "pct": 4.74
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.54
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.45
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 4.14
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 2.33
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 1.45
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 1.35
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2023-10-12_15-25-56_En.pdf"
+}

@@ -1,0 +1,184 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.88,
+  "ytdPct": -29.98,
+  "oneYearPct": -29.98,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 7.5055,
+  "holdings": [
+    {
+      "nameEn": "Local Murabaha 1",
+      "nameAr": null,
+      "weightPct": 9.83
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction Co.",
+      "nameAr": null,
+      "weightPct": 9.55
+    },
+    {
+      "nameEn": "Flynas Co.",
+      "nameAr": null,
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "Rasan Information Technology Co.",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Dar Al Majed Real Estate Co.",
+      "nameAr": null,
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "Alramz Real Estate Co.",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Sport Clubs Co.",
+      "nameAr": null,
+      "weightPct": 4.33
+    },
+    {
+      "nameEn": "United International Holding Co.",
+      "nameAr": null,
+      "weightPct": 3.39
+    },
+    {
+      "nameEn": "Al Masar Al Shamil Education Co.",
+      "nameAr": null,
+      "weightPct": 2.92
+    },
+    {
+      "nameEn": "Almoosa Health Co.",
+      "nameAr": null,
+      "weightPct": 2.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 80.61
+      },
+      {
+        "labelEn": "Local Murabaha 1",
+        "labelAr": null,
+        "pct": 9.86
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 9.54
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 23.99
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10.59
+      },
+      {
+        "labelEn": "Local Murabaha 1",
+        "labelAr": null,
+        "pct": 9.86
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 9.54
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.68
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.57
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.72
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.39
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3.39
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 2.98
+      },
+      {
+        "labelEn": "Other Assets",
+        "labelAr": null,
+        "pct": 1.96
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 1.84
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.47
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 0.89
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 0.63
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 50873240,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2026-01-14_09-40-25_En.pdf"
+}

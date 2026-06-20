@@ -1,0 +1,76 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-14",
+  "returnPct": 0.95,
+  "ytdPct": 0.95,
+  "oneYearPct": 8.35,
+  "threeYearPct": 70.58,
+  "sinceInceptionPct": null,
+  "navPerUnit": 49.5309,
+  "holdings": [
+    {
+      "nameEn": "Al Awwal Fund for Murabaha",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Taawuniya",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Hamadi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Nice One",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Seisco Centers",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "First Mills",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 19625308.51,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2025-04-14_14-06-58_En.pdf"
+}

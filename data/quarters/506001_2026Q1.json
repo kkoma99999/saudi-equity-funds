@@ -1,0 +1,164 @@
+{
+  "listingCode": "506001",
+  "internalId": "8467",
+  "inceptionDate": "2026-01-20",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-05-11",
+  "returnPct": -5.78,
+  "ytdPct": -5.78,
+  "oneYearPct": -3.92,
+  "threeYearPct": null,
+  "sinceInceptionPct": -3.92,
+  "navPerUnit": 96.0833,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.7
+    },
+    {
+      "nameEn": "TAM Murabaha and Savings Fund",
+      "nameAr": "صندوق تام للمرابحة والادخار",
+      "weightPct": 14.2
+    },
+    {
+      "nameEn": "MIS",
+      "nameAr": "ام آي اس",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "معادن",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "YANSAB",
+      "nameAr": "ينساب",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Al Marai",
+      "nameAr": "المراعي",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "AMAK",
+      "nameAr": "أماك",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93.2
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 4.67
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 23.15
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 20.41
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 14.25
+      },
+      {
+        "labelEn": "Technology Applications and Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 7.45
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7.43
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.53
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 5.65
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 4.67
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 2.62
+      },
+      {
+        "labelEn": "ETFs",
+        "labelAr": "صناديق المؤشرات المتداولة",
+        "pct": 2.13
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 2.04
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.59
+      },
+      {
+        "labelEn": "Sukuk",
+        "labelAr": "الصكوك",
+        "pct": 1.46
+      },
+      {
+        "labelEn": "Consumer Retail and Distribution",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 0.63
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 35259041,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/8467_5_2026-05-11_16-11-19_Ar.pdf"
+}

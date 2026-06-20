@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -0.44,
+  "ytdPct": 5.26,
+  "oneYearPct": 18.45,
+  "threeYearPct": 37.85,
+  "sinceInceptionPct": 22.02,
+  "navPerUnit": 1.2202,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 16.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Al-Tamween",
+      "nameAr": "التموين",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al-Habib Medical Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Nadec",
+      "nameAr": "نادك",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical",
+      "nameAr": "كيان",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Saudi Chemical Company",
+      "nameAr": "الكيميائية",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1067481279,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2024-07-14_17-05-36_Ar.pdf"
+}

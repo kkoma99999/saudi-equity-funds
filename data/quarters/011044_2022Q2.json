@@ -1,0 +1,122 @@
+{
+  "listingCode": "011044",
+  "internalId": "350",
+  "inceptionDate": "1998-06-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -12.09,
+  "ytdPct": 5.43,
+  "oneYearPct": 15.33,
+  "threeYearPct": 15.83,
+  "sinceInceptionPct": 12.09,
+  "navPerUnit": 15.61,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 19.24
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 8.44
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 7.99
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ACWA POWER CO",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "weightPct": 4.35
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS CO",
+      "weightPct": 3.35
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 39.12
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 22.13
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.65
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "نقد وما يعادله",
+        "pct": 5.28
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 4.97
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.74
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 2.82
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 2.75
+      },
+      {
+        "labelEn": "Equity Fund",
+        "labelAr": "Equity Fund",
+        "pct": 2.07
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1081190000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-07-20_22-53-44_Ar.pdf"
+}

@@ -1,0 +1,88 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -6.25,
+  "ytdPct": -2.86,
+  "oneYearPct": -5.51,
+  "threeYearPct": 28.76,
+  "sinceInceptionPct": 1660.2561,
+  "navPerUnit": 17.602561,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 27.75
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.19
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.76
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.79
+    },
+    {
+      "nameEn": "Mobily",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Al Marai",
+      "nameAr": "المراعي",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 3.39
+    },
+    {
+      "nameEn": "flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "HMG (Dr Sulaiman Al Habib)",
+      "nameAr": "الحبيب",
+      "weightPct": 3.26
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 762014635.94,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2025-07-14_13-24-35_Ar.pdf"
+}

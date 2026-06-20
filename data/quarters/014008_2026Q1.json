@@ -1,0 +1,88 @@
+{
+  "listingCode": "014008",
+  "internalId": "352",
+  "inceptionDate": "2012-06-03",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.93,
+  "ytdPct": 1.93,
+  "oneYearPct": -7.16,
+  "threeYearPct": 16.91,
+  "sinceInceptionPct": 103.04,
+  "navPerUnit": 2.0304,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.5
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Aldrees Petroleum",
+      "nameAr": "الدريس",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "SMC Healthcare",
+      "nameAr": "اس ام سي للرعاية الصحية",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Jadwa REIT",
+      "nameAr": "جنوى ريت",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Banban REIT",
+      "nameAr": "بنبان ريت",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 39185470,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2026-04-14_16-46-59_Ar.pdf"
+}

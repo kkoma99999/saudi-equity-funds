@@ -1,0 +1,98 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 7.65,
+  "ytdPct": 7.19,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.7192,
+  "holdings": [
+    {
+      "nameEn": "Local Murabaha 1",
+      "nameAr": null,
+      "weightPct": 18.34
+    },
+    {
+      "nameEn": "Local Murabaha 2",
+      "nameAr": null,
+      "weightPct": 16.5
+    },
+    {
+      "nameEn": "Albattal Factory for Chemical Industries Co",
+      "nameAr": null,
+      "weightPct": 13.52
+    },
+    {
+      "nameEn": "Sama Healthy Water Factory Co",
+      "nameAr": null,
+      "weightPct": 12.26
+    },
+    {
+      "nameEn": "Multi Business Group Co",
+      "nameAr": null,
+      "weightPct": 8.18
+    },
+    {
+      "nameEn": "Alfakhera for Mens Tailoring Co",
+      "nameAr": null,
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "Purity for Information Technology Co",
+      "nameAr": null,
+      "weightPct": 7.83
+    },
+    {
+      "nameEn": "Digital Research Company",
+      "nameAr": null,
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "United International Holding Co",
+      "nameAr": null,
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Mufeed Co",
+      "nameAr": null,
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 51.65
+      },
+      {
+        "labelEn": "Money Market (Murabaha)",
+        "labelAr": null,
+        "pct": 24.26
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 24.09
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 39160339.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2025-01-14_08-54-35_En.pdf"
+}

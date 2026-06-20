@@ -1,0 +1,117 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-19",
+  "returnPct": -9.74,
+  "ytdPct": -17.27,
+  "oneYearPct": -17.27,
+  "threeYearPct": 15.76,
+  "sinceInceptionPct": 10.4,
+  "navPerUnit": 5.6,
+  "holdings": [
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "FLYNAS CO SJSC",
+      "weightPct": 5.65
+    },
+    {
+      "nameEn": "SAUDI MANPOWER SOLUTIONS CO",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 4.31
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 33.68
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 11.01
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10.82
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 10.82
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7.71
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 7.37
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 5.31
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 4.49
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.49
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 4.31
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1157050000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-01-19_15-05-58_Ar.pdf"
+}

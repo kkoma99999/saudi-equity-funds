@@ -1,0 +1,72 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-21",
+  "returnPct": -5.4,
+  "ytdPct": 9.69,
+  "oneYearPct": 27.77,
+  "threeYearPct": null,
+  "sinceInceptionPct": 42.12,
+  "navPerUnit": 14.21238,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 9.54
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 8.73
+    },
+    {
+      "nameEn": "Arabian Internet & Communications",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Catrion Catering Holding Co",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 6.78
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "Middle East Paper Co",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Sasco",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 5.34
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 316617213.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2024-07-21_14-30-30_Ar.pdf"
+}

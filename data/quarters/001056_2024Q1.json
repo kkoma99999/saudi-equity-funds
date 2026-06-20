@@ -1,0 +1,88 @@
+{
+  "listingCode": "001056",
+  "internalId": "321",
+  "inceptionDate": "2021-11-14",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-05-15",
+  "returnPct": 9.95,
+  "ytdPct": 9.95,
+  "oneYearPct": 45.44,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.56,
+  "holdings": [
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 12
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "nameAr": null,
+      "weightPct": 11
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 11
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 11
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "ARABIAN DRILING",
+      "nameAr": null,
+      "weightPct": 9
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 317948469.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-05-15_11-30-31_En.pdf"
+}

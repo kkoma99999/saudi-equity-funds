@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -8.7,
+  "ytdPct": 11.84,
+  "oneYearPct": 16.67,
+  "threeYearPct": 76.19,
+  "sinceInceptionPct": 111.49,
+  "navPerUnit": 35.183617,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALHABIB",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Al Hammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "SABIC AGRI",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 3
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 28132802,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2022-07-20_14-06-58_En.pdf"
+}

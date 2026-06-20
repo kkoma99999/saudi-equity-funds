@@ -1,0 +1,133 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -1.4,
+  "ytdPct": 15.35,
+  "oneYearPct": 23.68,
+  "threeYearPct": 59.17,
+  "sinceInceptionPct": 278.17,
+  "navPerUnit": 3781.71,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 10.65
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.29
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunication Co",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 3.63
+    },
+    {
+      "nameEn": "Saudi British Bank/The",
+      "nameAr": null,
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "International Company for Water and Power Projects",
+      "nameAr": null,
+      "weightPct": 2.76
+    },
+    {
+      "nameEn": "Arabia Insurance Cooperative Co",
+      "nameAr": null,
+      "weightPct": 2.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 88.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 11.4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.3
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 5.8
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 14829185.77,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2024-07-14_14-57-28_En.pdf"
+}

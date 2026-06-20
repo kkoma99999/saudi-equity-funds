@@ -1,0 +1,159 @@
+{
+  "listingCode": "004003",
+  "internalId": "324",
+  "inceptionDate": "1995-07-22",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -6.41,
+  "ytdPct": -0.81,
+  "oneYearPct": -0.81,
+  "threeYearPct": 47.1,
+  "sinceInceptionPct": null,
+  "navPerUnit": 114.4,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank (ALRAJHI)",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.52
+    },
+    {
+      "nameEn": "Alinma Bank (ALINMA)",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.57
+    },
+    {
+      "nameEn": "Arabian Co for Technical Supplies (ALARABIA)",
+      "nameAr": "الشركة العربية للتجهيزات الفنية",
+      "weightPct": 6.02
+    },
+    {
+      "nameEn": "Alkhorayef Water & Power Tech (AWPT)",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Arabian Internet & Communications (SOLUTIONS)",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "Al Hammadi Holding (ALHAMMADI)",
+      "nameAr": "شركة الحمادي للتنمية والاستثمار",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Saudi Aramco (ARAMCO)",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "Theeb Rent a Car (THEEB)",
+      "nameAr": "شركة ذيب لتأجير السيارات",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "Retal Urban Development (RETAL)",
+      "nameAr": "شركة رتال للتطوير العمراني",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Mouwasat Medical Services (MOUWASAT)",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia (Equities)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.09
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 9.75
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.55
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.09
+      },
+      {
+        "labelEn": "Building & Construction",
+        "labelAr": null,
+        "pct": 6.02
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.27
+      },
+      {
+        "labelEn": "Transport Sector",
+        "labelAr": null,
+        "pct": 4.24
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 4.16
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.73
+      },
+      {
+        "labelEn": "Software and Services",
+        "labelAr": null,
+        "pct": 3.65
+      },
+      {
+        "labelEn": "Energy & Utilities Sector",
+        "labelAr": null,
+        "pct": 2.51
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.88
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 0.47
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 44713646.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-01-12_16-38-52_En.pdf"
+}

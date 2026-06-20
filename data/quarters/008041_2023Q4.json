@@ -1,0 +1,128 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 7.44,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.4458,
+  "holdings": [
+    {
+      "nameEn": "Sahara Petrochemical",
+      "nameAr": null,
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Al Rajhi REIT",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "United Electronics",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Cenomi Centers",
+      "nameAr": null,
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical",
+      "nameAr": null,
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 34.1
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 12.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 11.8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Real Estate Investment Trust",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 2.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 18157370.3,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-01-15_17-51-18_En.pdf"
+}

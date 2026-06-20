@@ -1,0 +1,133 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-18",
+  "returnPct": 4.79,
+  "ytdPct": 4.79,
+  "oneYearPct": 36.67,
+  "threeYearPct": 75.04,
+  "sinceInceptionPct": 207.01,
+  "navPerUnit": 30.7005,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.84
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co.",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 8.48
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Co.",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "Arab Internet & Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.08
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Adis Holding Co",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Al-Kharif Water and Energy Technology Co.",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.08
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 27.27
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 19.25
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 16.86
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 12.85
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 8.48
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.08
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 4.03
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 2.55
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "الإعلام",
+        "pct": 2.46
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 1.17
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 629566489.24,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2024-04-18_14-38-20_Ar.pdf"
+}

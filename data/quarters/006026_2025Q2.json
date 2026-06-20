@@ -1,0 +1,143 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": 1.89,
+  "ytdPct": -5.65,
+  "oneYearPct": -4.77,
+  "threeYearPct": 29.52,
+  "sinceInceptionPct": 54.69,
+  "navPerUnit": 15.4693,
+  "holdings": [
+    {
+      "nameEn": "Zamil Indust",
+      "nameAr": null,
+      "weightPct": 9.47
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 8.19
+    },
+    {
+      "nameEn": "Ades Holding Co",
+      "nameAr": null,
+      "weightPct": 7.79
+    },
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 7.74
+    },
+    {
+      "nameEn": "Chemical",
+      "nameAr": null,
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 6.22
+    },
+    {
+      "nameEn": "Arabian Pipes Co",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Almawarid",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "Saudi Cable",
+      "nameAr": "الكابلات السعودية",
+      "weightPct": 4.35
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 44.75
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.79
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 10.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.21
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10.23
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.63
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 95.96
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 2.05
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 52680000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-07-14_11-58-17_En.pdf"
+}

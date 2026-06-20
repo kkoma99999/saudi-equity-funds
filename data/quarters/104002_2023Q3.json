@@ -1,0 +1,71 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -0.37,
+  "ytdPct": 27.39,
+  "oneYearPct": 23.82,
+  "threeYearPct": 121.74,
+  "sinceInceptionPct": null,
+  "navPerUnit": 39.3103,
+  "holdings": [
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Khabeer Growth and Income REIT",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Sabkim",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Kharif",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Learning Academy",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4353031.29,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2023-10-12_16-23-06_En.pdf"
+}

@@ -1,0 +1,153 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 6.06,
+  "ytdPct": 6.06,
+  "oneYearPct": -3.89,
+  "threeYearPct": 32.64,
+  "sinceInceptionPct": 13.68,
+  "navPerUnit": 42.1939,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 16.2
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Al Khorayef",
+      "nameAr": "الخريف",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Al Hammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Al-Amar Real Estate",
+      "nameAr": "الآمار",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Theeb Automotive",
+      "nameAr": "ذيب",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Arabian Centres",
+      "nameAr": "العربية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "MARAFIQ",
+      "nameAr": "مرافق",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 25.45
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 9.49
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 9.81
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 9.09
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 9.31
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.97
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 4.97
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 4.27
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 3.81
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.53
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 2.51
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 87.3
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 3.21
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 340000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2023-04-13_18-03-44_Ar.pdf"
+}

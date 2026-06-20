@@ -1,0 +1,138 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 11.74,
+  "ytdPct": 28.28,
+  "oneYearPct": 28.28,
+  "threeYearPct": 79.47,
+  "sinceInceptionPct": 227.86,
+  "navPerUnit": 3278.55,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 11.91
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "Saudia Dairy & Foodstuff Co",
+      "nameAr": null,
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "Saudi Chemical Co",
+      "nameAr": null,
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "National Shipping Co of Saudi Arabia/The",
+      "nameAr": null,
+      "weightPct": 3.22
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Co",
+      "nameAr": null,
+      "weightPct": 2.91
+    },
+    {
+      "nameEn": "National Company for Learning and Education",
+      "nameAr": "الوطنية للتعليم",
+      "weightPct": 2.78
+    },
+    {
+      "nameEn": "National Medical Care Co",
+      "nameAr": null,
+      "weightPct": 2.48
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.2
+      },
+      {
+        "labelEn": "IPO",
+        "labelAr": null,
+        "pct": 3.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 17.7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 16.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.2
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 13373063.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2024-01-14_16-59-09_En.pdf"
+}

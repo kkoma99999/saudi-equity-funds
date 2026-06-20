@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -6.53,
+  "ytdPct": -3.77,
+  "oneYearPct": -3.77,
+  "threeYearPct": 37.78,
+  "sinceInceptionPct": -13.06,
+  "navPerUnit": 0.8694,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.09
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.59
+    },
+    {
+      "nameEn": "Tamween",
+      "nameAr": "التموين",
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 5.29
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "Mahara Human Resources",
+      "nameAr": "مهارة",
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "Madinah Cement",
+      "nameAr": "أسمنت المدينة",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Solutions by stc",
+      "nameAr": "سلوشنز",
+      "weightPct": 3.75
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 488866738,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2023-01-12_15-09-50_Ar.pdf"
+}

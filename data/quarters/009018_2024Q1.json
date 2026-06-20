@@ -1,0 +1,117 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 2.15,
+  "ytdPct": 2.15,
+  "oneYearPct": 18.96,
+  "threeYearPct": 16.63,
+  "sinceInceptionPct": 10.85,
+  "navPerUnit": 90.04,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 17.69
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 7.37
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.31
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 7.25
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "ADES HOLDING CO",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "weightPct": 3.87
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 33.57
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 21.37
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.95
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.9
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "نقد",
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 3.65
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 2.82
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 2.37
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 1.6
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3255820000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-04-21_19-29-48_Ar.pdf"
+}

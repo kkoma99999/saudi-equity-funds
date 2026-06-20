@@ -1,0 +1,77 @@
+{
+  "listingCode": "012064",
+  "internalId": "351",
+  "inceptionDate": "2024-02-29",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.64,
+  "ytdPct": 1.64,
+  "oneYearPct": 0.8,
+  "threeYearPct": 0,
+  "sinceInceptionPct": 1.03,
+  "navPerUnit": 1.0103,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 10.8
+    },
+    {
+      "nameEn": "BAJ Sukuk Tier 1 - JAZCOR 6.5 PERP",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "BAJ Sukuk Tier 1 - JAZCOR 3.95 PERP",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "RIYAD BANK TIER 1 SUKUK",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Cenomi Centers Sukuk - 2025",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "SAB AT1 Sukuk - 2025",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "BSF AT1 Sukuk - 2025",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "weightPct": 2.6
+    },
+    {
+      "nameEn": "Rawabi Holding Series 8 Sukuk",
+      "weightPct": 2.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 38958082.47,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_17-35-13_Ar.pdf"
+}

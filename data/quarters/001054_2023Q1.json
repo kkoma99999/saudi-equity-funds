@@ -1,0 +1,82 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 5.2,
+  "ytdPct": 5.2,
+  "oneYearPct": -17.56,
+  "threeYearPct": 55.59,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.9,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 14.36
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 13.63
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 12.13
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "SABIC AGRI",
+      "nameAr": null,
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "SAUDI INVESTMENT INDU. GROUP",
+      "nameAr": null,
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "nameAr": null,
+      "weightPct": 3.23
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 2.72
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 44021640.16,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-04-13_13-25-46_En.pdf"
+}

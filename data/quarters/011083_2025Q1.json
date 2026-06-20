@@ -1,0 +1,117 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -6.38,
+  "ytdPct": -6.38,
+  "oneYearPct": -9.47,
+  "threeYearPct": 17.4,
+  "sinceInceptionPct": 11.72,
+  "navPerUnit": 6.34,
+  "holdings": [
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "weightPct": 6.36
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "DR. SOLIMAN ABDUL KADER FAKE",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "ETIHAD ATHEEB TELECOMMUNICAT",
+      "weightPct": 4.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 25.53
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 12.41
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 10.19
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاختيارية",
+        "pct": 9.96
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 9.21
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 8.67
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الأساسية",
+        "pct": 8.18
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.59
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.46
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 4.8
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1360500000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-04-16_17-32-39_Ar.pdf"
+}

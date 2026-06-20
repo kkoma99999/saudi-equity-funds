@@ -1,0 +1,138 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-18",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 6.84,
+  "ytdPct": 6.84,
+  "oneYearPct": -7.81,
+  "threeYearPct": 32.03,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.76,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 17.53
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.91
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 7.61
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "POWER & WATER UTILITY CO FOR",
+      "nameAr": null,
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 3.95
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 94.93
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.07
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 35.44
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.81
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.44
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 9.08
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 8.64
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.07
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.16
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 2.13
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 0.28
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 91073429.71,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-04-13_17-44-40_En.pdf"
+}

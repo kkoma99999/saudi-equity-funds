@@ -1,0 +1,123 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 5.98,
+  "ytdPct": 5.98,
+  "oneYearPct": -4.74,
+  "threeYearPct": 129.04,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.4264,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies Company",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Mouwasat Medical Services Company",
+      "nameAr": "المواساة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial Services Co.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Etihad Etisalat Company",
+      "nameAr": "موبايلي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 39.55
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 18.28
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.2
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.01
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2.62
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 2.44
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0.61
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 300713926.44,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-04-13_16-11-11_En.pdf"
+}

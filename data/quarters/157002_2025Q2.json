@@ -1,0 +1,174 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -14.8,
+  "ytdPct": -14.72,
+  "oneYearPct": -8.59,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.1415,
+  "holdings": [
+    {
+      "nameEn": "Flynas Co.",
+      "nameAr": null,
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Alfakhera for Mens Tailoring Co.",
+      "nameAr": null,
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "Multi Business Group Co.",
+      "nameAr": null,
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "Sama Healthy Water Factory Co.",
+      "nameAr": null,
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction Co.",
+      "nameAr": null,
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Albattal Factory for Chemical Industries Co.",
+      "nameAr": null,
+      "weightPct": 3.71
+    },
+    {
+      "nameEn": "Specialized Medical Co.",
+      "nameAr": null,
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Shmoh Almadi Co.",
+      "nameAr": null,
+      "weightPct": 3.04
+    },
+    {
+      "nameEn": "Alshehili Company for Metal Industries",
+      "nameAr": null,
+      "weightPct": 2.94
+    },
+    {
+      "nameEn": "Service Equipment Co.",
+      "nameAr": null,
+      "weightPct": 2.75
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 65.52
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 32.56
+      },
+      {
+        "labelEn": "IPO Allocation",
+        "labelAr": null,
+        "pct": 1.92
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 33.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 16.05
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 8.97
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.08
+      },
+      {
+        "labelEn": "Health Care & Svc",
+        "labelAr": null,
+        "pct": 5.43
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 4.65
+      },
+      {
+        "labelEn": "Real Estate & Dev",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Commercial & Pro Ser",
+        "labelAr": null,
+        "pct": 4.17
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 2.95
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.63
+      },
+      {
+        "labelEn": "Banks and Financial",
+        "labelAr": null,
+        "pct": 2.58
+      },
+      {
+        "labelEn": "Div. Financials",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Media and Publishing",
+        "labelAr": null,
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Commercial & Pro Ser (other)",
+        "labelAr": null,
+        "pct": 1.38
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 39599544.13,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2025-07-14_15-27-39_En.pdf"
+}

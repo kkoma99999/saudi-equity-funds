@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": 1.07,
+  "ytdPct": 1.78,
+  "oneYearPct": 15.96,
+  "threeYearPct": 42.27,
+  "sinceInceptionPct": 157.83,
+  "navPerUnit": 25.7833,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALBI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ARCCI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZOUJAJ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APPC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MARAFIQ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SOLUTION AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 203912056.75,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2024-07-11_15-44-10_En.pdf"
+}

@@ -1,0 +1,163 @@
+{
+  "listingCode": "046786",
+  "internalId": "340",
+  "inceptionDate": "2009-01-06",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 16.63,
+  "ytdPct": 39.65,
+  "oneYearPct": 39.65,
+  "threeYearPct": 109.18,
+  "sinceInceptionPct": null,
+  "navPerUnit": 941.2082,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSPORT SERVICES CO.",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI AWWAL BANK",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MBC GROUP CO.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPORTATION CO.",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCHEMICAL CO.",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 11.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 0.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 73083805.4,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/340_5_2024-01-14_12-56-35_En.pdf"
+}

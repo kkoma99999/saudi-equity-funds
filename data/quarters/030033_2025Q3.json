@@ -1,0 +1,82 @@
+{
+  "listingCode": "030033",
+  "internalId": "356",
+  "inceptionDate": "2024-11-11",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 4.2,
+  "ytdPct": 2.72,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.34,
+  "navPerUnit": 103.3418,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 12.17
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.27
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL COMPANY",
+      "nameAr": null,
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.17
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 3.17
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.92
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "nameAr": "المراعي",
+      "weightPct": 2.85
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1448673180.22,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/356_5_2025-10-14_17-46-05_En.pdf"
+}

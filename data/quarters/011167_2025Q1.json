@@ -1,0 +1,137 @@
+{
+  "listingCode": "011167",
+  "internalId": "350",
+  "inceptionDate": "2024-12-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-17",
+  "returnPct": 1.84,
+  "ytdPct": 1.84,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1.94,
+  "navPerUnit": 1.02,
+  "holdings": [
+    {
+      "nameEn": "JAHEZ INTERNATIONAL CO",
+      "nameAr": null,
+      "weightPct": 10.76
+    },
+    {
+      "nameEn": "AME COMPANY FOR MEDICAL SUPP",
+      "nameAr": null,
+      "weightPct": 9.85
+    },
+    {
+      "nameEn": "RIYADH CEMENT CO",
+      "nameAr": null,
+      "weightPct": 8.28
+    },
+    {
+      "nameEn": "MOHAMMED HADI AL RASHEED AND",
+      "nameAr": null,
+      "weightPct": 6.25
+    },
+    {
+      "nameEn": "NATIONAL ENVIORNMENTAL RECYC",
+      "nameAr": null,
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "LEEJAM SPORTS CO JSC",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "LUMI RENTAL CO",
+      "nameAr": null,
+      "weightPct": 3.68
+    },
+    {
+      "nameEn": "FIRST AVENUE REAL ESTATE DEV",
+      "nameAr": null,
+      "weightPct": 3.49
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 20.46
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 14.54
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 14.48
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 12.89
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 7.61
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 6.36
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.61
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.64
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 1.89
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 191030000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-04-17_13-28-55_En.pdf"
+}

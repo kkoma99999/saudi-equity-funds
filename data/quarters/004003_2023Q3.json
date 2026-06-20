@@ -1,0 +1,189 @@
+{
+  "listingCode": "004003",
+  "internalId": "324",
+  "inceptionDate": "1995-07-22",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": 1.78,
+  "ytdPct": 26.08,
+  "oneYearPct": 18,
+  "threeYearPct": 21.7,
+  "sinceInceptionPct": 9.93,
+  "navPerUnit": 144.2296,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 8.06
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 6.83
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 6.45
+    },
+    {
+      "nameEn": "FITNESS TIME",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 6.35
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "AMERICANA",
+      "nameAr": "أمريكانا",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "ALHAMMADI",
+      "nameAr": "الحمادي",
+      "weightPct": 4.56
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia (Equities)",
+        "labelAr": null,
+        "pct": 93.61
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.88
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 16.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.35
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.26
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.42
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 2.37
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.56
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.45
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 17.42
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.73
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 6.32
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.06
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.83
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 11.21
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology & Life Sciences",
+        "labelAr": null,
+        "pct": 5.85
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.88
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 93.61
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.88
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 53880000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-10-12_14-14-36_En.pdf"
+}

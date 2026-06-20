@@ -1,0 +1,159 @@
+{
+  "listingCode": "004017",
+  "internalId": "324",
+  "inceptionDate": "2005-11-30",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -8.13,
+  "ytdPct": -4.01,
+  "oneYearPct": -4.01,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.2895,
+  "holdings": [
+    {
+      "nameEn": "UNKNOWN (garbled text in PDF)",
+      "nameAr": null,
+      "weightPct": 9.11
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 8.47
+    },
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 7.21
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": 6.54
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "AWI",
+      "nameAr": null,
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "RETAL",
+      "nameAr": "ريتال",
+      "weightPct": 3.88
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia equities (all assets in Saudi Arabia)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.64
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 9.34
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.79
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.95
+      },
+      {
+        "labelEn": "Building & Construction Sector",
+        "labelAr": null,
+        "pct": 4.62
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Transport Sector",
+        "labelAr": null,
+        "pct": 3.62
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.42
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.29
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 2.28
+      },
+      {
+        "labelEn": "Energy & Utilities Sector",
+        "labelAr": null,
+        "pct": 2.24
+      },
+      {
+        "labelEn": "Software and Services",
+        "labelAr": null,
+        "pct": 2.07
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.06
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.03
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 30540038.16,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-01-12_16-41-39_En.pdf"
+}

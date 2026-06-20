@@ -1,0 +1,133 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-11",
+  "returnPct": -0.24,
+  "ytdPct": 16.17,
+  "oneYearPct": 10.74,
+  "threeYearPct": 72.22,
+  "sinceInceptionPct": 148.17,
+  "navPerUnit": 24.8169,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.48
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 8.13
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 6.08
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "Sira Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 31.72
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 21.77
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.99
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "خدمة الاتصالات",
+        "pct": 9.12
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 7.48
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "الإعلام",
+        "pct": 3.96
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 3.85
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.85
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 519296289.73,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2023-10-11_14-30-38_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "030032",
+  "internalId": "356",
+  "inceptionDate": "2024-11-11",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 4.2,
+  "ytdPct": 2.72,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.34,
+  "navPerUnit": 103.3418,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.17
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 6.27
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.17
+    },
+    {
+      "nameEn": "Bahri",
+      "nameAr": "الشركة الوطنية السعودية لنقل البحري",
+      "weightPct": 3.17
+    },
+    {
+      "nameEn": "Mobily",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 2.92
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "شركة المراعي",
+      "weightPct": 2.85
+    },
+    {
+      "nameEn": "Sira Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1155216678.51,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-10-14_17-45-00_Ar.pdf"
+}

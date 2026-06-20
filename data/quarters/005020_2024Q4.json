@@ -1,0 +1,148 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -3.01,
+  "ytdPct": 5.41,
+  "oneYearPct": 5.41,
+  "threeYearPct": 46.04,
+  "sinceInceptionPct": 208.82,
+  "navPerUnit": 30.7157,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.41
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 8.83
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 7.37
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Mobile Telecommunications Co. Saudi Arabia (Zain KSA)",
+      "nameAr": "شركة إتحاد الاتصالات",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co (Ma'aden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "Sira Holding Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 3.42
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets",
+      "nameAr": "شركة أسواق عبدالله العثيم",
+      "weightPct": 3.24
+    },
+    {
+      "nameEn": "Arab Internet & Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3.24
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 24.23
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 16.52
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 15.97
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Discretionary",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 8.83
+      },
+      {
+        "labelEn": "Retailing & Distribution of Consumer Staples",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 5.37
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 5.13
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "خدمات الإتصالات",
+        "pct": 4.41
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 3.75
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 3.42
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 2.69
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 2.04
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 882360720.12,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2025-01-14_13-28-34_Ar.pdf"
+}

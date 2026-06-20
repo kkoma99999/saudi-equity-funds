@@ -1,0 +1,127 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-22",
+  "returnPct": 0.27,
+  "ytdPct": -2.96,
+  "oneYearPct": -2.34,
+  "threeYearPct": -4.21,
+  "sinceInceptionPct": null,
+  "navPerUnit": 28.6353,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "DR SULIMAN AL HABIB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Tadawul Group",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Telecom",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MARAFIQ",
+      "nameAr": "مرافق",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyad Cement",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 31.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 17.3
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "F&B",
+        "labelAr": null,
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.5
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 21505965.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2025-10-22_12-26-28_En.pdf"
+}

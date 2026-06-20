@@ -1,0 +1,72 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 4.68,
+  "ytdPct": 4.68,
+  "oneYearPct": 24.88,
+  "threeYearPct": 61.74,
+  "sinceInceptionPct": 173.862,
+  "navPerUnit": 27.3862,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 12.3
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 475163190.04,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-07-14_09-06-05_Ar.pdf"
+}

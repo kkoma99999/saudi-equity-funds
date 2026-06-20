@@ -1,0 +1,158 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-16",
+  "returnPct": -3.65,
+  "ytdPct": -0.09,
+  "oneYearPct": -0.02,
+  "threeYearPct": 41.36,
+  "sinceInceptionPct": null,
+  "navPerUnit": 22.2835,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.99
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 9.92
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.99
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.53
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 7.16
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 6.27
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING",
+      "nameAr": null,
+      "weightPct": 3.38
+    },
+    {
+      "nameEn": "AVALON PHARMA",
+      "nameAr": "أقالون فارما",
+      "weightPct": 3.24
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.91
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 12.36
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 11.69
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 7.16
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 6.3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.57
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.34
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.91
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.95
+      },
+      {
+        "labelEn": "REITS",
+        "labelAr": null,
+        "pct": 1.63
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 0.17
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.02
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 201660405.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-07-16_13-02-37_En.pdf"
+}

@@ -1,0 +1,138 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-12",
+  "returnPct": 4.57,
+  "ytdPct": 4.57,
+  "oneYearPct": -11.28,
+  "threeYearPct": 100.53,
+  "sinceInceptionPct": 167.27,
+  "navPerUnit": 2672.68,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 11.24
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer Co",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Luberef",
+      "nameAr": "لوبريف",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 3.43
+    },
+    {
+      "nameEn": "Saudia Dairy & Foodstuff Co",
+      "nameAr": null,
+      "weightPct": 3.17
+    },
+    {
+      "nameEn": "International Company for Water and Power Projects",
+      "nameAr": null,
+      "weightPct": 3.12
+    },
+    {
+      "nameEn": "Saudi British Bank/The",
+      "nameAr": null,
+      "weightPct": 2.83
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 97.2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 17.62
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.17
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.28
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9.08
+      },
+      {
+        "labelEn": "Food, Beverage",
+        "labelAr": null,
+        "pct": 8.21
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.55
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.33
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.43
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.73
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 3.68
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 13306221.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2023-04-12_15-57-12_En.pdf"
+}

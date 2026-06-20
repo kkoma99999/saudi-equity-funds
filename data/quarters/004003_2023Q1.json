@@ -1,0 +1,174 @@
+{
+  "listingCode": "004003",
+  "internalId": "324",
+  "inceptionDate": "1995-07-22",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 6.33,
+  "ytdPct": 6.33,
+  "oneYearPct": -12.32,
+  "threeYearPct": 24.2,
+  "sinceInceptionPct": 9.44,
+  "navPerUnit": 121.635,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALHAMMADI",
+      "nameAr": "الحمادي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": null
+    },
+    {
+      "nameEn": "RETAL",
+      "nameAr": "ريتال",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia (Equities)",
+        "labelAr": null,
+        "pct": 86.58
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 3.53
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 9.89
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.07
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.26
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.07
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.62
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.94
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 5.98
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.88
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.92
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.82
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 9.89
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 86.58
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": null,
+        "pct": 3.53
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 9.89
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 47000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-04-13_18-06-42_En.pdf"
+}

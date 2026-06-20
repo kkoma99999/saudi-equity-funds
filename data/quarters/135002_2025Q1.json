@@ -1,0 +1,92 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-03-31",
+  "returnPct": -0.08,
+  "ytdPct": -0.08,
+  "oneYearPct": -6.2,
+  "threeYearPct": 3.25,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.05,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 15.7
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 12.69
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 8.95
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 8.57
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.38
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 15.7
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.76
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.19
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.38
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.57
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.69
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.4
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4216275,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2025-06-12_12-56-08_En.pdf"
+}

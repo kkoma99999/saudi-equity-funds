@@ -1,0 +1,89 @@
+{
+  "listingCode": "004004",
+  "internalId": "324",
+  "inceptionDate": "1999-12-29",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -8.84,
+  "ytdPct": 11.72,
+  "oneYearPct": 26.84,
+  "threeYearPct": 42.04,
+  "sinceInceptionPct": null,
+  "navPerUnit": 75.9765,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.62
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 17.9
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 10.15
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.55
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 8.31
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 7.47
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 6.68
+    },
+    {
+      "nameEn": "Amlak",
+      "nameAr": "أملاك",
+      "weightPct": 5.24
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks (Saudi Arabia)",
+        "labelAr": "قطاع البنوك بالمملكة العربية السعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks (Saudi Arabia)",
+        "labelAr": "قطاع البنوك بالمملكة العربية السعودية",
+        "pct": 100
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 42645330,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-07-20_19-44-18_En.pdf"
+}

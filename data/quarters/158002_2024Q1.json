@@ -1,0 +1,82 @@
+{
+  "listingCode": "158002",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 0.7,
+  "ytdPct": 0.7,
+  "oneYearPct": 25.9,
+  "threeYearPct": 54.68,
+  "sinceInceptionPct": 155.1,
+  "navPerUnit": 25.51,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SEERA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "NADEC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALBI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APPC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALARABIA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUDGET AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZOUJAJ AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 204784614.24,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2024-04-21_13-02-34_En.pdf"
+}

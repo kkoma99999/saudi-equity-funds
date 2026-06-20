@@ -1,0 +1,25 @@
+{
+  "listingCode": "012066",
+  "internalId": "351",
+  "inceptionDate": "2024-09-08",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-22",
+  "returnPct": 0,
+  "ytdPct": 0,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1.112,
+  "navPerUnit": 10.1112,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 589213345.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-22_14-04-43_Ar.pdf"
+}

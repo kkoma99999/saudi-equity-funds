@@ -1,0 +1,92 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 2.39,
+  "ytdPct": -1.53,
+  "oneYearPct": 6.97,
+  "threeYearPct": 13.02,
+  "sinceInceptionPct": 10.3,
+  "navPerUnit": 2.45,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 10.33
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 7.38
+    },
+    {
+      "nameEn": "QATAR ALUMINUM MANUFACTURING",
+      "nameAr": null,
+      "weightPct": 5.78
+    },
+    {
+      "nameEn": "EMAAR DEVELOPMENT PJSC",
+      "nameAr": null,
+      "weightPct": 5.72
+    },
+    {
+      "nameEn": "DUBAI ISLAMIC BANK",
+      "nameAr": null,
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "SAVOLA",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "SUSTAINED INFRASTRUCTURE HOL",
+      "nameAr": null,
+      "weightPct": 4.91
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 81.61
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 12.45
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 5.94
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 185600000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-10-14_16-39-49_En.pdf"
+}

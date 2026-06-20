@@ -1,0 +1,97 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 4.39,
+  "ytdPct": 4.39,
+  "oneYearPct": 8.53,
+  "threeYearPct": 53.82,
+  "sinceInceptionPct": null,
+  "navPerUnit": 30.67,
+  "holdings": [
+    {
+      "nameEn": "Knowledge Net Co",
+      "nameAr": null,
+      "weightPct": 7.14
+    },
+    {
+      "nameEn": "Tam Development Co",
+      "nameAr": null,
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "The Power and Water Utility Co. for Jubail-Yanbu",
+      "nameAr": null,
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Riyadh Cement Co",
+      "nameAr": null,
+      "weightPct": 3.12
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials - Banks",
+        "labelAr": null,
+        "pct": 0.27
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.49
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 1.13
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.38
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.47
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.14
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.75
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 0.38
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 23031727,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-14-34_En.pdf"
+}

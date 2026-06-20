@@ -1,0 +1,144 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": 0.92,
+  "ytdPct": -1.35,
+  "oneYearPct": 3.24,
+  "threeYearPct": null,
+  "sinceInceptionPct": 46.72,
+  "navPerUnit": 14.67245,
+  "holdings": [
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 9.37
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 8.81
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "weightPct": 8.14
+    },
+    {
+      "nameEn": "ELM CO",
+      "weightPct": 7.06
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 6.99
+    },
+    {
+      "nameEn": "MIDDLE EAST HEALTHCARE CO",
+      "weightPct": 6.55
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 6.24
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "CATRION CATERING HOLDING CO",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "SASCO",
+      "weightPct": 4.99
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.93
+      },
+      {
+        "labelEn": "Cash & Cash Equivalent",
+        "labelAr": "نقد وما يعادله",
+        "pct": 0.07
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 17.61
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 15.2
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 15.02
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 9.37
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 9.17
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 8.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.24
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلكين",
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 5.25
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة",
+        "pct": 4.99
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 3.17
+      },
+      {
+        "labelEn": "Cash & Cash Equivalent",
+        "labelAr": "نقد وما يعادله",
+        "pct": 0.07
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 700478295.34,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-07-14_16-40-18_Ar.pdf"
+}

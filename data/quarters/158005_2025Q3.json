@@ -1,0 +1,133 @@
+{
+  "listingCode": "158005",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 2.5,
+  "ytdPct": 4.08,
+  "oneYearPct": 5.18,
+  "threeYearPct": 47.24,
+  "sinceInceptionPct": 203.82,
+  "navPerUnit": 28.1416,
+  "holdings": [
+    {
+      "nameEn": "Co for Cooperative Insurance (Tawuniya)",
+      "nameAr": "شركة التأمين للتأمين التعاوني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACWA Power Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Arabia Oil (Aramco)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Arabia Mining (Maaden)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "The National Commercial Bank (SNB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 51.21
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 15.62
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 7.73
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6.77
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.71
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.48
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 1.49
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.33
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.48
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 182171711.24,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-10-14_09-54-55_En.pdf"
+}

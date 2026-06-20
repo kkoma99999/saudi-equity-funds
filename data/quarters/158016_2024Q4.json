@@ -1,0 +1,82 @@
+{
+  "listingCode": "158016",
+  "internalId": "1061",
+  "inceptionDate": "2024-02-06",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -0.06,
+  "ytdPct": 3.66,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.66,
+  "navPerUnit": 10.3663067,
+  "holdings": [
+    {
+      "nameEn": "Leejam Sports Company (LEEJAM AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Company (MESC AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al-Hassan G.I. Shaker Company (SHAKER AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services (ALDREES AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Astra Industrial Group (ASTRA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Cement Company (ARCCI AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Banque Saudi Fransi (BJAZ AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Pipes Company (APCO AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Waha Petrochemical Company (AWPT AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance (BUPA AB)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 92618046.92,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-01-14_15-51-09_En.pdf"
+}

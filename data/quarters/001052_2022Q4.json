@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -3.8,
+  "ytdPct": 16.51,
+  "oneYearPct": 16.51,
+  "threeYearPct": 77.43,
+  "sinceInceptionPct": 119.79,
+  "navPerUnit": 36.647676,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALHABIB",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "TANMIAH",
+      "nameAr": null,
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 28267074,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-01-12_16-08-58_En.pdf"
+}

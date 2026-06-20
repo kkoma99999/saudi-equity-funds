@@ -1,0 +1,153 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-12",
+  "returnPct": 2.61,
+  "ytdPct": 5.97,
+  "oneYearPct": 5.4,
+  "threeYearPct": 68.92,
+  "sinceInceptionPct": 124.09,
+  "navPerUnit": 22.4092,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.91
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 7.58
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الإتصالات السعودية",
+      "weightPct": 7.26
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.21
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "نقد",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "Jarir Marketing Company",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 4.83
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group (SIIG)",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 4.13
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 4.04
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 28.38
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 19.26
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 16.04
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7.21
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تكنولوجيا المعلومات",
+        "pct": 3.31
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.17
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة العقارات وتطويرها",
+        "pct": 3.14
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 1.87
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 0
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 0
+      },
+      {
+        "labelEn": "Kuwait",
+        "labelAr": "الكويت",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 525259895.57,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2022-10-12_12-01-48_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-11",
+  "returnPct": -9.91,
+  "ytdPct": -6.38,
+  "oneYearPct": -6.38,
+  "threeYearPct": 52.97,
+  "sinceInceptionPct": 89.82,
+  "navPerUnit": 18.9815,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAFCO AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CHEMANOL AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EXTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZOUJAJ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALAMAR AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SOLUTION AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RETAL AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 126113206.97,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2023-01-11_17-37-27_En.pdf"
+}

@@ -1,0 +1,143 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-13",
+  "returnPct": 1.82,
+  "ytdPct": -0.97,
+  "oneYearPct": 7.97,
+  "threeYearPct": 6.29,
+  "sinceInceptionPct": 80.53,
+  "navPerUnit": 9.8539,
+  "holdings": [
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 7.48
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "AlKhorayef Water and Power",
+      "nameAr": null,
+      "weightPct": 3.71
+    },
+    {
+      "nameEn": "United Electronics Company",
+      "nameAr": null,
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 35.28
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 12.64
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 10.07
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.59
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.48
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 6.15
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.28
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.71
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.21
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 2.14
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.14
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 44814580.22,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2024-10-13_16-48-47_En.pdf"
+}

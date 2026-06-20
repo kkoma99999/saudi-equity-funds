@@ -1,0 +1,76 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-04",
+  "returnPct": -3.18,
+  "ytdPct": 9.24,
+  "oneYearPct": 13.49,
+  "threeYearPct": 37.61,
+  "sinceInceptionPct": null,
+  "navPerUnit": 48.06,
+  "holdings": [
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Theeb Rent a Car...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Arabian...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "East Pipes...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Hammadi...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Scientific and...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "International...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Leejam Sports Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Dallah...",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9863290,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2022-07-04_15-31-56_Ar.pdf"
+}

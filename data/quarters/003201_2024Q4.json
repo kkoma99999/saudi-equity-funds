@@ -1,0 +1,137 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-12",
+  "returnPct": 1.32,
+  "ytdPct": 11.89,
+  "oneYearPct": 11.89,
+  "threeYearPct": 54.67,
+  "sinceInceptionPct": null,
+  "navPerUnit": 369.21,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.14
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.42
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "Saudi Ground Services (SGS)",
+      "nameAr": null,
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "Fakeeh Care",
+      "nameAr": null,
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "CARE (Al Riyada for Healthcare)",
+      "nameAr": null,
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "Tawuniya (Co-op Insurance)",
+      "nameAr": null,
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.97
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 14.77
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.95
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.7
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 7.75
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.85
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.68
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.78
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.63
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 0.94
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 148923531,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2025-01-12_16-35-01_En.pdf"
+}

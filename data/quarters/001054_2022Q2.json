@@ -1,0 +1,82 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -16.15,
+  "ytdPct": -4.28,
+  "oneYearPct": 3.89,
+  "threeYearPct": 24.93,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.06776,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 14
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 12
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SABIC AGRI",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "SIIG",
+      "nameAr": null,
+      "weightPct": 3
+    },
+    {
+      "nameEn": "BJAZ",
+      "nameAr": null,
+      "weightPct": 3
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45669373,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2022-07-20_14-07-49_En.pdf"
+}

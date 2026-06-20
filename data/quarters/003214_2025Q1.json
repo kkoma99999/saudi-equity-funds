@@ -1,0 +1,147 @@
+{
+  "listingCode": "003214",
+  "internalId": "323",
+  "inceptionDate": "2021-11-15",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-13",
+  "returnPct": 2.54,
+  "ytdPct": 2.54,
+  "oneYearPct": 2.9,
+  "threeYearPct": 36.32,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.45,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.7
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 8.45
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 5.83
+    },
+    {
+      "nameEn": "SGS",
+      "nameAr": null,
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 3.61
+    },
+    {
+      "nameEn": "FAKEEH",
+      "nameAr": null,
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "AXA",
+      "nameAr": null,
+      "weightPct": 3.11
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 19.86
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.77
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.88
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.79
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.72
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.66
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.29
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.22
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.61
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.76
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.66
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 1.51
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.26
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 194317653,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2025-04-13_16-20-14_En.pdf"
+}

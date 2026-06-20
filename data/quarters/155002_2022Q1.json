@@ -1,0 +1,112 @@
+{
+  "listingCode": "155002",
+  "internalId": "366",
+  "inceptionDate": "2015-04-15",
+  "quarter": 1,
+  "year": 2022,
+  "asOf": "2022-03-31",
+  "returnPct": 5.05,
+  "ytdPct": 5.05,
+  "oneYearPct": 31.06,
+  "threeYearPct": 3.02,
+  "sinceInceptionPct": 10.69,
+  "navPerUnit": 11.0689,
+  "holdings": [
+    {
+      "nameEn": "Advanced Petrochemical Co (2330)",
+      "nameAr": null,
+      "weightPct": 11.56
+    },
+    {
+      "nameEn": "National Industries Group (2060)",
+      "nameAr": null,
+      "weightPct": 11.27
+    },
+    {
+      "nameEn": "Knowledge Economic City (4310)",
+      "nameAr": null,
+      "weightPct": 11.13
+    },
+    {
+      "nameEn": "Saudi Steel Pipes Co (1320)",
+      "nameAr": null,
+      "weightPct": 11.09
+    },
+    {
+      "nameEn": "Savola Group (2050)",
+      "nameAr": null,
+      "weightPct": 10.67
+    },
+    {
+      "nameEn": "Saudi Electricity Co (5110)",
+      "nameAr": null,
+      "weightPct": 9.31
+    },
+    {
+      "nameEn": "Al-Jouf Cement Co (3091)",
+      "nameAr": null,
+      "weightPct": 8.53
+    },
+    {
+      "nameEn": "Al-Babtain Power and Telecom (2320)",
+      "nameAr": null,
+      "weightPct": 8.26
+    },
+    {
+      "nameEn": "International Medical Co (9530)",
+      "nameAr": null,
+      "weightPct": 7.59
+    },
+    {
+      "nameEn": "Saudi Industrial Services Co (2190)",
+      "nameAr": null,
+      "weightPct": 7.48
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 42
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1247099.79,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/366_5_2022-08-28_13-01-42_Ar.pdf"
+}

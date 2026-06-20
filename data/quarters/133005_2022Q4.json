@@ -1,0 +1,79 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-09",
+  "returnPct": -3.64,
+  "ytdPct": 6.22,
+  "oneYearPct": 6.22,
+  "threeYearPct": null,
+  "sinceInceptionPct": 154.07,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Catrion / Saudi Airlines Catering",
+      "nameAr": "الشركة السعودية للخطوط للتموين",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "eXtra (United Electronics)",
+      "nameAr": "الشركة المتحدة للإلكترونيات",
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "National Gas & Industrialization",
+      "nameAr": "شركة الغاز",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 3.28
+    },
+    {
+      "nameEn": "Tawuniya (Cooperative Insurance)",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 3.24
+    },
+    {
+      "nameEn": "Middle East Paper Company (MEPCO)",
+      "nameAr": "شركة الشرق الأوسط لصناعة وإنتاج الورق",
+      "weightPct": 3.23
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 2.81
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.69
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 2.67
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2023-01-09_13-37-39_Ar.pdf"
+}

@@ -1,0 +1,71 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-10",
+  "returnPct": 2.6,
+  "ytdPct": 9.07,
+  "oneYearPct": 21.12,
+  "threeYearPct": 103.49,
+  "sinceInceptionPct": null,
+  "navPerUnit": 47.7197,
+  "holdings": [
+    {
+      "nameEn": "Al Awwal Murabaha Fund",
+      "nameAr": "استثمار في صندوق مرابحات الأول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Sabkim",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Seisco",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 11481484.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2024-10-10_15-19-26_En.pdf"
+}

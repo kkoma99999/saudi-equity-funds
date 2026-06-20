@@ -1,0 +1,133 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 11.72,
+  "ytdPct": 15.67,
+  "oneYearPct": 11.33,
+  "threeYearPct": 99.87,
+  "sinceInceptionPct": null,
+  "navPerUnit": 208.0978,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "Al Tayyar Travel Group",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial Services",
+      "nameAr": null,
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Najran Cement Company",
+      "nameAr": null,
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 2.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 187973022.65,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-07-13_18-20-59_En.pdf"
+}

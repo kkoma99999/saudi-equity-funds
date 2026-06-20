@@ -1,0 +1,163 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-16",
+  "returnPct": -7.22,
+  "ytdPct": -4.93,
+  "oneYearPct": -1.3,
+  "threeYearPct": 72.04,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.9581,
+  "holdings": [
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 14.32
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 9.03
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.09
+    },
+    {
+      "nameEn": "Arabian Contracting Services",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 5.21
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.05
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 3.57
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 3.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 16.79
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.93
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.54
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.29
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.59
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.91
+      },
+      {
+        "labelEn": "Pharma & Biotech",
+        "labelAr": null,
+        "pct": 5.21
+      },
+      {
+        "labelEn": "Finance",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.98
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3.61
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.68
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Household Products",
+        "labelAr": null,
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.86
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.04
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 327167165.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-07-16_13-05-16_En.pdf"
+}

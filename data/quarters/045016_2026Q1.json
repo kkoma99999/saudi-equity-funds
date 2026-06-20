@@ -1,0 +1,149 @@
+{
+  "listingCode": "045016",
+  "internalId": "362",
+  "inceptionDate": "2025-08-18",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 0.09,
+  "ytdPct": 0.09,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -6,
+  "navPerUnit": 0.94,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "الشركة التعاونية للتأمين",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Al Khraif Water & Energy Technology",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "شركة أكوا باور",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Bawan",
+      "nameAr": "شركة بوان",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Maharah Human Resources",
+      "nameAr": "شركة مهارة للموارد البشرية",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "United International Holding",
+      "nameAr": "الشركة المتحدة الدولية القابضة",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Etihad Telecom",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 5.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.6
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 3.4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 24.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 11.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 10.6
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 27442647.99,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/362_5_2026-04-14_17-32-19_Ar.pdf"
+}

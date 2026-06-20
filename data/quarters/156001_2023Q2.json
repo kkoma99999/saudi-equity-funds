@@ -1,0 +1,138 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 13.05,
+  "ytdPct": 18.22,
+  "oneYearPct": 12.86,
+  "threeYearPct": 99.13,
+  "sinceInceptionPct": 202.15,
+  "navPerUnit": 3021.5,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.95
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6.02
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "National Company for Learning and Education",
+      "nameAr": "الوطنية للتعليم",
+      "weightPct": 3.72
+    },
+    {
+      "nameEn": "Saudia Dairy & Foodstuff Co",
+      "nameAr": null,
+      "weightPct": 3.46
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer Co",
+      "nameAr": null,
+      "weightPct": 3.18
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 3.04
+    },
+    {
+      "nameEn": "Tanmiah Food Co.",
+      "nameAr": null,
+      "weightPct": 2.68
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 2.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 16.76
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10.92
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.58
+      },
+      {
+        "labelEn": "Food, Beverage",
+        "labelAr": null,
+        "pct": 7.83
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.84
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.71
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.24
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 5.97
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.03
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.99
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 14703350.33,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2023-07-13_12-37-06_En.pdf"
+}

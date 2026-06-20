@@ -1,0 +1,149 @@
+{
+  "listingCode": "177001",
+  "internalId": "7066",
+  "inceptionDate": "2025-04-29",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-09",
+  "returnPct": 3.65,
+  "ytdPct": 3.65,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -6.694,
+  "navPerUnit": 9.3306,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.38
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport Services",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "National Medical Care Company",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.73
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "مجموعة أسترا الصناعية",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Al Mouwasat Medical Services",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 3.41
+    },
+    {
+      "nameEn": "United International Transportation (Budget Saudi)",
+      "nameAr": "المتحدة الدولية للمواصلات (بدجت السعودية)",
+      "weightPct": 2.75
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 94
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد وما في حكمه",
+        "pct": 6
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 36
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 17
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما في حكمه",
+        "pct": 6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 1
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 75269771,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/7066_5_2026-04-09_18-54-14_Ar.pdf"
+}

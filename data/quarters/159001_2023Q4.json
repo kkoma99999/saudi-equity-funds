@@ -1,0 +1,72 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 17.17,
+  "ytdPct": 41.39,
+  "oneYearPct": 41.22,
+  "threeYearPct": 110.88,
+  "sinceInceptionPct": 194.34,
+  "navPerUnit": 29.4338,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 13.87
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "weightPct": 7.04
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Al Hammadi Co For Development and Investment",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Aldawaa Medical Services Co",
+      "weightPct": 3.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 369276906.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2024-01-14_20-28-53_Ar.pdf"
+}

@@ -1,0 +1,112 @@
+{
+  "listingCode": "139001",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.02,
+  "ytdPct": -7.7,
+  "oneYearPct": -7.7,
+  "threeYearPct": 6.94,
+  "sinceInceptionPct": 9.72,
+  "navPerUnit": 27.74,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.75
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 9.44
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.01
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.36
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "National Industrialization Co",
+      "nameAr": null,
+      "weightPct": 4.07
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 35.38
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.01
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.58
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.36
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.83
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 71100000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2026-01-14_09-34-57_En.pdf"
+}

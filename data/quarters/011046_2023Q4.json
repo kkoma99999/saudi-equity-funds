@@ -1,0 +1,112 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": "2015-01-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 13.72,
+  "ytdPct": 37.43,
+  "oneYearPct": 37.43,
+  "threeYearPct": 30.68,
+  "sinceInceptionPct": 14.97,
+  "navPerUnit": 3.51,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 13.15
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS CO",
+      "weightPct": 4.62
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 29.94
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 18.36
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 17.16
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.13
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 5.22
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 3.88
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 0.15
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 9.22
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 590140000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-01-14_15-33-24_Ar.pdf"
+}

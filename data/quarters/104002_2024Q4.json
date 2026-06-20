@@ -1,0 +1,76 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-09",
+  "returnPct": 2.82,
+  "ytdPct": 12.14,
+  "oneYearPct": 12.14,
+  "threeYearPct": 93.15,
+  "sinceInceptionPct": null,
+  "navPerUnit": 49.0658,
+  "holdings": [
+    {
+      "nameEn": "Al Awwal Murabaha Fund (SAR)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Seisco",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Taawuniya",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Sal",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Muhafaza",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 17821099.92,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2025-01-09_14-41-11_En.pdf"
+}

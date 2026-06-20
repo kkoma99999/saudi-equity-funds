@@ -1,0 +1,82 @@
+{
+  "listingCode": "133007",
+  "internalId": "358",
+  "inceptionDate": "2023-10-24",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 0.34,
+  "ytdPct": -3.12,
+  "oneYearPct": -3.31,
+  "threeYearPct": 0,
+  "sinceInceptionPct": 36.98,
+  "navPerUnit": 13.6983,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.86
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "Bank AlInma",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "East Pipes Integrated Company",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Fawaz Abdulaziz Alhokair",
+      "nameAr": "شركة فواز الحكير عبدالعزيز وشركاه",
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.52
+    },
+    {
+      "nameEn": "Medina Cement",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 3.41
+    },
+    {
+      "nameEn": "Catrion Group",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 3.11
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "شركة علم",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 600311796.83,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-10-14_16-30-52_Ar.pdf"
+}

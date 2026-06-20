@@ -1,0 +1,128 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 10.2,
+  "ytdPct": 10.2,
+  "oneYearPct": 9.26,
+  "threeYearPct": 16.89,
+  "sinceInceptionPct": 419.86,
+  "navPerUnit": 519.8636,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 19.1
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Derayah",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "MAADEN",
+      "weightPct": 2.4
+    },
+    {
+      "nameEn": "ALTAYYAR",
+      "weightPct": 2.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الماليات",
+        "pct": 52.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 11.9
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 10.2
+      },
+      {
+        "labelEn": "Comm. Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.8
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1205619967.83,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2025-04-16_11-40-55_Ar.pdf"
+}

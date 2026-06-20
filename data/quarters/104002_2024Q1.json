@@ -1,0 +1,71 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-15",
+  "returnPct": 4.48,
+  "ytdPct": 4.48,
+  "oneYearPct": 30.43,
+  "threeYearPct": 128.93,
+  "sinceInceptionPct": null,
+  "navPerUnit": 45.7132,
+  "holdings": [
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Sabkim",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Awwal Murabaha Fund",
+      "nameAr": "استثمار في صندوق مرابحات الأول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Jazira Bank",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 8679626.33,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2024-04-15_15-27-46_En.pdf"
+}

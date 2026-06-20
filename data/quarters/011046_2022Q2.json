@@ -1,0 +1,123 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": "2015-01-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -12.42,
+  "ytdPct": 9.95,
+  "oneYearPct": 24.02,
+  "threeYearPct": 27.55,
+  "sinceInceptionPct": 13.47,
+  "navPerUnit": 2.58,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 19.33
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "weightPct": 5.93
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 5.58
+    },
+    {
+      "nameEn": "MIDDLE EAST PAPER CO",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "ALMUNAJEM FOODS CO",
+      "weightPct": 4.34
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 95.25
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "نقد وما في حكمه",
+        "pct": 4.75
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 38.26
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 25.66
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 8.56
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 6.65
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.93
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "نقد وما في حكمه",
+        "pct": 4.75
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 3.72
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 3.37
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.11
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 489970000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-07-20_23-00-24_Ar.pdf"
+}

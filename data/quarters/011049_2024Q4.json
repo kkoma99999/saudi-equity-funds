@@ -1,0 +1,92 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 2.55,
+  "ytdPct": 1.53,
+  "oneYearPct": 1.53,
+  "threeYearPct": 12.69,
+  "sinceInceptionPct": 10.35,
+  "navPerUnit": 2.52,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.94
+    },
+    {
+      "nameEn": "EMAAR DEVELOPMENT PJSC",
+      "nameAr": null,
+      "weightPct": 6.04
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.21
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ADNOC LOGISTICS & SERVICES",
+      "nameAr": null,
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "SAVOLA",
+      "nameAr": null,
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 3.55
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 82.71
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 16.65
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 0.64
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 190990000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-01-14_18-15-02_En.pdf"
+}

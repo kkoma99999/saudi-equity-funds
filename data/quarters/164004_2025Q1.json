@@ -1,0 +1,158 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-02-05",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-21",
+  "returnPct": 2.78,
+  "ytdPct": 2.78,
+  "oneYearPct": -0.27,
+  "threeYearPct": null,
+  "sinceInceptionPct": 26.3,
+  "navPerUnit": 12.63,
+  "holdings": [
+    {
+      "nameEn": "Tadawul (Saudi Exchange)",
+      "nameAr": "تداول",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "East Pipes Integrated Company",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "معادن",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Walaa Cooperative Insurance",
+      "nameAr": "ولاء",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SAMSCO",
+      "nameAr": "سماسكو",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Masar",
+      "nameAr": "مسار",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport Services",
+      "nameAr": "اديس",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services",
+      "nameAr": "سال",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al-Habib Medical Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 23
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 7
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "ادارة و تطوير العقارات",
+        "pct": 7
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 6
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 5
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الصحة",
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3
+      },
+      {
+        "labelEn": "Technology & IT Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 3
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية",
+        "pct": 2
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 68241548,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3023_5_2026-05-04_11-01-02_Ar.pdf"
+}

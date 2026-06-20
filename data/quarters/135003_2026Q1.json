@@ -1,0 +1,76 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 0.32,
+  "ytdPct": 0.32,
+  "oneYearPct": -17.4,
+  "threeYearPct": -12.35,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.3899,
+  "holdings": [
+    {
+      "nameEn": "BMK Murabaha Fund",
+      "nameAr": null,
+      "weightPct": 23
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 22
+    },
+    {
+      "nameEn": "Riyadh Cement Co.",
+      "nameAr": "أسمنت الرياض",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Dr.Sulaiman Al Habib Medical Services Group",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Electricity Co.",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "The Power and Water Utility Co. for Jubail-Yanbu",
+      "nameAr": null,
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5930912.5123,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2026-04-14_12-47-02_Ar.pdf"
+}

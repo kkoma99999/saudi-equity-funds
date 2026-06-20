@@ -1,0 +1,8 @@
+# Only src/, public/, index.html and config are needed to build the SPA.
+# Everything below is large pipeline/working data not used by `vite build`.
+node_modules
+dist
+data
+scripts
+_ref
+*.log

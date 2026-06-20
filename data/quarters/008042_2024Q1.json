@@ -1,0 +1,143 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 18.29,
+  "ytdPct": 18.29,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.5429,
+  "holdings": [
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 9.18
+    },
+    {
+      "nameEn": "ARABIAN PIPES",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 9.14
+    },
+    {
+      "nameEn": "STC SOLUTIONS",
+      "nameAr": null,
+      "weightPct": 8.03
+    },
+    {
+      "nameEn": "SAUDI RESEARCH & MARKETING",
+      "nameAr": null,
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 7.46
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION",
+      "nameAr": null,
+      "weightPct": 7.16
+    },
+    {
+      "nameEn": "THEEB RENT ACAR",
+      "nameAr": null,
+      "weightPct": 6.55
+    },
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 6.09
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 16.61
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 16.27
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 15.74
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 13.36
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.77
+      },
+      {
+        "labelEn": "Media & Svc",
+        "labelAr": null,
+        "pct": 7.51
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.19
+      },
+      {
+        "labelEn": "Commercial & Professional",
+        "labelAr": null,
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.84
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.13
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.75
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.003
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 58169276.72,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-04-21_17-23-36_En.pdf"
+}

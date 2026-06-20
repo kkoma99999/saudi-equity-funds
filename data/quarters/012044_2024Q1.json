@@ -1,0 +1,138 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 7.8,
+  "ytdPct": 7.8,
+  "oneYearPct": 26.49,
+  "threeYearPct": 49.83,
+  "sinceInceptionPct": 84.4,
+  "navPerUnit": 19.271,
+  "holdings": [
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 10.9
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس",
+      "weightPct": 2.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Telecoms",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 18
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Petrochemicals",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 61656759.72,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2024-07-14_09-09-19_En.pdf"
+}

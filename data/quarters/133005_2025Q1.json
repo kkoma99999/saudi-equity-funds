@@ -1,0 +1,73 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -2.13,
+  "ytdPct": -2.13,
+  "oneYearPct": -2.73,
+  "threeYearPct": null,
+  "sinceInceptionPct": 334.34,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 5.92
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecom (GO Telecom)",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "Yamamah Cement Company",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Maaden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.48
+    },
+    {
+      "nameEn": "National Agricultural Development Company (NADEC)",
+      "nameAr": "الشركة الوطنية للتنمية الزراعية",
+      "weightPct": 3.48
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 3.39
+    },
+    {
+      "nameEn": "Al Jouf Agricultural Development Company",
+      "nameAr": "شركة الجوف الزراعية",
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-04-16_18-44-44_Ar.pdf"
+}

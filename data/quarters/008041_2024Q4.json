@@ -1,0 +1,153 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-13",
+  "returnPct": 0.85,
+  "ytdPct": 4.82,
+  "oneYearPct": 4.82,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.9491,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.85
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Emaar Development",
+      "nameAr": null,
+      "weightPct": 6.58
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "Almodawat Specialized Medical",
+      "nameAr": null,
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "Aramco Base Oil",
+      "nameAr": null,
+      "weightPct": 4.52
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.11
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 15.87
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.87
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10.56
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 10.18
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 10.11
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 7.59
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": null,
+        "pct": 3.44
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Pharma Biotech & Life Sciences",
+        "labelAr": null,
+        "pct": 2.79
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.14
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.03
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.61
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 93.42
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 6.58
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 18398983.44,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-01-13_19-32-08_En.pdf"
+}

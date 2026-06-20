@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 18.77,
+  "ytdPct": 30.77,
+  "oneYearPct": 36.23,
+  "threeYearPct": 142.67,
+  "sinceInceptionPct": 156.59,
+  "navPerUnit": 47.9,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.57
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 8.35
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "ALHAMMADI",
+      "nameAr": "الحمادي",
+      "weightPct": 6.93
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "JAMJOOM PHARM.",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "Riyadh Cables Group",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 4.54
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 16761374.29,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-07-12_17-13-40_En.pdf"
+}

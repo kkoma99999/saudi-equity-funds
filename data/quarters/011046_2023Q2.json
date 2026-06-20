@@ -1,0 +1,107 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": "2015-01-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-08-03",
+  "returnPct": 12.02,
+  "ytdPct": 21.89,
+  "oneYearPct": 20.69,
+  "threeYearPct": 30.83,
+  "sinceInceptionPct": 14.3,
+  "navPerUnit": 3.11,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 16.64
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 5.79
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 4.97
+    },
+    {
+      "nameEn": "AL-DAWAA MEDICAL SERVICES CO",
+      "weightPct": 4.63
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 29.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 16.43
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.86
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 11.69
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 8.29
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الكمالية",
+        "pct": 7.37
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الأساسية",
+        "pct": 4.63
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 6.42
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 503480000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-08-03_14-37-44_Ar.pdf"
+}

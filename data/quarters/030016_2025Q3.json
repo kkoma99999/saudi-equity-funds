@@ -1,0 +1,88 @@
+{
+  "listingCode": "030016",
+  "internalId": "356",
+  "inceptionDate": "2016-09-27",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 4.43,
+  "ytdPct": 1.34,
+  "oneYearPct": 2.04,
+  "threeYearPct": 59.65,
+  "sinceInceptionPct": 348.31,
+  "navPerUnit": 448.3077,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.63
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الإتصالات السعودية",
+      "weightPct": 6.28
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Company (Aramco)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 4.02
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد الإتصالات",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group (SIIG)",
+      "nameAr": "المجموعة السعودية للإستثمار الصناعي",
+      "weightPct": 3.19
+    },
+    {
+      "nameEn": "Catrion Catering Holding",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "شركة المراعي",
+      "weightPct": 2.81
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1775505344.34,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-10-14_17-29-58_Ar.pdf"
+}

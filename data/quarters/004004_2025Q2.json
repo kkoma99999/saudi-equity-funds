@@ -1,0 +1,109 @@
+{
+  "listingCode": "004004",
+  "internalId": "324",
+  "inceptionDate": "1999-12-28",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-13",
+  "returnPct": -5.71,
+  "ytdPct": 1.02,
+  "oneYearPct": 5.56,
+  "threeYearPct": -4.75,
+  "sinceInceptionPct": 621.85,
+  "navPerUnit": 72.3649,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.61
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 14.6
+    },
+    {
+      "nameEn": "THE SAUDI INVESTMENT BANK",
+      "nameAr": null,
+      "weightPct": 9.79
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9.53
+    },
+    {
+      "nameEn": "BANQUE SAUDI FRANSI",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 9.41
+    },
+    {
+      "nameEn": "ARAB NATIONAL BANK",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 8.87
+    },
+    {
+      "nameEn": "SAUDI AWWAL BANK",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 8.72
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 8.47
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 6.51
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 99.74
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.26
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 99.74
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.26
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.74
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.26
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 29240000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-07-13_22-03-48_En.pdf"
+}

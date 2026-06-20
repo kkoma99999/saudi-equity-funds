@@ -1,0 +1,174 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 0.77,
+  "ytdPct": 0.77,
+  "oneYearPct": -12.47,
+  "threeYearPct": 11.4,
+  "sinceInceptionPct": 304.67,
+  "navPerUnit": 4.05,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.39
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13.89
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "SMC Healthcare",
+      "nameAr": "اس ام سي للرعاية الصحية",
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 3.56
+    },
+    {
+      "nameEn": "Al Masaar",
+      "nameAr": "المسار الشامل",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.19
+    },
+    {
+      "nameEn": "Al-Nahdi Medical",
+      "nameAr": "النهدي",
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Al Maarakez",
+      "nameAr": "المراكز",
+      "weightPct": 2.99
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 90.81
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 9.19
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 17.58
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13.89
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 9.09
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.94
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 6.49
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.97
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.96
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.79
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة وتوزيع السلع",
+        "pct": 3.07
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 2.97
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Pharma",
+        "labelAr": "الأدوية",
+        "pct": 2.07
+      },
+      {
+        "labelEn": "Public Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.01
+      },
+      {
+        "labelEn": "Consumer Discretionary Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 1.95
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 16780000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-04-14_16-25-26_Ar.pdf"
+}

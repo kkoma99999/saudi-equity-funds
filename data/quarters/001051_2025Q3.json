@@ -1,0 +1,82 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -1.98,
+  "ytdPct": 0.74,
+  "oneYearPct": -0.59,
+  "threeYearPct": 57.87,
+  "sinceInceptionPct": null,
+  "navPerUnit": 26.38,
+  "holdings": [
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 10.18
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 9.79
+    },
+    {
+      "nameEn": "DAR ALARKAN",
+      "nameAr": null,
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 6.72
+    },
+    {
+      "nameEn": "YAMAMAH CEMENT",
+      "nameAr": null,
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 3.71
+    },
+    {
+      "nameEn": "MAKKAH CO.",
+      "nameAr": null,
+      "weightPct": 3.28
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 42305640.59,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-10-14_15-45-15_En.pdf"
+}

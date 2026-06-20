@@ -1,0 +1,72 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": -1.4,
+  "ytdPct": 9.68,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 9.68,
+  "navPerUnit": 10.96824,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 8.46
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "weightPct": 7.88
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "Al Hammadi Co For Development and Investment",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Al Moammar Information Systems Company",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co",
+      "weightPct": 5.88
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "National Industrialization Co",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "weightPct": 5.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 67929020.37,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2023-10-15_11-34-17_Ar.pdf"
+}

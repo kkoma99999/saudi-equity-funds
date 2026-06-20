@@ -1,0 +1,129 @@
+{
+  "internalId": "321",
+  "inceptionDate": "2000-12-31",
+  "riskLevel": null,
+  "performance": {
+    "latestQuarterReturnPct": 8.45,
+    "ytdPct": 8.45,
+    "oneYearPct": 0.13,
+    "threeYearPct": 30.33,
+    "sinceInceptionPct": 1074.38,
+    "asOfQuarter": 1,
+    "asOfYear": 2026
+  },
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 21.2
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.7
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تى سى",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعى",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 35.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 21.2
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 24.6
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الإتصالات",
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "أصول محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 894729344.78,
+    "currency": "SAR"
+  },
+  "source": {
+    "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-04-14_15-06-46_Ar.pdf",
+    "asOf": "2026-04-14",
+    "extractedBy": "claude-read",
+    "extractedAt": "2026-06-18T00:00:00.000Z"
+  }
+}

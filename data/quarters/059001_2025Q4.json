@@ -1,0 +1,127 @@
+{
+  "listingCode": "059001",
+  "internalId": "2142",
+  "inceptionDate": "2025-08-10",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.33,
+  "ytdPct": -6.14,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -6.14,
+  "navPerUnit": 9.3859,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 20
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Dr Sulaiman Al Habib Medical",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "CO for Cooperative Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "BUPA Arabia for Cooperative",
+      "nameAr": null,
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Healthcare Equipment & Services",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 54480000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/2142_5_2026-01-14_16-49-32_En.pdf"
+}

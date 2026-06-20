@@ -1,0 +1,148 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-15",
+  "returnPct": 2.71,
+  "ytdPct": 14.87,
+  "oneYearPct": 31.5,
+  "threeYearPct": 60.71,
+  "sinceInceptionPct": null,
+  "navPerUnit": 270.7093,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.38
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.42
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "Mouwasat Medical Services",
+      "nameAr": "المواساة",
+      "weightPct": 4.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 23.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.62
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9.99
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.18
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.11
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.13
+      },
+      {
+        "labelEn": "Pharma Biotech & Life Science",
+        "labelAr": null,
+        "pct": 5.66
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.24
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.55
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.25
+      },
+      {
+        "labelEn": "Consumer Goods",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2.36
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 160270128.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-10-15_10-06-41_En.pdf"
+}

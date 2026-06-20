@@ -1,0 +1,164 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.98,
+  "ytdPct": -1.98,
+  "oneYearPct": -23.6,
+  "threeYearPct": -1.21,
+  "sinceInceptionPct": 412.9,
+  "navPerUnit": 51.29,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 18.35
+    },
+    {
+      "nameEn": "Sahat Almajd Trading Co.",
+      "nameAr": null,
+      "weightPct": 14
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 11.27
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 10.34
+    },
+    {
+      "nameEn": "Derayah Financial Co.",
+      "nameAr": null,
+      "weightPct": 8.41
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 8.25
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 7.93
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 7.42
+    },
+    {
+      "nameEn": "Hedab Alkhaleeji Trading Co.",
+      "nameAr": null,
+      "weightPct": 6.04
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 12.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 12.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 10
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 9.2
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": "إدارة العقارات والتطوير",
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": "معدات الرعاية الصحية والخدمات",
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "الخدمات المالية المتنوعة",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "الإعلام",
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Consumer Service",
+        "labelAr": "خدمات المستهلكين",
+        "pct": 0.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "داخل المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 8888280,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/347_5_2026-04-14_18-05-35_Ar.pdf"
+}

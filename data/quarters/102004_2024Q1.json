@@ -1,0 +1,178 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 8.54,
+  "ytdPct": 8.54,
+  "oneYearPct": 32.11,
+  "threeYearPct": 79.77,
+  "sinceInceptionPct": null,
+  "navPerUnit": 68.0154,
+  "holdings": [
+    {
+      "nameEn": "Mutual Funds",
+      "nameAr": null,
+      "weightPct": 23.99
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 3.01
+    },
+    {
+      "nameEn": "Arabian Internet and...",
+      "nameAr": null,
+      "weightPct": 2.63
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 2.62
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 2.59
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 2.56
+    },
+    {
+      "nameEn": "Almunajjem Foods Co.",
+      "nameAr": null,
+      "weightPct": 2.54
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co.",
+      "nameAr": "العربية للخدمات الإنشائية",
+      "weightPct": 2.34
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial...",
+      "nameAr": null,
+      "weightPct": 2.25
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 2.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 23.5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Consumer Service",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5.6
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9397826,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2024-04-21_16-29-47_En.pdf"
+}

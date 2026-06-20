@@ -1,0 +1,138 @@
+{
+  "listingCode": "003219",
+  "internalId": "323",
+  "inceptionDate": "2024-11-24",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-13",
+  "returnPct": 1.33,
+  "ytdPct": 1.33,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.43,
+  "holdings": [
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 3.46
+    },
+    {
+      "nameEn": "Astra",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "EXTRA",
+      "nameAr": "إكسترا",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "Al-babtain",
+      "nameAr": "البابطين",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Maharah",
+      "nameAr": null,
+      "weightPct": 5.43
+    },
+    {
+      "nameEn": "SGS",
+      "nameAr": null,
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "ARDCO",
+      "nameAr": null,
+      "weightPct": 6.91
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 12.19
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 11.16
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.92
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.55
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.53
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 5.43
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.92
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.23
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.86
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.78
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 106792826,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2025-04-13_16-23-44_En.pdf"
+}

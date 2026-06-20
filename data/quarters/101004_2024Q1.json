@@ -1,0 +1,132 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 14.36,
+  "ytdPct": 14.36,
+  "oneYearPct": 43.91,
+  "threeYearPct": 87.05,
+  "sinceInceptionPct": null,
+  "navPerUnit": 2.1,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.95
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 6.88
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "SACO",
+      "nameAr": null,
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "CATERING",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 3.36
+    },
+    {
+      "nameEn": "BINDAWOOD",
+      "nameAr": null,
+      "weightPct": 2.96
+    },
+    {
+      "nameEn": "ALSAIF GALLERY",
+      "nameAr": null,
+      "weightPct": 2.91
+    },
+    {
+      "nameEn": "ADC",
+      "nameAr": null,
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.75
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.39
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.29
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.71
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.87
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.16
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.95
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.94
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 7.26
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.25
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 6160000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-04-21_15-50-45_En.pdf"
+}

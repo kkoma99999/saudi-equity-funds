@@ -1,0 +1,139 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -0.43,
+  "ytdPct": -0.43,
+  "oneYearPct": 3.58,
+  "threeYearPct": -4.48,
+  "sinceInceptionPct": -18.49,
+  "navPerUnit": 8.1514,
+  "holdings": [
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 9.04
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 8.88
+    },
+    {
+      "nameEn": "CHEMICAL",
+      "nameAr": null,
+      "weightPct": 7.65
+    },
+    {
+      "nameEn": "MESC",
+      "nameAr": null,
+      "weightPct": 6.62
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 6.12
+    },
+    {
+      "nameEn": "ZOUJAJ",
+      "nameAr": null,
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "RIYADH CABLES",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "YAMAMA CEMENT",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "SHAKER",
+      "nameAr": null,
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 3.98
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.39
+      },
+      {
+        "labelEn": "Saudi Arabia (equities)",
+        "labelAr": null,
+        "pct": 99.61
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 44.05
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 25.42
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.88
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 7.65
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.12
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.48
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.39
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.61
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.39
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45740000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-04-16_18-20-00_En.pdf"
+}

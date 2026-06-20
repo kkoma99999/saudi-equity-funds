@@ -1,0 +1,78 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-05-15",
+  "returnPct": 4.84,
+  "ytdPct": 4.84,
+  "oneYearPct": 34.03,
+  "threeYearPct": 89.83,
+  "sinceInceptionPct": 1835,
+  "navPerUnit": 19.35,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "weightPct": 19.78
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 9.62
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "weightPct": 8.45
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "weightPct": 5.58
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "NADEC",
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "ELM CO.",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "weightPct": 3.38
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 939306057.12,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2024-05-15_11-18-21_Ar.pdf"
+}

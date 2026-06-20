@@ -1,0 +1,153 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 3.15,
+  "ytdPct": 18.03,
+  "oneYearPct": 30.21,
+  "threeYearPct": 75.88,
+  "sinceInceptionPct": 163.87,
+  "navPerUnit": 19.9593,
+  "holdings": [
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Andalus Property",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Waqt al Liyaqa (Fit Time)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Medical Equipment (Al Dawaa for Medical Equip)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Talco",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services",
+      "nameAr": "سال اللوجستية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Dawaa Medical",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 11.14
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.78
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.45
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.42
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.22
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 5.57
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.63
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Consumer Goods Retail & Distribution",
+        "labelAr": null,
+        "pct": 5.39
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.56
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 19.43
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2596846,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2024-10-14_17-04-29_En.pdf"
+}

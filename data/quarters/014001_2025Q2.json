@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-15",
+  "returnPct": -7.17,
+  "ytdPct": -6.97,
+  "oneYearPct": -5.89,
+  "threeYearPct": 27.56,
+  "sinceInceptionPct": 14.83,
+  "navPerUnit": 1.1483,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 20.21
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.24
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.01
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": "الدريس",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": "الحبيب",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical",
+      "nameAr": "الكيميائية",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Amlak International for Finance",
+      "nameAr": "أملاك",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "National Medical Care Co (Riaya)",
+      "nameAr": "الوطنية للرعاية الطبية",
+      "weightPct": 3.63
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 943669353,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2025-07-15_11-40-32_Ar.pdf"
+}

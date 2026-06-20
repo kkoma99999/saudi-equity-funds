@@ -1,0 +1,132 @@
+{
+  "listingCode": "041001",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 3.31,
+  "ytdPct": 8.24,
+  "oneYearPct": 9.97,
+  "threeYearPct": 34.31,
+  "sinceInceptionPct": null,
+  "navPerUnit": 506.3926,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Advanced",
+      "nameAr": "المتقدمة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AL-BABTAIN",
+      "nameAr": "البابطين",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 46.7
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Comm. Services",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 5.6
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1181034929.77,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2025-10-14_13-29-36_En.pdf"
+}

@@ -1,0 +1,154 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": 0.1,
+  "ytdPct": 0.1,
+  "oneYearPct": 7.3,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.7299,
+  "holdings": [
+    {
+      "nameEn": "Albattal Factory for Chemical Industries Co",
+      "nameAr": null,
+      "weightPct": 9.62
+    },
+    {
+      "nameEn": "Multi Business Group Co",
+      "nameAr": null,
+      "weightPct": 7.51
+    },
+    {
+      "nameEn": "Sama Healthy Water Factory Co",
+      "nameAr": null,
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Alfakhera for Mens Tailoring Co",
+      "nameAr": null,
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": "Purity for Information Technology Co",
+      "nameAr": null,
+      "weightPct": 5.42
+    },
+    {
+      "nameEn": "UMM AL QURA FOR DEVELOPMENT AND CONSTRUCTION",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "Shmoh Almadi Co for Metal Industries",
+      "nameAr": null,
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Alshehili Company",
+      "nameAr": null,
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "Digital Research Co",
+      "nameAr": null,
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "Nice One Beauty Digital Marketing Co",
+      "nameAr": null,
+      "weightPct": 3.49
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 76.84
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 23.16
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 23.16
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Commercial & Pro Ser",
+        "labelAr": null,
+        "pct": 13.11
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Real Estate & Dev",
+        "labelAr": null,
+        "pct": 5.74
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 4.18
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.08
+      },
+      {
+        "labelEn": "Div. Financials",
+        "labelAr": null,
+        "pct": 3.39
+      },
+      {
+        "labelEn": "Health Care & Svc",
+        "labelAr": null,
+        "pct": 2.88
+      },
+      {
+        "labelEn": "Media and Publishing",
+        "labelAr": null,
+        "pct": 2.64
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 38953955.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2025-04-15_16-55-33_En.pdf"
+}

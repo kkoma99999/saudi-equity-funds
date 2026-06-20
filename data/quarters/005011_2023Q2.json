@@ -1,0 +1,128 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 12.63,
+  "ytdPct": 13.46,
+  "oneYearPct": 10.07,
+  "threeYearPct": 92.02,
+  "sinceInceptionPct": 1414.79,
+  "navPerUnit": 15147.86,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.39
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 6.43
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "Saudi British Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 46.89
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 19.08
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7.49
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 5.91
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 4.33
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 3.96
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "إعلام",
+        "pct": 3.03
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2.22
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 390629883.91,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2023-07-13_10-56-38_Ar.pdf"
+}

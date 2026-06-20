@@ -1,0 +1,76 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-11",
+  "returnPct": -8.98,
+  "ytdPct": -13.35,
+  "oneYearPct": -13.35,
+  "threeYearPct": 37.77,
+  "sinceInceptionPct": null,
+  "navPerUnit": 42.5131,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Taawuniya",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Tasheel",
+      "nameAr": "تسهيل",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Kharif",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Solutions",
+      "nameAr": "حلول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Ramz",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Muhafaza",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 14645271.46,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2026-01-11_13-13-23_En.pdf"
+}

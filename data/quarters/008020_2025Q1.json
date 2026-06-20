@@ -1,0 +1,158 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 3.7,
+  "ytdPct": 3.7,
+  "oneYearPct": 0.67,
+  "threeYearPct": 34.13,
+  "sinceInceptionPct": null,
+  "navPerUnit": 23.1288,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 11.56
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 9.07
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 7.38
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.37
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.22
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "BUPA ARABIA",
+      "nameAr": "بوبا العربية",
+      "weightPct": 5.11
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "LEEJAM SPORTS",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 3.94
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 20.64
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 12.33
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 12.09
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 10.15
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 7.38
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.97
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4.29
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.28
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.08
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.14
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.11
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.79
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.75
+      },
+      {
+        "labelEn": "Household Products",
+        "labelAr": null,
+        "pct": 1.36
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 213641732.13,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-04-16_16-44-05_En.pdf"
+}

@@ -1,0 +1,138 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -4.92,
+  "ytdPct": 1.86,
+  "oneYearPct": 15.28,
+  "threeYearPct": 17.28,
+  "sinceInceptionPct": 11.41,
+  "navPerUnit": 21.6,
+  "holdings": [
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.14
+    },
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 7.48
+    },
+    {
+      "nameEn": "JAHEZ INTERNATIONAL CO",
+      "nameAr": null,
+      "weightPct": 6.49
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "nameAr": null,
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "LUMI RENTAL CO",
+      "nameAr": null,
+      "weightPct": 4.29
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 93.26
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 6.74
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 21.96
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 12.84
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 12.06
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.03
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 7.39
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 6.74
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.63
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 4.75
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 189770000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-07-14_19-54-14_En.pdf"
+}

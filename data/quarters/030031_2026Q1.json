@@ -1,0 +1,93 @@
+{
+  "listingCode": "030031",
+  "internalId": "356",
+  "inceptionDate": "2024-11-11",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 5.36,
+  "ytdPct": 5.36,
+  "oneYearPct": -1.51,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1.27,
+  "navPerUnit": 101.2719,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.48
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co (Saudi Aramco)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 8.48
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الإتصالات السعودية",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Company",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "Almarai Company",
+      "nameAr": "شركة المراعي",
+      "weightPct": 3.43
+    },
+    {
+      "nameEn": "Etihad Etisalat Company (Mobily)",
+      "nameAr": "إتحاد الإتصالات",
+      "weightPct": 3.13
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.78
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group (SIIG)",
+      "nameAr": "المجموعة السعودية للإستثمار الصناعي",
+      "weightPct": 2.52
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 3
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1182199696.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2026-04-14_15-07-49_Ar.pdf"
+}

@@ -1,0 +1,76 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-16",
+  "returnPct": 2.22,
+  "ytdPct": 2.22,
+  "oneYearPct": 2.22,
+  "threeYearPct": 51.07,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.6637,
+  "holdings": [
+    {
+      "nameEn": "KNOWLEDGENET",
+      "nameAr": null,
+      "weightPct": 9.36
+    },
+    {
+      "nameEn": "Arabian Drilling",
+      "nameAr": "الحفر العربية",
+      "weightPct": 7.87
+    },
+    {
+      "nameEn": "MARAFIQ",
+      "nameAr": "مرافق",
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "Watani Iron Steel",
+      "nameAr": null,
+      "weightPct": 3.32
+    },
+    {
+      "nameEn": "LUBEREF",
+      "nameAr": "لوبريف",
+      "weightPct": 2.98
+    },
+    {
+      "nameEn": "Nofoth",
+      "nameAr": "شركة نفوذ للمنتجات الغذائية",
+      "weightPct": 2.46
+    },
+    {
+      "nameEn": "TIBBIYAH",
+      "nameAr": null,
+      "weightPct": 2.2
+    },
+    {
+      "nameEn": "ALSAIF GALLERY",
+      "nameAr": null,
+      "weightPct": 1.96
+    },
+    {
+      "nameEn": "ALBABTAIN FOOD",
+      "nameAr": null,
+      "weightPct": 1.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 22278328,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2023-04-16_12-56-27_En.pdf"
+}

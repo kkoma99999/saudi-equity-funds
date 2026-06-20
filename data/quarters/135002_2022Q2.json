@@ -1,0 +1,97 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-14",
+  "returnPct": -6.18,
+  "ytdPct": 2.74,
+  "oneYearPct": 3.54,
+  "threeYearPct": 0.62,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.1088,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 25.06
+    },
+    {
+      "nameEn": "SICO Capital Money Market Fund",
+      "nameAr": null,
+      "weightPct": 19.03
+    },
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 11.42
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 8.87
+    },
+    {
+      "nameEn": "Amlak",
+      "nameAr": "أملاك",
+      "weightPct": 8.46
+    },
+    {
+      "nameEn": "Group Five",
+      "nameAr": null,
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "East pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 3.01
+    },
+    {
+      "nameEn": "Mefic Reit",
+      "nameAr": null,
+      "weightPct": 1.15
+    },
+    {
+      "nameEn": "Retal Urban Development Co",
+      "nameAr": null,
+      "weightPct": 1.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.26
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 25.06
+      },
+      {
+        "labelEn": "Financial",
+        "labelAr": null,
+        "pct": 17.85
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.46
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 30.45
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5259957,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2022-07-14_16-56-45_En.pdf"
+}

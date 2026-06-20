@@ -1,0 +1,88 @@
+{
+  "listingCode": "014015",
+  "internalId": "352",
+  "inceptionDate": "2023-01-16",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.57,
+  "ytdPct": -1.57,
+  "oneYearPct": -13.21,
+  "threeYearPct": 32.72,
+  "sinceInceptionPct": 42.276,
+  "navPerUnit": 14.2276,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.3
+    },
+    {
+      "nameEn": "Amlak",
+      "nameAr": "أملاك",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Avalon Pharma",
+      "nameAr": "أقالون فارما",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "SMC Healthcare",
+      "nameAr": "اس ام سي للرعاية الصحية",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "National Company for Education",
+      "nameAr": "الوطنية للتعليم",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 4.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 116980604,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2026-04-14_16-53-04_Ar.pdf"
+}

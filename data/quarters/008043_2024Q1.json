@@ -1,0 +1,113 @@
+{
+  "listingCode": "008043",
+  "internalId": "327",
+  "inceptionDate": "2024-03-24",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.9111,
+  "holdings": [
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 9.05
+    },
+    {
+      "nameEn": "STC SOLUTIONS",
+      "nameAr": null,
+      "weightPct": 8.06
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT TELECOM",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 7.93
+    },
+    {
+      "nameEn": "TAM DEVELOPMENT",
+      "nameAr": null,
+      "weightPct": 6.98
+    },
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 6.84
+    },
+    {
+      "nameEn": "SAUDI TELECOM COMPANY",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION",
+      "nameAr": null,
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 2.58
+    },
+    {
+      "nameEn": "ARABIAN CONTRACTING SRVC",
+      "nameAr": "العربية للتشييدات البنية",
+      "weightPct": 2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 22.88
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 16.46
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 6.98
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.84
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3.96
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 68311206.95,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-04-21_17-24-37_En.pdf"
+}

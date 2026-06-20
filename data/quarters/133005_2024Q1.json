@@ -1,0 +1,73 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 15.9,
+  "ytdPct": 15.9,
+  "oneYearPct": 55.29,
+  "threeYearPct": null,
+  "sinceInceptionPct": 346.53,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.41
+    },
+    {
+      "nameEn": "ADES Holding Company",
+      "nameAr": "أديس",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "United Electronics Company (eXtra)",
+      "nameAr": "إكسترا",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "Maharah Human Resources Company",
+      "nameAr": "مهارة",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "Al Moammar Information Systems (MIS)",
+      "nameAr": "المعمر",
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "Leejam Sports Company",
+      "nameAr": "شركة لجام للرياضة",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Mouwasat Medical Services Company",
+      "nameAr": "المواساة",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Zamil Industrial Investment Company",
+      "nameAr": "الزامل",
+      "weightPct": 3.59
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 3.34
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.07
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2024-04-21_14-26-45_Ar.pdf"
+}

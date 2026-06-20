@@ -1,0 +1,107 @@
+{
+  "listingCode": "024017",
+  "internalId": "331",
+  "inceptionDate": "2024-12-24",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-21",
+  "returnPct": -2.05,
+  "ytdPct": -2.05,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -0.36,
+  "navPerUnit": 9.96046,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 19.8
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "CENOMI CENTERS",
+      "nameAr": null,
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "UIHC",
+      "nameAr": null,
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "SAL",
+      "nameAr": null,
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 5.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 14.4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 13.6
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 32.8
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 12.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.76
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 8109472.97,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/331_5_2025-04-21_11-39-43_En.pdf"
+}

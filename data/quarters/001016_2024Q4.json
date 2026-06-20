@@ -1,0 +1,82 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -2.34,
+  "ytdPct": -1.82,
+  "oneYearPct": -1.82,
+  "threeYearPct": 41.14,
+  "sinceInceptionPct": 1712.11,
+  "navPerUnit": 18.121106,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 25.8
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.88
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "الانماء",
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 3.39
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "شركة علم",
+      "weightPct": 3.04
+    },
+    {
+      "nameEn": "MIDDLE EAST INTEGRATED PIPES",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 2.83
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 2.78
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 2.77
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 769792506.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2025-01-14_11-03-24_Ar.pdf"
+}

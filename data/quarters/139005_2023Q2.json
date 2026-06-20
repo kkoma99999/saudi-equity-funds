@@ -1,0 +1,122 @@
+{
+  "listingCode": "139005",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 8.57,
+  "ytdPct": 13.09,
+  "oneYearPct": 8.32,
+  "threeYearPct": 28.2,
+  "sinceInceptionPct": 11.77,
+  "navPerUnit": 25.72,
+  "holdings": [
+    {
+      "nameEn": "Al Hammadi Holding",
+      "nameAr": null,
+      "weightPct": 10.18
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.75
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 6.73
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 6.59
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "Saudi British Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "Americana Restaurants Intern",
+      "nameAr": null,
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "United International Transpo",
+      "nameAr": null,
+      "weightPct": 3.16
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24.42
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 16.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.53
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 10.18
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 7.74
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.33
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.45
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.16
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.81
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 43500000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2023-07-12_17-47-36_En.pdf"
+}

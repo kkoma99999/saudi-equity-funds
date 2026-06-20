@@ -1,0 +1,88 @@
+{
+  "listingCode": "001027",
+  "internalId": "321",
+  "inceptionDate": "2000-12-31",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 5.06,
+  "ytdPct": 4.95,
+  "oneYearPct": 4.35,
+  "threeYearPct": 23.58,
+  "sinceInceptionPct": 1060.44,
+  "navPerUnit": 112.778693,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 18.75
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.07
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي",
+      "weightPct": 9.14
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+      "nameAr": "الحبيب",
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 3.78
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 3.71
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الانماء",
+      "weightPct": 3.56
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 3.52
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 894179218.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2025-10-14_15-00-01_Ar.pdf"
+}

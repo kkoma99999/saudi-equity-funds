@@ -1,0 +1,82 @@
+{
+  "listingCode": "030024",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-04",
+  "returnPct": 0.69,
+  "ytdPct": 16.29,
+  "oneYearPct": 16.29,
+  "threeYearPct": 63.67,
+  "sinceInceptionPct": null,
+  "navPerUnit": 442.3629,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 15.72
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL COMPANY",
+      "nameAr": null,
+      "weightPct": 7.38
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "MAKKAH CONSTRUCTION & DEVEPL",
+      "nameAr": null,
+      "weightPct": 3.25
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "NATIONAL GAS & INDUSTRIALIZA",
+      "nameAr": null,
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4016984813.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/356_5_2025-02-04_15-31-25_En.pdf"
+}

@@ -1,0 +1,158 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-24",
+  "returnPct": -13.19,
+  "ytdPct": 3.28,
+  "oneYearPct": 11.24,
+  "threeYearPct": 56.95,
+  "sinceInceptionPct": 118.4,
+  "navPerUnit": 21.8402,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.05
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.16
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة إتحاد الاتصالات",
+      "weightPct": 5.11
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "Yansab",
+      "nameAr": "شركة ينبع الوطنية للبتروكيماويات",
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Jarir Marketing Company",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 3.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 24.68
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 22.56
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "الاتصالات",
+        "pct": 13.75
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11.06
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 6.73
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تكنولوجيا المعلومات",
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "نقل",
+        "pct": 3.54
+      },
+      {
+        "labelEn": "Consumer Staples Retail",
+        "labelAr": "تجزئة السلع الأساسية",
+        "pct": 3.21
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 2.77
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات المتحدة",
+        "pct": 0
+      },
+      {
+        "labelEn": "Kuwait",
+        "labelAr": "الكويت",
+        "pct": 0
+      },
+      {
+        "labelEn": "Qatar",
+        "labelAr": "قطر",
+        "pct": 0
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 516427410.75,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2022-07-24_13-23-19_Ar.pdf"
+}

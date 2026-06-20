@@ -1,0 +1,137 @@
+{
+  "listingCode": "003214",
+  "internalId": "323",
+  "inceptionDate": "2021-11-15",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-10",
+  "returnPct": -0.96,
+  "ytdPct": 24.17,
+  "oneYearPct": 15.12,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.3969,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 16.82
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 8.17
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 7.29
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "SGS",
+      "nameAr": null,
+      "weightPct": 4.38
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.76
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 15.62
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.98
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.65
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 4.74
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.15
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.46
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": null,
+        "pct": 2.01
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.26
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 154494316,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-10-10_15-50-29_En.pdf"
+}

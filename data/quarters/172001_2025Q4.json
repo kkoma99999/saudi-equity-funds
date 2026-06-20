@@ -1,0 +1,158 @@
+{
+  "listingCode": "172001",
+  "internalId": "6206",
+  "inceptionDate": "2025-06-25",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-02-09",
+  "returnPct": -9.33,
+  "ytdPct": -9.06,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.07792,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "DAR ALARKAN",
+      "nameAr": null,
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "BAHRI",
+      "nameAr": "البحري",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "CENOMI CENTERS",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "ZAIN KSA",
+      "nameAr": null,
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "TAIBA",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 20.1
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 12.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Consumer Discretionary & Retail",
+        "labelAr": null,
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": null,
+        "pct": 12.7
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4974896.66,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/6206_5_2026-02-09_17-10-21_En.pdf"
+}

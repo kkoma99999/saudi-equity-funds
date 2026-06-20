@@ -1,0 +1,90 @@
+{
+  "listingCode": "155002",
+  "internalId": "366",
+  "inceptionDate": "2015-04-15",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-06-30",
+  "returnPct": 9.82,
+  "ytdPct": 17.06,
+  "oneYearPct": -4.11,
+  "threeYearPct": 2.73,
+  "sinceInceptionPct": -16.33,
+  "navPerUnit": 8.3669,
+  "holdings": [
+    {
+      "nameEn": "Saudi Steel Pipe Company",
+      "nameAr": "الشركة السعودية لانابيب الصلب",
+      "weightPct": 11.95
+    },
+    {
+      "nameEn": "Middle East Paper Manufacturing Company",
+      "nameAr": "الشرق الاوسط لصناعة وانتاج الورق",
+      "weightPct": 11.52
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "شركة انابيب الشرق المتكاملة للصناعة",
+      "weightPct": 10.61
+    },
+    {
+      "nameEn": "National Iron & Steel Company",
+      "nameAr": "شركة وطني للحديد والصلب",
+      "weightPct": 10.05
+    },
+    {
+      "nameEn": "Knowledge Economic City",
+      "nameAr": "مدينة المعرفة الاقتصادية",
+      "weightPct": 9.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الاساسية",
+        "pct": 44.91
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "انتاج الأغذية",
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 5.49
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 11.16
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأس مالية",
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 8.79
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 11.95
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/366_5_2023-11-06_13-42-37_Ar.pdf"
+}

@@ -1,0 +1,164 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.56,
+  "ytdPct": -1.56,
+  "oneYearPct": -12.07,
+  "threeYearPct": null,
+  "sinceInceptionPct": -0.937,
+  "navPerUnit": 9.9063,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 9.86
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.66
+    },
+    {
+      "nameEn": "SAUDI TELECOM COMPANY",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 9.51
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 7.76
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "ALDREES PERTOLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "المتحدة الدولية للمواصلات",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "SAUDI GROUND SERVICES",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT TELECOM",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 3.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.74
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 2.26
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 16.18
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الإتصالات",
+        "pct": 13.82
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 13.63
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 9.86
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 9.67
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 7.76
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 4.33
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 3.93
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "الصناديق العقارية المتداولة",
+        "pct": 3.72
+      },
+      {
+        "labelEn": "Tech Apps & IT Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 3.65
+      },
+      {
+        "labelEn": "Consumer Staples Retail",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 2.57
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 2.02
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 94.64
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": "خليجي",
+        "pct": 5.36
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 44453972.73,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2026-04-14_16-49-30_Ar.pdf"
+}

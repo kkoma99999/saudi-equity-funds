@@ -1,0 +1,138 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": 2.32,
+  "ytdPct": 2.32,
+  "oneYearPct": -6.68,
+  "threeYearPct": 5.75,
+  "sinceInceptionPct": 9.63,
+  "navPerUnit": 19.06,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 19.77
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.46
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "nameAr": null,
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 4.13
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "nameAr": null,
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.23
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 2.77
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 22.5
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 14.44
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 12.72
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 12.38
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 10.54
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.38
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 7.46
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 6
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "نقد",
+        "pct": 2.77
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 1.81
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 165610000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_14-11-09_Ar.pdf"
+}

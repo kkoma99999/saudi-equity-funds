@@ -1,0 +1,92 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-18",
+  "returnPct": -3.63,
+  "ytdPct": -7.65,
+  "oneYearPct": -6.5,
+  "threeYearPct": -3.83,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.0418,
+  "holdings": [
+    {
+      "nameEn": "BMK Murabaha Fund",
+      "nameAr": null,
+      "weightPct": 20.27
+    },
+    {
+      "nameEn": "RIYAD SAR TRADE FUND",
+      "nameAr": null,
+      "weightPct": 16.98
+    },
+    {
+      "nameEn": "RIYAD CEMENT",
+      "nameAr": null,
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "FLYNAS IPO",
+      "nameAr": null,
+      "weightPct": 2.44
+    },
+    {
+      "nameEn": "MARAFIQ",
+      "nameAr": "مرافق",
+      "weightPct": 1.71
+    },
+    {
+      "nameEn": "TAM DEVELOPMENT",
+      "nameAr": null,
+      "weightPct": 1.35
+    },
+    {
+      "nameEn": "FAKHEE CARE",
+      "nameAr": null,
+      "weightPct": 1.19
+    },
+    {
+      "nameEn": "LEAF",
+      "nameAr": null,
+      "weightPct": 0.05
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 1.2
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 37.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3912630.9931,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2026-01-18_08-48-35_En.pdf"
+}

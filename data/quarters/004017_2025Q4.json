@@ -1,0 +1,149 @@
+{
+  "listingCode": "004017",
+  "internalId": "324",
+  "inceptionDate": "2005-11-30",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.42,
+  "ytdPct": -11.54,
+  "oneYearPct": -11.54,
+  "threeYearPct": 36.19,
+  "sinceInceptionPct": 53.75,
+  "navPerUnit": 15.3748,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.42
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 6.57
+    },
+    {
+      "nameEn": "SAUDI RE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 3.78
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 3.38
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.05
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 2.83
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 2.55
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 2.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 11.85
+      },
+      {
+        "labelEn": "Saudi Arabia equities",
+        "labelAr": null,
+        "pct": 88.09
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 39.91
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 11.12
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5.19
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.42
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.61
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.15
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.12
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.51
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 11.85
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 88.09
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 11.85
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 49220000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2026-01-14_11-39-58_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "133009",
+  "internalId": "358",
+  "inceptionDate": "2024-11-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -12.64,
+  "ytdPct": -17.31,
+  "oneYearPct": -17.31,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 8.6834,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks & Financial Services",
+        "labelAr": null,
+        "pct": 14.96
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 27.46
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 12.54
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 7.05
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 8.66
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 9.56
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Commercial",
+        "labelAr": null,
+        "pct": 6.07
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 7.13
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 1.37
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 209601932.38,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/358_5_2026-01-14_17-35-26_En.pdf"
+}

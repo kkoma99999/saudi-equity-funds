@@ -1,0 +1,88 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -5.75,
+  "ytdPct": -5.75,
+  "oneYearPct": -27.34,
+  "threeYearPct": 6.75,
+  "sinceInceptionPct": 53.6,
+  "navPerUnit": 15.36,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "شركة أكوا باور",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "شركة علم",
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Al-Khurrayef Water & Power Tech",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "United International Holding",
+      "nameAr": "الشركة المتحدة الدولية القابضة",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Americana Restaurants International PLC",
+      "nameAr": "شركة أمريكانا للمطاعم العالمية بي إل سي",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Al-Ahli Takaful (Cooperative Insurance)",
+      "nameAr": "الشركة التعاونية للتأمين",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Adiss Holding",
+      "nameAr": "شركة أديس القابضة",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Jahiz International",
+      "nameAr": "شركة جاهز الدولية لتقنية نظم المعلومات",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Marafiq (Power and Water Utility for Jubail and Yanbu)",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 4.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 123587566.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/362_5_2026-04-14_17-29-37_Ar.pdf"
+}

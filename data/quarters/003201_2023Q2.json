@@ -1,0 +1,127 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 14.13,
+  "ytdPct": 23.96,
+  "oneYearPct": 20.04,
+  "threeYearPct": 130.03,
+  "sinceInceptionPct": null,
+  "navPerUnit": 292.85,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.4
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "East Pipe Integrated Co",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients (SABKIM)",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Ri'aya Healthcare",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.8
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 20.33
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11.29
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.65
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 3.99
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": null,
+        "pct": 4.42
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.91
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 14.01
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 160800151,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-07-12_16-29-26_En.pdf"
+}

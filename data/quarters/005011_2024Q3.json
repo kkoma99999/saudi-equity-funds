@@ -1,0 +1,159 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-13",
+  "returnPct": 5.43,
+  "ytdPct": 12.36,
+  "oneYearPct": 32.06,
+  "threeYearPct": 47.85,
+  "sinceInceptionPct": 1852.17,
+  "navPerUnit": 19521.7189,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 6.78
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 6.08
+    },
+    {
+      "nameEn": "Arabian Pipes Co.",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Co.",
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 3.43
+    },
+    {
+      "nameEn": "Alkhorayef Water & Power Technologies",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3.12
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 80.66
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 19.34
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 25.21
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 19.34
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 14.94
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 12.85
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "الاتصالات",
+        "pct": 5.46
+      },
+      {
+        "labelEn": "Retailing - Discretionary Consumer Goods",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 5.24
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 4.25
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Retailing - Consumer Staples",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.72
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفية",
+        "pct": 1.42
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 0.27
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 626210959.08,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2024-10-13_16-45-21_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": 0.76,
+  "ytdPct": 8.68,
+  "oneYearPct": 26.33,
+  "threeYearPct": 100.78,
+  "sinceInceptionPct": 203.21,
+  "navPerUnit": 60.55,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 7.82
+    },
+    {
+      "nameEn": "ALMOUWSAT",
+      "nameAr": null,
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "ELM CO.",
+      "nameAr": "شركة علم",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "SAL SAUDI LOGISTICS",
+      "nameAr": "سال",
+      "weightPct": 6.09
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.58
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "nameAr": null,
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 5.36
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 65537210.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2024-07-14_13-49-05_En.pdf"
+}

@@ -1,0 +1,112 @@
+{
+  "listingCode": "011044",
+  "internalId": "350",
+  "inceptionDate": "1998-06-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 2.11,
+  "ytdPct": 2.11,
+  "oneYearPct": 19.29,
+  "threeYearPct": 16.7,
+  "sinceInceptionPct": 12.18,
+  "navPerUnit": 19.48,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 17.61
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 7.36
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 7.24
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "ADES HOLDING CO",
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "weightPct": 3.91
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "القطاع المالي",
+        "pct": 33.37
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 21.57
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 16.12
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.92
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.43
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 2.86
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 1.66
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 0
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1011420000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-04-21_17-22-49_Ar.pdf"
+}

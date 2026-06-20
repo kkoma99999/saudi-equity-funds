@@ -1,0 +1,122 @@
+{
+  "listingCode": "011167",
+  "internalId": "350",
+  "inceptionDate": "2024-12-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-23",
+  "returnPct": -4.64,
+  "ytdPct": -2.88,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -2.79,
+  "navPerUnit": 0.97,
+  "holdings": [
+    {
+      "nameEn": "AME COMPANY FOR MEDICAL SUPP",
+      "nameAr": null,
+      "weightPct": 8.74
+    },
+    {
+      "nameEn": "RIYADH CEMENT CO",
+      "nameAr": null,
+      "weightPct": 8.41
+    },
+    {
+      "nameEn": "JAHEZ INTERNATIONAL CO",
+      "nameAr": null,
+      "weightPct": 6.68
+    },
+    {
+      "nameEn": "AL MAJED FOR OUD CO",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "MOHAMMED HADI AL RASHEED AND",
+      "nameAr": null,
+      "weightPct": 6.45
+    },
+    {
+      "nameEn": "BAWAN CO",
+      "nameAr": null,
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "MAKKAH CONSTRUCTION & DEVEPL",
+      "nameAr": null,
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "ALWASAIL INDUSTRIAL CO",
+      "nameAr": null,
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.52
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 29.66
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 21.46
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 11.33
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 11.3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 8.58
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 5.43
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.69
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 3.76
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.79
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 181050000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-07-23_12-46-55_En.pdf"
+}

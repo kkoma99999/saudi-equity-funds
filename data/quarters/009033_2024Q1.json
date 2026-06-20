@@ -1,0 +1,133 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 7.13,
+  "ytdPct": 7.13,
+  "oneYearPct": 30.54,
+  "threeYearPct": 22.73,
+  "sinceInceptionPct": 12.09,
+  "navPerUnit": 23.3,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 8.76
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.23
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 7.23
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "nameAr": null,
+      "weightPct": 5.98
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "LUMI RENTAL CO",
+      "nameAr": null,
+      "weightPct": 4.64
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.32
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 96.84
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.16
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 23.26
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 17.69
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 17.68
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.68
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 10.49
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 7.92
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.12
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.16
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 104080000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-04-21_19-28-38_En.pdf"
+}

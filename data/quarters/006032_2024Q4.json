@@ -1,0 +1,124 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -1.4,
+  "ytdPct": 13.19,
+  "oneYearPct": 13.19,
+  "threeYearPct": 3.63,
+  "sinceInceptionPct": -18.13,
+  "navPerUnit": 8.1867,
+  "holdings": [
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 9.47
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 9.27
+    },
+    {
+      "nameEn": "SAUDI STEEL PIPE CO",
+      "nameAr": null,
+      "weightPct": 8.39
+    },
+    {
+      "nameEn": "ARABIAN PIPES CO",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "MESC",
+      "nameAr": null,
+      "weightPct": 8.26
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 8.23
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 7.95
+    },
+    {
+      "nameEn": "RIYADH CABLES",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "AI TAISEER GROUP",
+      "nameAr": null,
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 4.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.85
+      },
+      {
+        "labelEn": "Saudi Arabia (equities)",
+        "labelAr": null,
+        "pct": 99.15
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 52.67
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 32.05
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.42
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.85
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.15
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.85
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 47500000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-01-14_15-57-27_En.pdf"
+}

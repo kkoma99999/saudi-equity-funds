@@ -1,0 +1,79 @@
+.wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: auto;
+  box-shadow: var(--shadow-sm);
+  max-height: calc(100vh - 120px);
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+.table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--lavender);
+  color: var(--navy);
+  font-weight: 800;
+  text-align: start;
+  padding: 0;
+  border-bottom: 2px solid var(--border-strong);
+}
+.headerBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  padding: 0.8rem 0.85rem;
+  text-align: start;
+}
+.sortable .headerBtn:hover {
+  background: var(--lavender-200);
+}
+.num,
+.num .headerBtn {
+  text-align: end;
+}
+.ind {
+  font-size: var(--fs-xs);
+  color: var(--blue-700);
+  min-width: 1.2em;
+}
+.table tbody td {
+  padding: 0.7rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.table tbody tr:nth-child(even) {
+  background: var(--surface-alt);
+}
+.table tbody tr:hover {
+  background: var(--lavender-200);
+}
+.nameCell {
+  white-space: normal;
+  min-width: 220px;
+  font-weight: 700;
+}
+.nameCell a {
+  color: var(--blue-700);
+}
+.rankCol {
+  width: 44px;
+  text-align: center;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+.cmpCol {
+  width: 56px;
+  text-align: center;
+}

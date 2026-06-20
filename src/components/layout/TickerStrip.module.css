@@ -1,0 +1,42 @@
+.viewport {
+  overflow: hidden;
+  width: 100%;
+}
+.track {
+  display: flex;
+  width: max-content;
+  animation-name: marquee;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+.group {
+  display: flex;
+  flex-shrink: 0;
+}
+
+/* Scroll toward the inline-start edge; flipped for RTL. */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+:global(html[dir='rtl']) .track {
+  animation-name: marquee-rtl;
+}
+@keyframes marquee-rtl {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+}

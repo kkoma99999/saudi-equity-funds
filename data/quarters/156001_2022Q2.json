@@ -1,0 +1,138 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -11.48,
+  "ytdPct": 4.58,
+  "oneYearPct": 12.68,
+  "threeYearPct": 56.52,
+  "sinceInceptionPct": 167.73,
+  "navPerUnit": 2677.25,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 11.13
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer Co",
+      "nameAr": null,
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "Saudi Electricity Co",
+      "nameAr": null,
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.41
+    },
+    {
+      "nameEn": "Middle East Paper Co",
+      "nameAr": null,
+      "weightPct": 2.48
+    },
+    {
+      "nameEn": "National Gas & Industrialization Co",
+      "nameAr": null,
+      "weightPct": 2.43
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 96.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.3
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 33.85
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 16.47
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.23
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.87
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.92
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.57
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.36
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.23
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.02
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 1.68
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 13341554.89,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2022-07-20_17-30-40_En.pdf"
+}

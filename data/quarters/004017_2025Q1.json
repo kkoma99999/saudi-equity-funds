@@ -1,0 +1,179 @@
+{
+  "listingCode": "004017",
+  "internalId": "324",
+  "inceptionDate": "2005-11-30",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -0.63,
+  "ytdPct": -0.63,
+  "oneYearPct": -5.37,
+  "threeYearPct": 21.57,
+  "sinceInceptionPct": 72.71,
+  "navPerUnit": 17.2709,
+  "holdings": [
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 8.66
+    },
+    {
+      "nameEn": "SAVOLA GROUP",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 7.06
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 4.07
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Saudi Arabia equities",
+        "labelAr": null,
+        "pct": 96.68
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 13.04
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 14.11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.92
+      },
+      {
+        "labelEn": "Food, Beverages & Tobacco",
+        "labelAr": null,
+        "pct": 21.19
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 5.31
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 1.89
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.29
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.35
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 1.43
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.42
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 0.66
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 1.2
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology & Life Sciences",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 3.32
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 96.68
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 3.32
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 52380000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-04-16_17-48-23_En.pdf"
+}

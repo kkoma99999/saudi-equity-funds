@@ -1,0 +1,119 @@
+{
+  "listingCode": "006020",
+  "internalId": "324",
+  "inceptionDate": "2004-07-31",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 9.07,
+  "ytdPct": -1.87,
+  "oneYearPct": -8.64,
+  "threeYearPct": 20.8,
+  "sinceInceptionPct": 6.51,
+  "navPerUnit": 32.9341,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.09
+    },
+    {
+      "nameEn": "Saudi National Bank/The",
+      "nameAr": null,
+      "weightPct": 17.18
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 9.84
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.52
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 8.37
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.57
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 6.87
+    },
+    {
+      "nameEn": "Saudi Investment Bank",
+      "nameAr": "البنك السعودي للاستثمار",
+      "weightPct": 2.18
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co",
+      "nameAr": null,
+      "weightPct": 1.98
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 87.02
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.98
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 11.01
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 87.02
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.98
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 11.01
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 88.99
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 11.01
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 104000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-07-13_16-51-22_En.pdf"
+}

@@ -1,0 +1,128 @@
+{
+  "listingCode": "158017",
+  "internalId": "1061",
+  "inceptionDate": null,
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.18,
+  "ytdPct": -14.76,
+  "oneYearPct": -14.76,
+  "threeYearPct": null,
+  "sinceInceptionPct": -6.47,
+  "navPerUnit": 8.712,
+  "holdings": [
+    {
+      "nameEn": "ADVAN CED PETRO CHEMI CALS CO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MIDDLE EAST SPECIA LIZED CABL CO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALMAW ARID MANPO WER CO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "UNITED INTERN ATIONA PO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CO FOR TRANS INSURA NCE",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI RE FOR COOPE RATIVE REI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDRE ES PETRO AND TRANS P",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELECT RICAL INDUST RIES CO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACIWA POWER CO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIYADH CABLE S GROUP CO",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 41.77
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 11.72
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 16.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.43
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.24
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.19
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 0.82
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98.26
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 168574309.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2026-01-14_14-46-42_En.pdf"
+}

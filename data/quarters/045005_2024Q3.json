@@ -1,0 +1,133 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": 7.53,
+  "ytdPct": 16.74,
+  "oneYearPct": 26.53,
+  "threeYearPct": 77.9,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.87,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "Acwa Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Sulaiman Alhabib",
+      "nameAr": null,
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Ades",
+      "nameAr": "أديس",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Cenomi Centers",
+      "nameAr": null,
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 21.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 16.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 15.3
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 11.3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 224817242.75,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2024-10-14_19-00-43_En.pdf"
+}

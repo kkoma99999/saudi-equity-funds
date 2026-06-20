@@ -1,0 +1,153 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -1.57,
+  "ytdPct": -1.57,
+  "oneYearPct": -1.29,
+  "threeYearPct": 36.18,
+  "sinceInceptionPct": null,
+  "navPerUnit": 67.1349,
+  "holdings": [
+    {
+      "nameEn": "VALUE Money Market Fund",
+      "nameAr": null,
+      "weightPct": 12.16
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Derayah Financial Co.",
+      "nameAr": null,
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Yamama Saudi Cement Company",
+      "nameAr": null,
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "Hedab Alkhaleej Trading Co.",
+      "nameAr": null,
+      "weightPct": 3.37
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 3.15
+    },
+    {
+      "nameEn": "Arcdi",
+      "nameAr": null,
+      "weightPct": 2.85
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction Co.",
+      "nameAr": null,
+      "weightPct": 2.67
+    },
+    {
+      "nameEn": "Mufeed Co",
+      "nameAr": null,
+      "weightPct": 2.65
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 19.9
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 12.2
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": null,
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 14740690,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2025-04-16_14-06-11_En.pdf"
+}

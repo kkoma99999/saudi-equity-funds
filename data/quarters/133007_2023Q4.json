@@ -1,0 +1,73 @@
+{
+  "listingCode": "133007",
+  "internalId": "358",
+  "inceptionDate": "2023-10-23",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 0,
+  "ytdPct": 0,
+  "oneYearPct": 0,
+  "threeYearPct": null,
+  "sinceInceptionPct": 17.21,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.93
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "ارامكو السعودية",
+      "weightPct": 7.89
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.43
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "اديس",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Sira Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 3.03
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 2.72
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 2.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2024-01-14_17-24-39_Ar.pdf"
+}

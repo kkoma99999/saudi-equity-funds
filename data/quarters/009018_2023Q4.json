@@ -1,0 +1,123 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 10.1,
+  "ytdPct": 25.01,
+  "oneYearPct": 25.01,
+  "threeYearPct": 21.47,
+  "sinceInceptionPct": 10.87,
+  "navPerUnit": 88.15,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 15.16
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 8.39
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.88
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 5.78
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 5.59
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS CO",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "AMERICANA RESTAURANTS INTERN",
+      "weightPct": 4.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 91.85
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 8.15
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "مالية",
+        "pct": 32.68
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "مواد",
+        "pct": 19.22
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "طاقة",
+        "pct": 17.9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "رعاية صحية",
+        "pct": 9.12
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 8.15
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "سلع كمالية",
+        "pct": 4.73
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "سلع أساسية",
+        "pct": 3.69
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "صناعات",
+        "pct": 3.67
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "مرافق",
+        "pct": 0.84
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3228.56,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-01-14_14-44-46_Ar.pdf"
+}

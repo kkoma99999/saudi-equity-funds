@@ -1,0 +1,117 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-27",
+  "returnPct": 5.17,
+  "ytdPct": 5.17,
+  "oneYearPct": 1.93,
+  "threeYearPct": 7.19,
+  "sinceInceptionPct": 91.59,
+  "navPerUnit": 19.1593,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 20.3
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Arabian Internet and Communication Services Co",
+      "nameAr": null,
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Arabian Drilling Co",
+      "nameAr": "الحفر العربية",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 28.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 14.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.4
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.4
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 11.8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 10.1
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 94180309.91,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2025-04-27_13-44-47_En.pdf"
+}

@@ -1,0 +1,88 @@
+{
+  "listingCode": "001027",
+  "internalId": "321",
+  "inceptionDate": "2000-12-31",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -5.84,
+  "ytdPct": -0.1,
+  "oneYearPct": 0.87,
+  "threeYearPct": 18.4,
+  "sinceInceptionPct": 1004.59,
+  "navPerUnit": 107.35087,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 19.42
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.8
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي",
+      "weightPct": 8.98
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services",
+      "nameAr": "الحبيب",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الانماء",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 3.78
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.15
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 852857746.38,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2025-07-14_13-29-28_Ar.pdf"
+}

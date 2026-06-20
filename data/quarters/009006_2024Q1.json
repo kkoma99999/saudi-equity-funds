@@ -1,0 +1,122 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 0.71,
+  "ytdPct": 0.71,
+  "oneYearPct": 14.52,
+  "threeYearPct": 14.16,
+  "sinceInceptionPct": 10.22,
+  "navPerUnit": 223.39,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.27
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 9.68
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "SAUDI AWWAL BANK",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "nameAr": null,
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "ADES HOLDING CO",
+      "nameAr": null,
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 41.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 19.99
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.27
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10.1
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.75
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.31
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 790460000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-07-24_11-55-38_En.pdf"
+}

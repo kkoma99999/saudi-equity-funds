@@ -1,0 +1,92 @@
+{
+  "listingCode": "006019",
+  "internalId": "324",
+  "inceptionDate": "2004-04-29",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": -8.03,
+  "ytdPct": -1.01,
+  "oneYearPct": 20.98,
+  "threeYearPct": 20.93,
+  "sinceInceptionPct": 10.11,
+  "navPerUnit": 69.821,
+  "holdings": [
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 8.62
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7.66
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 7.59
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 7.04
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 6.04
+    },
+    {
+      "nameEn": "Leejam Sports (Fitness Time)",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 4.21
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97.92
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 1.06
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد وما يعادله",
+        "pct": 1.02
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2865130000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2024-07-11_14-55-08_Ar.pdf"
+}

@@ -1,0 +1,144 @@
+{
+  "listingCode": "006003",
+  "internalId": "326",
+  "inceptionDate": "1992-12-12",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-25",
+  "returnPct": -7.26,
+  "ytdPct": 13.29,
+  "oneYearPct": 23.99,
+  "threeYearPct": 78.47,
+  "sinceInceptionPct": 3080.73,
+  "navPerUnit": 318.07,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.14
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 9.51
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 9.46
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.55
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 7.12
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.94
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Arabian Internet and Communication Services Co",
+      "nameAr": null,
+      "weightPct": 4.02
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 3.35
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 39.99
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.05
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 6.15
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.31
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 4.41
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.31
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.14
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.35
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.77
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 149310000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/326_5_2022-07-25_12-28-29_En.pdf"
+}

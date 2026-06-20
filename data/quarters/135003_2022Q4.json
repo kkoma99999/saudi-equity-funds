@@ -1,0 +1,66 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-23",
+  "returnPct": -2.86,
+  "ytdPct": 11.82,
+  "oneYearPct": 11.82,
+  "threeYearPct": 31.31,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.3139,
+  "holdings": [
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 15.55
+    },
+    {
+      "nameEn": "Arabian Drilling",
+      "nameAr": "الحفر العربية",
+      "weightPct": 12.99
+    },
+    {
+      "nameEn": "MARAFIQ",
+      "nameAr": "مرافق",
+      "weightPct": 12.45
+    },
+    {
+      "nameEn": "WATANI STEEL",
+      "nameAr": null,
+      "weightPct": 8.23
+    },
+    {
+      "nameEn": "LUBEREF",
+      "nameAr": "لوبريف",
+      "weightPct": 6.98
+    },
+    {
+      "nameEn": "ALBABTAIN FOOD",
+      "nameAr": null,
+      "weightPct": 5.78
+    },
+    {
+      "nameEn": "ALSAIF GALLERY",
+      "nameAr": null,
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "TIBBIYAH",
+      "nameAr": null,
+      "weightPct": 5.57
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 6125502,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2023-01-23_12-42-58_En.pdf"
+}

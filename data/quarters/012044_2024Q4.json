@@ -1,0 +1,87 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-20",
+  "returnPct": -4.63,
+  "ytdPct": 7.44,
+  "oneYearPct": 7.44,
+  "threeYearPct": 24.34,
+  "sinceInceptionPct": 84.9,
+  "navPerUnit": 19.2054,
+  "holdings": [
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 11.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Chemical Company",
+      "nameAr": "الكيميائية",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Al-Rajhi Company for...",
+      "nameAr": "Al-Rajhi Company for...",
+      "weightPct": 2.7
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 2.7
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 92
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 65255736.56,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2025-01-20_08-24-25_En.pdf"
+}

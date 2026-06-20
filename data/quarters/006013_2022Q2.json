@@ -1,0 +1,133 @@
+{
+  "listingCode": "006013",
+  "internalId": "326",
+  "inceptionDate": "1997-11-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-25",
+  "returnPct": -9.76,
+  "ytdPct": 7.93,
+  "oneYearPct": 8.96,
+  "threeYearPct": 46.19,
+  "sinceInceptionPct": 1833.37,
+  "navPerUnit": 142.76,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 13.29
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 11.37
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.57
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 8.83
+    },
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "Riyad Fund REIT",
+      "nameAr": null,
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "Jadwa Saudi Fund REIT",
+      "nameAr": null,
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "Arabian Internet and Communication Services Co",
+      "nameAr": null,
+      "weightPct": 4.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 23.73
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 14.03
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.39
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9.25
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 8.78
+      },
+      {
+        "labelEn": "Mutual Fund",
+        "labelAr": null,
+        "pct": 7.34
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.85
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 3.83
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 3.67
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.27
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 172650000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/326_5_2022-07-25_12-29-14_En.pdf"
+}

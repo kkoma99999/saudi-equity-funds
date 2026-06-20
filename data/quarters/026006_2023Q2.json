@@ -1,0 +1,128 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-09",
+  "returnPct": 11.94,
+  "ytdPct": 14.53,
+  "oneYearPct": 13.9,
+  "threeYearPct": 69.05,
+  "sinceInceptionPct": null,
+  "navPerUnit": 214.53,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 13.47
+    },
+    {
+      "nameEn": "ELM CO.",
+      "nameAr": "شركة علم",
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.61
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 7.68
+    },
+    {
+      "nameEn": "SAUDI TELECOM",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 7.19
+    },
+    {
+      "nameEn": "BANK ALJAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "SAUDI ARAMCO BASE OIL CO.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING COMPANY",
+      "nameAr": "معادن",
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.77
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": null,
+        "pct": 31.8
+      },
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": null,
+        "pct": 23.7
+      },
+      {
+        "labelEn": "SOFTWARE & SERVICES",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "ENERGY",
+        "labelAr": null,
+        "pct": 8.6
+      },
+      {
+        "labelEn": "COMMUNICATION SERVICES",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "COMMERCIAL & PROFESSIONAL SVC",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "PHARMA, BIOTECH & LIFE SCIENCE",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "TRANSPORTATION",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "RETAILING",
+        "labelAr": null,
+        "pct": 2.2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4774595.93,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/332_5_2023-07-09_13-41-11_En.pdf"
+}

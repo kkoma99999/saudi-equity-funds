@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -7.1,
+  "ytdPct": -3.94,
+  "oneYearPct": -10.84,
+  "threeYearPct": 53.43,
+  "sinceInceptionPct": 173.31,
+  "navPerUnit": 53.98,
+  "holdings": [
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 10.02
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 9.15
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 8.32
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "ARRIYADH DEVEL.",
+      "nameAr": null,
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "ASTRA",
+      "nameAr": null,
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "ALTAWNYA",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "ALBILAD BANK",
+      "nameAr": null,
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "RASAN INFORMATION",
+      "nameAr": null,
+      "weightPct": 4.16
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 61373439,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-07-14_13-44-31_En.pdf"
+}

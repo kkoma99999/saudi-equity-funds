@@ -1,0 +1,76 @@
+{
+  "listingCode": "030017",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 4.43,
+  "ytdPct": 1.34,
+  "oneYearPct": 2.04,
+  "threeYearPct": 59.65,
+  "sinceInceptionPct": 348.31,
+  "navPerUnit": 448.3077,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 12.63
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.28
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL COMPANY",
+      "nameAr": null,
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.02
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.19
+    },
+    {
+      "nameEn": "SAUDI AIRLINES CATERING CO",
+      "nameAr": null,
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "nameAr": "المراعي",
+      "weightPct": 2.81
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4143271209.9,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/356_5_2025-10-14_17-31-22_En.pdf"
+}

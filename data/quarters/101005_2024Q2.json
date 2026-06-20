@@ -1,0 +1,127 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": -1.7,
+  "ytdPct": 21.78,
+  "oneYearPct": 23.67,
+  "threeYearPct": 18.7,
+  "sinceInceptionPct": null,
+  "navPerUnit": 5.09,
+  "holdings": [
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 14.55
+    },
+    {
+      "nameEn": "Sure",
+      "nameAr": null,
+      "weightPct": 7.98
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "BALADY",
+      "nameAr": null,
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "ACADEMY OF LEARNING",
+      "nameAr": "شركة أكاديمية التعلم",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "NABA ALSAHA",
+      "nameAr": null,
+      "weightPct": 4.15
+    },
+    {
+      "nameEn": "ALUJAIN",
+      "nameAr": "اللجين",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "UNITED MINING",
+      "nameAr": "المتحدة للتعدين",
+      "weightPct": 3.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 22.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 15.11
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 13.67
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.61
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 11.66
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 11.6
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6.45
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.08
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.52
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.49
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 45910000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-07-11_17-47-16_En.pdf"
+}

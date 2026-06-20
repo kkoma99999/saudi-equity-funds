@@ -1,0 +1,128 @@
+{
+  "listingCode": "158017",
+  "internalId": "1061",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.61,
+  "ytdPct": -1.61,
+  "oneYearPct": -12.61,
+  "threeYearPct": null,
+  "sinceInceptionPct": -7.97,
+  "navPerUnit": 8.5723,
+  "holdings": [
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "مصنع جمجوم للأدوية",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "Al-Mawarid for Using",
+      "nameAr": "الموارد للاستخدام",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "MESC (Middle East Specialized Cables)",
+      "nameAr": "الشرق الأوسط للكابلات المتخصصة",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Riyadh Cables Group",
+      "nameAr": "مجموعة كابلات الرياض",
+      "weightPct": 6.08
+    },
+    {
+      "nameEn": "elm Company",
+      "nameAr": "علم",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "United International Transportation",
+      "nameAr": "المتحدة الدولية للمواصلات",
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "Saudi Reinsurance Company",
+      "nameAr": "السعودية لإعادة التأمين التعاوني",
+      "weightPct": 7.73
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "أكوا باور",
+      "weightPct": 8.68
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 9.26
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "القطاع الصناعي",
+        "pct": 35.12
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "القطاع المالي",
+        "pct": 16.99
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 8.39
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "الخدمات العامة",
+        "pct": 8.69
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الكمالية",
+        "pct": 7.95
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "التقنية",
+        "pct": 7.34
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "الاتصالات",
+        "pct": 4.01
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.38
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99.39
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 139003446.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1061_5_2026-04-14_09-42-24_Ar.pdf"
+}

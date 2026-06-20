@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 8.17,
+  "ytdPct": 8.17,
+  "oneYearPct": -10.11,
+  "threeYearPct": 89.79,
+  "sinceInceptionPct": -5.96,
+  "navPerUnit": 0.9404,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.11
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.98
+    },
+    {
+      "nameEn": "Al Tamweel",
+      "nameAr": "التموين",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "سلوشنز",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "Al Othaim Markets",
+      "nameAr": "أسواق عبدالله العثيم",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "SPCC",
+      "nameAr": "سبسكو",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "Al Seif Gallery",
+      "nameAr": "السيف غالري",
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "AlBilad SAR Diversified Fund",
+      "nameAr": "صندوق البلاد المتنوع بالريال السعودي",
+      "weightPct": 3.83
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 510912735,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2023-04-13_12-31-54_Ar.pdf"
+}

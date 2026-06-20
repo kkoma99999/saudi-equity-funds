@@ -1,0 +1,98 @@
+{
+  "listingCode": "012065",
+  "internalId": "351",
+  "inceptionDate": "2024-07-30",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 5.59,
+  "ytdPct": 2.03,
+  "oneYearPct": -0.4,
+  "threeYearPct": null,
+  "sinceInceptionPct": 5,
+  "navPerUnit": 10.5004,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.3
+    },
+    {
+      "nameEn": "Al Rajhi Aseed Fund",
+      "nameAr": "صندوق الراجحي للعوائد",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات موبايلي",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia",
+      "nameAr": "البحري",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2273195468.46,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_17-08-35_Ar.pdf"
+}

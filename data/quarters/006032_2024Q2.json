@@ -1,0 +1,119 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": 0.4,
+  "ytdPct": 9.25,
+  "oneYearPct": -0.04,
+  "threeYearPct": -6.71,
+  "sinceInceptionPct": -1.45,
+  "navPerUnit": 7.9012,
+  "holdings": [
+    {
+      "nameEn": "RIYADH CABLES",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 15.2
+    },
+    {
+      "nameEn": "SHAKER",
+      "nameAr": null,
+      "weightPct": 9.66
+    },
+    {
+      "nameEn": "ALYAMAMAH STEEL",
+      "nameAr": null,
+      "weightPct": 9.32
+    },
+    {
+      "nameEn": "SAUDI STEEL PIPE CO",
+      "nameAr": null,
+      "weightPct": 8.61
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 8.35
+    },
+    {
+      "nameEn": "ARABIAN PIPES CO",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 8.32
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 8.07
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 5.64
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "YAMAMA CEMENT",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 4.67
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.12
+      },
+      {
+        "labelEn": "Saudi Arabia (equities)",
+        "labelAr": null,
+        "pct": 99.88
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 55.74
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 38.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.64
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.12
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.88
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.12
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 47440000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2024-07-11_15-09-52_En.pdf"
+}

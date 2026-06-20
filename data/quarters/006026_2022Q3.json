@@ -1,0 +1,133 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": -0.45,
+  "ytdPct": 1.89,
+  "oneYearPct": -5.16,
+  "threeYearPct": 15.01,
+  "sinceInceptionPct": 0.99,
+  "navPerUnit": 11.73,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 19.7
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 9.63
+    },
+    {
+      "nameEn": "Bawan Co",
+      "nameAr": null,
+      "weightPct": 9.47
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 9.29
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 7.03
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "Saudi Ceramic",
+      "nameAr": null,
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Herfy Food Services",
+      "nameAr": null,
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "Advanced Petrochemicals",
+      "nameAr": null,
+      "weightPct": 3.87
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 42.27
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 16.58
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 15.63
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 9.36
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 4.27
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 3.77
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.63
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.29
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 98932191.15,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-10-13_15-34-00_En.pdf"
+}

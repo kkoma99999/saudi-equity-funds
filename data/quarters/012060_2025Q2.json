@@ -1,0 +1,97 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-20",
+  "returnPct": -6.22,
+  "ytdPct": -8.01,
+  "oneYearPct": -4.34,
+  "threeYearPct": null,
+  "sinceInceptionPct": 50.02,
+  "navPerUnit": 15.002,
+  "holdings": [
+    {
+      "nameEn": "National Gas and Industrialization Co",
+      "nameAr": "الغاز والتصنيع الأهلية",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "البحري",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات (موبايلي)",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "شركة بوان",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2124527215.9,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-07-20_17-44-18_Ar.pdf"
+}

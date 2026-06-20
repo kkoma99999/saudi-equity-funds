@@ -1,0 +1,73 @@
+{
+  "listingCode": "133007",
+  "internalId": "358",
+  "inceptionDate": "2023-10-23",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-12",
+  "returnPct": -0.2,
+  "ytdPct": 20.64,
+  "oneYearPct": 20.64,
+  "threeYearPct": null,
+  "sinceInceptionPct": 41.4,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Bank AlInma",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "الشركة الوطنية للتأمين",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 3.42
+    },
+    {
+      "nameEn": "Al Mowasah Medical Services",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 3.29
+    },
+    {
+      "nameEn": "Medina Cement",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 3.25
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "شركة اديس القابضة",
+      "weightPct": 3.14
+    },
+    {
+      "nameEn": "Bahri",
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 3.06
+    },
+    {
+      "nameEn": "Siera Holding Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 2.84
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-02-12_13-08-30_Ar.pdf"
+}

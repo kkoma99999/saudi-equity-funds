@@ -1,0 +1,138 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": 0.05,
+  "ytdPct": 18.35,
+  "oneYearPct": 39.15,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.5496,
+  "holdings": [
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 8.63
+    },
+    {
+      "nameEn": "ADES HOLDING",
+      "nameAr": "أديس القابضة",
+      "weightPct": 6.28
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "AMERICANA RESTAURANTS",
+      "nameAr": "أمريكانا",
+      "weightPct": 5.98
+    },
+    {
+      "nameEn": "ARABIAN PIPES",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "ARABIAN DRILLING",
+      "nameAr": "الحفر العربية",
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "STC SOLUTIONS",
+      "nameAr": null,
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "ALHAMMADI MEDICAL",
+      "nameAr": null,
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "ALHASSAN GHAZI SHAKER",
+      "nameAr": null,
+      "weightPct": 4.55
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 14.61
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.56
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 11.51
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.13
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10.06
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 9.47
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.88
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.77
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 4.39
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 68239733.39,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-07-14_16-38-28_En.pdf"
+}

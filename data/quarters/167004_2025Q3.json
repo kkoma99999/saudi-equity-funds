@@ -1,0 +1,148 @@
+{
+  "listingCode": "167004",
+  "internalId": "3923",
+  "inceptionDate": "2025-01-28",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 1.73,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -3.73,
+  "navPerUnit": 9.626921,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 20.25
+    },
+    {
+      "nameEn": "Advanced Petrochemical",
+      "nameAr": "المتقدمة",
+      "weightPct": 7.87
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 7.23
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "AlInma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.08
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "Umm Al Qura Bank",
+      "nameAr": null,
+      "weightPct": 4.61
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": 3.74
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.29
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 14.18
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11.49
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.52
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 8.77
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.38
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.74
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.61
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.35
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 1.89
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 1.87
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 199580203.47,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3923_5_2025-10-14_17-00-27_En.pdf"
+}

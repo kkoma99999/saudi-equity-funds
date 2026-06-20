@@ -1,0 +1,138 @@
+{
+  "listingCode": "045016",
+  "internalId": "362",
+  "inceptionDate": "2025-08-18",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -10.2,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 0.93,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 21.9
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 10.5
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "TELECOM GO",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "ETISALAT ETIHAD",
+      "nameAr": null,
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "TASHEEL",
+      "nameAr": "تسهيل",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 22.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 13.8
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 11.8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 29103078.7,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2026-01-14_20-48-28_En.pdf"
+}

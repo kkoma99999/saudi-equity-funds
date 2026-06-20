@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 10.1,
+  "ytdPct": 10.1,
+  "oneYearPct": 4.72,
+  "threeYearPct": 140.32,
+  "sinceInceptionPct": 124.02,
+  "navPerUnit": 40.36,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "ALHABIB",
+      "nameAr": null,
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "ALHAMMADI",
+      "nameAr": "الحمادي",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "nameAr": null,
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "SABIC AGRI",
+      "nameAr": null,
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 4.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 25760466.61,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-04-13_13-25-02_En.pdf"
+}

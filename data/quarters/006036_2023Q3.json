@@ -1,0 +1,168 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-31",
+  "returnPct": 1.69,
+  "ytdPct": 26.55,
+  "oneYearPct": 21.66,
+  "threeYearPct": 28.48,
+  "sinceInceptionPct": 14.78,
+  "navPerUnit": 50.3429,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi",
+      "nameAr": "الراجحي",
+      "weightPct": 9.46
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7.94
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "Al Inma",
+      "nameAr": "الإنماء",
+      "weightPct": 6.55
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "Waqt Al Liyaqa",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Al Arabia",
+      "nameAr": "العربية",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Al Hammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 4.37
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 17.32
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 16.01
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 10.66
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 7.94
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.56
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.37
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 6.17
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 6
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 5.87
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.37
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 2.32
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 1.69
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 91.96
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 5.02
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 3.01
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 393150000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2023-10-31_13-15-21_Ar.pdf"
+}

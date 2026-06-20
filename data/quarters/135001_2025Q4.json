@@ -1,0 +1,117 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-18",
+  "returnPct": -4.13,
+  "ytdPct": -9.79,
+  "oneYearPct": -5.85,
+  "threeYearPct": -9.49,
+  "sinceInceptionPct": null,
+  "navPerUnit": 26.621,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 27
+    },
+    {
+      "nameEn": "BMK Murabaha Fund",
+      "nameAr": null,
+      "weightPct": 20
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "Riyadh Cement Co.",
+      "nameAr": "أسمنت الرياض",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Almarai Co.",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Dr.Sulaiman Al Habib Medical Services Group",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Jarir Marketing Co.",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Electricity Co.",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 22.3
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 20.1
+      },
+      {
+        "labelEn": "F&B",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 6.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 19990656.37,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2026-01-18_08-47-38_En.pdf"
+}

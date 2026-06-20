@@ -1,0 +1,82 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -14.63,
+  "ytdPct": -6.29,
+  "oneYearPct": 20.21,
+  "threeYearPct": 50.16,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.398226,
+  "holdings": [
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "CERAMIC",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "MAKKAH",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "DAR AL ARKAN",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Yamamah Steel",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "YAMAMAH CEMENT",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "QASSIM CEMENT",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "YANBU CEMENT",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SAUDI CEMENT",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "ARABIAN CEMENT",
+      "nameAr": null,
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 14570592,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2022-07-20_14-06-12_En.pdf"
+}

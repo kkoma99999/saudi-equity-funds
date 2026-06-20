@@ -1,0 +1,143 @@
+{
+  "listingCode": "008001",
+  "internalId": "327",
+  "inceptionDate": "1992-04-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": -1.94,
+  "ytdPct": 10.15,
+  "oneYearPct": 10.6,
+  "threeYearPct": 61.45,
+  "sinceInceptionPct": null,
+  "navPerUnit": 174.9377,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 13
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Bupa Insurance",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 40.98
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.75
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.93
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.96
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 4.54
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.13
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": null,
+        "pct": 4.08
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Food & Staples",
+        "labelAr": null,
+        "pct": 2.53
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.27
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 2.54
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 154142493.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2022-10-13_17-46-33_En.pdf"
+}

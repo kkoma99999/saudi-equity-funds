@@ -1,0 +1,88 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 4.9,
+  "ytdPct": 4.9,
+  "oneYearPct": -6.27,
+  "threeYearPct": 22.4,
+  "sinceInceptionPct": 147.417,
+  "navPerUnit": 24.7417,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 14.6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 4
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 96
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 621843834.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_16-53-08_Ar.pdf"
+}

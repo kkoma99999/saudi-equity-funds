@@ -1,0 +1,82 @@
+{
+  "listingCode": "030031",
+  "internalId": "356",
+  "inceptionDate": "2024-11-10",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-04",
+  "returnPct": 0.6,
+  "ytdPct": 0.6,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 0.6,
+  "navPerUnit": 100.603,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 7.62
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 3.24
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.12
+    },
+    {
+      "nameEn": "Catrion Catering Holding",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 2.53
+    },
+    {
+      "nameEn": "Saudia Dairy & Foodstuff Company (SADAFCO)",
+      "nameAr": "الشركة السعودية لمنتجات الألبان والأغذية",
+      "weightPct": 2.47
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Company (Yansab)",
+      "nameAr": "شركة ينبع الوطنية للبتروكيماويات",
+      "weightPct": 2.34
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "شركة علم",
+      "weightPct": 2.29
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 731911992.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-02-04_15-24-57_Ar.pdf"
+}

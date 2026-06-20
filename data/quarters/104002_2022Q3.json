@@ -1,0 +1,61 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-10",
+  "returnPct": 8,
+  "ytdPct": 24.97,
+  "oneYearPct": 32.8,
+  "threeYearPct": 102.88,
+  "sinceInceptionPct": null,
+  "navPerUnit": 31.7468,
+  "holdings": [
+    {
+      "nameEn": "Sahl",
+      "nameAr": null,
+      "weightPct": 2.3
+    },
+    {
+      "nameEn": "Amanah",
+      "nameAr": null,
+      "weightPct": 23.75
+    },
+    {
+      "nameEn": "Asij",
+      "nameAr": null,
+      "weightPct": 1.38
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 1.5
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 1.31
+    },
+    {
+      "nameEn": "Jawf Water",
+      "nameAr": null,
+      "weightPct": 0.88
+    },
+    {
+      "nameEn": "Jazan",
+      "nameAr": null,
+      "weightPct": 0.48
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3798188.96,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2022-10-10_15-29-09_En.pdf"
+}

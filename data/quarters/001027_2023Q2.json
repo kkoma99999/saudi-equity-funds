@@ -1,0 +1,93 @@
+{
+  "listingCode": "001027",
+  "internalId": "321",
+  "inceptionDate": "2000-12-31",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 9.18,
+  "ytdPct": 11.42,
+  "oneYearPct": 5.47,
+  "threeYearPct": 89.03,
+  "sinceInceptionPct": 883.58,
+  "navPerUnit": 95.59,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 19.9
+    },
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.22
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 9.55
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": 6.11
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "شركة حلول",
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "SAUDI FRANSI BANK",
+      "nameAr": "البنك الفرنسي",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "JAMJOOM PHARM.",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": "أسهم محلية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 850652888.12,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2023-07-12_17-03-05_Ar.pdf"
+}

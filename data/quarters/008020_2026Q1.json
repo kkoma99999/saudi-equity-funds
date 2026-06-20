@@ -1,0 +1,159 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -3.56,
+  "ytdPct": -3.56,
+  "oneYearPct": -16.59,
+  "threeYearPct": 17.44,
+  "sinceInceptionPct": 92.911,
+  "navPerUnit": 19.2911,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.65
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 8.28
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.18
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 7.15
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "FLYNAS CO",
+      "nameAr": "طيران ناس",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "SAUDI REINSURANCE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "SAUDI AUTOMOTIVE SRVC",
+      "nameAr": "خدمات السيارات والمعدات",
+      "weightPct": 3.83
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93.42
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 6.58
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 24.38
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 11.13
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 10.29
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.13
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.28
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail & Distribution",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 6.65
+      },
+      {
+        "labelEn": "Pharma",
+        "labelAr": "الادوية",
+        "pct": 6.39
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 3.47
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.91
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 1.51
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "الصناديق العقارية المتداولة",
+        "pct": 1.45
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 0.83
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 167475565.61,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2026-04-14_16-46-38_Ar.pdf"
+}

@@ -1,0 +1,144 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-08-18",
+  "returnPct": -5.57,
+  "ytdPct": 7.42,
+  "oneYearPct": 14.06,
+  "threeYearPct": 21.02,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.9019,
+  "holdings": [
+    {
+      "nameEn": "cash",
+      "nameAr": "النقد",
+      "weightPct": 16.34
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.12
+    },
+    {
+      "nameEn": "ADES Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies C",
+      "nameAr": null,
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "EQUIPMENT HOUSE",
+      "nameAr": null,
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 5.29
+    },
+    {
+      "nameEn": "LUBEREF",
+      "nameAr": "لوبريف",
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 4.57
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 16.35
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 16.34
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.86
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 9.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.35
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.15
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.43
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.34
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5.65
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.59
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 2.82
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 1.47
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.79
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2024-08-18_15-14-49_En.pdf"
+}

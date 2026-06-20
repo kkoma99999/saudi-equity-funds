@@ -1,0 +1,133 @@
+{
+  "listingCode": "045001",
+  "internalId": "362",
+  "inceptionDate": "2011-01-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -6.42,
+  "ytdPct": 8.05,
+  "oneYearPct": 21.33,
+  "threeYearPct": 57.9,
+  "sinceInceptionPct": null,
+  "navPerUnit": 37.59,
+  "holdings": [
+    {
+      "nameEn": "Alrajhi",
+      "nameAr": null,
+      "weightPct": 14.38
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 7.35
+    },
+    {
+      "nameEn": "Tanmiah",
+      "nameAr": null,
+      "weightPct": 7.01
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 6.69
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "Mouwasat",
+      "nameAr": "المواساة",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "Stc",
+      "nameAr": "اس تي سي",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Ades",
+      "nameAr": "أديس",
+      "weightPct": 4.96
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 21.3
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 10.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 65535261.66,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2024-07-14_16-24-58_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "158002",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-06",
+  "returnPct": -15.84,
+  "ytdPct": 4.81,
+  "oneYearPct": 17.27,
+  "threeYearPct": 73.43,
+  "sinceInceptionPct": 112.52,
+  "navPerUnit": 21.2518,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CHEMANOL AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "KAYAN AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EXTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EEC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALHAMMAD AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAADEN AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 61311956.31,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2022-07-06_22-44-04_En.pdf"
+}

@@ -1,0 +1,28 @@
+{
+  "_comment": "Funds the Saudi Exchange tagged as Equity but which do not invest in stocks (they hold REITs, sukuk, murabaha, or other funds). Excluded from the shipped dataset.",
+  "codes": [
+    "104004",
+    "012064",
+    "012062",
+    "011082",
+    "156005",
+    "014010",
+    "001025",
+    "024006",
+    "163001",
+    "157002"
+  ],
+  "reasons": {
+    "157002": "SEDCO Capital IPO Fund — IPO/multi-asset; ~49% equity Q3-2025 with large Murabaha (money market) + cash sleeves (<70% stocks)",
+    "104004": "Alawwal Periodical Income Fund — holds murabaha funds + REITs (fund of funds / income)",
+    "156005": "BLOM Fund of REITs Fund — holds REITs",
+    "163001": "AlWatani Saudi Equity Fund — 69.1% equity (<70%, borderline)",
+    "012064": "Trahum Endowment Fund — holds sukuk + other funds",
+    "012062": "Takaful Endowment Fund — holds sukuk + financing funds",
+    "011082": "SNB Capital Fund of REITs Fund — holds REITs",
+    "014010": "Albilad Fund of REIT Funds — holds REITs",
+    "001025": "Riyad Balanced Income Fund — 54.6% equity (<70%)",
+    "024006": "YAQEEN IPO Fund — 67.2% equity (<70%, ~33% cash)"
+  },
+  "_comment2": "Funds excluded for <70% equity allocation: 001025, 024006, 163001, 157002"
+}

@@ -1,0 +1,133 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 0.94,
+  "ytdPct": -2.48,
+  "oneYearPct": -4.13,
+  "threeYearPct": 29.79,
+  "sinceInceptionPct": null,
+  "navPerUnit": 260.0654,
+  "holdings": [
+    {
+      "nameEn": "Al RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 18.78
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 8.05
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 7.92
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 6.93
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Yamamah Saudi Cement Co Ltd",
+      "nameAr": null,
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24.85
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 21.92
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9.03
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.05
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.97
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.93
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.06
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.05
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.98
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.94
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 16624632.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/332_5_2025-10-14_20-12-31_En.pdf"
+}

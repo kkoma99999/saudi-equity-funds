@@ -1,0 +1,113 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.0753,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.97
+    },
+    {
+      "nameEn": "United Electronics Company",
+      "nameAr": null,
+      "weightPct": 8.14
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 7.72
+    },
+    {
+      "nameEn": "Yanbu National Petrochemicals",
+      "nameAr": null,
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Cement Company",
+      "nameAr": "شركة الأسمنت السعودية",
+      "weightPct": 6.38
+    },
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Najran Cement Company",
+      "nameAr": null,
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial Services",
+      "nameAr": null,
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.15
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corporation",
+      "nameAr": "سابك",
+      "weightPct": 3.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 29.3
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 13.2
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Real Estate Investment Trust",
+        "labelAr": null,
+        "pct": 1.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 18281137.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-07-13_18-29-21_En.pdf"
+}

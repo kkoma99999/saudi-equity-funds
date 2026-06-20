@@ -1,0 +1,122 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-11",
+  "returnPct": 4.91,
+  "ytdPct": 4.91,
+  "oneYearPct": -24.08,
+  "threeYearPct": 116.45,
+  "sinceInceptionPct": null,
+  "navPerUnit": 3.61,
+  "holdings": [
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 20.87
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 9.47
+    },
+    {
+      "nameEn": "WATANI STEEL",
+      "nameAr": null,
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "MOBI",
+      "nameAr": null,
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "ALUJAIN",
+      "nameAr": "اللجين",
+      "weightPct": 3.59
+    },
+    {
+      "nameEn": "GAS",
+      "nameAr": "جاز",
+      "weightPct": 2.98
+    },
+    {
+      "nameEn": "NABA ALSAHA",
+      "nameAr": null,
+      "weightPct": 2.56
+    },
+    {
+      "nameEn": "APICO",
+      "nameAr": null,
+      "weightPct": 0.81
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 34.26
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 13.21
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.17
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 5.75
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.16
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.17
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.98
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 1.59
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0.81
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 19150000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2023-04-11_15-11-58_En.pdf"
+}

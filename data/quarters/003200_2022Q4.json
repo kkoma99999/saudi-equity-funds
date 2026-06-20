@@ -1,0 +1,112 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-11",
+  "returnPct": -7.31,
+  "ytdPct": 0.4,
+  "oneYearPct": 0.4,
+  "threeYearPct": 70.7,
+  "sinceInceptionPct": null,
+  "navPerUnit": 405.3008,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": "Al Ahli Bank (NCB)",
+      "nameAr": null,
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Bank Al-Riyadh",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "SABIC (Agricultural)",
+      "nameAr": null,
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Dallah Healthcare",
+      "nameAr": "دله الصحية",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 46
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 16.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Industries",
+        "labelAr": null,
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 9.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 84959467,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-01-11_15-37-48_En.pdf"
+}

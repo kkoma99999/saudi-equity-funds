@@ -1,0 +1,83 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-20",
+  "returnPct": -0.52,
+  "ytdPct": 6.77,
+  "oneYearPct": 6.77,
+  "threeYearPct": 42.47,
+  "sinceInceptionPct": 165.49,
+  "navPerUnit": 26.5487,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "البنك الراجحي",
+      "weightPct": 15.4
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 12.6
+    },
+    {
+      "nameEn": "Makkah Construction and Development",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "National Gas and Industrialization",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Group",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 562463575.57,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-01-20_08-23-46_Ar.pdf"
+}

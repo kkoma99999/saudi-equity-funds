@@ -1,0 +1,25 @@
+{
+  "listingCode": "030003",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-17",
+  "returnPct": -4.23,
+  "ytdPct": -3.34,
+  "oneYearPct": 1.94,
+  "threeYearPct": 14.46,
+  "sinceInceptionPct": 13.95,
+  "navPerUnit": 1051.2053,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4002430000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-07-17_16-31-28_Ar.pdf"
+}

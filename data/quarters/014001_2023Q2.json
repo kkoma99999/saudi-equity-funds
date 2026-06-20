@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 9.53,
+  "ytdPct": 18.48,
+  "oneYearPct": 14.43,
+  "threeYearPct": 85.65,
+  "sinceInceptionPct": 3.01,
+  "navPerUnit": 1.0301,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.59
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.57
+    },
+    {
+      "nameEn": "Al Othaim Markets",
+      "nameAr": "أسواق ع العثيم",
+      "weightPct": 8.21
+    },
+    {
+      "nameEn": "Albilad Diversified SAR Fund",
+      "nameAr": "صندوق البلاد المتنوع بالريال السعودي",
+      "weightPct": 7.21
+    },
+    {
+      "nameEn": "Al Tamweel",
+      "nameAr": "التموين",
+      "weightPct": 6.29
+    },
+    {
+      "nameEn": "SISCO",
+      "nameAr": "سيسكو",
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Tanmiya Capital",
+      "nameAr": "تنمية",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "سلوشنز",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكيربائية",
+      "weightPct": 3.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 637700397,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2023-07-13_12-34-51_Ar.pdf"
+}

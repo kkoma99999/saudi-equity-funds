@@ -1,0 +1,133 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.5195,
+  "holdings": [
+    {
+      "nameEn": "ALHOKAIR GROUP",
+      "nameAr": null,
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": "SAUDI TRANSPORT AND INVESTMENT",
+      "nameAr": null,
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "SAUDI CHEMICAL COMPANY",
+      "nameAr": "الكيميائية",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION FOR COMMERCIAL SERVICES",
+      "nameAr": null,
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "AL TAYYAR TRAVEL GROUP",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "TAMWEEN",
+      "nameAr": "التموين",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "ANAAM INTERNATIONAL HOLDING GROUP",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES COMPANY",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "FOOD PRODUCTS COMPANY",
+      "nameAr": null,
+      "weightPct": 4.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 20.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 22865224.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-07-13_18-30-20_En.pdf"
+}

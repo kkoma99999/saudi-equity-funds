@@ -1,0 +1,123 @@
+{
+  "listingCode": "011044",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-15",
+  "returnPct": -5.76,
+  "ytdPct": 2.66,
+  "oneYearPct": 2.66,
+  "threeYearPct": 14.26,
+  "sinceInceptionPct": 11.7,
+  "navPerUnit": 15.2,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 17.7
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 9.32
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.09
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 5.34
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 4.48
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 38.17
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 20.76
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.74
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 8.49
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7.89
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 3.28
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 2.75
+      },
+      {
+        "labelEn": "Equity Fund",
+        "labelAr": "صندوق الأسهم",
+        "pct": 2.19
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعية",
+        "pct": 2.11
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 5.61
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1020620000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-01-15_18-17-58_Ar.pdf"
+}

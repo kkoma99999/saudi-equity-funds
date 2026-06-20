@@ -1,0 +1,72 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 10.81,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 9.497,
+  "navPerUnit": 10.9497,
+  "holdings": [
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 8.65
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 7.48
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "weightPct": 7.35
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 7.05
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co.",
+      "weightPct": 6.66
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Co.",
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunications Co.",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Al Hammadi Co. for Development and Investment",
+      "weightPct": 4.87
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 116184488.76,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-01-15_14-12-35_Ar.pdf"
+}

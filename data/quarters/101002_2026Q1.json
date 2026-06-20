@@ -1,0 +1,158 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -3.38,
+  "ytdPct": -3.38,
+  "oneYearPct": -20.79,
+  "threeYearPct": 0.02,
+  "sinceInceptionPct": 169.72,
+  "navPerUnit": 2.7,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "أكوا باور",
+      "weightPct": 12.76
+    },
+    {
+      "nameEn": "Al Nahdi Medical",
+      "nameAr": "النهدي",
+      "weightPct": 6.12
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Adir",
+      "nameAr": "أدير",
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "SMC Healthcare",
+      "nameAr": "اس ام سي للرعاية الصحية",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Al Masaar",
+      "nameAr": "المسار الشامل",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 3.78
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 16.54
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 12.24
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 8.36
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.96
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 6.39
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 6.12
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 5.99
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5.77
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.19
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.87
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.56
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.09
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 1.86
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.81
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 28590000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-04-14_16-27-16_Ar.pdf"
+}

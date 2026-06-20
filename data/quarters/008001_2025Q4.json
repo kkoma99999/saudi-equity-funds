@@ -1,0 +1,153 @@
+{
+  "listingCode": "008001",
+  "internalId": "327",
+  "inceptionDate": "1992-04-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -4.71,
+  "ytdPct": -1.82,
+  "oneYearPct": -1.82,
+  "threeYearPct": 41.8,
+  "sinceInceptionPct": null,
+  "navPerUnit": 239.5235,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.42
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 7.84
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "Saudi Arabian Mining (Ma'aden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical Services",
+      "nameAr": null,
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "Flynas (Nas Air)",
+      "nameAr": null,
+      "weightPct": 3.15
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.82
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10.48
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.63
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.36
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 5.06
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": null,
+        "pct": 4.81
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": null,
+        "pct": 3.03
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.65
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.06
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": null,
+        "pct": 1.84
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.81
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 1.14
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 105120668.5,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2026-01-14_17-40-53_En.pdf"
+}

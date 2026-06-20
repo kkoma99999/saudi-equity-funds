@@ -1,0 +1,153 @@
+{
+  "listingCode": "008001",
+  "internalId": "327",
+  "inceptionDate": "1992-04-01",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-15",
+  "returnPct": 1.85,
+  "ytdPct": 17.04,
+  "oneYearPct": 32.51,
+  "threeYearPct": 57.23,
+  "sinceInceptionPct": null,
+  "navPerUnit": 248.6956,
+  "holdings": [
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 9.18
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 8.73
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.68
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.67
+    },
+    {
+      "nameEn": "Ades Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.02
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.05
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 8.23
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.97
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.73
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.23
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.45
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 2.33
+      },
+      {
+        "labelEn": "Consumer Services (Other)",
+        "labelAr": null,
+        "pct": 2.23
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.69
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 137013158.01,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-10-15_10-01-49_En.pdf"
+}

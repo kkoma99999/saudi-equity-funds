@@ -1,0 +1,133 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 12.56,
+  "ytdPct": 22.43,
+  "oneYearPct": 27.14,
+  "threeYearPct": 108.41,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.2225,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 18.4
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.4
+    },
+    {
+      "nameEn": "Sulaiman Alhabib",
+      "nameAr": null,
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Alkhorayef Water Power Tech (AWPT)",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال للتطوير العمراني",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Alamar Foods",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Alamar",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "TAM Development",
+      "nameAr": null,
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Seera Holding",
+      "nameAr": null,
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 24.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.4
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.9
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 2.4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 95919393.33,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-07-13_18-27-30_En.pdf"
+}

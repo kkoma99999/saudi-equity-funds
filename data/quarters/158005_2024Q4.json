@@ -1,0 +1,82 @@
+{
+  "listingCode": "158005",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 1.03,
+  "ytdPct": 16.14,
+  "oneYearPct": 16.14,
+  "threeYearPct": 42.68,
+  "sinceInceptionPct": 180.57,
+  "navPerUnit": 28.0575,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ARAMCO AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIBL AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAADEN AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALBI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SULAIMAN AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABB AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 175077938.3,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-01-14_15-44-31_En.pdf"
+}

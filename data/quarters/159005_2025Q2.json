@@ -1,0 +1,133 @@
+{
+  "listingCode": "159005",
+  "internalId": "1241",
+  "inceptionDate": "2024-11-14",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -7.49,
+  "ytdPct": -6.98,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.61249,
+  "holdings": [
+    {
+      "nameEn": "Saudi Azm Co. For Communication",
+      "nameAr": null,
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Nofoth Food Products Co",
+      "nameAr": null,
+      "weightPct": 8.69
+    },
+    {
+      "nameEn": "Edarat Communication & Information",
+      "nameAr": null,
+      "weightPct": 8.24
+    },
+    {
+      "nameEn": "Armah Sports Co",
+      "nameAr": null,
+      "weightPct": 6.68
+    },
+    {
+      "nameEn": "Naas Petrol Factory Co",
+      "nameAr": null,
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "Balady Poultry Co",
+      "nameAr": null,
+      "weightPct": 5.71
+    },
+    {
+      "nameEn": "First Avenue Real Estate Development Co",
+      "nameAr": null,
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "National Environmental Recycling Co",
+      "nameAr": null,
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "Gas Arabian Services Co Ltd",
+      "nameAr": null,
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Sure Global Tech Co",
+      "nameAr": null,
+      "weightPct": 4.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 22.88
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 22.06
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 15.39
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 7.66
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 6.74
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.85
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 5.55
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 0.86
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 83845216.41,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1241_5_2025-07-14_16-43-09_En.pdf"
+}

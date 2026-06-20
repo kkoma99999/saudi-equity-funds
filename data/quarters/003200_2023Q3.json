@@ -1,0 +1,122 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-10",
+  "returnPct": -2,
+  "ytdPct": 15.52,
+  "oneYearPct": 9.4,
+  "threeYearPct": 77.3,
+  "sinceInceptionPct": null,
+  "navPerUnit": 468.2,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 10.8
+    },
+    {
+      "nameEn": "Al Ahli Bank (NCB)",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "East Pipes (Anabib Al-Sharq)",
+      "nameAr": null,
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Bank Al-Riyadh",
+      "nameAr": null,
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Sira",
+      "nameAr": "سيرا",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Ri'aya",
+      "nameAr": null,
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Al Khadamat Al-Ardiya (Ground Services)",
+      "nameAr": null,
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bank Al-Inma",
+      "nameAr": "الإنماء",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 32.1
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 20.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Public Utilities",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 12.8
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 27355299,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-10-10_15-43-54_En.pdf"
+}

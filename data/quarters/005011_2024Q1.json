@@ -1,0 +1,134 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-18",
+  "returnPct": 10.43,
+  "ytdPct": 10.43,
+  "oneYearPct": 42.65,
+  "threeYearPct": 73.06,
+  "sinceInceptionPct": 1818.59,
+  "navPerUnit": 19185.9004,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.89
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 7.72
+    },
+    {
+      "nameEn": "Saudi Company for Automotive Services and Equipment",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "Arab Internet and Telecom Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "Al-Drees Petroleum and Transport Services",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.74
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "العربية للأنابيب",
+      "weightPct": 3.92
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93.34
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 6.66
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 38.12
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 16.73
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13.14
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "خدمة الاتصالات",
+        "pct": 11.78
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 7.71
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 6.66
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 3.36
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "الإعلام",
+        "pct": 2.5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 469969887.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2024-04-18_14-35-38_Ar.pdf"
+}

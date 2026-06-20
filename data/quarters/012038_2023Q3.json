@@ -1,0 +1,81 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": -0.21,
+  "ytdPct": 21.72,
+  "oneYearPct": 15.6,
+  "threeYearPct": 80.66,
+  "sinceInceptionPct": 139.82,
+  "navPerUnit": 23.9822,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.7
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Company",
+      "nameAr": "العثيم للتجزئة",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Jarir Marketing Co",
+      "nameAr": "جرير للتسويق",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "الشركة العربية للحفر",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 298757361.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-10-15_11-06-41_Ar.pdf"
+}

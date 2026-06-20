@@ -1,0 +1,79 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-11",
+  "returnPct": 0.27,
+  "ytdPct": 32.9,
+  "oneYearPct": 28.07,
+  "threeYearPct": null,
+  "sinceInceptionPct": 237.67,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "National Medical Care",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 3.24
+    },
+    {
+      "nameEn": "Almoammar Information Systems (MIS)",
+      "nameAr": "شركة المعمر لأنظمة المعلومات",
+      "weightPct": 3.21
+    },
+    {
+      "nameEn": "BinDawood Holding",
+      "nameAr": "شركة بن داوود القابضة",
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 2.32
+    },
+    {
+      "nameEn": "Arabian Contracting Services (Al Arabia)",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 2.24
+    },
+    {
+      "nameEn": "SRMG",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 2.09
+    },
+    {
+      "nameEn": "Leejam Sports",
+      "nameAr": "شركة لجام للرياضة",
+      "weightPct": 2.08
+    },
+    {
+      "nameEn": "eXtra (United Electronics)",
+      "nameAr": "الشركة المتحدة للإلكترونيات",
+      "weightPct": 2.03
+    },
+    {
+      "nameEn": "Catrion / Saudi Airlines Catering",
+      "nameAr": "الشركة السعودية للخطوط للتموين",
+      "weightPct": 1.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2023-10-11_17-12-10_Ar.pdf"
+}

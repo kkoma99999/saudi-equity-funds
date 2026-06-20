@@ -1,0 +1,118 @@
+{
+  "listingCode": "008043",
+  "internalId": "327",
+  "inceptionDate": "2024-03-24",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 4.11,
+  "ytdPct": 4.11,
+  "oneYearPct": 11.68,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.0657,
+  "holdings": [
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 13.99
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT TELECOM",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 12.67
+    },
+    {
+      "nameEn": "TAM DEVELOPMENT",
+      "nameAr": null,
+      "weightPct": 8.38
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 7.84
+    },
+    {
+      "nameEn": "ARABIAN CONTRACTING SRVC",
+      "nameAr": "العربية للتشييدات البنية",
+      "weightPct": 7.41
+    },
+    {
+      "nameEn": "SAUDI TELECOM COMPANY",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 7.08
+    },
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 6.35
+    },
+    {
+      "nameEn": "STC SOLUTIONS",
+      "nameAr": null,
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "EDARAT COMM & IT",
+      "nameAr": null,
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "MOAMAR INFORMATION SYSTEM",
+      "nameAr": "المعمار لتقنية المعلومات",
+      "weightPct": 5.06
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 33.87
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 22.56
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11.12
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 8.38
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 7.84
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 7.41
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.29
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 63375002.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-04-16_16-49-24_En.pdf"
+}

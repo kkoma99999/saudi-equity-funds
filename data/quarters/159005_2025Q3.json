@@ -1,0 +1,148 @@
+{
+  "listingCode": "159005",
+  "internalId": "1241",
+  "inceptionDate": "2024-11-14",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": -9.44,
+  "ytdPct": -15.76,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 8.70484,
+  "holdings": [
+    {
+      "nameEn": "Nofoth Food Products Co",
+      "nameAr": null,
+      "weightPct": 10.12
+    },
+    {
+      "nameEn": "Edarat Communication & Information",
+      "nameAr": null,
+      "weightPct": 8.43
+    },
+    {
+      "nameEn": "Saudi Azm Co. For Communication",
+      "nameAr": null,
+      "weightPct": 8.13
+    },
+    {
+      "nameEn": "Armah Sports Co",
+      "nameAr": null,
+      "weightPct": 6.97
+    },
+    {
+      "nameEn": "National Environmental Recycling Co",
+      "nameAr": null,
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "First Avenue Real Estate Development Co",
+      "nameAr": null,
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "Gas Arabian Services Co Ltd",
+      "nameAr": null,
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "Sure Global Tech Co",
+      "nameAr": null,
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "Naas Petrol Factory Co",
+      "nameAr": null,
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Horizon Educational Co",
+      "nameAr": null,
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 24.89
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 13.73
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 12.78
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 10.54
+      },
+      {
+        "labelEn": "Cash & Cash Equivalent",
+        "labelAr": null,
+        "pct": 10.4
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 5.17
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 4.92
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 4.53
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.49
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.19
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.46
+      },
+      {
+        "labelEn": "Technology Hardware & Equipment",
+        "labelAr": null,
+        "pct": 2.25
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 0.65
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 84874378.6,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1241_5_2025-10-15_14-51-08_En.pdf"
+}

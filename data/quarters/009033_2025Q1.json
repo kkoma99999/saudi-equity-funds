@@ -1,0 +1,138 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -5.02,
+  "ytdPct": -5.02,
+  "oneYearPct": -2.93,
+  "threeYearPct": 5.54,
+  "sinceInceptionPct": 10.93,
+  "navPerUnit": 21.5,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 9.88
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 8.76
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "nameAr": null,
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "MIDDLE EAST SPECIALIZED CABL",
+      "nameAr": null,
+      "weightPct": 7.29
+    },
+    {
+      "nameEn": "BAWAN CO",
+      "nameAr": null,
+      "weightPct": 7.09
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "nameAr": null,
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "CATRION CATERING HOLDING CO",
+      "nameAr": null,
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "DR. SOLIMAN ABDUL KADER FAKE",
+      "nameAr": null,
+      "weightPct": 4.68
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 98.04
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.96
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 38.01
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 18.65
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 9.78
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 7.64
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.56
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5.02
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 3.23
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.75
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.96
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 227710000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-04-16_17-04-16_En.pdf"
+}

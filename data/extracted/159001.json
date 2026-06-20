@@ -1,0 +1,87 @@
+{
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "riskLevel": null,
+  "performance": {
+    "latestQuarterReturnPct": 1.77,
+    "ytdPct": 1.77,
+    "oneYearPct": -3.83,
+    "threeYearPct": 53.13,
+    "sinceInceptionPct": 237.39,
+    "asOfQuarter": 1,
+    "asOfYear": 2026
+  },
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.51
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.64
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.59
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "معادن",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "nameAr": "رسن لتقنية المعلومات",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "SAUDI RE FOR COOPERATIVE REI",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "nameAr": "أسلاك الرياض",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1173061408.25,
+    "currency": "SAR"
+  },
+  "source": {
+    "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2026-04-14_16-24-04_Ar.pdf",
+    "asOf": "2026-04-14",
+    "extractedBy": "claude-read",
+    "extractedAt": "2026-06-18T00:00:00.000Z"
+  }
+}

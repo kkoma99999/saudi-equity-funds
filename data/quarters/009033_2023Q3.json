@@ -1,0 +1,117 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-18",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -0.59,
+  "ytdPct": 15.08,
+  "oneYearPct": 9.9,
+  "threeYearPct": 23.98,
+  "sinceInceptionPct": null,
+  "navPerUnit": 19.59,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 9.73
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "POWER & WATER UTILITY CO FOR",
+      "nameAr": null,
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.72
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "nameAr": null,
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "nameAr": "الحفر العربية",
+      "weightPct": 4.82
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 22.53
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 17.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 16.72
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10.09
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 9.07
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.96
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 7.82
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4.78
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 86746999.6,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-10-12_13-03-25_En.pdf"
+}

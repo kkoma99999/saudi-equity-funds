@@ -1,0 +1,148 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 13.77,
+  "ytdPct": 22.43,
+  "oneYearPct": 19.93,
+  "threeYearPct": 102.65,
+  "sinceInceptionPct": 62.6,
+  "navPerUnit": 15,
+  "holdings": [
+    {
+      "nameEn": "Elm (Alm)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Waqt al Liyaqa (Fit Time)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Dawaa Medical",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Marnah",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Tubi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco Saudi Arabia",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi German Medical (Almani)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Andalus Property",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Atheeb",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 16.96
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.93
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 4.31
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.74
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.97
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 8.81
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.16
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.55
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9.94
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 2.25
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 5.36
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8.77
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 8467707,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2023-07-13_16-11-10_En.pdf"
+}

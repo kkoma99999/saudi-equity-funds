@@ -1,0 +1,118 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-26",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -11.69,
+  "ytdPct": 5.43,
+  "oneYearPct": 11.13,
+  "threeYearPct": 72.18,
+  "sinceInceptionPct": 182.61,
+  "navPerUnit": 21.3904,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 14.06
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 12.08
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "Alujain Corporation",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "weightPct": 4.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 12
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 11
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 14
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقار",
+        "pct": 5
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 19
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 21
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 259607737.78,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2022-07-20_11-51-42_Ar.pdf"
+}

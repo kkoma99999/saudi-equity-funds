@@ -1,0 +1,77 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-20",
+  "returnPct": -5.27,
+  "ytdPct": -6.69,
+  "oneYearPct": -2.9,
+  "threeYearPct": null,
+  "sinceInceptionPct": 27.925,
+  "navPerUnit": 12.7925,
+  "holdings": [
+    {
+      "nameEn": "Bank AlBilad",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co.",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Jahez International Co.",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 96
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 634493622.87,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-07-20_17-39-39_Ar.pdf"
+}

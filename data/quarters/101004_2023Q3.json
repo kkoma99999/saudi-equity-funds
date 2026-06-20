@@ -1,0 +1,112 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-09-30",
+  "returnPct": -0.7,
+  "ytdPct": 30.29,
+  "oneYearPct": 26.24,
+  "threeYearPct": 67.56,
+  "sinceInceptionPct": null,
+  "navPerUnit": 1.72,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.02
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.01
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "SACO",
+      "nameAr": null,
+      "weightPct": 3.59
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 3.21
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 11.76
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 5.52
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.59
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 8.54
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2.95
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.51
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5.36
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3350000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-01-14_17-30-18_En.pdf"
+}

@@ -1,0 +1,132 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-09",
+  "returnPct": -4.31,
+  "ytdPct": -1.51,
+  "oneYearPct": 3.49,
+  "threeYearPct": 47.55,
+  "sinceInceptionPct": null,
+  "navPerUnit": 363.64,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.92
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.04
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.26
+    },
+    {
+      "nameEn": "Saudi Ground Services (SGS)",
+      "nameAr": null,
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "Maharah Human Resources",
+      "nameAr": "شركة مهارة للموارد البشرية",
+      "weightPct": 3.61
+    },
+    {
+      "nameEn": "Umm Al Qura for Development & Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Solutions by stc",
+      "nameAr": "شركة حلول",
+      "weightPct": 3.12
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 2.72
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.59
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.73
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 7.63
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.66
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.94
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4.15
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 9.22
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.13
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.67
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 3.61
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 154750793,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2025-07-09_09-12-04_En.pdf"
+}

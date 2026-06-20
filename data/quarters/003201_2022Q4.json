@@ -1,0 +1,112 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-11",
+  "returnPct": -7.11,
+  "ytdPct": -1,
+  "oneYearPct": -1,
+  "threeYearPct": 75.9,
+  "sinceInceptionPct": null,
+  "navPerUnit": 236.2524,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.7
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "East Pipe Integrated Co",
+      "nameAr": null,
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Ri'aya Healthcare",
+      "nameAr": null,
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 34.74
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 26.82
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.79
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8.13
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 5.87
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": null,
+        "pct": 4.66
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 11.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 135755545,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-01-11_15-38-36_En.pdf"
+}

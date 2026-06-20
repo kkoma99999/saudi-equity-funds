@@ -1,0 +1,117 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -14.95,
+  "ytdPct": 3.24,
+  "oneYearPct": 10.57,
+  "threeYearPct": 94.58,
+  "sinceInceptionPct": null,
+  "navPerUnit": 246.4474,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 16.3
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "STC (Saudi Telecom Co)",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Al Majmoua Al Saudia",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Kayan Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Saudi Methanol Co",
+      "nameAr": null,
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Ri'aya (Healthcare)",
+      "nameAr": null,
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "معادن",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 27.55
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 23.56
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.49
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 5.29
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": null,
+        "pct": 4.07
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": null,
+        "pct": 3.86
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.43
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 12.49
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 162074251,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2022-07-20_15-34-51_En.pdf"
+}

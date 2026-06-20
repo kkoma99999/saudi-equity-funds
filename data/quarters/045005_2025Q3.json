@@ -1,0 +1,153 @@
+{
+  "listingCode": "045005",
+  "internalId": "362",
+  "inceptionDate": "2015-04-26",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -5.17,
+  "ytdPct": -13.57,
+  "oneYearPct": -15.85,
+  "threeYearPct": 32.87,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.4,
+  "holdings": [
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Solutions",
+      "nameAr": "حلول",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Awpt",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Acwa Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Uihc",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Ades",
+      "nameAr": "أديس",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 17.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 14.4
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 14.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11.6
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 6.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 192557593.72,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2025-10-14_18-10-27_En.pdf"
+}

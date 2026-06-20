@@ -1,0 +1,143 @@
+{
+  "listingCode": "041004",
+  "internalId": "360",
+  "inceptionDate": "2024-11-27",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.3,
+  "ytdPct": -6.01,
+  "oneYearPct": -6.01,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.3991,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Catrion Catering Holding Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Acwa Power Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyad Cables Group",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Internet and Comm Ord",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AlMarai Co",
+      "nameAr": "المراعي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 94.1
+      },
+      {
+        "labelEn": "CASH / Other",
+        "labelAr": null,
+        "pct": 5.9
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 38.4
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 21.5
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9875136.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2026-01-14_11-04-20_En.pdf"
+}

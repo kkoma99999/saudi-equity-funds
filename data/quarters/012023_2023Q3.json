@@ -1,0 +1,113 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": 0.12,
+  "ytdPct": 15.71,
+  "oneYearPct": 8.7,
+  "threeYearPct": 73.51,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.1799,
+  "holdings": [
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Alujain Corporation",
+      "nameAr": "اللجين",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "City Cement Co.",
+      "nameAr": null,
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 2.6
+    },
+    {
+      "nameEn": "Riyadh Cables Group Co.",
+      "nameAr": null,
+      "weightPct": 2.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 61
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 37360444.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2023-10-15_11-02-58_En.pdf"
+}

@@ -1,0 +1,138 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": 1.03,
+  "ytdPct": 17.08,
+  "oneYearPct": 8.95,
+  "threeYearPct": 13.87,
+  "sinceInceptionPct": 1.33,
+  "navPerUnit": 12.7754,
+  "holdings": [
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.52
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 9.58
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 8.31
+    },
+    {
+      "nameEn": "Bawan",
+      "nameAr": "شركة بوان",
+      "weightPct": 7.19
+    },
+    {
+      "nameEn": "Maaden",
+      "nameAr": "معادن",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "Sabic",
+      "nameAr": "سابك",
+      "weightPct": 6.66
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Sipchem",
+      "nameAr": null,
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Spimaco",
+      "nameAr": null,
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Catering",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 30.78
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.52
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 19.12
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 13.44
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.03
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.38
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.15
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology & Life Sciences",
+        "labelAr": null,
+        "pct": 7.62
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.84
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.16
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 0.84
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 101300000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-10-12_14-45-36_En.pdf"
+}

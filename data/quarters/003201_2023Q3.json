@@ -1,0 +1,122 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-10",
+  "returnPct": -0.59,
+  "ytdPct": 23.23,
+  "oneYearPct": 16.09,
+  "threeYearPct": 86.24,
+  "sinceInceptionPct": null,
+  "navPerUnit": 291.13,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 16.2
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "East Pipe Integrated Co",
+      "nameAr": null,
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients (SABKIM)",
+      "nameAr": null,
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Tawuniya (Co-op Insurance)",
+      "nameAr": null,
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.21
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 22.05
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 12.65
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.74
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.13
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.26
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 8.99
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 130139857,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2023-10-10_15-47-09_En.pdf"
+}

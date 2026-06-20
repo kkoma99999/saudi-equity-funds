@@ -1,0 +1,158 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-15",
+  "returnPct": 4.33,
+  "ytdPct": 13.39,
+  "oneYearPct": 31.1,
+  "threeYearPct": 69.97,
+  "sinceInceptionPct": null,
+  "navPerUnit": 23.2529,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.06
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.63
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "JAMJOOM PHARMA",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM & TRANSPORT",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 3.62
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 23.69
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 10.84
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.51
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.34
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.33
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 7.08
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.74
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.62
+      },
+      {
+        "labelEn": "Capital Goods & REITS",
+        "labelAr": null,
+        "pct": 3.37
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.78
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.44
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.17
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.84
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 1.54
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 228457384.19,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-10-15_10-11-13_En.pdf"
+}

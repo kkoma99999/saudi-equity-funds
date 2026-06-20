@@ -1,0 +1,112 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 0.08,
+  "ytdPct": 8.62,
+  "oneYearPct": 8.62,
+  "threeYearPct": 27.4,
+  "sinceInceptionPct": 12.36,
+  "navPerUnit": 6.77,
+  "holdings": [
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 8.79
+    },
+    {
+      "nameEn": "SAUDI IND INVESTMENT GROUP",
+      "weightPct": 7.13
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "DR. SOLIMAN ABDUL KADER FAKEEH",
+      "weightPct": 6.11
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "MAKKAH CONSTRUCTION & DEVEPL",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "SAVOLA",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "MEDITERRANEAN & GULF INSURAN",
+      "weightPct": 4.89
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 19.48
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 12.14
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "الاستهلاك التقديري",
+        "pct": 8.93
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 11.92
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.86
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 9.92
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 16.33
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.69
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "الاستهلاك الأساسي",
+        "pct": 9.72
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1470760000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-01-14_18-10-43_Ar.pdf"
+}

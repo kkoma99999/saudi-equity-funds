@@ -1,0 +1,153 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 10.32,
+  "ytdPct": 37.99,
+  "oneYearPct": 37.99,
+  "threeYearPct": 91.98,
+  "sinceInceptionPct": 126.03,
+  "navPerUnit": 16.91,
+  "holdings": [
+    {
+      "nameEn": "Waqt al Liyaqa (Fit Time)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services",
+      "nameAr": "سال اللوجستية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Andalus Property",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Elm (Alm)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alef Education",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SisCo (Saudi Information Technology)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi German Medical (Al Almani Al Sahhi)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.22
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 13.82
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 13.62
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 17.75
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Consumer Goods Retail & Distribution",
+        "labelAr": null,
+        "pct": 2.07
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10.56
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 4.88
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": null,
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 6.39
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4592070,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2024-01-14_17-14-59_En.pdf"
+}

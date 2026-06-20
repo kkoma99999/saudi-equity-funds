@@ -1,0 +1,117 @@
+{
+  "listingCode": "139005",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-13",
+  "returnPct": 5.17,
+  "ytdPct": 4.14,
+  "oneYearPct": 6.34,
+  "threeYearPct": 9.76,
+  "sinceInceptionPct": 11.34,
+  "navPerUnit": 31.72,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.09
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 7.44
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 6.26
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 4.33
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.47
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 36.11
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 23.89
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 8.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.61
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.92
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.31
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.18
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 1.11
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 80300000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2025-10-13_09-24-22_En.pdf"
+}

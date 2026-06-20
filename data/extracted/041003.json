@@ -1,0 +1,148 @@
+{
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "riskLevel": null,
+  "performance": {
+    "latestQuarterReturnPct": 4.33,
+    "ytdPct": 4.33,
+    "oneYearPct": -6.78,
+    "threeYearPct": 32.05,
+    "sinceInceptionPct": 414.52,
+    "asOfQuarter": 1,
+    "asOfYear": 2026
+  },
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 22
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 10.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "AlMarai Co",
+      "nameAr": "شركة المراعي",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Dar Al Arkan Real Estate Dev.",
+      "nameAr": "شركة دار الأركان للتطوير العقاري",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "شركة اتحاد اتصالات (موبايلي)",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 91.3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 8.7
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 50.7
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "Utilities",
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 1.4
+      },
+      {
+        "labelEn": "CASH / OTHERS",
+        "labelAr": "CASH / OTHERS",
+        "pct": 8.7
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1123718405.47,
+    "currency": "SAR"
+  },
+  "source": {
+    "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2026-04-13_10-02-51_Ar.pdf",
+    "asOf": "2026-04-13",
+    "extractedBy": "claude-read",
+    "extractedAt": "2026-06-18T00:00:00.000Z"
+  }
+}

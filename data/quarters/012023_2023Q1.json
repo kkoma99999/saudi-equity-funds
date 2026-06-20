@@ -1,0 +1,123 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 6.25,
+  "ytdPct": 6.25,
+  "oneYearPct": -14.93,
+  "threeYearPct": 115.08,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.694,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 13.5
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 11.7
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Tabuk Cement Co.",
+      "nameAr": null,
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Alujain Corporation",
+      "nameAr": "اللجين",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 59
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 36189770.38,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2023-04-13_15-25-48_En.pdf"
+}

@@ -1,0 +1,159 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-08",
+  "returnPct": 1.97,
+  "ytdPct": 1.97,
+  "oneYearPct": -9.71,
+  "threeYearPct": 33.73,
+  "sinceInceptionPct": 243.14,
+  "navPerUnit": 343.14,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.91
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "Almasane Alkobra",
+      "nameAr": null,
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "SGS",
+      "nameAr": null,
+      "weightPct": 3.63
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 2.98
+    },
+    {
+      "nameEn": "Maharah",
+      "nameAr": null,
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "solutions",
+      "nameAr": "حلول",
+      "weightPct": 2.71
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 2.69
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93.61
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 6.39
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 29.95
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 10.33
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 10.14
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلكين",
+        "pct": 8.44
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 7.92
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 5.94
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.38
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 4.12
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "الخدمات العامة",
+        "pct": 3.49
+      },
+      {
+        "labelEn": "Commercial Professional",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "المعدات والخدمات الصحية",
+        "pct": 2.02
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 1.48
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 134255362,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/323_5_2026-04-08_15-39-03_Ar.pdf"
+}

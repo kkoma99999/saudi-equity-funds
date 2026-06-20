@@ -1,0 +1,168 @@
+{
+  "listingCode": "179001",
+  "internalId": "8067",
+  "inceptionDate": "2025-09-16",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.83,
+  "ytdPct": -2.7,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -2.7,
+  "navPerUnit": 9.7296,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 18.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Etihad Etisalat Co.",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Saudi Reinsurance Co.",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Saudi Ground Services Co.",
+      "nameAr": null,
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 96.3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.7
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.4
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 73696958,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/8067_5_2026-01-14_11-53-01_En.pdf"
+}

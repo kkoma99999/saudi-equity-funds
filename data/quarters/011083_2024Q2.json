@@ -1,0 +1,117 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -3.33,
+  "ytdPct": 8.58,
+  "oneYearPct": 26.02,
+  "threeYearPct": 29.79,
+  "sinceInceptionPct": 12.77,
+  "navPerUnit": 6.77,
+  "holdings": [
+    {
+      "nameEn": "JAHEZ INTERNATIONAL CO",
+      "weightPct": 6.88
+    },
+    {
+      "nameEn": "SAUDI TADAWUL GROUP HOLDING",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "AL BABTAIN POWER & TELECOMMU",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "SASCO",
+      "weightPct": 5.39
+    },
+    {
+      "nameEn": "SAVOLA",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "weightPct": 4.48
+    },
+    {
+      "nameEn": "SAUDI PHARMACEUTICAL INDUSTR",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 3.97
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "weightPct": 3.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 26.48
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 18.71
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 14.48
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 8.19
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 7.23
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 5.67
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 5.49
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 3.97
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "Utilities",
+        "pct": 2.84
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1496420000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2024-07-14_19-12-05_Ar.pdf"
+}

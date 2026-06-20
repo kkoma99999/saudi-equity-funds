@@ -1,0 +1,132 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": -2.24,
+  "ytdPct": 6.49,
+  "oneYearPct": 19.99,
+  "threeYearPct": 57.66,
+  "sinceInceptionPct": null,
+  "navPerUnit": 351.39,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.6
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "AXA Cooperative Insurance",
+      "nameAr": null,
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Ri'aya Healthcare",
+      "nameAr": null,
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.58
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 13.77
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.04
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 9.39
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.47
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.29
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.93
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.88
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": null,
+        "pct": 3.92
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 3.64
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": null,
+        "pct": 1.79
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 136602730,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2024-07-11_15-48-16_En.pdf"
+}

@@ -1,0 +1,143 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 11.89,
+  "ytdPct": 11.89,
+  "oneYearPct": 42.21,
+  "threeYearPct": 82.18,
+  "sinceInceptionPct": null,
+  "navPerUnit": 263.694,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.87
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.32
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 7.32
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 6.76
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "Lumi Rentals",
+      "nameAr": null,
+      "weightPct": 5.87
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Mouwasat Medical Services",
+      "nameAr": "المواساة",
+      "weightPct": 4.38
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.21
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.48
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11.33
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9.27
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.18
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.98
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.32
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.88
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.28
+      },
+      {
+        "labelEn": "Commercial & Professional Svcs",
+        "labelAr": null,
+        "pct": 2.61
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.35
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 1.72
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 160209499.52,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-04-21_17-18-32_En.pdf"
+}

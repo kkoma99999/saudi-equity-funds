@@ -1,0 +1,76 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-16",
+  "returnPct": 6.02,
+  "ytdPct": 15.84,
+  "oneYearPct": 15.6,
+  "threeYearPct": 47.74,
+  "sinceInceptionPct": null,
+  "navPerUnit": 50.85,
+  "holdings": [
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Hammadi...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Tadawul...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Tanmiah Food Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldawaa Medical...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Internet...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Amwaj International...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "International...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Naqi Water Co.",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 10289749,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2022-10-16_16-41-26_En.pdf"
+}

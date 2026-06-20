@@ -1,0 +1,92 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 13.61,
+  "ytdPct": 39.56,
+  "oneYearPct": 39.56,
+  "threeYearPct": null,
+  "sinceInceptionPct": 42.96,
+  "navPerUnit": 14.2959,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.12
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 7.31
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 7.28
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 5.85
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "الأبحاث والإعلام",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Co.",
+      "nameAr": "مسك",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Company",
+      "nameAr": "التموين",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.48
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.47
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 101
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "نقد وما يعادلها",
+        "pct": 2
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": -3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 554345986.13,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-01-15_14-07-02_Ar.pdf"
+}

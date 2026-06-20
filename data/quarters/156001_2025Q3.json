@@ -1,0 +1,133 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 2.53,
+  "ytdPct": -0.36,
+  "oneYearPct": -1.76,
+  "threeYearPct": 44.26,
+  "sinceInceptionPct": 284.58,
+  "navPerUnit": 3845.75,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14.98
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Saudi British Bank/The",
+      "nameAr": null,
+      "weightPct": 3.19
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 3.15
+    },
+    {
+      "nameEn": "Dar Al Arkan Real Estate Development Co",
+      "nameAr": null,
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.93
+    },
+    {
+      "nameEn": "Arabian Centres Co.",
+      "nameAr": null,
+      "weightPct": 2.78
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 98.2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 36
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 7.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.2
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 32211406.89,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2025-10-14_17-23-24_En.pdf"
+}

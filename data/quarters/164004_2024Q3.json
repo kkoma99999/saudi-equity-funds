@@ -1,0 +1,76 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-05-02",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-13",
+  "returnPct": 1.36,
+  "ytdPct": 17.01,
+  "oneYearPct": 27.57,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.654,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 27
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Transportations",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Pharmaceutical",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": null,
+        "pct": 4
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 65737499,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3023_5_2024-10-13_17-29-19_En.pdf"
+}

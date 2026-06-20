@@ -1,0 +1,117 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-12",
+  "returnPct": 1.82,
+  "ytdPct": 8.31,
+  "oneYearPct": 7.61,
+  "threeYearPct": 101.78,
+  "sinceInceptionPct": null,
+  "navPerUnit": 437.2463,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "Al Ahli Bank (NCB)",
+      "nameAr": null,
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Bank Al-Riyadh",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "SAFCO",
+      "nameAr": null,
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Al Arabia",
+      "nameAr": "العربية",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 43.1
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 18.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 9.8
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 93274766,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2022-10-12_15-34-16_En.pdf"
+}

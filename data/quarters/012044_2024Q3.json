@@ -1,0 +1,149 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-16",
+  "returnPct": 6.8,
+  "ytdPct": 12.65,
+  "oneYearPct": 22.14,
+  "threeYearPct": 26.35,
+  "sinceInceptionPct": 99.18,
+  "navPerUnit": 20.1368,
+  "holdings": [
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 11.58
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.66
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.78
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "Saudi Chemical Company",
+      "nameAr": "الكيميائية",
+      "weightPct": 3.65
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "Al-Rajhi Company For...",
+      "nameAr": "Al-Rajhi Company for...",
+      "weightPct": 2.95
+    },
+    {
+      "nameEn": "National Agriculture Co.",
+      "nameAr": null,
+      "weightPct": 2.89
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Missing Industry Sector",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 63823007.16,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2024-10-16_17-12-28_En.pdf"
+}

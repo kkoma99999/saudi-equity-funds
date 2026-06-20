@@ -1,0 +1,154 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 13.75,
+  "ytdPct": 13.75,
+  "oneYearPct": 31.14,
+  "threeYearPct": 40.54,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.0174,
+  "holdings": [
+    {
+      "nameEn": "cash",
+      "nameAr": "النقد",
+      "weightPct": 10.56
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 7.67
+    },
+    {
+      "nameEn": "ADES Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 7.45
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 6.55
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "EQUIPMENT HOUSE",
+      "nameAr": null,
+      "weightPct": 5.78
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 5.66
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies C",
+      "nameAr": null,
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 4.27
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 17.78
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 10.76
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 10.59
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.28
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 8.27
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.19
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.78
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5.66
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4.27
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.87
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.73
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.26
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.01
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2024-04-21_14-50-41_En.pdf"
+}

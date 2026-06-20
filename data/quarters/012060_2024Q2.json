@@ -1,0 +1,78 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": 8.43,
+  "ytdPct": 29.92,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 56.996,
+  "navPerUnit": 15.6996,
+  "holdings": [
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Co",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Saudi Chemical Company",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Saudi Real Estate Co.",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Al Mawarid Manpower Co.",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Thob Al Aseel Co.",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "weightPct": 2.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "KSA",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1051631504.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-21_11-46-07_Ar.pdf"
+}

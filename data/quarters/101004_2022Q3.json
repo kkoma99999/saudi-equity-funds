@@ -1,0 +1,76 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 4.93,
+  "ytdPct": 12.83,
+  "oneYearPct": 6.47,
+  "threeYearPct": 60.37,
+  "sinceInceptionPct": null,
+  "navPerUnit": 1.38,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALUJAIN",
+      "nameAr": "اللجين",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM Co",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EMAAR EC",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3340000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2022-10-13_18-47-15_En.pdf"
+}

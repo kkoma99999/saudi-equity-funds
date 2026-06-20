@@ -1,0 +1,142 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": -4.01,
+  "ytdPct": 11.96,
+  "oneYearPct": 17.58,
+  "threeYearPct": 60.47,
+  "sinceInceptionPct": 276,
+  "navPerUnit": 3.76,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 12.94
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.62
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 5.57
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 3.64
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 3.44
+    },
+    {
+      "nameEn": "ALUJAIN",
+      "nameAr": "اللجين",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "MIS",
+      "nameAr": "ام آي اس",
+      "weightPct": 3.24
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.94
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 12.21
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.81
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 8.56
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 7.55
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 6.43
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.77
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 5.76
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 5.62
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.66
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 1.32
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.38
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 42640000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-07-11_17-46-24_En.pdf"
+}

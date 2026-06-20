@@ -1,0 +1,117 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-15",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 0.36,
+  "ytdPct": 10.29,
+  "oneYearPct": 11.29,
+  "threeYearPct": 16.12,
+  "sinceInceptionPct": 637.92,
+  "navPerUnit": 73.79,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 17.35
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 8.38
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.03
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "weightPct": 6.62
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "weightPct": 3.52
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS CO",
+      "weightPct": 3.42
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 3.39
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 35.95
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 24.83
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 8.9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.79
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.79
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 4.52
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 4.44
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 0.16
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 2803291614.42,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-10-13_19-13-09_Ar.pdf"
+}

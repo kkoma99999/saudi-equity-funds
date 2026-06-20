@@ -1,0 +1,143 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-10",
+  "returnPct": -4.6,
+  "ytdPct": 6.69,
+  "oneYearPct": 6.69,
+  "threeYearPct": 76.2,
+  "sinceInceptionPct": 108.176,
+  "navPerUnit": 20.8176,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 17.13
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "weightPct": 8.24
+    },
+    {
+      "nameEn": "Bank Al Jazira",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer Co",
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "weightPct": 3.52
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 36.77
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10.84
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة الغذاء والسلع الأساسية",
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 7.64
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "التجزئة",
+        "pct": 6.45
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.56
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 3.23
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.02
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 2.52
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 2.48
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.97
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 255949185.01,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2023-01-10_17-56-47_Ar.pdf"
+}

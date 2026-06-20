@@ -1,0 +1,127 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-16",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": -3.32,
+  "ytdPct": 8.19,
+  "oneYearPct": 11.06,
+  "threeYearPct": 19.54,
+  "sinceInceptionPct": null,
+  "navPerUnit": 196.95,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.95
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 9.13
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "SAUDI BRITISH BANK",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 5.83
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "nameAr": null,
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 3.65
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.58
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 49.54
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 19.29
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 5.16
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 5.14
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 6.22
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.61
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 2.99
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 0.16
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 744979718,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2022-10-13_19-07-39_En.pdf"
+}

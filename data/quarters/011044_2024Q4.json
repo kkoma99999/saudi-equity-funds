@@ -1,0 +1,117 @@
+{
+  "listingCode": "011044",
+  "internalId": "350",
+  "inceptionDate": "1998-06-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -2.16,
+  "ytdPct": -7.17,
+  "oneYearPct": -7.17,
+  "threeYearPct": 6.15,
+  "sinceInceptionPct": 11.42,
+  "navPerUnit": 17.71,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 18.93
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 7.15
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 6.74
+    },
+    {
+      "nameEn": "SAVOLA",
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "SAUDI TADAWUL GROUP HOLDING",
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 3.56
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 34.26
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 16.24
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 11.53
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 10.48
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 5.69
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 6.43
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 4.39
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 4.37
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 4.01
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 2.61
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 864770000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-01-14_17-42-47_Ar.pdf"
+}

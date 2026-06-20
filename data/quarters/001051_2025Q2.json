@@ -1,0 +1,82 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -3.8,
+  "ytdPct": 2.77,
+  "oneYearPct": 9.98,
+  "threeYearPct": 64.13,
+  "sinceInceptionPct": null,
+  "navPerUnit": 26.92,
+  "holdings": [
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 11.52
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "YAMAMAH CEMENT",
+      "nameAr": null,
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "DAR ALARKAN",
+      "nameAr": null,
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "RETAL URBAN DEV.",
+      "nameAr": null,
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 3.61
+    },
+    {
+      "nameEn": "ARRIYADH DEVEL.",
+      "nameAr": null,
+      "weightPct": 3.63
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45458172.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-07-14_13-43-24_En.pdf"
+}

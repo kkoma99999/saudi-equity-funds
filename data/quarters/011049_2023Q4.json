@@ -1,0 +1,92 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 8.63,
+  "ytdPct": 34.16,
+  "oneYearPct": 34.16,
+  "threeYearPct": 22.12,
+  "sinceInceptionPct": 11.1,
+  "navPerUnit": 2.54,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 11.73
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.23
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "AIR ARABIA PJSC",
+      "nameAr": null,
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "nameAr": null,
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "nameAr": "شركة مجموعة كابلات الرياض",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "ADNOC DRILLING CO PJSC",
+      "nameAr": null,
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS CO",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.86
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 82.44
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 15.53
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 2.03
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 165240000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-01-14_15-31-31_En.pdf"
+}

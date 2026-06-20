@@ -1,0 +1,82 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-04",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 3.4,
+  "ytdPct": 1.26,
+  "oneYearPct": 3.26,
+  "threeYearPct": 65.63,
+  "sinceInceptionPct": 1008.22,
+  "navPerUnit": 1108.2231,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "الراجحي",
+      "weightPct": 20.38
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.86
+    },
+    {
+      "nameEn": "Saudi Reinsurance Co.",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 4.83
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "إس تي سي",
+      "weightPct": 3.71
+    },
+    {
+      "nameEn": "MA'ADEN",
+      "nameAr": "معادن",
+      "weightPct": 3.68
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 3.31
+    },
+    {
+      "nameEn": "Flynas Co",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.09
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1452257882.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2025-10-14_18-44-16_Ar.pdf"
+}

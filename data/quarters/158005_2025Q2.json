@@ -1,0 +1,82 @@
+{
+  "listingCode": "158005",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -2.48,
+  "ytdPct": 1.54,
+  "oneYearPct": 5.99,
+  "threeYearPct": 42.23,
+  "sinceInceptionPct": 196.42,
+  "navPerUnit": 27.4972,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank (RJHI AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "The National Commercial Bank (SNB AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma Bank (ALINMA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance (BUPA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Co for Cooperative Insurance (TAWUNIYA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Reinsurance (SAUDIRE AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Co (EIC AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Arabia Mining (MAADEN AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi British Bank (SABB AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM Co (ELM AB)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 177771545.99,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-07-14_13-22-16_En.pdf"
+}

@@ -1,0 +1,138 @@
+{
+  "listingCode": "045001",
+  "internalId": "362",
+  "inceptionDate": "2011-01-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 0.06,
+  "ytdPct": -2.73,
+  "oneYearPct": -1.99,
+  "threeYearPct": 31.05,
+  "sinceInceptionPct": null,
+  "navPerUnit": 37.65,
+  "holdings": [
+    {
+      "nameEn": "Alrajhi",
+      "nameAr": null,
+      "weightPct": 15.7
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Awpt",
+      "nameAr": null,
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Alhammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Go Telecom",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Uihc",
+      "nameAr": null,
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi German Health",
+      "nameAr": null,
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 28.1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 15.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 14.5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 106470133.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2025-10-14_18-11-46_En.pdf"
+}

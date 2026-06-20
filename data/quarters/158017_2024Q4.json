@@ -1,0 +1,82 @@
+{
+  "listingCode": "158017",
+  "internalId": "1061",
+  "inceptionDate": null,
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -0.06,
+  "ytdPct": 3.66,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.66,
+  "navPerUnit": 10.3663067,
+  "holdings": [
+    {
+      "nameEn": "LEEJAM AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MESC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDREES AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ARCCI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APCO AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUPA AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 92618046.92,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-01-14_15-52-34_En.pdf"
+}

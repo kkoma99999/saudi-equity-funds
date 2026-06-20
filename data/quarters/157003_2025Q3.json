@@ -1,0 +1,189 @@
+{
+  "listingCode": "157003",
+  "internalId": "781",
+  "inceptionDate": "2025-04-13",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-13",
+  "returnPct": -3.53,
+  "ytdPct": -5.85,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.4152,
+  "holdings": [
+    {
+      "nameEn": "Cooperative Saudi Re for Reinsurance Co.",
+      "nameAr": null,
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunication Co.",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Leejam Sports Co.",
+      "nameAr": null,
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "Saudi Research and Media Group",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "Electrical Industries Co.",
+      "nameAr": null,
+      "weightPct": 3.23
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 3.22
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "nameAr": "معادن",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "Al-Babtain Power and Telecommunication Co.",
+      "nameAr": null,
+      "weightPct": 3.01
+    },
+    {
+      "nameEn": "Al Moammar Information Systems Co.",
+      "nameAr": null,
+      "weightPct": 2.74
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 86.69
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 13.31
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 13.31
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 9.27
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.09
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.97
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.46
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Communication Services (Media and Entertainment)",
+        "labelAr": null,
+        "pct": 5.29
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.36
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.63
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.63
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.41
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.93
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 1.85
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 1.56
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 5339207,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2025-10-13_15-29-50_En.pdf"
+}

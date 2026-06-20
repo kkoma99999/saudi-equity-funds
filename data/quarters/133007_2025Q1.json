@@ -1,0 +1,73 @@
+{
+  "listingCode": "133007",
+  "internalId": "358",
+  "inceptionDate": "2023-10-23",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 0.7,
+  "ytdPct": 0.7,
+  "oneYearPct": 3.67,
+  "threeYearPct": null,
+  "sinceInceptionPct": 42.39,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.37
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "Tawuniya (National Company for Cooperative Insurance)",
+      "nameAr": "الشركة الوطنية للتأمين",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "City Cement Company",
+      "nameAr": "شركة أسمنت المدينة",
+      "weightPct": 3.23
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Ma'aden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "NADEC (National Agricultural Development Company)",
+      "nameAr": "الشركة الوطنية للتنمية الزراعية",
+      "weightPct": 2.94
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunications",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Al Muwasaa Medical Services",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 2.58
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-04-16_18-51-32_Ar.pdf"
+}

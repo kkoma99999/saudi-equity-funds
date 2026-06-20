@@ -1,0 +1,139 @@
+{
+  "listingCode": "006003",
+  "internalId": "324",
+  "inceptionDate": "1992-12-12",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -6.32,
+  "ytdPct": 8.4,
+  "oneYearPct": 9.74,
+  "threeYearPct": null,
+  "sinceInceptionPct": 2943.53,
+  "navPerUnit": 324.88,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.83
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 8.66
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "Saudi British Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 3.59
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "Arabian Internet and Communication Services Co",
+      "nameAr": null,
+      "weightPct": 3.41
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 36.11
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 10.57
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.48
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 7.73
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.63
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 4.33
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.65
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.56
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 146821025.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-01-12_17-12-48_En.pdf"
+}

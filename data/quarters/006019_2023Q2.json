@@ -1,0 +1,169 @@
+{
+  "listingCode": "006019",
+  "internalId": "324",
+  "inceptionDate": "2004-04-29",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 16.22,
+  "ytdPct": 23.19,
+  "oneYearPct": 23.18,
+  "threeYearPct": 30.1,
+  "sinceInceptionPct": 9.63,
+  "navPerUnit": 58.1882,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi",
+      "nameAr": "الراجحي",
+      "weightPct": 16.97
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.99
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": 6.94
+    },
+    {
+      "nameEn": "Leejam Sports (Fitness Time)",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "Alhammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "Al Moammar (MIS)",
+      "nameAr": "الآمار",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 4.36
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 4.09
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98.31
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 1.69
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 25.96
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 18.12
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 9.49
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 9.35
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 4.91
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.73
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 4.36
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 3.25
+      },
+      {
+        "labelEn": "Utilities (Facilities Management & Development)",
+        "labelAr": "إدارة وتطوير المرافق العامة",
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 2.24
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 1.69
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 1.54
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 98.31
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2550000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2023-07-13_16-49-03_Ar.pdf"
+}

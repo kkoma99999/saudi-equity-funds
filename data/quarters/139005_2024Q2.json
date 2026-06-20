@@ -1,0 +1,128 @@
+{
+  "listingCode": "139005",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": -4.92,
+  "ytdPct": 7.57,
+  "oneYearPct": 16.28,
+  "threeYearPct": 16.41,
+  "sinceInceptionPct": 12.24,
+  "navPerUnit": 29.91,
+  "holdings": [
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 9.26
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 8.72
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.55
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.51
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommu",
+      "nameAr": null,
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "Mbc Group Cjsc",
+      "nameAr": null,
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 4.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 12.45
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 22.24
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 20.53
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 13.79
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 12.45
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 9.26
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.51
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.53
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 5.54
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.15
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 36200000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2024-07-11_17-36-18_En.pdf"
+}

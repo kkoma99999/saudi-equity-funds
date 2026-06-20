@@ -1,0 +1,153 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": -2.99,
+  "ytdPct": 8.68,
+  "oneYearPct": 23.44,
+  "threeYearPct": 72.09,
+  "sinceInceptionPct": null,
+  "navPerUnit": 22.2873,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.05
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": "ARABIAN DRILLING",
+      "nameAr": "الحفر العربية",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION",
+      "nameAr": null,
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 4.08
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.74
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 10.69
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.79
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 9.42
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8.66
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Sulaiman Alhabib Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.17
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.22
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 3.69
+      },
+      {
+        "labelEn": "REITS",
+        "labelAr": null,
+        "pct": 3.05
+      },
+      {
+        "labelEn": "Transformation",
+        "labelAr": null,
+        "pct": 2.91
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.43
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.16
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 1.49
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 225019012.54,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-07-14_16-30-36_En.pdf"
+}

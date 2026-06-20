@@ -1,0 +1,117 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-18",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-16",
+  "returnPct": 9.75,
+  "ytdPct": 10.36,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.0358,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "CHEMANOL",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ZAIN KSA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "TASNEE",
+      "nameAr": "تصنيع",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 54
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 19
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5664054.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2023-07-16_10-58-00_En.pdf"
+}

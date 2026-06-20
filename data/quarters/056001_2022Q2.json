@@ -1,0 +1,164 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-06-30",
+  "returnPct": -8.46,
+  "ytdPct": 0.67,
+  "oneYearPct": -3.22,
+  "threeYearPct": 44.57,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.2157,
+  "holdings": [
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": 18.62
+    },
+    {
+      "nameEn": "Amlak International for Real Estate Finance Co.",
+      "nameAr": null,
+      "weightPct": 6.77
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "SICO Saudi REIT Fund",
+      "nameAr": null,
+      "weightPct": 6.41
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.38
+    },
+    {
+      "nameEn": "Jadwa REIT Al Haramain Fund",
+      "nameAr": null,
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "National Agriculture Development Co",
+      "nameAr": null,
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "nameAr": "جبل عمر",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "Arabian Shield Cooperative Insurance Co.",
+      "nameAr": null,
+      "weightPct": 2.65
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 18.82
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.54
+      },
+      {
+        "labelEn": "Real Estate Investment Trusts",
+        "labelAr": null,
+        "pct": 12.56
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 12.01
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.46
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 2.93
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.66
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.26
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.09
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 1.44
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 1.23
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 0.59
+      },
+      {
+        "labelEn": "Pharma Biotech & Life Science",
+        "labelAr": null,
+        "pct": 0.56
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 0.48
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.46
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2023-02-28_16-32-08_En.pdf"
+}

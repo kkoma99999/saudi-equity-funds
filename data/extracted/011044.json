@@ -1,0 +1,143 @@
+{
+  "internalId": "350",
+  "inceptionDate": "1998-06-01",
+  "riskLevel": null,
+  "performance": {
+    "latestQuarterReturnPct": 1.67,
+    "ytdPct": 1.67,
+    "oneYearPct": -9.18,
+    "threeYearPct": -0.62,
+    "sinceInceptionPct": 10.48,
+    "asOfQuarter": 1,
+    "asOfYear": 2026
+  },
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 19.55
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "weightPct": 6.76
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "weightPct": 6.72
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "weightPct": 4.53
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 4.43
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "weightPct": 3.13
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 98.19
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 1.81
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 27.82
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 11.2
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 11.18
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 9.84
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 9.29
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 7.74
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 6.72
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 5.26
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "Utilities",
+        "pct": 2.72
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 1.81
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 836920000,
+    "currency": "SAR"
+  },
+  "source": {
+    "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_15-12-26_Ar.pdf",
+    "asOf": "2026-04-20",
+    "extractedBy": "claude-read",
+    "extractedAt": "2026-06-18T00:00:00.000Z"
+  }
+}

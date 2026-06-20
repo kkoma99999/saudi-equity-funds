@@ -1,0 +1,82 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 5.16,
+  "ytdPct": 10.62,
+  "oneYearPct": 3.39,
+  "threeYearPct": 44.63,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.4,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 14.41
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 12.52
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 12.28
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": null,
+      "weightPct": 3.64
+    },
+    {
+      "nameEn": "Bawan",
+      "nameAr": "شركة بوان",
+      "weightPct": 3.24
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "nameAr": null,
+      "weightPct": 3.22
+    },
+    {
+      "nameEn": "YANBU CEMENT",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 3.09
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 2.93
+    },
+    {
+      "nameEn": "JAMJOOM PHARM.",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 2.72
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45957736.17,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-07-12_17-14-28_En.pdf"
+}

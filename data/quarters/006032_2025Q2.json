@@ -1,0 +1,139 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -0.78,
+  "ytdPct": -1.21,
+  "oneYearPct": 2.36,
+  "threeYearPct": 14.01,
+  "sinceInceptionPct": -19.12,
+  "navPerUnit": 8.0878,
+  "holdings": [
+    {
+      "nameEn": "ZAMIL INDUST",
+      "nameAr": null,
+      "weightPct": 8.66
+    },
+    {
+      "nameEn": "YAMAMA CEMENT",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 8.59
+    },
+    {
+      "nameEn": "SPM",
+      "nameAr": null,
+      "weightPct": 7.41
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 7.37
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 6.54
+    },
+    {
+      "nameEn": "SAUDI CABLE",
+      "nameAr": "الكابلات السعودية",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 5.88
+    },
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "ARABIAN PIPES CO",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.68
+    },
+    {
+      "nameEn": "AlKhorayef Water & Power Technologies",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 5.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.46
+      },
+      {
+        "labelEn": "Saudi Arabia (equities)",
+        "labelAr": null,
+        "pct": 99.54
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 58.06
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 13.22
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 5.18
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.47
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 6.47
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.54
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.46
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.54
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.46
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 44700000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-07-14_12-08-26_En.pdf"
+}

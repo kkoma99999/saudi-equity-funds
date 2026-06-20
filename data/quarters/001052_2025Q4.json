@@ -1,0 +1,128 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.11,
+  "ytdPct": -13.45,
+  "oneYearPct": -13.45,
+  "threeYearPct": 32.7,
+  "sinceInceptionPct": 105.24,
+  "navPerUnit": 48.64,
+  "holdings": [
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 14.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9.4
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Consumer Discr. Dist. & Retail",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 43.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 55527368.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2026-01-14_18-30-50_En.pdf"
+}

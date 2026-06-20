@@ -1,0 +1,73 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-14",
+  "returnPct": 2.91,
+  "ytdPct": 19.27,
+  "oneYearPct": 36.32,
+  "threeYearPct": null,
+  "sinceInceptionPct": 359.52,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Mediterranean & Gulf Insurance (MedGulf)",
+      "nameAr": "شركة المتوسط والخليج للتأمين (ميد غلف)",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "Saudi Research & Media Group (SRMG)",
+      "nameAr": "المجموعة السعودية للأبحاث",
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "Saudi Chemical Company Holding",
+      "nameAr": "الشركة الكيميائية السعودية القابضة",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "Mouwasat Medical Services Company",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 5.05
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.99
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2024-07-14_17-38-28_Ar.pdf"
+}

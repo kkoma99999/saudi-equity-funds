@@ -1,0 +1,147 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -4.51,
+  "ytdPct": -3.21,
+  "oneYearPct": -4.98,
+  "threeYearPct": 2.27,
+  "sinceInceptionPct": 9.56,
+  "navPerUnit": 78.65,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.74
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.12
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.58
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.58
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 5.21
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "nameAr": "المراعي",
+      "weightPct": 3.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 86.94
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 13.06
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 26.32
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 15.7
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 13.06
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 10.81
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 8.03
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 6.64
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 5.21
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 5.01
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 3.93
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 3.25
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "Utilities",
+        "pct": 2.04
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1997320000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-07-14_15-48-00_Ar.pdf"
+}

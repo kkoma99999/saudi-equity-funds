@@ -1,0 +1,123 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 23.24,
+  "ytdPct": 48.72,
+  "oneYearPct": 51.08,
+  "threeYearPct": 42.02,
+  "sinceInceptionPct": 11.93,
+  "navPerUnit": 5.37,
+  "holdings": [
+    {
+      "nameEn": "EAST PIPES INTEGRATED CO FOR",
+      "weightPct": 8.72
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 8.06
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "weightPct": 7.09
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "weightPct": 6.59
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 6.37
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 5.35
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "weightPct": 5.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 94.74
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.26
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 12.48
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 25.41
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 13.01
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13.15
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 10.63
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 5.35
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 9.73
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 4.98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.26
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 246110000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-07-13_14-55-56_Ar.pdf"
+}

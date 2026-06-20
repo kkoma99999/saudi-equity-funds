@@ -1,0 +1,122 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -12.36,
+  "ytdPct": -6.29,
+  "oneYearPct": 1.41,
+  "threeYearPct": 25.19,
+  "sinceInceptionPct": null,
+  "navPerUnit": 5.16,
+  "holdings": [
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 8.85
+    },
+    {
+      "nameEn": "NABA ALSAHA",
+      "nameAr": null,
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "MULTI BUSINESS",
+      "nameAr": null,
+      "weightPct": 6.64
+    },
+    {
+      "nameEn": "PRO MEDEX",
+      "nameAr": null,
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "BALADY",
+      "nameAr": null,
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "UNITED MINING",
+      "nameAr": "المتحدة للتعدين",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "HORIZON EDUCATIONAL",
+      "nameAr": null,
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 4.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 26.63
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 17.77
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 12.59
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 10.82
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.58
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.43
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.86
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.53
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 22600000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2026-01-20_17-02-54_En.pdf"
+}

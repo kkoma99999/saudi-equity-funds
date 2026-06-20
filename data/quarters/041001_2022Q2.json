@@ -1,0 +1,127 @@
+{
+  "listingCode": "041001",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-05",
+  "returnPct": -9.7,
+  "ytdPct": 2.47,
+  "oneYearPct": 8.72,
+  "threeYearPct": 36.35,
+  "sinceInceptionPct": null,
+  "navPerUnit": 400.5535,
+  "holdings": [
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC Agri",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Sipchem",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BSFR",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 35.94
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 16.36
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.83
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 6.04
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": null,
+        "pct": 2.77
+      },
+      {
+        "labelEn": "Consumer Disc.",
+        "labelAr": null,
+        "pct": 2.1
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": null,
+        "pct": 2.44
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 3.84
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8.87
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 912810335.29,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2022-07-05_14-59-45_En.pdf"
+}

@@ -1,0 +1,169 @@
+{
+  "listingCode": "024001",
+  "internalId": "331",
+  "inceptionDate": "2007-03-31",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -1.92,
+  "ytdPct": -1.92,
+  "oneYearPct": -16.72,
+  "threeYearPct": 15.71,
+  "sinceInceptionPct": 338.925,
+  "navPerUnit": 4.38925,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 15.3
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "ARABIAN DRILLING",
+      "nameAr": "الحفر العربية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "ALMAJDIAH",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "TASHEEL",
+      "nameAr": "تسهيل",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "ALKUZAMA",
+      "nameAr": null,
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "ADVANCED",
+      "nameAr": "المتقدمة",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 94
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 6
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": "التوزيع والتجزئة الاستهلاكية",
+        "pct": 3
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "المعدات والخدمات الصحية",
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 19.7
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 6
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 7.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 109725628.61,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/331_5_2026-04-14_13-55-42_Ar.pdf"
+}

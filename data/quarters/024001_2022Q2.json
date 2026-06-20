@@ -1,0 +1,147 @@
+{
+  "listingCode": "024001",
+  "internalId": "331",
+  "inceptionDate": "2007-03-31",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-18",
+  "returnPct": -11.63,
+  "ytdPct": 5.07,
+  "oneYearPct": 8.8,
+  "threeYearPct": 100.74,
+  "sinceInceptionPct": 273.49,
+  "navPerUnit": 3.73491,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUDGET SAUDI",
+      "nameAr": "بدجت السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "DALLAH HEALTH",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.2
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 28.3
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.7
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 152198076.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/331_5_2022-07-18_10-12-13_En.pdf"
+}

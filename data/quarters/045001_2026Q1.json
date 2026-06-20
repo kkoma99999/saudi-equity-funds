@@ -1,0 +1,159 @@
+{
+  "listingCode": "045001",
+  "internalId": "362",
+  "inceptionDate": "2011-01-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 0.94,
+  "ytdPct": 0.94,
+  "oneYearPct": -16.16,
+  "threeYearPct": 20.68,
+  "sinceInceptionPct": 237.9,
+  "navPerUnit": 33.79,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "الشركة التعاونية للتأمين",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "شركة أكوا باور",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Al Khraif Water & Energy Technology",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "United International Holding",
+      "nameAr": "الشركة المتحدة الدولية القابضة",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunications",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.8
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 3.2
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 29.6
+      },
+      {
+        "labelEn": "Telecoms",
+        "labelAr": "الإتصالات",
+        "pct": 12.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 10.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 6.4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Retail & Discretionary Distribution",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الادوية",
+        "pct": 0.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 83160373.64,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/362_5_2026-04-14_17-22-11_Ar.pdf"
+}

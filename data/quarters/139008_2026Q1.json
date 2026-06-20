@@ -1,0 +1,118 @@
+{
+  "listingCode": "139008",
+  "internalId": "622",
+  "inceptionDate": "2024-12-18",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 7.16,
+  "ytdPct": 7.16,
+  "oneYearPct": -4.4,
+  "threeYearPct": null,
+  "sinceInceptionPct": -4.02,
+  "navPerUnit": 9.49,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.94
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 9.76
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 6.62
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical",
+      "nameAr": null,
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "National Industrialization C",
+      "nameAr": null,
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 37.22
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11.46
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 8.84
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": "الغذاء والمشروبات والتبغ",
+        "pct": 7.34
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 5.32
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 4.89
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 1.27
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9530613.88,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/622_5_2026-04-14_11-57-52_Ar.pdf"
+}

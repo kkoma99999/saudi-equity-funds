@@ -1,0 +1,154 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-03",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -13.1,
+  "ytdPct": 4.56,
+  "oneYearPct": 7.28,
+  "threeYearPct": 60.2,
+  "sinceInceptionPct": 553.73,
+  "navPerUnit": 653.7306,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.19
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.29
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "الإتصالات السعودية",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "Alujain",
+      "nameAr": "اللجين",
+      "weightPct": 5.34
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "اسمنت اليمامة",
+      "weightPct": 3.14
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 2.87
+    },
+    {
+      "nameEn": "Almadina Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 2.67
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 94.53
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد ومافي حكمه",
+        "pct": 5.47
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 37.74
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 20.61
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 7.88
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الصحة",
+        "pct": 6.27
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الإتصالات",
+        "pct": 5.55
+      },
+      {
+        "labelEn": "Cash & equivalents",
+        "labelAr": "النقد ومافي حكمه",
+        "pct": 5.47
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 4.62
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "الصناعات",
+        "pct": 4.53
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.29
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 1.91
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 1.75
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقار",
+        "pct": 1.38
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 575471832.18,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2022-07-20_17-03-40_Ar.pdf"
+}

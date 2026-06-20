@@ -1,0 +1,93 @@
+{
+  "listingCode": "159005",
+  "internalId": "1241",
+  "inceptionDate": "2024-11-14",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -6.01,
+  "ytdPct": -6.01,
+  "oneYearPct": -28.44,
+  "threeYearPct": null,
+  "sinceInceptionPct": -25.6393,
+  "navPerUnit": 7.43607,
+  "holdings": [
+    {
+      "nameEn": "Edarat Communication & Infor",
+      "nameAr": null,
+      "weightPct": 10.02
+    },
+    {
+      "nameEn": "Saudi Azm Co. For Communicat",
+      "nameAr": null,
+      "weightPct": 8.43
+    },
+    {
+      "nameEn": "Armah Sports Co",
+      "nameAr": null,
+      "weightPct": 7.98
+    },
+    {
+      "nameEn": "Nofoth Food Products Co",
+      "nameAr": null,
+      "weightPct": 7.68
+    },
+    {
+      "nameEn": "Academy Of Learning Company",
+      "nameAr": null,
+      "weightPct": 6.84
+    },
+    {
+      "nameEn": "Axelerated Solutions For Inf",
+      "nameAr": null,
+      "weightPct": 5.97
+    },
+    {
+      "nameEn": "National Enviornmental Recyc",
+      "nameAr": null,
+      "weightPct": 5.84
+    },
+    {
+      "nameEn": "Horizon Educational Co",
+      "nameAr": null,
+      "weightPct": 5.64
+    },
+    {
+      "nameEn": "Sure Global Tech Co",
+      "nameAr": null,
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "First Avenue Real Estate Dev",
+      "nameAr": null,
+      "weightPct": 4.69
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.32
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 2.68
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 64618351.26,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2026-04-14_16-26-35_Ar.pdf"
+}

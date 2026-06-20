@@ -1,0 +1,128 @@
+{
+  "listingCode": "006026",
+  "internalId": "324",
+  "inceptionDate": "2005-04-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": 0.51,
+  "ytdPct": 14.56,
+  "oneYearPct": 29.28,
+  "threeYearPct": 13.04,
+  "sinceInceptionPct": 2.55,
+  "navPerUnit": 16.2434,
+  "holdings": [
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 10.1
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.37
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 8.29
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 7.34
+    },
+    {
+      "nameEn": "Albabtain",
+      "nameAr": null,
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "Jamjoom Pharmaceuticals",
+      "nameAr": null,
+      "weightPct": 6.02
+    },
+    {
+      "nameEn": "Alyamamah Steel",
+      "nameAr": null,
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "Saudi Steel Pipe Co",
+      "nameAr": null,
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "Bawan",
+      "nameAr": "شركة بوان",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Nadec",
+      "nameAr": "نادك",
+      "weightPct": 4.27
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 21.74
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.33
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 30.99
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 18.52
+      },
+      {
+        "labelEn": "Pharmaceuticals, Biotechnology & Life Sciences",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.11
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.71
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.59
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.41
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 2.59
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 57170000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2024-07-11_15-05-43_En.pdf"
+}

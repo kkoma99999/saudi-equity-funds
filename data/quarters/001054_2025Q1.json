@@ -1,0 +1,82 @@
+{
+  "listingCode": "001054",
+  "internalId": "321",
+  "inceptionDate": "2014-03-23",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": 3.15,
+  "ytdPct": 3.15,
+  "oneYearPct": -6.29,
+  "threeYearPct": -13.46,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.39,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.08
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 13.15
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 10.31
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 7.41
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 7.28
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "ARRIYADH DEVEL.",
+      "nameAr": null,
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "SAUDI BUDGET",
+      "nameAr": null,
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "JARIR",
+      "nameAr": null,
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "SABIC AGRU.",
+      "nameAr": null,
+      "weightPct": 3.73
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 36111058.65,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-04-15_13-47-24_En.pdf"
+}

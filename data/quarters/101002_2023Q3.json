@@ -1,0 +1,132 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-09-30",
+  "returnPct": -0.99,
+  "ytdPct": 29.12,
+  "oneYearPct": 24.74,
+  "threeYearPct": 70.06,
+  "sinceInceptionPct": 217,
+  "navPerUnit": 3.17,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.47
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.12
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 5.83
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": 3.68
+    },
+    {
+      "nameEn": "SACO",
+      "nameAr": null,
+      "weightPct": 3.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 11.49
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.02
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10.79
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 9.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.89
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5.83
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.25
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 2.67
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 35300000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-01-14_17-27-41_En.pdf"
+}

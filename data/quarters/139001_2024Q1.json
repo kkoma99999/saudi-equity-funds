@@ -1,0 +1,127 @@
+{
+  "listingCode": "139001",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-15",
+  "returnPct": 12.99,
+  "ytdPct": 12.99,
+  "oneYearPct": 32.08,
+  "threeYearPct": 23.27,
+  "sinceInceptionPct": 13.09,
+  "navPerUnit": 31.16,
+  "holdings": [
+    {
+      "nameEn": "Mbc Group Cjsc",
+      "nameAr": null,
+      "weightPct": 9.53
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 9.51
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.86
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6.56
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 6.38
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommu",
+      "nameAr": null,
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "United International Transpo",
+      "nameAr": null,
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 28.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15.69
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 10.13
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.65
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.86
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.36
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 4.18
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.67
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.44
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 48100000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2024-04-15_17-14-38_En.pdf"
+}

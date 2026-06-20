@@ -1,0 +1,72 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 1.26,
+  "ytdPct": -0.11,
+  "oneYearPct": -1.68,
+  "threeYearPct": null,
+  "sinceInceptionPct": 48.5676,
+  "navPerUnit": 14.85676,
+  "holdings": [
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 9.14
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 8.92
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 8.62
+    },
+    {
+      "nameEn": "Electrical Industries Company",
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "National Medical Care Company",
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "Elm Company",
+      "weightPct": 6.73
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 5.58
+    },
+    {
+      "nameEn": "Middle East Healthcare Company",
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "Ataa Educational Company",
+      "weightPct": 4.99
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 763158997.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-10-15_14-49-30_Ar.pdf"
+}

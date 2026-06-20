@@ -1,0 +1,107 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-14",
+  "returnPct": -5.02,
+  "ytdPct": 14.21,
+  "oneYearPct": 12.06,
+  "threeYearPct": 44.79,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.6832,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 25.45
+    },
+    {
+      "nameEn": "SICO Capital Money Market Fund",
+      "nameAr": null,
+      "weightPct": 22.61
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 11.26
+    },
+    {
+      "nameEn": "BAHRI",
+      "nameAr": "البحري",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "Amlak",
+      "nameAr": "أملاك",
+      "weightPct": 2.85
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 2.63
+    },
+    {
+      "nameEn": "East pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 2.39
+    },
+    {
+      "nameEn": "WATANI STEEL",
+      "nameAr": null,
+      "weightPct": 1.7
+    },
+    {
+      "nameEn": "Eastern Cement",
+      "nameAr": null,
+      "weightPct": 1.44
+    },
+    {
+      "nameEn": "TIBBIYAH",
+      "nameAr": null,
+      "weightPct": 1.42
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financial",
+        "labelAr": null,
+        "pct": 48.07
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 1.42
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.15
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 24.33
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.09
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 35394963,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2022-07-14_16-57-08_En.pdf"
+}

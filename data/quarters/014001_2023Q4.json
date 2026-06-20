@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 14.08,
+  "ytdPct": 33.32,
+  "oneYearPct": 33.32,
+  "threeYearPct": 66.7,
+  "sinceInceptionPct": 15.91,
+  "navPerUnit": 1.1591,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.3
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "SISCO",
+      "nameAr": "سيسكو",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Tanmiah Food Company",
+      "nameAr": "التموين",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "United Markets",
+      "nameAr": "أسواق ع العُليم",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "سيرا",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Al Hammadi Company",
+      "nameAr": "الحمادي",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 668864362,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2024-01-14_11-45-39_Ar.pdf"
+}

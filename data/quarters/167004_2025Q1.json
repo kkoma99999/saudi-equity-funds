@@ -1,0 +1,143 @@
+{
+  "listingCode": "167004",
+  "internalId": "3923",
+  "inceptionDate": "2025-01-28",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -3.05,
+  "navPerUnit": 9.694838,
+  "holdings": [
+    {
+      "nameEn": "RJHI",
+      "nameAr": null,
+      "weightPct": 18.83
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.32
+    },
+    {
+      "nameEn": "RASAN",
+      "nameAr": "رسن",
+      "weightPct": 8.21
+    },
+    {
+      "nameEn": "APPC",
+      "nameAr": null,
+      "weightPct": 7.93
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 4.36
+    },
+    {
+      "nameEn": "ZOUJAJ",
+      "nameAr": null,
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "MASAR",
+      "nameAr": "مسار",
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 31.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.21
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 12.2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 9.38
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.09
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.48
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Capital goods",
+        "labelAr": null,
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 1.96
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 1.95
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 150178323.37,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3923_5_2025-04-16_17-07-54_En.pdf"
+}

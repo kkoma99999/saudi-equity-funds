@@ -1,0 +1,72 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 9.53,
+  "ytdPct": 16.74,
+  "oneYearPct": 15.66,
+  "threeYearPct": 108.26,
+  "sinceInceptionPct": 1481,
+  "navPerUnit": 15.81,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "weightPct": 19.92
+    },
+    {
+      "nameEn": "ALINMA",
+      "weightPct": 9.96
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.26
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "SABIC",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "ALHAMMADI",
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "Riyadh Cables Group",
+      "weightPct": 3.66
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 859824933.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2023-07-12_16-57-54_Ar.pdf"
+}

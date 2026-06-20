@@ -1,0 +1,82 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 3.87,
+  "ytdPct": 3.87,
+  "oneYearPct": 10.12,
+  "threeYearPct": 12.71,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.62,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 14.64
+    },
+    {
+      "nameEn": "Group Five Pipe Saudi",
+      "nameAr": null,
+      "weightPct": 10.12
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 7.93
+    },
+    {
+      "nameEn": "Knowledge Net",
+      "nameAr": null,
+      "weightPct": 7.13
+    },
+    {
+      "nameEn": "Tam Development",
+      "nameAr": null,
+      "weightPct": 6.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.13
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": null,
+        "pct": 0.17
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 0.67
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.62
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 23.38
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.55
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4387211,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-19-08_En.pdf"
+}

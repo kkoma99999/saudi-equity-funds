@@ -1,0 +1,87 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": -0.73,
+  "ytdPct": 2.64,
+  "oneYearPct": -2.99,
+  "threeYearPct": 61.6,
+  "sinceInceptionPct": null,
+  "navPerUnit": 3.66,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALUJAIN",
+      "nameAr": "اللجين",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAFCO",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Usufruct Rights",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 19050000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2022-10-13_18-45-01_En.pdf"
+}

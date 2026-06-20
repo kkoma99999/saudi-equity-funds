@@ -1,0 +1,72 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -2.25,
+  "ytdPct": -2.25,
+  "oneYearPct": -3.22,
+  "threeYearPct": null,
+  "sinceInceptionPct": 45.39,
+  "navPerUnit": 14.53869,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 8.53
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 7.69
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 7.55
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "National Medical Care Co",
+      "weightPct": 6.46
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "Mediterranean & Gulf Insurance",
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "The National Agriculture Development",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transport Services Co",
+      "weightPct": 4.69
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 520404823.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-04-16_17-47-42_Ar.pdf"
+}

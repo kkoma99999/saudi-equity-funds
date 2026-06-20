@@ -1,0 +1,173 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -2.69,
+  "ytdPct": -2.78,
+  "oneYearPct": -6.74,
+  "threeYearPct": 34.59,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.6846,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.02
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 8.67
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 8.27
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 7.58
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 6.02
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر للتطوير",
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "Mouwasat Medical",
+      "nameAr": "المواساة للخدمات الطبية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Nas Air",
+      "nameAr": "طيران ناس",
+      "weightPct": 3.56
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 26.02
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 12.17
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 9.79
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.32
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 7.58
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "الدورة",
+        "pct": 6.89
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 7.23
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 4.76
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 4.53
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "المرافق العامة",
+        "pct": 2.88
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 2.41
+      },
+      {
+        "labelEn": "Pharma & Biotech",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.36
+      },
+      {
+        "labelEn": "Household Products",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Real Estate Investment Trusts",
+        "labelAr": "الصناديق العقارية",
+        "pct": 1.84
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "تجرئة وتوزيع السلع المتداولة",
+        "pct": 1.67
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "المنتجات الطبية والصيدلانية والحيوانية",
+        "pct": 1.33
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 189735631.81,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-10-14_17-19-19_En.pdf"
+}

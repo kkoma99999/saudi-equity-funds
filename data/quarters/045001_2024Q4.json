@@ -1,0 +1,143 @@
+{
+  "listingCode": "045001",
+  "internalId": "362",
+  "inceptionDate": "2011-01-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 0.75,
+  "ytdPct": 11.27,
+  "oneYearPct": 11.27,
+  "threeYearPct": 48.56,
+  "sinceInceptionPct": null,
+  "navPerUnit": 38.71,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.35
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "United Electronics Co.",
+      "nameAr": null,
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "nameAr": null,
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "Ades Holding Co.",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "Mouwasat Medical Services Co.",
+      "nameAr": null,
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "Middle East Healthcare Co.",
+      "nameAr": null,
+      "weightPct": 4.89
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 24.5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 12.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 12.5
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 7.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2.7
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 84995968.88,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/362_5_2025-01-14_18-36-09_En.pdf"
+}

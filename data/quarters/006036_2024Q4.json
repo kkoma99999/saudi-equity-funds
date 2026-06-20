@@ -1,0 +1,174 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -1.92,
+  "ytdPct": 1.03,
+  "oneYearPct": 1.03,
+  "threeYearPct": 67.57,
+  "sinceInceptionPct": 505.06,
+  "navPerUnit": 60.5059,
+  "holdings": [
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 9.64
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 8.72
+    },
+    {
+      "nameEn": "Al-Drees Petroleum and Transport",
+      "nameAr": "الدريس",
+      "weightPct": 7.81
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 7.37
+    },
+    {
+      "nameEn": "Budget Saudi",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.42
+    },
+    {
+      "nameEn": "The Co-operative Insurance Company",
+      "nameAr": "التعاونية",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "البلاد",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "Leejam Sports Company",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.72
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 97.6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.4
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 14.89
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 11.74
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 10.62
+      },
+      {
+        "labelEn": "Tech Applications and Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 9.64
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 6.85
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 4.41
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 3.5
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 2.38
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.35
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97.6
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 2.4
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1166.15,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2025-01-14_15-56-00_Ar.pdf"
+}

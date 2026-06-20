@@ -1,0 +1,22 @@
+{
+  "listingCode": "133009",
+  "internalId": "358",
+  "inceptionDate": "2024-08-31",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-12",
+  "returnPct": 2.39,
+  "ytdPct": 5.01,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 5.01,
+  "navPerUnit": null,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/358_5_2025-02-12_13-10-12_En.pdf"
+}

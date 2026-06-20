@@ -1,0 +1,138 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -3.79,
+  "ytdPct": 11.9,
+  "oneYearPct": 11.9,
+  "threeYearPct": 75.09,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.5002,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.07
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 9.08
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 7.66
+    },
+    {
+      "nameEn": "Bank Al Bilad",
+      "nameAr": null,
+      "weightPct": 7.53
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "ALHABIB",
+      "nameAr": null,
+      "weightPct": 3.46
+    },
+    {
+      "nameEn": "Bank Al Jazira",
+      "nameAr": null,
+      "weightPct": 2.78
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial Services Co.",
+      "nameAr": null,
+      "weightPct": 2.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 40
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 15
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Information Technology Services",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Electrical Products",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 245851841.86,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-01-12_15-21-59_En.pdf"
+}

@@ -1,0 +1,76 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-15",
+  "returnPct": -4.59,
+  "ytdPct": -3.69,
+  "oneYearPct": 1.6,
+  "threeYearPct": 60.75,
+  "sinceInceptionPct": null,
+  "navPerUnit": 47.255,
+  "holdings": [
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Budget",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Entaj",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "First Mills",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Taawuniya",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Invest in Al Awwal Murabaha Fund",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 18262024.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2025-07-15_12-24-27_En.pdf"
+}

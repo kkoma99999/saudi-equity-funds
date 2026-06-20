@@ -1,0 +1,67 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-12",
+  "returnPct": -0.96,
+  "ytdPct": 20.51,
+  "oneYearPct": 24.63,
+  "threeYearPct": 59.08,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.4974,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 26.96
+    },
+    {
+      "nameEn": "SICO Capital Money Market Fund",
+      "nameAr": null,
+      "weightPct": 26.91
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 1.96
+    },
+    {
+      "nameEn": "Watani Iron Steel",
+      "nameAr": null,
+      "weightPct": 1.64
+    },
+    {
+      "nameEn": "TIBBIYAH",
+      "nameAr": null,
+      "weightPct": 0.97
+    },
+    {
+      "nameEn": "SAIB",
+      "nameAr": null,
+      "weightPct": 0.16
+    },
+    {
+      "nameEn": "Yamamah Cement",
+      "nameAr": null,
+      "weightPct": 0.003
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 53.87
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 41144968,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2022-10-12_14-20-54_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "030003",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-04",
+  "returnPct": 0.48,
+  "ytdPct": 15.36,
+  "oneYearPct": 15.36,
+  "threeYearPct": 59.76,
+  "sinceInceptionPct": 987.5211,
+  "navPerUnit": 1087.5211,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.72
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 7.38
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "National Shipping Co (Bahri)",
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group (SIIG)",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Makkah Construction & Development Co",
+      "nameAr": "شركة مكة للإنشاء والتعمير",
+      "weightPct": 3.25
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد الاتصالات موبايلي",
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "National Gas & Industrialization Co (GASCO)",
+      "nameAr": "شركة الغاز والتصنيع",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2324214736.54,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-02-04_15-29-55_Ar.pdf"
+}

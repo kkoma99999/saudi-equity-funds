@@ -1,0 +1,158 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": 2.47,
+  "ytdPct": 2.47,
+  "oneYearPct": 8.1,
+  "threeYearPct": 82.27,
+  "sinceInceptionPct": null,
+  "navPerUnit": 23.6658,
+  "holdings": [
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 13.86
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 9.41
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 6.84
+    },
+    {
+      "nameEn": "Arabian Contracting Services",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "Leejam Sports",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "ADES Holding",
+      "nameAr": "أديس القابضة",
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport",
+      "nameAr": "الدريس للخدمات البترولية و النقليات",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 3.74
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 16.27
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 12.79
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.97
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.15
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.84
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 6.17
+      },
+      {
+        "labelEn": "Pharma & Biotech & Life Sciences",
+        "labelAr": null,
+        "pct": 5.95
+      },
+      {
+        "labelEn": "Finance",
+        "labelAr": null,
+        "pct": 5.18
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.96
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.75
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 2.25
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.09
+      },
+      {
+        "labelEn": "Capital Markets",
+        "labelAr": null,
+        "pct": 0.4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 365062906.45,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-04-16_16-45-08_En.pdf"
+}

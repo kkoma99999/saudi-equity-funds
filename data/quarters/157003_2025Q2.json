@@ -1,0 +1,184 @@
+{
+  "listingCode": "157003",
+  "internalId": "781",
+  "inceptionDate": "2025-04-13",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -2.41,
+  "ytdPct": -2.41,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.7593,
+  "holdings": [
+    {
+      "nameEn": "Marketing Group",
+      "nameAr": null,
+      "weightPct": 5.08
+    },
+    {
+      "nameEn": "Saudi Research & Media Group",
+      "nameAr": null,
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "ELM Co",
+      "nameAr": "علم",
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "International Co for Water and Power Project",
+      "nameAr": null,
+      "weightPct": 3.78
+    },
+    {
+      "nameEn": "Cooperative Saudi Re for Reinsurance Co",
+      "nameAr": null,
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "AlKhorayef Water and Power",
+      "nameAr": null,
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "Arriyadh Development Company",
+      "nameAr": null,
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "مجموعة الدكتور سليمان الحبيب للخدمات الطبية",
+      "weightPct": 2.74
+    },
+    {
+      "nameEn": "Al Moammar Information Systems",
+      "nameAr": null,
+      "weightPct": 2.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 91.2
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 8.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 11.9
+      },
+      {
+        "labelEn": "Health Care & Svc",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 9.7
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Information Tech",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.3
+      },
+      {
+        "labelEn": "Real Estate & Dev",
+        "labelAr": null,
+        "pct": 4.2
+      },
+      {
+        "labelEn": "Commercial & Pro Ser",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 0.5
+      },
+      {
+        "labelEn": "Consumer Durables",
+        "labelAr": null,
+        "pct": 0.2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 5241140,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2025-07-14_09-28-46_En.pdf"
+}

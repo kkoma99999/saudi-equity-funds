@@ -1,0 +1,103 @@
+{
+  "internalId": "324",
+  "inceptionDate": "2004-04-29",
+  "riskLevel": null,
+  "performance": {
+    "latestQuarterReturnPct": 3.63,
+    "ytdPct": 3.63,
+    "oneYearPct": -6.37,
+    "threeYearPct": 27.9,
+    "sinceInceptionPct": 540.34,
+    "asOfQuarter": 1,
+    "asOfYear": 2026
+  },
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 20.24
+    },
+    {
+      "nameEn": "Saudi Telecom Co. (STC)",
+      "nameAr": "اس تي سي",
+      "weightPct": 5.98
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Maaden)",
+      "nameAr": "معادن",
+      "weightPct": 5.07
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co. (Saudi Aramco)",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Etihad Etisalat Co. (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 3.51
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 3.41
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp. (SABIC)",
+      "nameAr": "سابك",
+      "weightPct": 2.85
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.78
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.22
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99.78
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.22
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1790190000,
+    "currency": "SAR"
+  },
+  "source": {
+    "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2026-04-14_17-16-10_Ar.pdf",
+    "asOf": "2026-04-14",
+    "extractedBy": "claude-read",
+    "extractedAt": "2026-06-18T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "listingCode": "006020",
+  "internalId": "324",
+  "inceptionDate": "2004-07-31",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -5.9,
+  "ytdPct": -7.67,
+  "oneYearPct": -12.95,
+  "threeYearPct": 15.78,
+  "sinceInceptionPct": 6.08,
+  "navPerUnit": 30.9897,
+  "holdings": [
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 18.24
+    },
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 17.41
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "BSFR",
+      "nameAr": null,
+      "weightPct": 9.52
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9.48
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": 9.37
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 8.05
+    },
+    {
+      "nameEn": "ANB",
+      "nameAr": null,
+      "weightPct": 7.24
+    },
+    {
+      "nameEn": "SAIB",
+      "nameAr": null,
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 2.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 96.04
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2.51
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 1.45
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 96.04
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2.51
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 1.45
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98.55
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 1.45
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 84640000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-10-12_14-35-03_En.pdf"
+}

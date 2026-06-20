@@ -1,0 +1,133 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-11-16",
+  "returnPct": -3.46,
+  "ytdPct": -5.1,
+  "oneYearPct": -2.95,
+  "threeYearPct": 9.14,
+  "sinceInceptionPct": 10.52,
+  "navPerUnit": 20.94,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 12.61
+    },
+    {
+      "nameEn": "MIDDLE EAST SPECIALIZED CABL",
+      "nameAr": null,
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "nameAr": null,
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "AL MAJED FOR OUD CO",
+      "nameAr": null,
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "BAWAN CO",
+      "nameAr": null,
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.32
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 95.47
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 4.53
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 32.6
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 16.68
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.05
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 11.04
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 10.65
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 4.96
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 4.53
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 0.96
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 219840000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-11-16_14-44-57_En.pdf"
+}

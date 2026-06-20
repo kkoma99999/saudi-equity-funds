@@ -1,0 +1,138 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-10",
+  "returnPct": -5.83,
+  "ytdPct": -8,
+  "oneYearPct": -8,
+  "threeYearPct": 28.85,
+  "sinceInceptionPct": 50.77,
+  "navPerUnit": 9.0987,
+  "holdings": [
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 9.17
+    },
+    {
+      "nameEn": "Arabian Centers",
+      "nameAr": null,
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical",
+      "nameAr": null,
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "Advanced Petrochemical",
+      "nameAr": "المتقدمة",
+      "weightPct": 6.03
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.21
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "United Electronics Company",
+      "nameAr": null,
+      "weightPct": 4.81
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 4.13
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 34.18
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 13.98
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 11.25
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.09
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.99
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 6.75
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.04
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 3.68
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 3.49
+      },
+      {
+        "labelEn": "Cements",
+        "labelAr": null,
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.21
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 20959382.5,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2023-01-10_16-01-40_En.pdf"
+}

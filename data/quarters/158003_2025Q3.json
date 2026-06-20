@@ -1,0 +1,128 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2017-12-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 1.29,
+  "ytdPct": 1.75,
+  "oneYearPct": 1.21,
+  "threeYearPct": 43.23,
+  "sinceInceptionPct": 214.64,
+  "navPerUnit": 10.7729,
+  "holdings": [
+    {
+      "nameEn": "Riyadh Cable Group Co",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al-Hassa N.G.I.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Acwa Power",
+      "nameAr": "اكوا بور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "United International Transportation",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Re for Cooperative Reinsurance",
+      "nameAr": "الشركة السعودية لإعادة التأمين التعاوني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 40.55
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 25.24
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 8.35
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 6.98
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.96
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.23
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.54
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.06
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 288157389.8,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-10-14_09-53-43_En.pdf"
+}

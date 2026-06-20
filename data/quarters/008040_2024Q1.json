@@ -1,0 +1,82 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 23.22,
+  "ytdPct": 23.22,
+  "oneYearPct": 57.69,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.0408,
+  "holdings": [
+    {
+      "nameEn": "Lumi Rental",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 9.27
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 7.68
+    },
+    {
+      "nameEn": "Saudi Research & Marketing",
+      "nameAr": null,
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "TAM Development",
+      "nameAr": null,
+      "weightPct": 6.67
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 6.49
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "East Pipes",
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Perfect Presentation",
+      "nameAr": null,
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "Seera Holding",
+      "nameAr": null,
+      "weightPct": 4.14
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 43996060.45,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-04-21_17-22-39_En.pdf"
+}

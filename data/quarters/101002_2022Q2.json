@@ -1,0 +1,76 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-19",
+  "returnPct": -5.65,
+  "ytdPct": 5.76,
+  "oneYearPct": 5.6,
+  "threeYearPct": 57.31,
+  "sinceInceptionPct": 148,
+  "navPerUnit": 2.48,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM Co",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALMRAKEZ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDAWAA",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALMRAKEZ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 42000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2022-07-19_17-24-21_En.pdf"
+}

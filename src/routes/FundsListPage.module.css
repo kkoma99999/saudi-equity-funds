@@ -1,0 +1,34 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+  flex-wrap: wrap;
+}
+.search {
+  flex: 1;
+  min-width: 220px;
+  max-width: 420px;
+}
+.count {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  margin-inline-start: auto;
+  white-space: nowrap;
+}
+
+.compareBar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  background: var(--navy-800);
+  color: #fff;
+  box-shadow: 0 -4px 16px rgba(0, 31, 51, 0.18);
+}
+.compareInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding-block: var(--sp-3);
+}

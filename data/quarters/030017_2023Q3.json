@@ -1,0 +1,76 @@
+{
+  "listingCode": "030017",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-09-30",
+  "returnPct": 2.59,
+  "ytdPct": 26.22,
+  "oneYearPct": 22.18,
+  "threeYearPct": 83.3,
+  "sinceInceptionPct": 243.1,
+  "navPerUnit": 343.1002,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARABIAN OIL COMPANY",
+      "nameAr": null,
+      "weightPct": 12.32
+    },
+    {
+      "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "SAUDI DAIRY & FOODSTUFF CO",
+      "nameAr": null,
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "Saudi Research and Media Group",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": 3.92
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1287084196.96,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/356_5_2024-09-12_12-07-46_En.pdf"
+}

@@ -1,0 +1,81 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-04",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 1.97,
+  "ytdPct": 18.19,
+  "oneYearPct": 18.19,
+  "threeYearPct": 75.04,
+  "sinceInceptionPct": 994.41,
+  "navPerUnit": 1094.4055,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "الراجحي",
+      "weightPct": 18.98
+    },
+    {
+      "nameEn": "SASCO",
+      "nameAr": "ساسكو",
+      "weightPct": 6.42
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 5.49
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "Saudi Reinsurance Co.",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "Almasane Alkobra Mining Co. (AMAK)",
+      "nameAr": "أماك",
+      "weightPct": 3.46
+    },
+    {
+      "nameEn": "MA'ADEN",
+      "nameAr": "معادن",
+      "weightPct": 3.18
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 2.99
+    },
+    {
+      "nameEn": "ALHABIB",
+      "weightPct": 2.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 793638384.88,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2025-01-14_21-01-53_Ar.pdf"
+}

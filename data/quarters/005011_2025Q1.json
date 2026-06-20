@@ -1,0 +1,168 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": 7.26,
+  "ytdPct": 7.26,
+  "oneYearPct": 6.41,
+  "threeYearPct": 32.48,
+  "sinceInceptionPct": 1941.49,
+  "navPerUnit": 20414.866,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.32
+    },
+    {
+      "nameEn": "Saudi Automotive Services Co",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 7.08
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 6.85
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة اتحاد إتصالات",
+      "weightPct": 4.52
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.33
+    },
+    {
+      "nameEn": "Walaa Cooperative Insurance",
+      "nameAr": "شركة ولاء للتأمين التعاوني",
+      "weightPct": 2.85
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 32.07
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 14.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11.65
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 7.08
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمة الاتصالات",
+        "pct": 4.52
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 4.25
+      },
+      {
+        "labelEn": "Technology Application & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.65
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التامين",
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.58
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.47
+      },
+      {
+        "labelEn": "Food Retailing",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 2.17
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 1.83
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 1.72
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "الإعلام",
+        "pct": 1.55
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 1.37
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 629493888.45,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2025-04-15_12-02-41_Ar.pdf"
+}

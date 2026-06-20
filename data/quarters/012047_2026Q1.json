@@ -1,0 +1,98 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.8,
+  "ytdPct": 1.8,
+  "oneYearPct": -10.4,
+  "threeYearPct": 44.54,
+  "sinceInceptionPct": 66.39,
+  "navPerUnit": 16.6388,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.1
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia (Bahri)",
+      "nameAr": "البحري",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Maaden)",
+      "nameAr": "معادن",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "علم",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co.",
+      "nameAr": "العربية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Etihad Etisalat Co. (Mobily)",
+      "nameAr": "اتحاد اتصالات (موبايلي)",
+      "weightPct": 4.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 99
+      },
+      {
+        "labelEn": "Other / Cash",
+        "labelAr": "أخرى / نقد",
+        "pct": 1
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2735995754.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_17-12-55_Ar.pdf"
+}

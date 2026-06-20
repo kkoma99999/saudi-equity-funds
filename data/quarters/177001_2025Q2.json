@@ -1,0 +1,159 @@
+{
+  "listingCode": "177001",
+  "internalId": "7066",
+  "inceptionDate": "2025-04-29",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-17",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.5651,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 18.34
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "SAR PRINCIPAL CASH",
+      "nameAr": null,
+      "weightPct": 7.04
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM OPERATES G",
+      "nameAr": null,
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "AL MOUWASAT MEDICAL SERVICES",
+      "nameAr": "المواساة للخدمات الطبية",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "SAUDI GROUND SERVICES CO",
+      "nameAr": null,
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPO",
+      "nameAr": null,
+      "weightPct": 3.25
+    },
+    {
+      "nameEn": "RETAL URBAN DEVELOPMENT CO",
+      "nameAr": null,
+      "weightPct": 2.63
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 95
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 33
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 21
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 1
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 60669257,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/7066_5_2025-07-17_16-32-56_En.pdf"
+}

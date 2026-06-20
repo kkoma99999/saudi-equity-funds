@@ -1,0 +1,87 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -0.66,
+  "ytdPct": -1.32,
+  "oneYearPct": 4.17,
+  "threeYearPct": 9.12,
+  "sinceInceptionPct": 9.84,
+  "navPerUnit": 2.46,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 16.82
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "ABU DHABI ISLAMIC BANK",
+      "nameAr": null,
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.63
+    },
+    {
+      "nameEn": "EMAAR DEVELOPMENT PJSC",
+      "nameAr": null,
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "nameAr": null,
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "EMAAR PROPERTIES PJSC",
+      "nameAr": null,
+      "weightPct": 4.03
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 83.24
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 16.76
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 182040000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-07-14_17-57-17_En.pdf"
+}

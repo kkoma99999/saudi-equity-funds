@@ -1,0 +1,93 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-16",
+  "returnPct": 7.7,
+  "ytdPct": 7.12,
+  "oneYearPct": 15.99,
+  "threeYearPct": 27.61,
+  "sinceInceptionPct": null,
+  "navPerUnit": 21.0875,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 16.5
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 10.7
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Middle East Paper Company",
+      "nameAr": null,
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 73
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 27
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 51330738.03,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2024-10-16_17-08-30_En.pdf"
+}

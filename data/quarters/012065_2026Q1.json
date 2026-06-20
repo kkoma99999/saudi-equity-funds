@@ -1,0 +1,103 @@
+{
+  "listingCode": "012065",
+  "internalId": "351",
+  "inceptionDate": "2024-07-30",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 2.88,
+  "ytdPct": 2.88,
+  "oneYearPct": -7.37,
+  "threeYearPct": null,
+  "sinceInceptionPct": -3.98,
+  "navPerUnit": 9.6023,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.5
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia",
+      "nameAr": "البحري",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Etihad Etisalat Company",
+      "nameAr": "موبايلي",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "ACWA Power Company",
+      "nameAr": "أكوا باور",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corporation",
+      "nameAr": "سابك",
+      "weightPct": 4.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 1
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 0
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "United Arab Emirates",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1959738632.39,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_17-23-05_Ar.pdf"
+}

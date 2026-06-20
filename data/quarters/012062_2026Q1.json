@@ -1,0 +1,77 @@
+{
+  "listingCode": "012062",
+  "internalId": "351",
+  "inceptionDate": "2024-01-08",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.81,
+  "ytdPct": 1.81,
+  "oneYearPct": 0.68,
+  "threeYearPct": null,
+  "sinceInceptionPct": -2.61,
+  "navPerUnit": 0.9739,
+  "holdings": [
+    {
+      "nameEn": "ARABIAN CENTRES SUKUK III",
+      "weightPct": 13.6
+    },
+    {
+      "nameEn": "RIYAD BANK TIER 1 SUKUK",
+      "weightPct": 12.8
+    },
+    {
+      "nameEn": "Alra'idah Financing Fund",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Rawabi Holding Series 14",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Al Rajhi Indirect Financing Fund 2",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "AL Maather REIT Fund",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Bank Allazira Sukuk AT1 - Issuance 2",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 29846143.13,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_17-34-45_Ar.pdf"
+}

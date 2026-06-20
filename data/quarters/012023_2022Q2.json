@@ -1,0 +1,123 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -16.07,
+  "ytdPct": 3.7,
+  "oneYearPct": 7.59,
+  "threeYearPct": 55.25,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.4702,
+  "holdings": [
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 11.88
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 10.66
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 8.93
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 7.65
+    },
+    {
+      "nameEn": "Alujain Corporation",
+      "nameAr": "اللجين",
+      "weightPct": 7.28
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي الطبية",
+      "weightPct": 5.93
+    },
+    {
+      "nameEn": "Tabuk Cement Co.",
+      "nameAr": null,
+      "weightPct": 5.64
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 4.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 69
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 35437619.86,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2022-07-20_11-49-35_En.pdf"
+}

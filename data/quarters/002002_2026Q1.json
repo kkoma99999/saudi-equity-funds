@@ -1,0 +1,159 @@
+{
+  "listingCode": "002002",
+  "internalId": "322",
+  "inceptionDate": "1999-12-04",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 4.04,
+  "ytdPct": 4.04,
+  "oneYearPct": -5.09,
+  "threeYearPct": 50.89,
+  "sinceInceptionPct": 955.2,
+  "navPerUnit": 1055.2007,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "الراجحي",
+      "weightPct": 16.78
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.12
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "إس تي سي",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "MA'ADEN",
+      "nameAr": "معادن",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "Saudi Reinsurance Co.",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.49
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "ARABIAN DRILLING",
+      "nameAr": "الحفر العربية",
+      "weightPct": 2.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "Banks",
+        "pct": 19
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 12.17
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 10.63
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "Telecommunication",
+        "pct": 8.51
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "Insurance",
+        "pct": 5.01
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "Capital Goods",
+        "pct": 4.35
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "Health Care Equipment & Services",
+        "pct": 3.71
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "Software & Services",
+        "pct": 3.37
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "Real Estate Mgmt & Dev't",
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "Retailing",
+        "pct": 2.16
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "Food & Beverages",
+        "pct": 1.71
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "Consumer Services",
+        "pct": 1.66
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "Financial Services",
+        "pct": 1.43
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "Transportation",
+        "pct": 1.12
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1406684975.04,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/322_5_2026-04-14_17-57-57_Ar.pdf"
+}

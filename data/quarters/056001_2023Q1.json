@@ -1,0 +1,134 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-12",
+  "returnPct": 7.65,
+  "ytdPct": 7.65,
+  "oneYearPct": -6.44,
+  "threeYearPct": 48.97,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.4128,
+  "holdings": [
+    {
+      "nameEn": "cash",
+      "nameAr": "النقد",
+      "weightPct": 29.19
+    },
+    {
+      "nameEn": "Nama Chemicals Co",
+      "nameAr": null,
+      "weightPct": 9.16
+    },
+    {
+      "nameEn": "ALMUNAJEM",
+      "nameAr": null,
+      "weightPct": 8.91
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 8.27
+    },
+    {
+      "nameEn": "ALSAIF GALLERY",
+      "nameAr": null,
+      "weightPct": 7.26
+    },
+    {
+      "nameEn": "Methanol Chemicals Co.",
+      "nameAr": null,
+      "weightPct": 6.51
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 6.05
+    },
+    {
+      "nameEn": "Alujain Corp.",
+      "nameAr": null,
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "Najran Cement Company",
+      "nameAr": null,
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "The Qassim Cement Co",
+      "nameAr": null,
+      "weightPct": 3.06
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 33.05
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 31.86
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 9.24
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.33
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 6.13
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 3.89
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 2.79
+      },
+      {
+        "labelEn": "Real Estate Investment Trusts",
+        "labelAr": null,
+        "pct": 2.34
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.87
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 0.75
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.39
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0.35
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/342_5_2023-04-12_15-46-16_En.pdf"
+}

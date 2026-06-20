@@ -1,0 +1,163 @@
+{
+  "listingCode": "101004",
+  "internalId": "346",
+  "inceptionDate": "2015-12-15",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -2.09,
+  "ytdPct": -2.09,
+  "oneYearPct": -19.77,
+  "threeYearPct": 1.62,
+  "sinceInceptionPct": 48.21,
+  "navPerUnit": 1.48,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "أكوا باور",
+      "weightPct": 12.81
+    },
+    {
+      "nameEn": "Al Nahdi Medical",
+      "nameAr": "النهدي",
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "Adir",
+      "nameAr": "أدير",
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "SMC Healthcare",
+      "nameAr": "اس ام سي للرعاية الصحية",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "شركة علم",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "Al Massar Al Shamil",
+      "nameAr": "المسار الشامل",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "مرافق",
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 90.97
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 9.03
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 16.6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "ادارة وتطوير العقارات",
+        "pct": 12
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 8.36
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 6.29
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 6.13
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.19
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.88
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.57
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 3.33
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الأدوية",
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.81
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 3300000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-04-14_16-27-46_Ar.pdf"
+}

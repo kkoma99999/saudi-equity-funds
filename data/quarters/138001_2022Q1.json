@@ -1,0 +1,158 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 1,
+  "year": 2022,
+  "asOf": "2022-04-14",
+  "returnPct": 21.27,
+  "ytdPct": 21.27,
+  "oneYearPct": 43.14,
+  "threeYearPct": 79.53,
+  "sinceInceptionPct": 33.84,
+  "navPerUnit": 13.72,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Inma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Elm (Alm)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Tadawul Group",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Leejam Sports (Al Ljam)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "United Electronics (Extra)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group (SIIG)",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Health Care (AMGH)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Ma'aden (Saudi Mining Factories)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Andalus Property",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Telecom & IT",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "IPO Subscriptions",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 22
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 9569341,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/608_5_2022-04-14_14-21-46_En.pdf"
+}

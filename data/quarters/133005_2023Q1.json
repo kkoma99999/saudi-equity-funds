@@ -1,0 +1,79 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-09",
+  "returnPct": 13.13,
+  "ytdPct": 13.13,
+  "oneYearPct": 2.41,
+  "threeYearPct": null,
+  "sinceInceptionPct": 187.42,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 6.81
+    },
+    {
+      "nameEn": "Catrion / Saudi Airlines Catering",
+      "nameAr": "الشركة السعودية للخطوط للتموين",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "Leejam Sports",
+      "nameAr": "شركة لجام للرياضة",
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "eXtra (United Electronics)",
+      "nameAr": "الشركة المتحدة للإلكترونيات",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "BinDawood Holding",
+      "nameAr": "شركة بن داوود القابضة",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "شركة علم",
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "شركة اسمنت الرياض",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "National Gas & Industrialization",
+      "nameAr": "شركة الغاز والتصنيع الأهلية",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "شركة بوان",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 3.08
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2023-04-09_16-57-36_Ar.pdf"
+}

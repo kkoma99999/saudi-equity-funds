@@ -1,0 +1,137 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-09-30",
+  "returnPct": -1.04,
+  "ytdPct": 18.46,
+  "oneYearPct": 2.66,
+  "threeYearPct": 22.85,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.07,
+  "holdings": [
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 15.5
+    },
+    {
+      "nameEn": "ACADEMY OF LEARNING",
+      "nameAr": "شركة أكاديمية التعلم",
+      "weightPct": 8.62
+    },
+    {
+      "nameEn": "Sure",
+      "nameAr": null,
+      "weightPct": 7.24
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "NABA ALSAHA",
+      "nameAr": null,
+      "weightPct": 6.54
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "MOBI",
+      "nameAr": null,
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "OBEIKAN GLASS",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "GAS",
+      "nameAr": "جاز",
+      "weightPct": 3.08
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 24.35
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.24
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.08
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2.41
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 1.83
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.08
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 1.6
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 0.33
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 20340000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-01-14_17-34-00_En.pdf"
+}

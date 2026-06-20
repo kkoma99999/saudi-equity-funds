@@ -1,0 +1,137 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-02",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -6.71,
+  "ytdPct": -20.52,
+  "oneYearPct": -20.52,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 8.9787,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": null
+    },
+    {
+      "nameEn": "FITNESS TIME",
+      "nameAr": "وقت اللياقة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BJAZ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": null
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Bank albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 17
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Software and services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4952945.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2026-01-14_14-10-40_En.pdf"
+}

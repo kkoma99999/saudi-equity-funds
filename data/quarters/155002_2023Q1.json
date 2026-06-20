@@ -1,0 +1,112 @@
+{
+  "listingCode": "155002",
+  "internalId": "366",
+  "inceptionDate": "2015-04-15",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-11",
+  "returnPct": 6.6,
+  "ytdPct": 6.6,
+  "oneYearPct": -13.36,
+  "threeYearPct": -31.17,
+  "sinceInceptionPct": -23.81,
+  "navPerUnit": 7.6189,
+  "holdings": [
+    {
+      "nameEn": "Savola Group (2050)",
+      "nameAr": null,
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": "Saudi Steel Pipes Co (1320)",
+      "nameAr": null,
+      "weightPct": 12.96
+    },
+    {
+      "nameEn": "Saudi Electricity Co (5110)",
+      "nameAr": null,
+      "weightPct": 5.94
+    },
+    {
+      "nameEn": "Watani Iron and Steel Co (9513)",
+      "nameAr": null,
+      "weightPct": 11.64
+    },
+    {
+      "nameEn": "Knowledge Economic City (4310)",
+      "nameAr": null,
+      "weightPct": 12.36
+    },
+    {
+      "nameEn": "National Industries Group (2060)",
+      "nameAr": null,
+      "weightPct": 8.63
+    },
+    {
+      "nameEn": "Middle East Paper Co (1202)",
+      "nameAr": null,
+      "weightPct": 9.76
+    },
+    {
+      "nameEn": "East Pipes Integrated Company (1321)",
+      "nameAr": null,
+      "weightPct": 12.43
+    },
+    {
+      "nameEn": "Al-Babtain Power and Telecom (2320)",
+      "nameAr": null,
+      "weightPct": 9.75
+    },
+    {
+      "nameEn": "Saudi Industrial Services Co (2190)",
+      "nameAr": null,
+      "weightPct": 10.72
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 58.21
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 6.12
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.24
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": null,
+        "pct": 12.98
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 10.24
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 11.26
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 858982,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/366_5_2023-04-11_13-27-19_En.pdf"
+}

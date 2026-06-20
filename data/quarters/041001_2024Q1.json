@@ -1,0 +1,122 @@
+{
+  "listingCode": "041001",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-17",
+  "returnPct": 10.44,
+  "ytdPct": 10.44,
+  "oneYearPct": 26.72,
+  "threeYearPct": 40.43,
+  "sinceInceptionPct": null,
+  "navPerUnit": 475.906,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Dar Al Arkan",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIBL",
+      "nameAr": "بنك الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABB",
+      "nameAr": "البنك البريطاني",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Centres",
+      "nameAr": "العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 38.94
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.24
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.77
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Consumer",
+        "labelAr": null,
+        "pct": 4.21
+      },
+      {
+        "labelEn": "F&B",
+        "labelAr": null,
+        "pct": 4.05
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": null,
+        "pct": 11.67
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 7.49
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 9.83
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1092556105.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2024-04-17_13-16-46_En.pdf"
+}

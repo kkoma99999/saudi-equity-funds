@@ -1,0 +1,133 @@
+{
+  "listingCode": "008001",
+  "internalId": "327",
+  "inceptionDate": "1992-04-01",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 12.11,
+  "ytdPct": 13.84,
+  "oneYearPct": 7.79,
+  "threeYearPct": 90.99,
+  "sinceInceptionPct": null,
+  "navPerUnit": 192.8049,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co. (Aramco)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 13.69
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.09
+    },
+    {
+      "nameEn": "Saudi Awwal Bank (SABB)",
+      "nameAr": null,
+      "weightPct": 8.03
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 6.38
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.38
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "الأبحاث والإعلام",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 3.63
+    },
+    {
+      "nameEn": "Perfect Presentation For Marketing Services",
+      "nameAr": null,
+      "weightPct": 3.22
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 36.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 2.5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 163159719.84,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-07-13_18-22-06_En.pdf"
+}

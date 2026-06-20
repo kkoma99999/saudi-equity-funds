@@ -1,0 +1,112 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 15.22,
+  "ytdPct": 15.22,
+  "oneYearPct": 43.6,
+  "threeYearPct": 83.85,
+  "sinceInceptionPct": 287,
+  "navPerUnit": 3.87,
+  "holdings": [
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 11.85
+    },
+    {
+      "nameEn": "ACWA POWER",
+      "nameAr": "اكوا بور",
+      "weightPct": 7.38
+    },
+    {
+      "nameEn": "THEEB",
+      "nameAr": "ذيب",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 4.22
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "SACO",
+      "nameAr": null,
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "TADAWUL GROUP",
+      "nameAr": null,
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "MIS",
+      "nameAr": "ام آي اس",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "BINDAWOOD",
+      "nameAr": null,
+      "weightPct": 3.55
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.01
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 9.98
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 4.14
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.93
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 7.27
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.85
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.98
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 43700000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2024-04-21_15-49-28_En.pdf"
+}

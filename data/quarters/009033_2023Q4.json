@@ -1,0 +1,133 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-18",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 8.75,
+  "ytdPct": 31.02,
+  "oneYearPct": 31.02,
+  "threeYearPct": 26.19,
+  "sinceInceptionPct": 11.73,
+  "navPerUnit": 21.75,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 10.01
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 7.84
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SERVICES CO",
+      "nameAr": null,
+      "weightPct": 6.08
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "nameAr": "شركة مجموعة كابلات الرياض",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS CO",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "AMERICANA RESTAURANTS INTERN",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO",
+      "nameAr": "الحفر العربية",
+      "weightPct": 4.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 92.61
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 7.39
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 25.41
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.32
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 16.84
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 13.56
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 8.21
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4.68
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.92
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 1.65
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 7.39
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 94190000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2024-01-14_14-42-23_En.pdf"
+}

@@ -1,0 +1,76 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -3.25,
+  "ytdPct": 12.08,
+  "oneYearPct": 12.08,
+  "threeYearPct": 45.49,
+  "sinceInceptionPct": null,
+  "navPerUnit": 49.2,
+  "holdings": [
+    {
+      "nameEn": "KASB Money Market Fund",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "النقد",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jazira Capital",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "The Power and Water Utility Company...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ANB Bank",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "nameAr": "أرامكو السعودية للزيوت الأساسية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Internet and...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9955536,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2023-01-12_17-43-25_En.pdf"
+}

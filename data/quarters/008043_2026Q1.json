@@ -1,0 +1,144 @@
+{
+  "listingCode": "008043",
+  "internalId": "327",
+  "inceptionDate": "2024-01-14",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -4.16,
+  "ytdPct": -4.16,
+  "oneYearPct": -15.3,
+  "threeYearPct": null,
+  "sinceInceptionPct": -6.278,
+  "navPerUnit": 9.3722,
+  "holdings": [
+    {
+      "nameEn": "SAUDI TELECOM COMPANY",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 13.17
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT TELECOM",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 12.79
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 10.35
+    },
+    {
+      "nameEn": "MOAMAR INFORMATION SYSTEM",
+      "nameAr": "المعمار لتقنية المعلومات",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "EDARAT COMMUNICATION & IT",
+      "nameAr": "إدارة للاتصالات وتقنية المعلومات",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS",
+      "nameAr": "الموحدة للإلكترونيات",
+      "weightPct": 6.42
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "اتحاد عذيب للاتصالات",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "RASAN INFO TECH",
+      "nameAr": "رسن لتقنية المعلومات",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "FLYNAS CO",
+      "nameAr": "فلاي ناس",
+      "weightPct": 5.48
+    },
+    {
+      "nameEn": "ARABIAN CONTRACTING SRVC",
+      "nameAr": "العربية للتشييدات البنية",
+      "weightPct": 5.19
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98.1
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 1.9
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 31.96
+      },
+      {
+        "labelEn": "Tech Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 30.03
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 6.42
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.86
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 5.48
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 5.19
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 4.67
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 3.77
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 2.69
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.03
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": "محلي",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 37647751.62,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2026-04-14_16-51-27_Ar.pdf"
+}

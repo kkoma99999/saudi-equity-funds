@@ -1,0 +1,133 @@
+{
+  "listingCode": "011167",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": -2.04,
+  "ytdPct": -2.04,
+  "oneYearPct": -16.24,
+  "threeYearPct": null,
+  "sinceInceptionPct": -11.17,
+  "navPerUnit": 0.85,
+  "holdings": [
+    {
+      "nameEn": "MOHAMMED HADI AL RASHEED AND",
+      "nameAr": null,
+      "weightPct": 8.64
+    },
+    {
+      "nameEn": "AME COMPANY FOR MEDICAL SUPP",
+      "nameAr": null,
+      "weightPct": 7.32
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.68
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "NATIONAL ENVIRONMENTAL RECYC",
+      "nameAr": null,
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "SAUDI AZM CO FOR COMMUNICAT",
+      "nameAr": null,
+      "weightPct": 4.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.69
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 3.32
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 26.89
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 22
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 11.78
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 10.5
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.32
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.68
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "نقد",
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 3.22
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 143200000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_15-08-53_Ar.pdf"
+}

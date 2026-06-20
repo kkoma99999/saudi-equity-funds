@@ -1,0 +1,93 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": 1.24,
+  "ytdPct": 1.24,
+  "oneYearPct": -4.68,
+  "threeYearPct": 5.94,
+  "sinceInceptionPct": 8.99,
+  "navPerUnit": 2.33,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 16.47
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.15
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Emaar Properties PJSC",
+      "nameAr": null,
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "nameAr": null,
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "ADNOC Logistics & Services",
+      "nameAr": null,
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": "الدريس",
+      "weightPct": 4.08
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 86.67
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 13.33
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 163650000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_14-35-41_Ar.pdf"
+}

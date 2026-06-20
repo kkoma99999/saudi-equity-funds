@@ -1,0 +1,77 @@
+{
+  "listingCode": "158023",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": 1.29,
+  "ytdPct": 1.75,
+  "oneYearPct": 1.21,
+  "threeYearPct": 43.23,
+  "sinceInceptionPct": 214.64,
+  "navPerUnit": 29.0872,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 40.55
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 25.24
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 8.35
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 6.98
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.96
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.23
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 2.54
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.06
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 288157389.8,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-10-14_09-51-27_En.pdf"
+}

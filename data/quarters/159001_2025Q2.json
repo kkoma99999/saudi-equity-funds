@@ -1,0 +1,143 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -0.69,
+  "ytdPct": 2.41,
+  "oneYearPct": 8.68,
+  "threeYearPct": 61.14,
+  "sinceInceptionPct": 248.41,
+  "navPerUnit": 34.84085,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 18.88
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 9.43
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "weightPct": 5.08
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 5.04
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transport",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "Mediterranean & Gulf Insurance",
+      "weightPct": 3.57
+    },
+    {
+      "nameEn": "Dr Sulaiman Al Habib Medical",
+      "weightPct": 3.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 28.31
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 13.35
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 11.51
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 8.16
+      },
+      {
+        "labelEn": "Telecommunications Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 8.06
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.73
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 6.51
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 4.16
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.11
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجارة التجزئة",
+        "pct": 2.93
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.97
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 2.31
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": "الأغذية والمشروبات والتبغ",
+        "pct": 1.78
+      },
+      {
+        "labelEn": "Cash & Cash Equivalent",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.11
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 698910936.01,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-07-14_16-37-49_Ar.pdf"
+}

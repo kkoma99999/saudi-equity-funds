@@ -1,0 +1,153 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": 2.61,
+  "ytdPct": 25.62,
+  "oneYearPct": 23.13,
+  "threeYearPct": 82.21,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.6505,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 16.94
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 15.19
+    },
+    {
+      "nameEn": "Alhabib Medical",
+      "nameAr": null,
+      "weightPct": 9.16
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 5.24
+    },
+    {
+      "nameEn": "Alkhorayef Water & Power",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "رتال للتطوير العمراني",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Perfect Presentation",
+      "nameAr": null,
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "Alamar Foods",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "TAM Development",
+      "nameAr": null,
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Theeb Rent A Car",
+      "nameAr": "ذيب لتأجير السيارات",
+      "weightPct": 2.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 23.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 15.2
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev",
+        "labelAr": null,
+        "pct": 9.2
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Consumer Durables",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 102548031.31,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-10-12_17-16-41_En.pdf"
+}

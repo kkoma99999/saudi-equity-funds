@@ -1,0 +1,97 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 1.38,
+  "ytdPct": -6.7,
+  "oneYearPct": -10.03,
+  "threeYearPct": null,
+  "sinceInceptionPct": 52.096,
+  "navPerUnit": 15.2096,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "nameAr": "صندوق الراجحي عوائد",
+      "weightPct": 10.1
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "البحري",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co",
+      "nameAr": "الغاز والتصنيع الأهلية",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "شركة بوان",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات (موبايلي)",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "QNB-KSA MURABAHA",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1991662116.76,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_17-06-37_Ar.pdf"
+}

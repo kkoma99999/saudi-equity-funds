@@ -1,0 +1,107 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-16",
+  "returnPct": -0.66,
+  "ytdPct": -0.66,
+  "oneYearPct": -0.66,
+  "threeYearPct": -1.67,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.4473,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": null,
+      "weightPct": 15.24
+    },
+    {
+      "nameEn": "KNOWLEDGENET",
+      "nameAr": null,
+      "weightPct": 11.9
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": 9.75
+    },
+    {
+      "nameEn": "Group Five",
+      "nameAr": null,
+      "weightPct": 6.87
+    },
+    {
+      "nameEn": "LUBEREF",
+      "nameAr": "لوبريف",
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "Arabian Drilling",
+      "nameAr": "الحفر العربية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Nofoth",
+      "nameAr": "شركة نفوذ للمنتجات الغذائية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "MARAFIQ",
+      "nameAr": "مرافق",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "alsaif gallery",
+      "nameAr": null,
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 0.19
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.2
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 3.89
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 1.21
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4034800,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/583_5_2023-04-16_12-57-50_En.pdf"
+}

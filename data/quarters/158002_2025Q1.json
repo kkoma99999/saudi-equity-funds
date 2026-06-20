@@ -1,0 +1,82 @@
+{
+  "listingCode": "158002",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-23",
+  "returnPct": 3.27,
+  "ytdPct": 3.27,
+  "oneYearPct": 7.47,
+  "threeYearPct": 24.86,
+  "sinceInceptionPct": 219.34,
+  "navPerUnit": 29.6109,
+  "holdings": [
+    {
+      "nameEn": "RJHI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALBI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALMARAI AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "LEEJAM AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUDGET AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "TAWUNIYA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "BUPA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDREES AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ASTRA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "APCO AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 222418160.09,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-04-23_18-13-40_En.pdf"
+}

@@ -1,0 +1,76 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-19",
+  "returnPct": -13.15,
+  "ytdPct": -12.22,
+  "oneYearPct": -5.72,
+  "threeYearPct": 227.96,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.12,
+  "holdings": [
+    {
+      "nameEn": "RIYADH CEMENT",
+      "nameAr": "اسمنت الرياض",
+      "weightPct": null
+    },
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SUMOU",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "WATANI STEEL",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ELM Co",
+      "nameAr": "علم",
+      "weightPct": null
+    },
+    {
+      "nameEn": "MOBI",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALUJAIN GROUP",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "FIVE",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 24300000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2022-07-19_17-26-06_En.pdf"
+}

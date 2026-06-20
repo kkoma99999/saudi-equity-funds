@@ -1,0 +1,91 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-13",
+  "returnPct": -10.17,
+  "ytdPct": -16.22,
+  "oneYearPct": -16.22,
+  "threeYearPct": null,
+  "sinceInceptionPct": 36.626,
+  "navPerUnit": 13.6626,
+  "holdings": [
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "البحري",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co",
+      "nameAr": "الغاز والتصنيع الأهلية",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "شركة بوان",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Bank AlJazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات (موبايلي)",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Jamjoom Pharmaceuticals Factory Co.",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Savola Group",
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1637445720.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-01-13_18-43-15_Ar.pdf"
+}

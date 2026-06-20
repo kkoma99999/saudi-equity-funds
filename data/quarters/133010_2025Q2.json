@@ -1,0 +1,73 @@
+{
+  "listingCode": "133010",
+  "internalId": "358",
+  "inceptionDate": "2025-06-05",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-21",
+  "returnPct": 0.12,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 0.48,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Azm Saudi Telecom and IT Co",
+      "nameAr": "شركة عزم السعودية للاتصالات وتقنية المعلومات",
+      "weightPct": 9.46
+    },
+    {
+      "nameEn": "Tadweer National Environmental Recycling Co",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 6.71
+    },
+    {
+      "nameEn": "Asas Makin for Real Estate Development and Investment",
+      "nameAr": "شركة أساس مكين للتطوير والاستثمار العقاري",
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "Jaz Arabian Services Co",
+      "nameAr": "شركة جاز العربية للخدمات",
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "Miral Medical Clinics Co",
+      "nameAr": "شركة ميرال للعيادات الطبية",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "Arabian United Float Glass Co",
+      "nameAr": "الشركة العربية المتحدة للزجاج المسطح",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Jahiz International IT Systems Co",
+      "nameAr": "شركة جاهز الدولية لتقنية نظم المعلومات",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "United Mining Industries Co",
+      "nameAr": "شركة المتحدة للصناعات التعدينية",
+      "weightPct": 2.72
+    },
+    {
+      "nameEn": "Tam Developmental Co",
+      "nameAr": "شركة تام التنموية",
+      "weightPct": 2.71
+    },
+    {
+      "nameEn": "Al Mudawah Specialized Medical Co",
+      "nameAr": "شركة المداواة التخصصية الطبية",
+      "weightPct": 2.64
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/358_5_2025-07-21_16-14-25_En.pdf"
+}

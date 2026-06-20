@@ -1,0 +1,134 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 6.78,
+  "ytdPct": 6.78,
+  "oneYearPct": -4.22,
+  "threeYearPct": 32.5,
+  "sinceInceptionPct": 50.81,
+  "navPerUnit": 253.9317,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.05
+    },
+    {
+      "nameEn": "East Pipe Integrated Co for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Tawuniya (Cooperative Insurance)",
+      "nameAr": "الشركة التعاونية للتأمين",
+      "weightPct": 9.52
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "شركة علم",
+      "weightPct": 9.12
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 9.06
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "شركة أكوا باور",
+      "weightPct": 9.03
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة إتحاد قو للإتصالات",
+      "weightPct": 8.07
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 7.39
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "شركة بوبا العربية للتأمين التعاوني",
+      "weightPct": 7.03
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommunication",
+      "nameAr": "شركة البابطين للطاقة واإلتصالات",
+      "weightPct": 6.17
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 24.11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 16.55
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.35
+      },
+      {
+        "labelEn": "Technology & IT Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 9.12
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 9.03
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الإتصالات",
+        "pct": 8.07
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 7.39
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.17
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.96
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 12352948.54,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/332_5_2026-04-14_17-18-23_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "158018",
+  "internalId": "1061",
+  "inceptionDate": "2024-02-06",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -2.68,
+  "ytdPct": 3.72,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 3.72,
+  "navPerUnit": 10.3720848,
+  "holdings": [
+    {
+      "nameEn": "Arabian Pipes Company (APCO AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Extra Stores (EXTRA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jamjoom Pharma (JAMJOOMP AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services (ALDREES AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Eastern Province Cement Company (EEC AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Lumi Rental Company (LUMI AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Saudi German Health (CARE AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Wathba National Insurance Company (AWPT AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Company for Cooperative Insurance Tawuniya (TAWUNIYA AB)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al-Hassan G.I. Shaker Company (SHAKER AB)",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 67234586.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2024-10-14_17-18-04_En.pdf"
+}

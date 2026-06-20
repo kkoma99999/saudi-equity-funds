@@ -1,0 +1,128 @@
+{
+  "listingCode": "001057",
+  "internalId": "321",
+  "inceptionDate": "2023-10-24",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -8.38,
+  "ytdPct": -11.34,
+  "oneYearPct": -11.34,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.06,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 23.8
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 9
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "LUMI",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB",
+      "nameAr": null,
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 31.5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 13.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Consumer Discr. Dist. & Retail",
+        "labelAr": null,
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 15.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 198105423.77,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2026-01-14_18-38-40_En.pdf"
+}

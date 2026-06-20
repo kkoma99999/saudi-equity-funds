@@ -1,0 +1,138 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-11",
+  "returnPct": -7.25,
+  "ytdPct": -3.55,
+  "oneYearPct": -3.55,
+  "threeYearPct": 40.3,
+  "sinceInceptionPct": null,
+  "navPerUnit": 3.4,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 17.5
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 14.49
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 7.55
+    },
+    {
+      "nameEn": "SAFCO",
+      "nameAr": null,
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 4.87
+    },
+    {
+      "nameEn": "SEERA",
+      "nameAr": null,
+      "weightPct": 4.62
+    },
+    {
+      "nameEn": "MAHARAH",
+      "nameAr": null,
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 3.75
+    },
+    {
+      "nameEn": "ALUJAIN",
+      "nameAr": "اللجين",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "AWPT",
+      "nameAr": null,
+      "weightPct": 3.59
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 100
+      },
+      {
+        "labelEn": "Usufruct Rights",
+        "labelAr": null,
+        "pct": 0
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 21.52
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.75
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 6.19
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.62
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 18.08
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 20.13
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 3.66
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 2.13
+      },
+      {
+        "labelEn": "Telecommunication Service",
+        "labelAr": null,
+        "pct": 5.82
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 17290000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2023-01-11_15-17-46_En.pdf"
+}

@@ -1,0 +1,76 @@
+{
+  "listingCode": "104004",
+  "internalId": "349",
+  "inceptionDate": "2012-03-10",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-09",
+  "returnPct": 0.31,
+  "ytdPct": 0.31,
+  "oneYearPct": -5.76,
+  "threeYearPct": 32.61,
+  "sinceInceptionPct": null,
+  "navPerUnit": 9.2137,
+  "holdings": [
+    {
+      "nameEn": "Al Awwal Murabaha Fund",
+      "nameAr": "صندوق الأول للمرابحات",
+      "weightPct": 25.5
+    },
+    {
+      "nameEn": "Itqan Murabaha and Sukuk Fund",
+      "nameAr": "صندوق اتقان للمرابحات والصكوك",
+      "weightPct": 14.64
+    },
+    {
+      "nameEn": "Alinma Hotel REIT",
+      "nameAr": "الإنماء ريت الفندقي",
+      "weightPct": 14.34
+    },
+    {
+      "nameEn": "Al Rajhi Fund",
+      "nameAr": "الراجحي",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "Al-Tawuniya Fund",
+      "nameAr": "التعاونية",
+      "weightPct": 7.97
+    },
+    {
+      "nameEn": "SEDCO Capital REIT",
+      "nameAr": "سدكو كابيتال ريت",
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "Al Khabeer Growth and Income Fund",
+      "nameAr": "الخبير للنمو و الدخل",
+      "weightPct": 7.08
+    },
+    {
+      "nameEn": "Al Nahdi Fund",
+      "nameAr": "النهدي",
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "eXtra Fund",
+      "nameAr": "اكسترا",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Al Khuraif Fund",
+      "nameAr": "الخريف",
+      "weightPct": 4.67
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 7242741.31,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/349_5_2026-04-09_16-20-17_Ar.pdf"
+}

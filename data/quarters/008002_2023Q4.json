@@ -1,0 +1,158 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 14.48,
+  "ytdPct": 31.59,
+  "oneYearPct": 31.59,
+  "threeYearPct": 85.98,
+  "sinceInceptionPct": null,
+  "navPerUnit": 235.6713,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 13.38
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.48
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 6.34
+    },
+    {
+      "nameEn": "STC Solutions",
+      "nameAr": null,
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical Services",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "Seera Holding",
+      "nameAr": null,
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "Saudi Airlines Catering",
+      "nameAr": "التموين",
+      "weightPct": 4.42
+    },
+    {
+      "nameEn": "Lumi Rentals",
+      "nameAr": null,
+      "weightPct": 4.16
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 21.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.8
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.1
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.2
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 148231721.87,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-01-15_17-43-02_En.pdf"
+}

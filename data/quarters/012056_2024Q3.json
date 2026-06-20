@@ -1,0 +1,72 @@
+{
+  "listingCode": "012056",
+  "internalId": "351",
+  "inceptionDate": "2023-08-16",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-16",
+  "returnPct": 11.2,
+  "ytdPct": 33.32,
+  "oneYearPct": 53.25,
+  "threeYearPct": null,
+  "sinceInceptionPct": 54,
+  "navPerUnit": 15.3999,
+  "holdings": [
+    {
+      "nameEn": "AL-RAJHI COMPANY",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "MAKKAH",
+      "weightPct": 8.53
+    },
+    {
+      "nameEn": "TAIBA INVESTMENTS",
+      "weightPct": 8.33
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "ELM CO.",
+      "weightPct": 6.77
+    },
+    {
+      "nameEn": "THE NATIONAL",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "ADNOC DRILLING",
+      "weightPct": 5.97
+    },
+    {
+      "nameEn": "AL RAJHI PRIVATE",
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "SAUDI AIRLINES",
+      "weightPct": 4.44
+    },
+    {
+      "nameEn": "ARABIAN DRILLING CO.",
+      "weightPct": 3.95
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 504178644.07,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-16_17-49-39_Ar.pdf"
+}

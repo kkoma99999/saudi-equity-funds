@@ -1,0 +1,133 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -1.4,
+  "ytdPct": 17.72,
+  "oneYearPct": 17.72,
+  "threeYearPct": 50.77,
+  "sinceInceptionPct": 285.97,
+  "navPerUnit": 3859.66,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 10.54
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 6.05
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "International Company for Water and Power Projects",
+      "nameAr": null,
+      "weightPct": 5.51
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.62
+    },
+    {
+      "nameEn": "Al Rajhi Co for Co-operative Insurance",
+      "nameAr": null,
+      "weightPct": 3.18
+    },
+    {
+      "nameEn": "Arriyadh Development Co",
+      "nameAr": null,
+      "weightPct": 2.81
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 2.78
+    },
+    {
+      "nameEn": "Arabian Centres Co.",
+      "nameAr": null,
+      "weightPct": 2.48
+    },
+    {
+      "nameEn": "Saudi Chemical Co",
+      "nameAr": null,
+      "weightPct": 2.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 91.8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "IPO",
+        "labelAr": null,
+        "pct": 4.5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 23.5
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 10.7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 28826847.69,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2025-01-14_17-29-04_En.pdf"
+}

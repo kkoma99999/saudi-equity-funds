@@ -1,0 +1,159 @@
+{
+  "listingCode": "154005",
+  "internalId": "365",
+  "inceptionDate": "2024-01-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 4.9,
+  "ytdPct": 4.9,
+  "oneYearPct": -3.06,
+  "threeYearPct": null,
+  "sinceInceptionPct": 8.7,
+  "navPerUnit": 10.87,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.28
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الاهلي السعودي",
+      "weightPct": 8.98
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "معادن",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "ADIS",
+      "nameAr": "اديس للخدمات البترولية والنقليات",
+      "weightPct": 3.58
+    },
+    {
+      "nameEn": "Mobily",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 3.49
+    },
+    {
+      "nameEn": "Retal",
+      "nameAr": "ريتال",
+      "weightPct": 3.14
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 2.89
+    },
+    {
+      "nameEn": "Al Masane Al Kobra for Mining",
+      "nameAr": "المصانع الكبرى للتعدين",
+      "weightPct": 2.83
+    },
+    {
+      "nameEn": "Budget Saudi Arabia",
+      "nameAr": "بدجت",
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 2.56
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 91.08
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 8.92
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالي",
+        "pct": 40.41
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 13.14
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 6.68
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.68
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الإتصالات",
+        "pct": 6
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعي",
+        "pct": 5.63
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.58
+      },
+      {
+        "labelEn": "Consumer Staples Retail",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 2.56
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 0
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 8.92
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 91.1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 8.9
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 28976216,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/365_5_2026-04-14_18-29-59_Ar.pdf"
+}

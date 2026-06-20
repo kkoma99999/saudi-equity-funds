@@ -1,0 +1,159 @@
+{
+  "listingCode": "006003",
+  "internalId": "324",
+  "inceptionDate": "1992-12-12",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 16.53,
+  "ytdPct": 20.84,
+  "oneYearPct": 19.37,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 367.8342,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 8.81
+    },
+    {
+      "nameEn": "Saudi National Bank/The",
+      "nameAr": null,
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "Americana Restaurants Internat",
+      "nameAr": null,
+      "weightPct": 6.82
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "Alamar Foods",
+      "nameAr": null,
+      "weightPct": 4.44
+    },
+    {
+      "nameEn": "Leejam Sports Co JSC",
+      "nameAr": null,
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "nameAr": null,
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 95.97
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.12
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 17.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 7.13
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.58
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.76
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 3.99
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.64
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.77
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 2.48
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.89
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 2.05
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 1.96
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 2.28
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 95.97
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 173000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-07-13_16-46-59_En.pdf"
+}

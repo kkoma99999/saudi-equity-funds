@@ -1,0 +1,117 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": "2015-01-01",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -2.78,
+  "ytdPct": -2.66,
+  "oneYearPct": -2.66,
+  "threeYearPct": 13.35,
+  "sinceInceptionPct": 13.07,
+  "navPerUnit": 3.42,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 16.64
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "MIDDLE EAST SPECIALIZED CABL",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "SAVOLA",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 4.82
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 27.18
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 14.18
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 11.11
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.82
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.75
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 8.58
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 7.63
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 5.33
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 3.87
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.55
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 759680000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-01-14_18-16-19_Ar.pdf"
+}

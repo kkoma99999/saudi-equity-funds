@@ -1,0 +1,128 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": 2.47,
+  "ytdPct": 2.47,
+  "oneYearPct": -13.2,
+  "threeYearPct": -3.15,
+  "sinceInceptionPct": 8.85,
+  "navPerUnit": 177.19,
+  "holdings": [
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 12.73
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "nameAr": null,
+      "weightPct": 9.48
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 8.46
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 8.16
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 7.51
+    },
+    {
+      "nameEn": "NATIONAL CO FOR LEARNING & E",
+      "nameAr": null,
+      "weightPct": 6.94
+    },
+    {
+      "nameEn": "NATIONAL MEDICAL CARE CO",
+      "nameAr": null,
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "JAMJOOM PHARMACEUTICALS FACT",
+      "nameAr": null,
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "SAUDI CHEMICAL CO HOLDING",
+      "nameAr": null,
+      "weightPct": 5.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 95.12
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 4.87
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 52.66
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية التقديرية",
+        "pct": 17.75
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 8.46
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 8.16
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 5.91
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 4.87
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 2.05
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 0.13
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 221850000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_14-49-31_Ar.pdf"
+}

@@ -1,0 +1,92 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 10.94,
+  "ytdPct": 24.98,
+  "oneYearPct": 21.83,
+  "threeYearPct": null,
+  "sinceInceptionPct": 28.03,
+  "navPerUnit": 12.803,
+  "holdings": [
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "الأبحاث والإعلام",
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co. (Luberef)",
+      "nameAr": "لوبريف",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "الحفر العربية",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "nameAr": "النهدي",
+      "weightPct": 4.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 93
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": "نقد وما يعادلها",
+        "pct": 4
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 327424176.2,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-07-13_17-52-53_Ar.pdf"
+}

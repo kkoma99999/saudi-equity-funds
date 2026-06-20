@@ -1,0 +1,123 @@
+{
+  "listingCode": "041004",
+  "internalId": "360",
+  "inceptionDate": "2024-11-27",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-13",
+  "returnPct": -4.09,
+  "ytdPct": 3.85,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.385,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Taiba",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Etihad Etisalat",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Americana",
+      "nameAr": "أمريكانا",
+      "weightPct": null
+    },
+    {
+      "nameEn": "AL-BABTAIN",
+      "nameAr": "البابطين",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Jabal Omar",
+      "nameAr": "جبل عمر",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 95.5
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 4.5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 47.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Comm. Services",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 4.5
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 10530835.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/360_5_2025-07-13_15-13-57_En.pdf"
+}

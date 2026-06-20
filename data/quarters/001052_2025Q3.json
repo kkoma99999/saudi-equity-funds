@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -0.87,
+  "ytdPct": -4.78,
+  "oneYearPct": -8.77,
+  "threeYearPct": 40.45,
+  "sinceInceptionPct": 130.58,
+  "navPerUnit": 53.51,
+  "holdings": [
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 10.13
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 9.18
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 9.05
+    },
+    {
+      "nameEn": "RASAN INFORMATION",
+      "nameAr": null,
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "ALBILAD BANK",
+      "nameAr": null,
+      "weightPct": 4.79
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "SAUDI BUDGET",
+      "nameAr": null,
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "ASTRA",
+      "nameAr": null,
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "ALTAWNYA",
+      "nameAr": null,
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "ARRIYADH DEVEL",
+      "nameAr": null,
+      "weightPct": 3.74
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 59586525.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2025-10-14_15-46-09_En.pdf"
+}

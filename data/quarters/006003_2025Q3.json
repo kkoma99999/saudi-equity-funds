@@ -1,0 +1,194 @@
+{
+  "listingCode": "006003",
+  "internalId": "324",
+  "inceptionDate": "1992-12-12",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-09",
+  "returnPct": 2.38,
+  "ytdPct": 0.65,
+  "oneYearPct": -0.78,
+  "threeYearPct": 41.89,
+  "sinceInceptionPct": 4509.94,
+  "navPerUnit": 460.9939,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.47
+    },
+    {
+      "nameEn": "SNB",
+      "nameAr": "الأهلي السعودي",
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 3.05
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 3.01
+    },
+    {
+      "nameEn": "SAUDI RE",
+      "nameAr": "السعودية لإعادة التأمين",
+      "weightPct": 2.97
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 2.74
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 2.74
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.03
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.97
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 37.26
+      },
+      {
+        "labelEn": "Non-Life Insurance",
+        "labelAr": null,
+        "pct": 6.53
+      },
+      {
+        "labelEn": "Fixed Line Telecommunications",
+        "labelAr": null,
+        "pct": 6.73
+      },
+      {
+        "labelEn": "Construction & Materials",
+        "labelAr": null,
+        "pct": 5.92
+      },
+      {
+        "labelEn": "Software & Computer Services",
+        "labelAr": null,
+        "pct": 4.88
+      },
+      {
+        "labelEn": "General Retailers",
+        "labelAr": null,
+        "pct": 5.83
+      },
+      {
+        "labelEn": "Mining",
+        "labelAr": null,
+        "pct": 3.05
+      },
+      {
+        "labelEn": "Travel & Leisure",
+        "labelAr": null,
+        "pct": 5.53
+      },
+      {
+        "labelEn": "Chemicals",
+        "labelAr": null,
+        "pct": 3.74
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 2.73
+      },
+      {
+        "labelEn": "Food Producers",
+        "labelAr": null,
+        "pct": 4.06
+      },
+      {
+        "labelEn": "Mobile Telecommunications",
+        "labelAr": null,
+        "pct": 2.25
+      },
+      {
+        "labelEn": "Electronic & Electrical Equip.",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Life Insurance",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Pharmaceuticals & Biotech.",
+        "labelAr": null,
+        "pct": 1.63
+      },
+      {
+        "labelEn": "Healthcare Equip & Services",
+        "labelAr": null,
+        "pct": 1.82
+      },
+      {
+        "labelEn": "Industrial Transportation",
+        "labelAr": null,
+        "pct": 1.12
+      },
+      {
+        "labelEn": "Real Estate & Invest Svcs.",
+        "labelAr": null,
+        "pct": 1.04
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.97
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.03
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.97
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 163780000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2025-10-09_20-09-20_En.pdf"
+}

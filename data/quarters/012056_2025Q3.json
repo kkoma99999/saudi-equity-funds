@@ -1,0 +1,87 @@
+{
+  "listingCode": "012056",
+  "internalId": "351",
+  "inceptionDate": "2023-08-16",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": -0.18,
+  "ytdPct": -6.61,
+  "oneYearPct": -10.06,
+  "threeYearPct": null,
+  "sinceInceptionPct": 38.42,
+  "navPerUnit": 13.842,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "QNB-KSA_MURABAHA",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Umm Al Qura For Real Estate Dev.",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "The National Shipping Co.",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Taiba Investments Co.",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ADNOC Drilling Company",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Services",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 87
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 8
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 647405906.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_17-04-57_Ar.pdf"
+}

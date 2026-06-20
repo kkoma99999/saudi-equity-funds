@@ -1,0 +1,129 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -0.27,
+  "ytdPct": -6.64,
+  "oneYearPct": -6.61,
+  "threeYearPct": 21.15,
+  "sinceInceptionPct": 11.52,
+  "navPerUnit": 6.32,
+  "holdings": [
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 7.67
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "weightPct": 5.68
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "SASCO",
+      "weightPct": 4.92
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL GROUP",
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "AL MAJED FOR OUD CO",
+      "weightPct": 4.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 92.8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 7.2
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 31.84
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 15.05
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 11.26
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 10.67
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 9.94
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 7.67
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "CASH",
+        "pct": 7.2
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 3.76
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 2.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1389190000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-07-14_18-58-49_Ar.pdf"
+}

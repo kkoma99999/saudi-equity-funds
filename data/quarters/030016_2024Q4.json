@@ -1,0 +1,88 @@
+{
+  "listingCode": "030016",
+  "internalId": "356",
+  "inceptionDate": "2016-09-27",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-04",
+  "returnPct": 0.69,
+  "ytdPct": 16.29,
+  "oneYearPct": 16.29,
+  "threeYearPct": 63.67,
+  "sinceInceptionPct": 342.36,
+  "navPerUnit": 442.3629,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 15.72
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Company (Aramco)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 7.38
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia (Bahri)",
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group (SIIG)",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Makkah Construction and Development Company",
+      "nameAr": "شركة مكة للإنشاء والتعمير",
+      "weightPct": 3.25
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد الاتصالات موبايلي",
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "National Gas and Industrialization Company (Gasco)",
+      "nameAr": "شركة الغاز والتصنيع",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1651216673.09,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-02-04_15-28-45_Ar.pdf"
+}

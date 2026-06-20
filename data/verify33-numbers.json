@@ -1,0 +1,332 @@
+[
+  {
+    "key": "003200_2025Q3",
+    "coverQuarter": 3,
+    "coverYear": 2025,
+    "fund3MonthPct": 1.1,
+    "fundYtdPct": 1.1,
+    "navPerUnit": 614.16,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Cover clearly states 3rd Quarter 2025, consistent with filename 003200_2025Q3. Price/fund information as of 2025/09/30 (30 Sep = Q3 end). NAV per unit is SAR 614.16. The 3-month and YTD Fund Return figures are both printed as 1.10% on page 5 — they are equal on the sheet, which is unusual for Q3 (normally YTD would differ from the single quarter return unless Q1+Q2 net to zero). The 1-Year return is 2.56%, 3-Year is 40.46%, 5-Year is 132.37%. Benchmark for same period: 3-month 3.04%, YTD -4.43%. Fund outperformed benchmark by -1.94% for the quarter (performance difference row). Change in unit price vs previous quarter is also stated as 1.10%."
+  },
+  {
+    "key": "009006_2024Q2",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 0.71,
+    "fundYtdPct": 0.71,
+    "navPerUnit": 223.39,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: The file is named 009006_2024Q2 but the cover clearly states \"Ending March 31, 2024\", which is Q1 2024, not Q2. The 3-Month fund return (0.71%) equals the YTD return (0.71%), confirming this is a Q1 report. The Statistical Analysis table also shows Alpha 3-Month = -3.00% and YTD = -3.00%, Standard Deviation 3 Months = 10.61% and YTD = 10.61% — all consistent with Q1 where 3-month equals YTD. NAV per unit (Price at End of Quarter) is 223.39."
+  },
+  {
+    "key": "012023_2024Q2",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 3.14,
+    "fundYtdPct": 3.14,
+    "navPerUnit": 20.3037,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: filename says 2024Q2 but the cover clearly states \"الربع الأول\" (First Quarter) for 2024. The 3-month and YTD fund returns are identical at 3.14%, confirming this is Q1 (not Q2). Benchmark (index) performance was -2.20% for both 3-month and YTD. NAV per unit at quarter-end = 20.3037. Total net assets = 51,504,746.10 SAR. Document is in Arabic only."
+  },
+  {
+    "key": "012038_2024Q2",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 4.68,
+    "fundYtdPct": 4.68,
+    "navPerUnit": 27.3862,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: The file is named 012038_2024Q2 but the cover explicitly states \"البيان الربع السنوي الأول للعام 2024م\" (First Quarter 2024). The 3-month and YTD figures are identical (4.68%), confirming this is a Q1 report, not Q2. Benchmark (المؤشر الاسترشادي) 3-month/YTD figure is -0.28%, which is distinct from the fund's 4.68%. NAV per unit at end of quarter is 27.3862 SAR. Arabic-only document from Al Rajhi Capital."
+  },
+  {
+    "key": "012044_2024Q2",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 7.8,
+    "fundYtdPct": 7.8,
+    "navPerUnit": 19.271,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: The filename says 2024Q2 but the cover explicitly states \"الربع الأول\" (First Quarter) for 2024 — this is a Q1 2024 report. The 3-month and YTD returns are identical (7.80%), which is the classic Q1 signature confirming this is Q1. NAV per unit is 19.2710 as of end of the relevant quarter. Benchmark (المؤشر الاسترشادي) 3-month/YTD return was 8.84% — fund underperformed by -1.04%. The report is in Arabic only."
+  },
+  {
+    "key": "012047_2024Q2",
+    "coverQuarter": 4,
+    "coverYear": 2023,
+    "fund3MonthPct": 13.88,
+    "fundYtdPct": 13.88,
+    "navPerUnit": 16.2797,
+    "sheetShowsRetEqYtd": true,
+    "notes": "CRITICAL MISMATCH: The filename is 012047_2024Q2 but the PDF cover explicitly states Q4 2023 (الربع الرابع للعام 2023م). The returns table shows 3-month and YTD both equal at 13.88%, which is unusual for Q4 but may be because the fund launched September 15, 2021 and this may reflect a partial-year or specific calculation. The 1-year return is 41.07%. Benchmark 3-month/YTD = 3.03%. The last page footer mentions the Q1 2024 statement is available separately, confirming this document is Q4 2023. NAV per unit at quarter-end: 16.2797. Arabic-only document (Al Rajhi Capital)."
+  },
+  {
+    "key": "012057_2024Q2",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 15.51,
+    "fundYtdPct": 15.51,
+    "navPerUnit": 12.6477,
+    "sheetShowsRetEqYtd": true,
+    "notes": "COVER PERIOD MISMATCH: The filename is 012057_2024Q2 but the cover explicitly states \"الربع الأول\" (First Quarter) 2024 — this is a Q1 2024 fact sheet, not Q2. The 3-month and YTD figures are equal (both 15.51%), which is consistent with Q1 2024 (fund inception was 29 August 2023, so the YTD period starting Jan 2024 equals the Q1 quarter). Benchmark 3-month return is 2.26% and YTD is 2.94% — these differ, which further confirms the document covers Q1 (Jan–Mar 2024). NAV per unit at end of quarter: 12.6477. Total net assets: 291,673,692.47 SAR."
+  },
+  {
+    "key": "012060_2024Q2",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 19.82,
+    "fundYtdPct": 19.82,
+    "navPerUnit": 14.4795,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: file is named 012060_2024Q2 but the cover clearly states \"الربع السنوي الأول للعام 2024م\" (First Quarter 2024 = Q1). The fund started on 11 October 2023, so only 3-month and YTD columns have data; all longer periods (1Y, 3Y, 5Y) show dashes. The 3-month and YTD returns are identical at 19.82% — consistent with a Q1 report for a fund that launched mid-Q4 2023. Benchmark (S&P Saudi Arabia Miasmal Sharia Index TR) shows 9.60% for both columns. Arabic-only document."
+  },
+  {
+    "key": "012065_2024Q3",
+    "coverQuarter": 3,
+    "coverYear": 2024,
+    "fund3MonthPct": 0,
+    "fundYtdPct": 0,
+    "navPerUnit": 10.5466,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Cover confirms Q3 2024 — matches filename. Fund (Al Rajhi Leadership Fund / صندوق الراجحي القيادي) only launched on 31 July 2024, which is the first day of Q3. The returns table (section ل) shows both 3-month and YTD as 0.00, with a note clarifying the data is \"as of the first day from the start of the fund 31-07-2024.\" This is a brand-new fund in its inaugural quarter, so 0.00 returns are expected and the 3-month equals YTD by construction. NAV per unit at quarter end = 10.5466 SAR (initial offer price was 10 SAR). No prior-quarter comparison available (لا يوجد). Performance chart covers Jul 24 to Sep 24."
+  },
+  {
+    "key": "012066_2024Q3",
+    "coverQuarter": 3,
+    "coverYear": 2024,
+    "fund3MonthPct": 0,
+    "fundYtdPct": 0,
+    "navPerUnit": 10.1112,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Fund launched on 08 September 2024 (within Q3 2024), so it had only ~3 weeks of operation at quarter end. All return figures (3-month, YTD, and risk metrics) are shown as 0.00, which reflects the very short history since inception rather than actual zero returns. The 3-month and YTD figures are equal (both 0.00) as expected given the fund started in September 2024. NAV per unit is 10.1112 vs offering price of 10.00 SAR. Filename Q3 matches the cover's \"الثالث\" (Third Quarter) for 2024. Arabic-only document."
+  },
+  {
+    "key": "030017_2025Q2",
+    "coverQuarter": 1,
+    "coverYear": 2025,
+    "fund3MonthPct": 1.13,
+    "fundYtdPct": 1.13,
+    "navPerUnit": 447.3808,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: File is named 2025Q2 but the PDF cover clearly states \"Quarterly Statement 1Q 2025\" with data as of 31 March 2025 — this is a Q1 2025 report, not Q2. The fund has multiple unit classes; NAV reported is Unit Class A (447.3808 SAR); Class B = 1097.6761 SAR, Class C = 458.8145 SAR. Performance figures reported are for Unit Class A (3-months 1.13%, YTD 1.13%); Class B shows 0.93%/0.93% and Class C shows 1.21%/1.21%. The 3-month and YTD figures are identical across all classes, confirming Q1 (period start = year start). The benchmark (S&P Saudi Shariah Domestic Index TR) showed 0.30% for both 3-month and YTD."
+  },
+  {
+    "key": "030024_2025Q2",
+    "coverQuarter": 1,
+    "coverYear": 2025,
+    "fund3MonthPct": 1.13,
+    "fundYtdPct": 1.13,
+    "navPerUnit": 1097.6761,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: file is named 2025Q2 but the PDF cover clearly states \"Quarterly Statement 1Q 2025\" with price data as of 31 March 2025 — this is a Q1 2025 document, not Q2. The fund has multiple unit classes: Class A (NAV 447.3808 SAR, 3M/YTD 1.13%), Class B (NAV 1097.6761 SAR, 3M/YTD 0.93%), Class C (NAV 458.8145 SAR, 3M/YTD 1.21%), Class D (USD, no unitholders). fund3MonthPct and fundYtdPct reported here use Class A (1.13%); navPerUnit uses Class B as the longest-running class (inception 2007). 3-month and YTD figures are identical for all classes — classic Q1 signature confirming this is Q1 2025."
+  },
+  {
+    "key": "030031_2024Q4",
+    "coverQuarter": 4,
+    "coverYear": 2024,
+    "fund3MonthPct": null,
+    "fundYtdPct": null,
+    "navPerUnit": 100.603,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Fund (Jadwa Saudi Equity Fund 2 / صندوق جدوى للأسهم السعودية 2) was newly launched on 10 November 2024 — less than two months before Q4 end date of 31 Dec 2024. The formal performance summary table (ملخص الأداء) shows dashes (\"-\") for ALL columns including 3-month and YTD — no numeric figures reported there. The only return figures appear in the price information table as \"العائد ربع السنوي\" (quarterly/since-inception return): Class A = 0.60%, Class B = 0.56%, Class C = 0.65%. These are since-inception returns, not standard 3-month or YTD figures. Because the performance table explicitly shows \"-\" for the 3-month and YTD cells, fund3MonthPct and fundYtdPct are set to null. NAV per unit 100.6030 SAR is for Class A (primary class). The cover correctly matches the filename: Q4 2024. The fund has 4 unit classes (A, B, C, D); Class D had no unitholders. Benchmark is S&P Saudi Arabia Domestic Shariah (Total Return)."
+  },
+  {
+    "key": "030033_2025Q2",
+    "coverQuarter": 1,
+    "coverYear": 2025,
+    "fund3MonthPct": 2.21,
+    "fundYtdPct": 2.21,
+    "navPerUnit": 102.822,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: filename is 030033_2025Q2 but the PDF cover clearly states \"Quarterly Statement 1Q 2025\" with price information as of 31 March 2025, confirming this is a Q1 2025 report, not Q2. The fund has multiple unit classes (A, B, C, D); figures reported here are for Unit Class 'A' (NAV 102.8220 SAR, 3-month return 2.21%, YTD 2.21%). Class B: 3M=2.00%, YTD=2.00%, NAV=102.5714. Class C: 3M=2.28%, YTD=2.28%, NAV=102.9453. Class D: all figures shown as dashes (inception Feb 17, 2025, too short). 3-month and YTD figures are identical for all classes — classic Q1 signature. Benchmark (S&P Saudi Shariah Domestic Index TR) 3M/YTD = 0.30%."
+  },
+  {
+    "key": "030034_2025Q2",
+    "coverQuarter": 1,
+    "coverYear": 2025,
+    "fund3MonthPct": 2.21,
+    "fundYtdPct": 2.21,
+    "navPerUnit": 102.822,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: filename says 2025Q2 but the cover explicitly states \"Quarterly Statement 1Q 2025\" and price data is as of 31 March 2025 — this is a Q1 2025 document, not Q2. Fund has multiple unit classes: Class A (largest, 3M=2.21%, YTD=2.21%, NAV=102.8220), Class B (3M=2.00%, YTD=2.00%, NAV=102.5714), Class C (3M=2.28%, YTD=2.28%, NAV=102.9453), Class D (inception Feb 17 2025, all performance dashes, NAV=100). Reported figures are for Class A as the primary/largest class. 3-month equals YTD for all classes — Q1 signature since the calendar year starts Jan 2025 (fund inception Nov 2024). Benchmark (S&P Saudi Shariah Domestic Index TR) 3M/YTD = 0.30%."
+  },
+  {
+    "key": "046786_2023Q3",
+    "coverQuarter": 1,
+    "coverYear": 2023,
+    "fund3MonthPct": 4.84,
+    "fundYtdPct": 4.84,
+    "navPerUnit": 706.576,
+    "sheetShowsRetEqYtd": true,
+    "notes": "COVER DISAGREES WITH FILENAME: the document states Q1/2023 (as of 31 March 2023), but the filename says 2023Q3. The 3-month and YTD fund performance figures are identical at 4.84%, which is the expected Q1 signature. NAV per unit is SAR 706.5760. This is the Morgan Stanley Saudi Equity Fund quarterly statement."
+  },
+  {
+    "key": "059001_2025Q3",
+    "coverQuarter": 3,
+    "coverYear": 2025,
+    "fund3MonthPct": 5.85,
+    "fundYtdPct": 5.85,
+    "navPerUnit": 10.59,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Fund launched 10 August 2025 (within Q3), so Q3 2025 is its first and only period. As a result, the 3-Month, YTD, and Since-Inception figures are all identical at 5.85%. The equality of 3-Month and YTD is NOT the usual Q1 signature — it is because the fund has no history prior to Q3 2025. Filename 2025Q3 matches the cover exactly. Document is English only (no Arabic). NAV per unit (Price at End of Quarter) is 10.59; Unit Price Upon Offering was 10.00. \"Change in Unit Price Compared to Last Quarter\" shows a dash (no prior quarter). Benchmark (S&P Saudi Arabia Shariah Total Return Index) returned 6.89% for the same period."
+  },
+  {
+    "key": "102004_2023Q2",
+    "coverQuarter": 1,
+    "coverYear": 2023,
+    "fund3MonthPct": 5.26,
+    "fundYtdPct": 5.26,
+    "navPerUnit": 51.922,
+    "sheetShowsRetEqYtd": true,
+    "notes": "FILENAME MISMATCH: The filename says 2023Q2 but the cover explicitly states \"الربع الأول 2023م\" (Q1 2023). The as-of date in section 11 is 29-03-2023 (March 29, 2023), confirming this is a Q1 report. The 3-month and YTD fund returns are identical at 5.26%, which is the Q1 signature. The benchmark (أداء المؤشر الاسترشادي) row shows 3.20% for both 3-month and YTD — care was taken to use the fund row only."
+  },
+  {
+    "key": "133007_2023Q4",
+    "coverQuarter": 4,
+    "coverYear": 2023,
+    "fund3MonthPct": 0,
+    "fundYtdPct": 0,
+    "navPerUnit": null,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Fund launched 23 Oct 2023, so it had only been operating ~2 months by 31 Dec 2023. The 3-month and YTD columns both show 0.00% for the fund (and benchmark), while the 1-month return is 7.84% and since-inception return is 17.21% (benchmark 18.55%). These zeros likely reflect that the fund did not have a full quarter/year of operation. No explicit NAV per unit figure is printed on this sheet — only the manager's total investment amount (23,410,248.73 SAR) is shown. The filing quarter (Q4 2023) matches the cover date of 31 December 2023. Arabic-only document."
+  },
+  {
+    "key": "155002_2022Q2",
+    "coverQuarter": 1,
+    "coverYear": 2022,
+    "fund3MonthPct": 5.05,
+    "fundYtdPct": 5.05,
+    "navPerUnit": 11.0689,
+    "sheetShowsRetEqYtd": true,
+    "notes": "COVER MISMATCH: The filename is 155002_2022Q2 but the PDF cover clearly states الربع الأول 2022 (Q1 2022). The performance table shows fund 3-month and YTD both equal 5.05%, which is the Q1 signature (they must be equal in Q1). NAV per unit is 11.0689 SAR as of end of Q1 2022. Report is entirely in Arabic. The benchmark (اداء المؤشر الاسترشادي) for 3-month and YTD is 16.02%, clearly distinct from the fund row. The fund info section header also confirms: معلومات الصندوق كما في نهاية الربع الأول 2022."
+  },
+  {
+    "key": "157003_2025Q2",
+    "coverQuarter": 2,
+    "coverYear": 2025,
+    "fund3MonthPct": -2.41,
+    "fundYtdPct": -2.41,
+    "navPerUnit": 9.7593,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Cover states \"Quarterly Statement – Q2 June 2025\" (as of 30 June 2025), consistent with filename. Fund commenced operations on 13 April 2025 (mid-Q2), so both the 3-month and YTD returns are measured from inception and are identical at -2.41%. The 1-year, 3-year, and 5-year columns all show dashes due to insufficient history. Page 2 of the PDF is a different fund (SEDCO Capital IPO Fund) also dated Q2 June 2025, sharing the same NAV chart ending at 9.7593 — the primary data on page 1 is for the Saudi Freestyle Artificial Intelligence Fund."
+  },
+  {
+    "key": "158016_2025Q3",
+    "coverQuarter": 3,
+    "coverYear": 2025,
+    "fund3MonthPct": -3.97,
+    "fundYtdPct": -4,
+    "navPerUnit": 10.4327,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover states \"Quarter Ending September 2025\" confirming Q3 2025, consistent with filename. Fund has three unit classes: GIBSMC-A (9.8090), GIBSMC-B (10.4327), GIBSMC-C (10.5740). NAV reported is for Class B (10.4327) as footnotes confirm Class B is the reference class for fees/minimums. The performance table shows a separate QTD column (-3.97%) alongside the 3-Months column (-3.97%) — they are identical — but YTD is -4.00%, which differs slightly from the 3-month figure, so sheetShowsRetEqYtd is false. The quarterly return in the Price Information table shows -4.01% for GIBSMC-A, -4.27% for GIBSMC-B, -3.93% for GIBSMC-C, which differ from the -3.97% shown in the main performance table (the latter likely applies to the blended or a specific class). Benchmark 3-month return was -0.66%, YTD was -9.96% — not to be confused with fund figures."
+  },
+  {
+    "key": "158017_2025Q3",
+    "coverQuarter": 3,
+    "coverYear": 2025,
+    "fund3MonthPct": -3.97,
+    "fundYtdPct": -4,
+    "navPerUnit": 9.809,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover clearly states \"Quarter Ending September 2025\" — consistent with filename 2025Q3. Fund has three unit classes: GIBSMC-A (NAV 9.8090), GIBSMC-B (10.4327), GIBSMC-C (10.5740); navPerUnit reported is for GIBSMC-A (first listed). The Short-term Return table shows Fund 3-Month = -3.97% and YTD = -4.00% — these differ slightly so sheetShowsRetEqYtd is false. The QTD column also shows -3.97 (same as 3-Month), as expected for Q3. Fund inception was May 2024, so no calendar year returns are shown for 2020-2024. Disclaimer note 1 states \"data presented in this factsheet is annualized\" but the short-term returns row is explicitly labeled as short-term/non-annualized percentages."
+  },
+  {
+    "key": "158018_2025Q3",
+    "coverQuarter": 3,
+    "coverYear": 2025,
+    "fund3MonthPct": -3.97,
+    "fundYtdPct": -4,
+    "navPerUnit": 9.809,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover states \"Quarter Ending September 2025\" — consistent with filename 2025Q3. Fund has three unit classes: GIBSMC-A (NAV 9.8090, quarterly return -4.01%), GIBSMC-B (NAV 10.4327, quarterly return -4.27%), GIBSMC-C (NAV 10.5740, quarterly return -3.93%). NAV per unit reported is GIBSMC-A (9.8090), the dominant class by AUM (SAR 144M of SAR 177M total). The Short-term Return table Fund row shows 3 Months = -3.97 and YTD = -4.00 (not equal). QTD = -3.97 matches the 3-month figure. The fund features section minimum subscription/redemption figures pertain to Class B per disclaimer note 2."
+  },
+  {
+    "key": "164004_2023Q2",
+    "coverQuarter": 2,
+    "coverYear": 2023,
+    "fund3MonthPct": 5.52,
+    "fundYtdPct": 5.52,
+    "navPerUnit": 10.5521,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Cover clearly states \"Second Quarter 2023\", consistent with filename. Fund start date is 5/2/2023 (May 2, 2023), meaning the fund launched mid-Q2 2023. The 3M and YTD figures are both 5.52% — equal because the fund has no history prior to Q2 2023, so YTD equals the period since inception (not a Q1 artifact). Benchmark 3M and YTD are also equal at 2.40%. No Arabic version; English-only document."
+  },
+  {
+    "key": "009006_2025Q1",
+    "coverQuarter": 1,
+    "coverYear": 2025,
+    "fund3MonthPct": -0.5,
+    "fundYtdPct": -0.5,
+    "navPerUnit": 204.13,
+    "sheetShowsRetEqYtd": true,
+    "notes": "PDF file was named 009006_2025Q2.pdf but the cover clearly states \"Ending March 31, 2025\" which is Q1 2025 — the filename is misleading. The 3-Month and YTD returns are both -0.50%, confirming this is a Q1 report (Q1 signature: 3-month equals YTD). NAV per unit is listed as \"Price at The End of The Quarter\" = 204.13. Fund Assets: SAR 444.67 Million (Multiple Statistics) / SAR 444.69 Million (Fund Facts). The record key 009006_2025Q1 correctly identifies this as a Q1 2025 sheet."
+  },
+  {
+    "key": "009033_2025Q1",
+    "coverQuarter": 1,
+    "coverYear": 2025,
+    "fund3MonthPct": -5.02,
+    "fundYtdPct": -5.02,
+    "navPerUnit": 21.5,
+    "sheetShowsRetEqYtd": true,
+    "notes": "Cover states \"Ending March 31, 2025\" confirming Q1 2025, consistent with filename. Fund 3-Month return and YTD return are both -5.02%, showing the Q1 equality signature. NAV per unit (Price at End of Quarter) is 21.50 SAR. Total Net Assets SAR 227.71 Million. Benchmark is S&P Saudi Arabia Shariah (TR) Index. The Variance row in the Short Term table shows -4.63% for 3 Months and Calendar Returns YTD also shows Variance -4.63% — these are fund-minus-benchmark figures, not to be confused with fund returns."
+  },
+  {
+    "key": "012057_2026Q1",
+    "coverQuarter": 2,
+    "coverYear": 2024,
+    "fund3MonthPct": 4.24,
+    "fundYtdPct": 20.41,
+    "navPerUnit": 13.1841,
+    "sheetShowsRetEqYtd": false,
+    "notes": "CRITICAL MISMATCH: Filename says 2026Q1 but the cover clearly states \"البيان الربع السنوي الثاني للعام 2024م\" (Second Quarter Statement for the year 2024), i.e. Q2 2024. NAV per unit is 13.1841. Fund 3-month return is 4.24% and YTD is 20.41% — these differ, so sheetShowsRetEqYtd is false. Benchmark 3-month was -4.64% and YTD was 1.75%. The fund started on 29 August 2023; 1-year and longer columns are all dashes. Arabic-only document."
+  },
+  {
+    "key": "012060_2026Q1",
+    "coverQuarter": 2,
+    "coverYear": 2024,
+    "fund3MonthPct": 8.43,
+    "fundYtdPct": 29.92,
+    "navPerUnit": 15.6996,
+    "sheetShowsRetEqYtd": false,
+    "notes": "CRITICAL MISMATCH: Filename says 2026Q1 but the cover clearly states Q2 2024 (البيان الربع السنوي الثاني للعام 2024م). NAV per unit at end of quarter is 15.6996 SAR. Fund 3-month return = 8.43%, YTD = 29.92% — these differ substantially (fund launched Oct 2023, so YTD covers ~6 months through June 2024). Benchmark 3-month = 3.74%, benchmark YTD = 5.50%. The performance chart on the last page confirms data runs through approximately May/Jun 2024. Arabic-only document."
+  },
+  {
+    "key": "101005_2024Q1",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 22.45,
+    "fundYtdPct": 20.56,
+    "navPerUnit": 5.04,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover clearly states \"1st Quarter 2024\", matching the filename. The 3-Month fund return (22.45%) and YTD fund return (20.56%) are NOT equal, which is atypical for Q1 where they should coincide. This divergence may be due to different calculation start dates or rounding methodology. Benchmark row shows 3-Month 9.90% and YTD 8.54% — also unequal. NAV per unit (Unit Price as the end of the quarter) is 5.04 SAR. The 1-Year column (43.90%) is distinct from YTD (20.56%) — no confusion between them."
+  },
+  {
+    "key": "135003_2026Q1",
+    "coverQuarter": 1,
+    "coverYear": 2026,
+    "fund3MonthPct": 0.32,
+    "fundYtdPct": -17.4,
+    "navPerUnit": 13.3899,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover clearly states \"الربع الأول 31 مارس 2026\" (Q1, 31 March 2026), consistent with filename. Fund 3-month return is 0.32% and YTD is -17.40% — these are NOT equal. Notably, YTD (-17.40%) equals the 1-Year column (-17.40%), which is consistent for a fund where performance measured over 12 months equals YTD (possibly fund inception timing or coincidence). The benchmark (أداء المؤشر) row shows 7.61% for 3-month and -11.03% for YTD — care taken not to confuse with fund row. NAV per unit is SAR 13.3899. Fund size: SAR 6,021,544.8160. Arabic-only fact sheet."
+  },
+  {
+    "key": "164004_2024Q1",
+    "coverQuarter": 1,
+    "coverYear": 2024,
+    "fund3MonthPct": 12.99,
+    "fundYtdPct": 22.21,
+    "navPerUnit": 12.221,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover clearly states \"First Quarter 2024\" — consistent with filename. Fund 3M return is 12.99% and YTD is 22.21%, which are NOT equal. This is anomalous for Q1: for a calendar-year Q1, 3M and YTD should be the same period. However, the fund started 02/05/2023, so YTD (since Jan 1 2024) should match 3M (Jan–Mar 2024) for Q1 2024. The discrepancy (12.99% vs 22.21%) suggests YTD may be calculated from fund inception (May 2023) rather than start of calendar year 2024, or there is a data error on the sheet. Benchmark 3M=4.22%, Benchmark YTD=12.52% (also different, same pattern). NAV per unit shown as 12.221 (\"Unit Price at the of Quarter\")."
+  },
+  {
+    "key": "506001_2026Q1",
+    "coverQuarter": 1,
+    "coverYear": 2026,
+    "fund3MonthPct": -5.78,
+    "fundYtdPct": -3.92,
+    "navPerUnit": 96.0833,
+    "sheetShowsRetEqYtd": false,
+    "notes": "Cover clearly states Q1 / March 2026 (بيان الربع الأول مارس 2026), consistent with filename. Fund inception date is 20 January 2026, so the fund was only ~2 months old at period end. The 3-month return (-5.78%) differs from YTD (-3.92%); YTD and 1-year columns both show -3.92% (likely because the fund launched mid-Q1, so since-inception ≈ YTD). Benchmark row shows 0.02 across all periods. Arabic-only fact sheet by TAM Capital (تام المالية). Raw text extraction also surfaced a stray line reading \"بيان الربع الرابع ديسمبر2023\" but this does not appear on the visual cover — the cover unambiguously shows Q1 2026."
+  }
+]

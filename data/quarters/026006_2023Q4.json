@@ -1,0 +1,138 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 10.85,
+  "ytdPct": 31.78,
+  "oneYearPct": 31.78,
+  "threeYearPct": 60.33,
+  "sinceInceptionPct": null,
+  "navPerUnit": 246.8511,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 15.16
+    },
+    {
+      "nameEn": "ELM CO.",
+      "nameAr": "شركة علم",
+      "weightPct": 8.92
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.44
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.36
+    },
+    {
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 7.78
+    },
+    {
+      "nameEn": "SAUDI TELECOM",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.34
+    },
+    {
+      "nameEn": "BANK ALJAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "SAUDI ARAMCO BASE OIL COMPANY LUBEREF",
+      "nameAr": null,
+      "weightPct": 5.33
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "SAL SAUDI LOGISTICS",
+      "nameAr": "سال",
+      "weightPct": 4.61
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "FINANCIALS",
+        "labelAr": null,
+        "pct": 34.6
+      },
+      {
+        "labelEn": "MATERIALS",
+        "labelAr": null,
+        "pct": 21
+      },
+      {
+        "labelEn": "SOFTWARE & SERVICES",
+        "labelAr": null,
+        "pct": 8.9
+      },
+      {
+        "labelEn": "ENERGY",
+        "labelAr": null,
+        "pct": 8.4
+      },
+      {
+        "labelEn": "TELECOMMUNICATION SERVICES",
+        "labelAr": null,
+        "pct": 6.3
+      },
+      {
+        "labelEn": "TRANSPORTATION",
+        "labelAr": null,
+        "pct": 9.4
+      },
+      {
+        "labelEn": "PHARMA, BIOTECH & LIFE SCIENCE",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "CONSUMER DISCRETIONARY DISTRIBUTION & RETAIL",
+        "labelAr": null,
+        "pct": 2.1
+      },
+      {
+        "labelEn": "COMMERCIAL & PROFESSIONAL SVC",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "FOOD & BEVERAGES",
+        "labelAr": null,
+        "pct": 1.7
+      },
+      {
+        "labelEn": "FINANCIAL SERVICES",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 5026925.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/332_5_2024-01-14_11-22-18_En.pdf"
+}

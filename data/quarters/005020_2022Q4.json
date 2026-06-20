@@ -1,0 +1,138 @@
+{
+  "listingCode": "005020",
+  "internalId": "325",
+  "inceptionDate": "2005-07-17",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-10",
+  "returnPct": -4.67,
+  "ytdPct": 1.02,
+  "oneYearPct": 1.02,
+  "threeYearPct": 54.17,
+  "sinceInceptionPct": 113.63,
+  "navPerUnit": 21.36,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.38
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 8.01
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 7.21
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.55
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "Tawuniya (Co-operative Insurance)",
+      "nameAr": "شركة التعاونية للتأمين",
+      "weightPct": 5.08
+    },
+    {
+      "nameEn": "Jarir Marketing",
+      "nameAr": "شركة جرير للتسويق",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "United Electronics Company (eXtra)",
+      "nameAr": "الشركة المتحدة للإلكترونيات",
+      "weightPct": 3.59
+    },
+    {
+      "nameEn": "Cash",
+      "nameAr": "نقد",
+      "weightPct": 3.55
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 32.51
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 19.06
+      },
+      {
+        "labelEn": "Telecom Services",
+        "labelAr": "الاتصالات",
+        "pct": 12.07
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.55
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.08
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.75
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 3.54
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 3.26
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة العقارات وتطويرها",
+        "pct": 3.09
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.78
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 466455678.15,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2023-01-10_15-59-20_Ar.pdf"
+}

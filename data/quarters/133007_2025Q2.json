@@ -1,0 +1,73 @@
+{
+  "listingCode": "133007",
+  "internalId": "358",
+  "inceptionDate": "2023-10-23",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-21",
+  "returnPct": -4.12,
+  "ytdPct": -3.45,
+  "oneYearPct": -1.84,
+  "threeYearPct": null,
+  "sinceInceptionPct": 36.52,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.02
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "شركة أسمنت المدينة",
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.23
+    },
+    {
+      "nameEn": "East Pipes Integrated Company",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "Umm Al Qura For Development And Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 3.04
+    },
+    {
+      "nameEn": "National Agricultural Development Company (Nadec)",
+      "nameAr": "الشركة الوطنية للتنمية الزراعية",
+      "weightPct": 3.03
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "شركة أسمنت اليمامة",
+      "weightPct": 3.02
+    },
+    {
+      "nameEn": "Catering",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 3.02
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "شركة علم",
+      "weightPct": 2.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-07-21_16-12-47_Ar.pdf"
+}

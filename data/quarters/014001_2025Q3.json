@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -1.47,
+  "ytdPct": -6.57,
+  "oneYearPct": -9.47,
+  "threeYearPct": 24.42,
+  "sinceInceptionPct": 16.99,
+  "navPerUnit": 1.1699,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.3
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": "الحبيب",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": "الدريس",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "National Medical Care Co (Riaya)",
+      "nameAr": "الوطنية للرعاية الطبية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Amlak International for Finance",
+      "nameAr": "أملاك",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 950928329,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2025-10-14_16-38-21_Ar.pdf"
+}

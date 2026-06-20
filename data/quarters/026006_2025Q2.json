@@ -1,0 +1,138 @@
+{
+  "listingCode": "026006",
+  "internalId": "332",
+  "inceptionDate": "2017-12-31",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-15",
+  "returnPct": -2.81,
+  "ytdPct": -3.38,
+  "oneYearPct": 1.76,
+  "threeYearPct": 36.79,
+  "sinceInceptionPct": null,
+  "navPerUnit": 257.6491,
+  "holdings": [
+    {
+      "nameEn": "Al RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 8.61
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 8.61
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Arriyadh Development Co",
+      "nameAr": null,
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "AlKhaleej Training and Education Company",
+      "nameAr": null,
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Re for Cooperative Reinsurance Com",
+      "nameAr": null,
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.42
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.25
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "Leejam Sports Co",
+      "nameAr": null,
+      "weightPct": 4.82
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 15.09
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 14.51
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 13.86
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 11.34
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 7.65
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 6.85
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 5.06
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.58
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.54
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Kingdom of Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 8045940.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/332_5_2025-07-15_15-54-18_En.pdf"
+}

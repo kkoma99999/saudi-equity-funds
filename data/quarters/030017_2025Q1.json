@@ -1,0 +1,76 @@
+{
+  "listingCode": "030017",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-03-31",
+  "returnPct": 1.13,
+  "ytdPct": 1.13,
+  "oneYearPct": 5.78,
+  "threeYearPct": 40.89,
+  "sinceInceptionPct": 347.38,
+  "navPerUnit": 447.3808,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.11
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL COMPANY",
+      "nameAr": null,
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "NATIONAL SHIPPING CO OF/THE",
+      "nameAr": null,
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.44
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.35
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 3.31
+    },
+    {
+      "nameEn": "MAKKAH CONSTRUCTION & DEVEPL",
+      "nameAr": null,
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.14
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4116192756.3,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/356_5_2025-07-17_16-33-15_En.pdf"
+}

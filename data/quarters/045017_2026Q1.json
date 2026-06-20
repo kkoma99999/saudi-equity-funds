@@ -1,0 +1,129 @@
+{
+  "listingCode": "045017",
+  "internalId": "362",
+  "inceptionDate": "2025-11-26",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -2.78,
+  "ytdPct": -2.78,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -4,
+  "navPerUnit": 0.96,
+  "holdings": [
+    {
+      "nameEn": "NOFOTH",
+      "nameAr": "شركة نفوذ للمنتجات الغذائية",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ACADEMY OF LEARNING",
+      "nameAr": "شركة أكاديمية التعلم",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ANMAT",
+      "nameAr": "شركة أنماط التقنية للتجارة",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "GAS",
+      "nameAr": "جاز",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "EDARAT",
+      "nameAr": "شركة إدارات للاتصالات وتقنية المعلومات",
+      "weightPct": 2.2
+    },
+    {
+      "nameEn": "THARWAH",
+      "nameAr": "شركة الثروة البشرية",
+      "weightPct": 2.1
+    },
+    {
+      "nameEn": "ADEER",
+      "nameAr": "شركة أدير العقارية",
+      "weightPct": 2
+    },
+    {
+      "nameEn": "JAMJOOM FASHION",
+      "nameAr": "شركة جمجوم فاشن للتجارة",
+      "weightPct": 1.5
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 0.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 14.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": "إدارة العقارات وتطوير",
+        "pct": 6.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": "الرعاية الصحية تجهيزات وخدمات",
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 4.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 2.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 25794554.72,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/362_5_2026-04-14_17-33-32_Ar.pdf"
+}

@@ -1,0 +1,96 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-22",
+  "returnPct": 7.73,
+  "ytdPct": 39.96,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 69.128,
+  "navPerUnit": 16.9128,
+  "holdings": [
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "شركة الأنابيب السعودية",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Taiba Investments Co.",
+      "nameAr": "طيبة للاستثمار",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Saudi Chemical Company Holding",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co",
+      "nameAr": "الغاز والتصنيع الأهلية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Saudi Tadawul Group",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Co",
+      "nameAr": "الشرق الأوسط للكابلات المتخصصة (مسك)",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 3.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 7
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 93
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 7
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1817019642.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-22_13-47-39_Ar.pdf"
+}

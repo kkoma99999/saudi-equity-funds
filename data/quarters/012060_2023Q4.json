@@ -1,0 +1,93 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 20.839,
+  "navPerUnit": 12.0839,
+  "holdings": [
+    {
+      "nameEn": "Middle East Specialized Cables Co",
+      "nameAr": "الشرق الأوسط للكابلات المتخصصة (مسك)",
+      "weightPct": 7.43
+    },
+    {
+      "nameEn": "Arabian Pipes Company",
+      "nameAr": "شركة الأنابيب السعودية",
+      "weightPct": 6.99
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "شركة بوان",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies Co.",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 3.73
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 3.43
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات (موبايلي)",
+      "weightPct": 3.08
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "المجموعة السعودية للأبحاث والإعلام",
+      "weightPct": 2.94
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": "Al Hammadi Company For Development and Investment",
+      "nameAr": "الحمادي للتنمية والاستثمار",
+      "weightPct": 2.89
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 156340623.71,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-01-15_14-14-12_Ar.pdf"
+}

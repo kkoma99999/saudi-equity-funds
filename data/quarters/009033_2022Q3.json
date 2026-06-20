@@ -1,0 +1,133 @@
+{
+  "listingCode": "009033",
+  "internalId": "350",
+  "inceptionDate": "2011-07-18",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-23",
+  "returnPct": 0.27,
+  "ytdPct": 14.51,
+  "oneYearPct": 17.14,
+  "threeYearPct": 19.92,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.74,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 18.62
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 7.72
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 6.26
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "nameAr": null,
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 5.42
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.53
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 99.61
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.39
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 37.7
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 26.92
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10.88
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 8.08
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 5.81
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 4.68
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 3.88
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 1.68
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.39
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 103048650.59,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2022-10-23_10-04-01_En.pdf"
+}

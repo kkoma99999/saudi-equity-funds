@@ -1,0 +1,128 @@
+{
+  "listingCode": "041003",
+  "internalId": "360",
+  "inceptionDate": "2009-01-28",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-10",
+  "returnPct": 9.99,
+  "ytdPct": 15.59,
+  "oneYearPct": 15.59,
+  "threeYearPct": 41.78,
+  "sinceInceptionPct": 330.94,
+  "navPerUnit": 430.9376,
+  "holdings": [
+    {
+      "nameEn": "AlRajhi Bank",
+      "weightPct": 13.5
+    },
+    {
+      "nameEn": "SNB",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Aramco",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Alinma",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "BSFR",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Sipchem",
+      "weightPct": 2.7
+    },
+    {
+      "nameEn": "Walaa",
+      "weightPct": 2.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 94.27
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.73
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 41.09
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 14.08
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 8.26
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 6.01
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 5.26
+      },
+      {
+        "labelEn": "Consumer",
+        "labelAr": "المستهلك",
+        "pct": 3.04
+      },
+      {
+        "labelEn": "F&B",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 7.14
+      },
+      {
+        "labelEn": "RE & REITs",
+        "labelAr": "العقارات وصناديق الاستثمار العقاري",
+        "pct": 4.67
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": "أخرى",
+        "pct": 4.72
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.73
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 998701517.09,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/360_5_2024-01-10_12-03-51_Ar.pdf"
+}

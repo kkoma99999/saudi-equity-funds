@@ -1,0 +1,112 @@
+{
+  "listingCode": "155002",
+  "internalId": "366",
+  "inceptionDate": "2015-04-15",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-11",
+  "returnPct": -7.87,
+  "ytdPct": -30.52,
+  "oneYearPct": -23.71,
+  "threeYearPct": -11.02,
+  "sinceInceptionPct": -19.61,
+  "navPerUnit": 8.0388,
+  "holdings": [
+    {
+      "nameEn": "Saudi Steel Pipes Co (1320)",
+      "nameAr": null,
+      "weightPct": 11.95
+    },
+    {
+      "nameEn": "Middle East Paper Co (1202)",
+      "nameAr": null,
+      "weightPct": 11.52
+    },
+    {
+      "nameEn": "East Pipes Integrated Company (1321)",
+      "nameAr": null,
+      "weightPct": 10.61
+    },
+    {
+      "nameEn": "Watani Iron and Steel Co (9513)",
+      "nameAr": null,
+      "weightPct": 10.05
+    },
+    {
+      "nameEn": "Knowledge Economic City (4310)",
+      "nameAr": null,
+      "weightPct": 9.9
+    },
+    {
+      "nameEn": "National Industries Group (2060)",
+      "nameAr": null,
+      "weightPct": 9.16
+    },
+    {
+      "nameEn": "Al-Babtain Power and Telecom (2320)",
+      "nameAr": null,
+      "weightPct": 8.79
+    },
+    {
+      "nameEn": "Saudi Industrial Services Co (2190)",
+      "nameAr": null,
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Saudi Electricity Co (5110)",
+      "nameAr": null,
+      "weightPct": 5.81
+    },
+    {
+      "nameEn": "Savola Group (2050)",
+      "nameAr": null,
+      "weightPct": 5.49
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 53
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 904256,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/366_5_2022-10-11_14-03-49_Ar.pdf"
+}

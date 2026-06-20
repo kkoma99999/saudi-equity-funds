@@ -1,0 +1,169 @@
+{
+  "listingCode": "102010",
+  "internalId": "347",
+  "inceptionDate": "2015-09-14",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -6.09,
+  "ytdPct": 3.55,
+  "oneYearPct": 9.63,
+  "threeYearPct": 43.91,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.7082,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 11.01
+    },
+    {
+      "nameEn": "VALUE Money Market Fund",
+      "nameAr": null,
+      "weightPct": 8.79
+    },
+    {
+      "nameEn": "SAL Saudi Logistics Services Co.",
+      "nameAr": "سال اللوجستية",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "Saudi Advanced Industries Company",
+      "nameAr": null,
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co",
+      "nameAr": null,
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "Elm Co",
+      "nameAr": "علم",
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecom Company",
+      "nameAr": null,
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": "Saudi Manpower Solutions Co.",
+      "nameAr": null,
+      "weightPct": 3.53
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co",
+      "nameAr": null,
+      "weightPct": 3.47
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.83
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 8.79
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 17.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.57
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.59
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 5.11
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Development",
+        "labelAr": null,
+        "pct": 2.57
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 5.13
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 1.83
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.06
+      },
+      {
+        "labelEn": "Commercial & Professional SVC",
+        "labelAr": null,
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Consumer Service",
+        "labelAr": null,
+        "pct": 1.32
+      },
+      {
+        "labelEn": "Health Care Equipment & SVC",
+        "labelAr": null,
+        "pct": 2.62
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 9.87
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.07
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.87
+      },
+      {
+        "labelEn": "Mutual Funds",
+        "labelAr": null,
+        "pct": 8.79
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 12523308.59,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/347_5_2024-11-17_11-12-12_En.pdf"
+}

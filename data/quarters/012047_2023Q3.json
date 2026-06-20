@@ -1,0 +1,87 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-15",
+  "returnPct": -1.72,
+  "ytdPct": 22.83,
+  "oneYearPct": 15.03,
+  "threeYearPct": null,
+  "sinceInceptionPct": 25.83,
+  "navPerUnit": 12.5829,
+  "holdings": [
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة للإنشاء والتعمير",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Saudi Research and Marketing Group",
+      "nameAr": "الأبحاث والإعلام",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغاز والتصنيع",
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Tadawul Group Holding Co.",
+      "nameAr": "مجموعة تداول السعودية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "الحفر العربية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co. (Luberef)",
+      "nameAr": "لوبريف",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance (Tawuniya)",
+      "nameAr": "التعاونية",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Company",
+      "nameAr": "العثيم",
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 97.04
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": "البحرين",
+        "pct": 2.7
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 358147574.56,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-10-15_11-08-53_Ar.pdf"
+}

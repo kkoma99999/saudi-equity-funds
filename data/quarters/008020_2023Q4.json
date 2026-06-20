@@ -1,0 +1,158 @@
+{
+  "listingCode": "008020",
+  "internalId": "327",
+  "inceptionDate": "2005-10-25",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 15.62,
+  "ytdPct": 32.3,
+  "oneYearPct": 32.3,
+  "threeYearPct": 101.42,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.5069,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 10.3
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SAUDI AIRLINES CATERING",
+      "nameAr": "التموين",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "ALKHORAYEF WATER POWER TECH",
+      "nameAr": null,
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "PERFECT PRESENTATION",
+      "nameAr": null,
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "SAHARA PETROCHEMICAL",
+      "nameAr": null,
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "MOUWASAT MEDICAL SRVC",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "BUPA ARABIA",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 20.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 12
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 10.9
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 0.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 209522939.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-01-15_17-48-20_En.pdf"
+}

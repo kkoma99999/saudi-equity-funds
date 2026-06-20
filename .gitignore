@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Deploy
+.vercel
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Ad-hoc extraction/debug scratch at repo root (Python helpers + raw text dumps).
+# The real pipeline is scripts/pipeline/*.ts; these were throwaway probes.
+/*.py
+/*.txt
+/_donut.json
+
+# Rendered page images / screenshots (regenerable working artifacts — the app
+# itself ships only public/favicon.svg, so all raster images are scratch)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Pipeline working artifacts (regenerable caches; not shipped)
+data/pdfs/
+data/listing.raw.json
+data/detail.raw.json
+data/tmp/
+data/tmp_*/
+data/pdf_images/
+data/pdf_imgs/
+data/cover-chunks/
+data/cover_images/
+
+# Scratch / audit directories from extraction & verification runs
+_ref/
+_render*/
+_audit*/
+_myaudit/
+tmp_pdf*/
+/pdf_images/
+/DSaudi_fundsdataquarters/

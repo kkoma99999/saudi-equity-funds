@@ -1,0 +1,118 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-13",
+  "returnPct": -11.32,
+  "ytdPct": -8.49,
+  "oneYearPct": -8.49,
+  "threeYearPct": 17.41,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.4375,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 19.9
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 9.4
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 8.9
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 69
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 51845746.71,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2026-01-13_18-29-09_En.pdf"
+}

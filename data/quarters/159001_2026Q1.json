@@ -1,0 +1,93 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.77,
+  "ytdPct": 1.77,
+  "oneYearPct": -3.83,
+  "threeYearPct": 53.13,
+  "sinceInceptionPct": 237.39,
+  "navPerUnit": 33.7395,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.51
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 5.64
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.59
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "nameAr": "معادن",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "nameAr": "رسن لتقنية المعلومات",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "ELM CO",
+      "nameAr": "علم",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "SAUDI RE FOR COOPERATIVE REI",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "RIYADH CABLES GROUP CO",
+      "nameAr": "أسلاك الرياض",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 98.52
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 1.48
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1173061408.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2026-04-14_16-24-04_Ar.pdf"
+}

@@ -1,0 +1,139 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": 1.34,
+  "ytdPct": 1.34,
+  "oneYearPct": -10.45,
+  "threeYearPct": 9.21,
+  "sinceInceptionPct": 10.33,
+  "navPerUnit": 5.68,
+  "holdings": [
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 6.88
+    },
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 6.04
+    },
+    {
+      "nameEn": "RASAN INFORMATION TECHNOLOGY",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "ELECTRICAL INDUSTRIES CO",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "weightPct": 5.68
+    },
+    {
+      "nameEn": "SAUDI MANPOWER SOLUTIONS CO",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "NATIONAL INDUSTRIALIZATION C",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 4.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 91.95
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "Cash",
+        "pct": 8.05
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 21.64
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 17.16
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 9.51
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 9.43
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 8.64
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": "CASH",
+        "pct": 8.05
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "Communication Services",
+        "pct": 6.88
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "Information Technology",
+        "pct": 5.91
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "Health Care",
+        "pct": 5.64
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 4.23
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "Utilities",
+        "pct": 2.91
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 1111730000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_15-11-23_Ar.pdf"
+}

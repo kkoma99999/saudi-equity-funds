@@ -1,0 +1,147 @@
+{
+  "listingCode": "024001",
+  "internalId": "331",
+  "inceptionDate": "2007-03-31",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-09",
+  "returnPct": 2.72,
+  "ytdPct": 8.73,
+  "oneYearPct": 20.78,
+  "threeYearPct": 48.79,
+  "sinceInceptionPct": 434.66,
+  "navPerUnit": 5.34665,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI",
+      "nameAr": null,
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "SURE",
+      "nameAr": null,
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "ALBILAD",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": "المواساة",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 3.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.9
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.48
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 19.4
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 15.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 152780602.25,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/331_5_2024-10-09_15-10-09_En.pdf"
+}

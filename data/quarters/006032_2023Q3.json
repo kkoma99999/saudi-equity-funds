@@ -1,0 +1,114 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -12.27,
+  "ytdPct": 5.12,
+  "oneYearPct": -2.65,
+  "threeYearPct": 0.8,
+  "sinceInceptionPct": -2.35,
+  "navPerUnit": 6.9367,
+  "holdings": [
+    {
+      "nameEn": "YSCC",
+      "nameAr": null,
+      "weightPct": 10.61
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 9.63
+    },
+    {
+      "nameEn": "SAUDI CEMENT",
+      "nameAr": null,
+      "weightPct": 9.42
+    },
+    {
+      "nameEn": "ACC",
+      "nameAr": null,
+      "weightPct": 9.02
+    },
+    {
+      "nameEn": "SPCC",
+      "nameAr": "سبسكو",
+      "weightPct": 8.41
+    },
+    {
+      "nameEn": "HCC",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "BAWAN",
+      "nameAr": "شركة بوان",
+      "weightPct": 7.72
+    },
+    {
+      "nameEn": "NAJRAN CEMENT",
+      "nameAr": "سمنت نجران",
+      "weightPct": 7.15
+    },
+    {
+      "nameEn": "YCC",
+      "nameAr": null,
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "QACCO",
+      "nameAr": null,
+      "weightPct": 5.03
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 7.38
+      },
+      {
+        "labelEn": "Saudi Arabia (equities)",
+        "labelAr": null,
+        "pct": 92.62
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 78.92
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 13.7
+      },
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 7.38
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 92.62
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 7.38
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 42420000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-10-12_14-42-07_En.pdf"
+}

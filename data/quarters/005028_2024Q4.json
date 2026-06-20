@@ -1,0 +1,143 @@
+{
+  "listingCode": "005028",
+  "internalId": "325",
+  "inceptionDate": "2014-02-20",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": -2.93,
+  "ytdPct": -3.87,
+  "oneYearPct": -3.87,
+  "threeYearPct": 6.94,
+  "sinceInceptionPct": 75.24,
+  "navPerUnit": 9.5266,
+  "holdings": [
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 6.09
+    },
+    {
+      "nameEn": "Saudi Automotive Services (SASCO)",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 6.04
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 5.92
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets",
+      "nameAr": "شركة أسواق عبدالله العثيم",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": null,
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "City Cement",
+      "nameAr": "اسمنت المدينة",
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "ADES Holding Co",
+      "nameAr": null,
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "Yanbu Cement",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "ALANDALUS PROPERTY CO",
+      "nameAr": null,
+      "weightPct": 3.68
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 32.52
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 12.54
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.36
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.18
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.09
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 3.47
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3.45
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.05
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 41014271.02,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2025-01-14_13-31-01_En.pdf"
+}

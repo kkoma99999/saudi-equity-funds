@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse, sort and compare Saudi local-equity mutual funds and their quarterly fact sheets — returns and top-10 holdings."
+    />
+    <title>Saudi Equity Funds</title>
+    <script>
+      // Pre-mount: apply persisted language/direction to avoid a flash of wrong direction.
+      (function () {
+        try {
+          var lng = localStorage.getItem('i18nextLng') || 'en';
+          var lang = lng.indexOf('ar') === 0 ? 'ar' : 'en';
+          var el = document.documentElement;
+          el.lang = lang;
+          el.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        } catch (e) {
+          /* ignore */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

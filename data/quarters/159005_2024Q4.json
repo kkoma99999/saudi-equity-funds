@@ -1,0 +1,118 @@
+{
+  "listingCode": "159005",
+  "internalId": "1241",
+  "inceptionDate": "2024-11-13",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-16",
+  "returnPct": null,
+  "ytdPct": 3.33,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.33337,
+  "holdings": [
+    {
+      "nameEn": "Cash and Cash Equivalents",
+      "nameAr": null,
+      "weightPct": 55.5
+    },
+    {
+      "nameEn": "Jahez International Co",
+      "nameAr": null,
+      "weightPct": 8.89
+    },
+    {
+      "nameEn": "Saudi Azm Co. For Communication",
+      "nameAr": null,
+      "weightPct": 7.23
+    },
+    {
+      "nameEn": "Obeikan Glass Company",
+      "nameAr": null,
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "Sure Global Tech Co",
+      "nameAr": null,
+      "weightPct": 4.51
+    },
+    {
+      "nameEn": "National Environmental Recycling Co",
+      "nameAr": null,
+      "weightPct": 4.49
+    },
+    {
+      "nameEn": "Gas Arabian Services Co Ltd",
+      "nameAr": null,
+      "weightPct": 3.88
+    },
+    {
+      "nameEn": "Nofoth Food Products Co",
+      "nameAr": null,
+      "weightPct": 3.04
+    },
+    {
+      "nameEn": "Naas Petrol Factory Co",
+      "nameAr": null,
+      "weightPct": 2.81
+    },
+    {
+      "nameEn": "Balady Poultry Co",
+      "nameAr": null,
+      "weightPct": 2.63
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 55.5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.74
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 10.99
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.81
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 4.49
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 5.67
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.81
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 49088659.11,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1241_5_2025-01-16_17-25-39_En.pdf"
+}

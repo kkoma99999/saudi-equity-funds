@@ -1,0 +1,127 @@
+{
+  "listingCode": "165001",
+  "internalId": "3523",
+  "inceptionDate": "2023-01-02",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-17",
+  "returnPct": 6.24,
+  "ytdPct": 11.16,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.116,
+  "holdings": [
+    {
+      "nameEn": "TASNEE",
+      "nameAr": "تصنيع",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ADVANCED",
+      "nameAr": "المتقدمة",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": null
+    },
+    {
+      "nameEn": "FIRST MILLS",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MIS",
+      "nameAr": "ام آي اس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": null
+    },
+    {
+      "nameEn": "SSP",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "JAMJOOM PHARMA",
+      "nameAr": "جمجوم فارما",
+      "weightPct": null
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": null
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 36
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 13
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 5736600.94,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/3523_5_2024-01-17_10-14-23_En.pdf"
+}

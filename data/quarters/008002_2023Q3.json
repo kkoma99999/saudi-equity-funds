@@ -1,0 +1,158 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -0.62,
+  "ytdPct": 14.95,
+  "oneYearPct": 11.08,
+  "threeYearPct": 73.1,
+  "sinceInceptionPct": null,
+  "navPerUnit": 205.8685,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.35
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.35
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 6.72
+    },
+    {
+      "nameEn": "Seera Holding",
+      "nameAr": null,
+      "weightPct": 4.86
+    },
+    {
+      "nameEn": "Alkhorayef Water & Power Technologies",
+      "nameAr": "شركة الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial Services",
+      "nameAr": null,
+      "weightPct": 4.11
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "Najran Cement",
+      "nameAr": "سمنت نجران",
+      "weightPct": 3.36
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.36
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 4.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Commercial & Professional Svcs",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Food & Beverage",
+        "labelAr": null,
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Real Estate Mgmt",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 2
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 1.4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 184677730.52,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-10-12_17-12-31_En.pdf"
+}

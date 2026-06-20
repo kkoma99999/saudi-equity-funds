@@ -1,0 +1,148 @@
+{
+  "listingCode": "133007",
+  "internalId": "358",
+  "inceptionDate": "2023-10-24",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -10.09,
+  "ytdPct": -12.9,
+  "oneYearPct": -12.9,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.3162,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 11.98
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "Bank AlInma",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.96
+    },
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الإتصالات السعودية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "East Pipes Integrated Company",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Fawaz Abdulaziz Alhokair",
+      "nameAr": "شركة فواز عبدالعزيز الحكير وشركاه",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Mobily (Etihad Etisalat)",
+      "nameAr": "شركة إتحاد قو للإتصالات",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Medina Cement",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "الشركة الوطنية للتنمية الزراعية",
+      "weightPct": 3.02
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "قطاع المواد",
+        "pct": 27.66
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 25.05
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 9.66
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 7.19
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "الشؤون التجارية",
+        "pct": 5.28
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.92
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 4.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "قطاع الطاقة",
+        "pct": 2.53
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 1.99
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "قطاع المرافق",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهالكية",
+        "pct": 1.56
+      },
+      {
+        "labelEn": "Mutual Fund",
+        "labelAr": "صندوق الاستثمار المشترك",
+        "pct": 0.53
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 533182608.54,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2026-01-14_17-32-57_Ar.pdf"
+}

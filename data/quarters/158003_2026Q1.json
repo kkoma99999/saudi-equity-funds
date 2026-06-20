@@ -1,0 +1,139 @@
+{
+  "listingCode": "158003",
+  "internalId": "1061",
+  "inceptionDate": "2017-12-01",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 2.63,
+  "ytdPct": 2.63,
+  "oneYearPct": -10,
+  "threeYearPct": 35.97,
+  "sinceInceptionPct": 187.31,
+  "navPerUnit": 9.8564,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "بنك الراجحي",
+      "weightPct": 20
+    },
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "شركة أكوا باور",
+      "weightPct": 9.71
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transportation",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "United International Transportation Co",
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "Bupa Arabia For Cooperative Insurance",
+      "nameAr": "بوبا العربية للتأمين التعاوني",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance (Tawuniya)",
+      "nameAr": "شركة التأمين للتأمين التعاوني",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "Al Hassan Ghazi Ibrahim Shaker Co",
+      "nameAr": "شركة الحسن غازي إبراهيم شاكر",
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "nameAr": "الشركة السعودية لإعادة التأمين التعاوني",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "Riyadh Cables Group Co",
+      "nameAr": "شركة مجموعة كابلات الرياض",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 3.5
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.88
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 0.12
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "القطاع المالي",
+        "pct": 39.02
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "القطاع الصناعي",
+        "pct": 23.58
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "الخدمات العامة",
+        "pct": 9.71
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 5.45
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الكمالية",
+        "pct": 5.55
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": "التقنية",
+        "pct": 3.42
+      },
+      {
+        "labelEn": "Telecoms",
+        "labelAr": "الاتصالات",
+        "pct": 2.95
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 2.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99.88
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 236500232.35,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1061_5_2026-04-14_09-47-26_Ar.pdf"
+}

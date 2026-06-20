@@ -1,0 +1,122 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-16",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-13",
+  "returnPct": 7.06,
+  "ytdPct": 10.57,
+  "oneYearPct": 2.56,
+  "threeYearPct": 27.02,
+  "sinceInceptionPct": null,
+  "navPerUnit": 208.83,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.87
+    },
+    {
+      "nameEn": "THE SAUDI NATIONAL BANK",
+      "nameAr": null,
+      "weightPct": 9.25
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.77
+    },
+    {
+      "nameEn": "SAUDI BRITISH BANK",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "CO FOR COOPERATIVE INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "POWER & WATER UTILITY CO FOR",
+      "nameAr": null,
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.27
+    },
+    {
+      "nameEn": "RIYAD BANK",
+      "nameAr": "الرياض",
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "AMERICANA RESTAURANTS INTERN",
+      "nameAr": null,
+      "weightPct": 3.82
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 44.03
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.84
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.77
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6.65
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 5.96
+      },
+      {
+        "labelEn": "CASH",
+        "labelAr": null,
+        "pct": 5.57
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 5.62
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 4.51
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 2.05
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 759664060,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-07-13_14-35-44_En.pdf"
+}

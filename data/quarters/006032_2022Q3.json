@@ -1,0 +1,124 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 1.68,
+  "ytdPct": -7.62,
+  "oneYearPct": -20.31,
+  "threeYearPct": 7.47,
+  "sinceInceptionPct": -2.17,
+  "navPerUnit": 7.3,
+  "holdings": [
+    {
+      "nameEn": "Southern Province Cement",
+      "nameAr": null,
+      "weightPct": 10.71
+    },
+    {
+      "nameEn": "Najran Cement Company",
+      "nameAr": null,
+      "weightPct": 9.79
+    },
+    {
+      "nameEn": "Arabian Cement",
+      "nameAr": null,
+      "weightPct": 9.67
+    },
+    {
+      "nameEn": "Saudi Cement",
+      "nameAr": null,
+      "weightPct": 9.63
+    },
+    {
+      "nameEn": "City Cement Company",
+      "nameAr": "شركة أسمنت المدينة",
+      "weightPct": 9.53
+    },
+    {
+      "nameEn": "Bawan Co",
+      "nameAr": null,
+      "weightPct": 9.06
+    },
+    {
+      "nameEn": "Hail Cement Co",
+      "nameAr": null,
+      "weightPct": 9
+    },
+    {
+      "nameEn": "Yamamah Saudi Cement",
+      "nameAr": null,
+      "weightPct": 6.89
+    },
+    {
+      "nameEn": "Qassim Cement",
+      "nameAr": null,
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "Saudi Ceramic",
+      "nameAr": null,
+      "weightPct": 5.93
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.43
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.11
+      },
+      {
+        "labelEn": "Materials (equities)",
+        "labelAr": null,
+        "pct": 83.39
+      },
+      {
+        "labelEn": "Capital Goods (equities)",
+        "labelAr": null,
+        "pct": 14.07
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 83.39
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 14.07
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.43
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 0.11
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 47501119,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-10-13_15-40-30_En.pdf"
+}

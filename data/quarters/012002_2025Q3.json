@@ -1,0 +1,97 @@
+{
+  "listingCode": "012002",
+  "internalId": "351",
+  "inceptionDate": "1992-08-05",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 3.95,
+  "ytdPct": -1.66,
+  "oneYearPct": -1.68,
+  "threeYearPct": 52.64,
+  "sinceInceptionPct": 1350.61,
+  "navPerUnit": 1450.6123,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14
+    },
+    {
+      "nameEn": "QNB-KSA_MURABAHA",
+      "weightPct": 11.8
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "nameAr": "صندوق الراجحي عوائد",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "nameAr": "الغازات الوطنية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "The Company for Cooperative Insurance",
+      "nameAr": "التعاونية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "Bawan Company",
+      "nameAr": "بوان",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": "Jabal Omar Development Co.",
+      "nameAr": "جبل عمر للتطوير",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2518319203.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_16-29-17_Ar.pdf"
+}

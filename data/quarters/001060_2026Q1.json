@@ -1,0 +1,124 @@
+{
+  "listingCode": "001060",
+  "internalId": "321",
+  "inceptionDate": "2026-03-08",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 4.68,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 4.68,
+  "navPerUnit": 10.47,
+  "holdings": [
+    {
+      "nameEn": "Al Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 14.6
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 14.6
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al-Habib Medical Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 14.1
+    },
+    {
+      "nameEn": "Al Mowasah Medical Investment",
+      "nameAr": "المواساة",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "Al Nahdi Medical",
+      "nameAr": "النهدي",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Dallah Healthcare",
+      "nameAr": "دله الصحية",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Saudi Chemical Holding",
+      "nameAr": "الكيميائية",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Ri'aya for Health Care",
+      "nameAr": "رعاية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Jamjoom Pharma",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 4.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 39.3
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 29.2
+      },
+      {
+        "labelEn": "Consumer Goods Distribution & Retail",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 14.4
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الادوية",
+        "pct": 4.4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local Assets",
+        "labelAr": "أصول محلية",
+        "pct": 85.6
+      },
+      {
+        "labelEn": "International Assets",
+        "labelAr": "أصول دولية",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 24034987.08,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2026-04-14_15-25-46_Ar.pdf"
+}

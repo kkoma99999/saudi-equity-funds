@@ -1,0 +1,108 @@
+{
+  "listingCode": "006013",
+  "internalId": "324",
+  "inceptionDate": "1997-11-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-10",
+  "returnPct": 19.56,
+  "ytdPct": 49.96,
+  "oneYearPct": 49.96,
+  "threeYearPct": 24.92,
+  "sinceInceptionPct": 13.61,
+  "navPerUnit": 195.4815,
+  "holdings": [
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 8.85
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 8.55
+    },
+    {
+      "nameEn": "TAWUNIYA",
+      "nameAr": "التعاونية",
+      "weightPct": 7.53
+    },
+    {
+      "nameEn": "FITNESS TIME",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 7.05
+    },
+    {
+      "nameEn": "ASTRA INDUSTRIAL",
+      "nameAr": "استرا الصناعية",
+      "weightPct": 7.02
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 6.78
+    },
+    {
+      "nameEn": "ALDREES",
+      "nameAr": "الدريس",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "ALAMAR",
+      "nameAr": null,
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "AMERICANA",
+      "nameAr": "أمريكانا",
+      "weightPct": 3.79
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash & Cash Equivalents",
+        "labelAr": null,
+        "pct": 5.01
+      },
+      {
+        "labelEn": "Sukuk",
+        "labelAr": null,
+        "pct": 65.96
+      },
+      {
+        "labelEn": "Murabaha",
+        "labelAr": null,
+        "pct": 29.03
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 77.38
+      },
+      {
+        "labelEn": "Bahrain",
+        "labelAr": null,
+        "pct": 13.2
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 5.01
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 226000000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2024-01-10_19-34-00_En.pdf"
+}

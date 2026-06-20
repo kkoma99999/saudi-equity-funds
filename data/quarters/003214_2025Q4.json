@@ -1,0 +1,143 @@
+{
+  "listingCode": "003214",
+  "internalId": "323",
+  "inceptionDate": "2021-11-15",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-15",
+  "returnPct": -7.66,
+  "ytdPct": -9.05,
+  "oneYearPct": -9.05,
+  "threeYearPct": 46.14,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.59,
+  "holdings": [
+    {
+      "nameEn": "Seera",
+      "nameAr": null,
+      "weightPct": 8.47
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": "أرامكو",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "SGS",
+      "nameAr": null,
+      "weightPct": 5.45
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.25
+    },
+    {
+      "nameEn": "Saudi Real Estate Co",
+      "nameAr": null,
+      "weightPct": 4.18
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "Almasane Alkobra",
+      "nameAr": null,
+      "weightPct": 3.46
+    },
+    {
+      "nameEn": "Gulf Insurance",
+      "nameAr": null,
+      "weightPct": 3.04
+    },
+    {
+      "nameEn": "Leejam",
+      "nameAr": null,
+      "weightPct": 2.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 14.21
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 12.18
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 12.13
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.87
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 9.63
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 9.07
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 7.08
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 6.58
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 5.04
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 4.35
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 2.15
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 0.14
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 163786616.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/323_5_2026-01-15_10-28-20_En.pdf"
+}

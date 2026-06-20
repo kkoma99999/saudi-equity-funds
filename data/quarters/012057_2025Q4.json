@@ -1,0 +1,77 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-13",
+  "returnPct": -9.41,
+  "ytdPct": -15.75,
+  "oneYearPct": -15.75,
+  "threeYearPct": null,
+  "sinceInceptionPct": 15.498,
+  "navPerUnit": 11.5498,
+  "holdings": [
+    {
+      "nameEn": "Umm Al Qura for Development and Construction",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "The National Shipping Company of Saudi Arabia",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co.",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Saudi Cable Company",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "National Gas and Industrialization Co.",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co.",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi Chemical Company",
+      "weightPct": 3.6
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 483615717.14,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-01-13_18-42-28_Ar.pdf"
+}

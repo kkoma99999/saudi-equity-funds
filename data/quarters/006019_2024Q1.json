@@ -1,0 +1,92 @@
+{
+  "listingCode": "006019",
+  "internalId": "324",
+  "inceptionDate": "2004-04-29",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 7.63,
+  "ytdPct": 7.63,
+  "oneYearPct": 51.63,
+  "threeYearPct": 28.85,
+  "sinceInceptionPct": 10.71,
+  "navPerUnit": 75.9161,
+  "holdings": [
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 9.25
+    },
+    {
+      "nameEn": "Adees",
+      "nameAr": "اديس",
+      "weightPct": 8.72
+    },
+    {
+      "nameEn": "Leejam Sports (Fitness Time)",
+      "nameAr": "وقت اللياقة",
+      "weightPct": 8.31
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 8.04
+    },
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 8.02
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 7.81
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 6.55
+    },
+    {
+      "nameEn": "Al Arabia",
+      "nameAr": "العربية",
+      "weightPct": 6.09
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.78
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 97.77
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 1.86
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.37
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 3169100000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2024-04-21_10-56-48_Ar.pdf"
+}

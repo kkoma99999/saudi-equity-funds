@@ -1,0 +1,204 @@
+{
+  "listingCode": "006032",
+  "internalId": "324",
+  "inceptionDate": "2008-05-24",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 0.56,
+  "ytdPct": 0.56,
+  "oneYearPct": -10.09,
+  "threeYearPct": 5.67,
+  "sinceInceptionPct": -26.71,
+  "navPerUnit": 7.3289,
+  "holdings": [
+    {
+      "nameEn": "Astra Industrial",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 8.65
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "اديس",
+      "weightPct": 5.91
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 5.35
+    },
+    {
+      "nameEn": "Saudi Cable",
+      "nameAr": "الكابلات السعودية",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "AMAK",
+      "nameAr": "أماك",
+      "weightPct": 4.65
+    },
+    {
+      "nameEn": "Al-Drees",
+      "nameAr": "الدريس",
+      "weightPct": 4.47
+    },
+    {
+      "nameEn": "Yamama Cement",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 4.39
+    },
+    {
+      "nameEn": "Zamil Industrial",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.33
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.26
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 0.74
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Electrical Components & Equipment",
+        "labelAr": "المكونات والمعدات الكهربائية",
+        "pct": 19.31
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "المستحضرات الصيدالنية",
+        "pct": 9.8
+      },
+      {
+        "labelEn": "Diversified Mining",
+        "labelAr": "التعدين المتنوع",
+        "pct": 7.74
+      },
+      {
+        "labelEn": "Iron & Steel",
+        "labelAr": "الحديد والصلب",
+        "pct": 7.25
+      },
+      {
+        "labelEn": "Entertainment & Leisure",
+        "labelAr": "الترفيه والاستجمام",
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Oil & Gas Drilling",
+        "labelAr": "حفر النفط والغاز",
+        "pct": 5.91
+      },
+      {
+        "labelEn": "Employment Services",
+        "labelAr": "خدمات التوظيف",
+        "pct": 5.15
+      },
+      {
+        "labelEn": "IT Services & Consulting",
+        "labelAr": "خدمات واستشارات تكنولوجيا المعلومات",
+        "pct": 4.73
+      },
+      {
+        "labelEn": "Oil & Gas Refining & Marketing",
+        "labelAr": "تكرير وتسويق النفط والغاز",
+        "pct": 4.47
+      },
+      {
+        "labelEn": "Building Materials",
+        "labelAr": "مواد البناء",
+        "pct": 4.39
+      },
+      {
+        "labelEn": "Auto Parts, Trucks & Motorcycles",
+        "labelAr": "قطع غيار السيارات والشاحنات والدراجات النارية",
+        "pct": 4.16
+      },
+      {
+        "labelEn": "Construction & Engineering",
+        "labelAr": "الإنشاءات والهندسة",
+        "pct": 3.88
+      },
+      {
+        "labelEn": "Paper Products",
+        "labelAr": "المنتجات الورقية",
+        "pct": 3.86
+      },
+      {
+        "labelEn": "Seaport Services",
+        "labelAr": "خدمات الموانئ البحرية",
+        "pct": 2.96
+      },
+      {
+        "labelEn": "Healthcare Utilities & Services",
+        "labelAr": "مرافق وخدمات الرعاية الصحية",
+        "pct": 2.11
+      },
+      {
+        "labelEn": "Personal Products",
+        "labelAr": "المنتجات الشخصية",
+        "pct": 2.03
+      },
+      {
+        "labelEn": "Integrated Telecommunications",
+        "labelAr": "الاتصالات المتكاملة",
+        "pct": 2.01
+      },
+      {
+        "labelEn": "Water & Related Utilities",
+        "labelAr": "المياه والمرافق ذات الصلة",
+        "pct": 1.49
+      },
+      {
+        "labelEn": "Passenger Transport",
+        "labelAr": "مجموعة نقل الركاب",
+        "pct": 0.78
+      },
+      {
+        "labelEn": "Diversified Educational Services",
+        "labelAr": "خدمات تعليمية متنوعة",
+        "pct": 0.64
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.74
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99.26
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.74
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 35530000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2026-04-14_18-21-59_Ar.pdf"
+}

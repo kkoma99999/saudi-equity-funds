@@ -1,0 +1,102 @@
+{
+  "listingCode": "011083",
+  "internalId": "350",
+  "inceptionDate": "2008-08-01",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 8.7,
+  "ytdPct": 18.04,
+  "oneYearPct": 13.31,
+  "threeYearPct": 31.06,
+  "sinceInceptionPct": 10.01,
+  "navPerUnit": 3.87,
+  "holdings": [
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "weightPct": 9.08
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 7.15
+    },
+    {
+      "nameEn": "NAHDI MEDICAL CO",
+      "weightPct": 6.79
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.35
+    },
+    {
+      "nameEn": "MIDDLE EAST PAPER CO",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "SAUDI IND INVESTMENT GROUP",
+      "weightPct": 5.76
+    },
+    {
+      "nameEn": "HAIL CEMENT",
+      "weightPct": 5.53
+    },
+    {
+      "nameEn": "SAUDI KAYAN PETROCHEMICAL CO",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 5.04
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 12.06
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 15.11
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 13.83
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 37.64
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية غير الأساسية",
+        "pct": 4.77
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 11.73
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد والنقد المعادل",
+        "pct": 4.86
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 141100000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-10-13_18-19-25_Ar.pdf"
+}

@@ -1,0 +1,164 @@
+{
+  "listingCode": "157003",
+  "internalId": "781",
+  "inceptionDate": "2025-04-13",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-12",
+  "returnPct": 2.96,
+  "ytdPct": 2.96,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -11.821,
+  "navPerUnit": 8.8179,
+  "holdings": [
+    {
+      "nameEn": "Ma'aden",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 10.19
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 8.95
+    },
+    {
+      "nameEn": "Advanced Mining Industries",
+      "nameAr": "شركة المصانع الكبرى للتعدين",
+      "weightPct": 8.14
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "الشركة التعاونية للتأمين",
+      "weightPct": 7.71
+    },
+    {
+      "nameEn": "Retal Urban Development",
+      "nameAr": "شركة رتال للتطوير العمراني",
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 6.65
+    },
+    {
+      "nameEn": "Cash and Equivalents",
+      "nameAr": "النقد ومايعادله",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "Adis Holding",
+      "nameAr": "شركة أديس القابضة",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "شركة الصناعات الكهربائية",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 4.43
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 93.21
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 6.61
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 21.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 17.51
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 15.03
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 9.66
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 8.94
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد ومايعادله",
+        "pct": 6.61
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "الصناديق العقارية المتداولة",
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 2.03
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2
+      },
+      {
+        "labelEn": "Technology Applications and Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 1.96
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.03
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 0.98
+      },
+      {
+        "labelEn": "Other Assets",
+        "labelAr": "أصول أخرى",
+        "pct": 0.18
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "محلي (المملكة العربية السعودية)",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 4673513,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/781_5_2026-04-12_15-34-49_Ar.pdf"
+}

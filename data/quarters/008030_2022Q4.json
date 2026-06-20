@@ -1,0 +1,138 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -1.98,
+  "ytdPct": 18.39,
+  "oneYearPct": 18.39,
+  "threeYearPct": 66.71,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.2547,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 18.21
+    },
+    {
+      "nameEn": "International Company for Water and Power Project",
+      "nameAr": null,
+      "weightPct": 17.11
+    },
+    {
+      "nameEn": "Alhabib Medical",
+      "nameAr": null,
+      "weightPct": 10.69
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 6.11
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 4.54
+    },
+    {
+      "nameEn": "Alkhorayef Water and Power Technologies Company",
+      "nameAr": null,
+      "weightPct": 3.34
+    },
+    {
+      "nameEn": "Perfect Presentation for Commercial Services Co.",
+      "nameAr": null,
+      "weightPct": 3.17
+    },
+    {
+      "nameEn": "Americana Restaurants International PLC",
+      "nameAr": "شركة أمريكانا للمطاعم العالمية بي إل سي",
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 3.07
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 20.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 18.2
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 10.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Information Technology Services",
+        "labelAr": null,
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.7
+      },
+      {
+        "labelEn": "Food Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 2.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (Saudi Arabia)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 92977378.22,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-01-12_15-35-34_En.pdf"
+}

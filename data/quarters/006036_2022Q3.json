@@ -1,0 +1,133 @@
+{
+  "listingCode": "006036",
+  "internalId": "324",
+  "inceptionDate": "2012-01-07",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 5.06,
+  "ytdPct": 16.29,
+  "oneYearPct": 18.63,
+  "threeYearPct": 27.41,
+  "sinceInceptionPct": 319.9,
+  "navPerUnit": 41.38,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.72
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 9.19
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp (SABIC)",
+      "nameAr": "الشركة السعودية للصناعات الأساسية",
+      "weightPct": 8.97
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.97
+    },
+    {
+      "nameEn": "Sahara International Petrochemical Co",
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 6.19
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 6.18
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Al-Hammadi Co for Development and Investment",
+      "nameAr": "شركة الحمادي القابضة",
+      "weightPct": 5.28
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 29.29
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 14.26
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "تجزئة السلع الاستهلاكية",
+        "pct": 8.32
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.37
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.14
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": "التقنية",
+        "pct": 4.82
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعات",
+        "pct": 4.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 4.05
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقار",
+        "pct": 3.27
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 436821316.16,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2022-10-13_15-42-20_Ar.pdf"
+}

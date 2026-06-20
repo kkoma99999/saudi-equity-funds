@@ -1,0 +1,154 @@
+{
+  "listingCode": "004003",
+  "internalId": "324",
+  "inceptionDate": "1995-07-22",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-20",
+  "returnPct": -12.91,
+  "ytdPct": 5.15,
+  "oneYearPct": 13.93,
+  "threeYearPct": 51.59,
+  "sinceInceptionPct": null,
+  "navPerUnit": 121.2791,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank (ALRAJHI)",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 18.33
+    },
+    {
+      "nameEn": "Saudi Aramco (ARAMCO)",
+      "nameAr": "أرامكو",
+      "weightPct": 8.72
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "Alinma Bank (ALINMA)",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 6.45
+    },
+    {
+      "nameEn": "Saudi Telecom Co (STC)",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 4.08
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al-Habib Medical Services (SHMC)",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.68
+    },
+    {
+      "nameEn": "Etihad Etisalat (MOBILY)",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 3.63
+    },
+    {
+      "nameEn": "Bank Albilad (ALBILAD)",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.31
+    },
+    {
+      "nameEn": "SIPCHEM",
+      "nameAr": "سبكيم العالمية",
+      "weightPct": 3.06
+    },
+    {
+      "nameEn": "Ma'aden (MAADEN)",
+      "nameAr": "معادن",
+      "weightPct": 2.84
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia (Equities)",
+        "labelAr": null,
+        "pct": 82.57
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 17.43
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.11
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 21.67
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 17.43
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.65
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 8.65
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 6.79
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.72
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.15
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.07
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 0.73
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.54
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 0.47
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 49079631.08,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2022-07-20_19-43-53_En.pdf"
+}

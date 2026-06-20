@@ -1,0 +1,73 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-14",
+  "returnPct": -0.03,
+  "ytdPct": 19.23,
+  "oneYearPct": 36.04,
+  "threeYearPct": null,
+  "sinceInceptionPct": 359.36,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 4.75
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.69
+    },
+    {
+      "nameEn": "Arabian Oil Company",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 4.48
+    },
+    {
+      "nameEn": "The National Company for Insurance",
+      "nameAr": "الشركة الوطنية للتأمين",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Mouwasat Medical Services Company",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Maharah Human Resources Company",
+      "nameAr": "شركة مهارة للموارد البشرية",
+      "weightPct": 3.48
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2024-10-14_15-09-40_Ar.pdf"
+}

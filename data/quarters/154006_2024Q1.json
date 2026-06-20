@@ -1,0 +1,159 @@
+{
+  "listingCode": "154006",
+  "internalId": "365",
+  "inceptionDate": "2024-01-01",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-05-21",
+  "returnPct": 3.6,
+  "ytdPct": 3.6,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.363,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 11.8
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "Americana Restaurants",
+      "nameAr": "أمريكانا",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "National Medical Care",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Lumi Renta",
+      "nameAr": null,
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Riyadh Cables",
+      "nameAr": "كابلات الرياض",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Dr Sulaiman Al Habib",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Co For Cooperative",
+      "nameAr": null,
+      "weightPct": 3.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 96.5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.5
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 35.2
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 16.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 13.1
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 10.8
+      },
+      {
+        "labelEn": "Con Staples",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Consumer Dis.",
+        "labelAr": null,
+        "pct": 6.5
+      },
+      {
+        "labelEn": "IT",
+        "labelAr": null,
+        "pct": 4.3
+      },
+      {
+        "labelEn": "Communication",
+        "labelAr": null,
+        "pct": 1.8
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 0
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 96.5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 3.5
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 11858830,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/365_5_2024-05-21_12-00-43_En.pdf"
+}

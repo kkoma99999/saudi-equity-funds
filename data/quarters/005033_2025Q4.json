@@ -1,0 +1,168 @@
+{
+  "listingCode": "005033",
+  "internalId": "325",
+  "inceptionDate": "2025-12-18",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-12",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 1.15,
+  "navPerUnit": 10.1147,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 17.31
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.85
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 7.36
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "Al Masane Al Kobra Mining Co",
+      "nameAr": null,
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Saudi Arabia Oil Co",
+      "nameAr": null,
+      "weightPct": 3.36
+    },
+    {
+      "nameEn": "Al Babtain Power & Telecommunication",
+      "nameAr": "شركة البابطين للطاقة واإلتصالات",
+      "weightPct": 3.15
+    },
+    {
+      "nameEn": "Jarir Marketing Co",
+      "nameAr": "شركة جرير",
+      "weightPct": 2.96
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 2.84
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 23.35
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18.11
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 16.91
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.77
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.09
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 7.11
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 4.64
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 3.02
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 2.27
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Pharma, Biotech & Life Science",
+        "labelAr": null,
+        "pct": 1.06
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 1.05
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 0.39
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 0.37
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.32
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 0.19
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 11654402.55,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/325_5_2026-01-12_13-50-56_En.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "158006",
+  "internalId": "1061",
+  "inceptionDate": "2018-01-31",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -9.42,
+  "ytdPct": -5.74,
+  "oneYearPct": -5.74,
+  "threeYearPct": 43.6,
+  "sinceInceptionPct": 175.15,
+  "navPerUnit": 25.4566,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 51.41
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 16.25
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.98
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 6.29
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.03
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 3.43
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 3.13
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 2.42
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 2.08
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 1.4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 99.42
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 166317812.67,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2026-01-14_14-40-40_En.pdf"
+}

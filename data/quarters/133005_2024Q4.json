@@ -1,0 +1,73 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-02-12",
+  "returnPct": -3.39,
+  "ytdPct": 15.19,
+  "oneYearPct": 15.19,
+  "threeYearPct": null,
+  "sinceInceptionPct": 343.8,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.16
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Al Madinah Cement Company",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 4.34
+    },
+    {
+      "nameEn": "Marafiq",
+      "nameAr": "شركة مرافق الكهرباء والمياه بالجبيل وينبع",
+      "weightPct": 4.26
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": "ADES Holding Company",
+      "nameAr": "شركة اديس القابضة",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "Al Moammar Information Systems (MIS)",
+      "nameAr": "شركة المعمر لأنظمة المعلومات",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Maharah Human Resources Company",
+      "nameAr": "شركة مهارة للموارد البشرية",
+      "weightPct": 3.54
+    },
+    {
+      "nameEn": "The National Company for Insurance",
+      "nameAr": "الشركة الوطنية للتأمين",
+      "weightPct": 3.26
+    },
+    {
+      "nameEn": "Yamamah Cement Company",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 3.18
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2025-02-12_12-58-49_Ar.pdf"
+}

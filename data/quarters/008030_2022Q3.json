@@ -1,0 +1,138 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-13",
+  "returnPct": 5.94,
+  "ytdPct": 20.78,
+  "oneYearPct": 14.52,
+  "threeYearPct": 75.74,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.5222,
+  "holdings": [
+    {
+      "nameEn": "ACWA Power",
+      "nameAr": "اكوا بور",
+      "weightPct": 19.3
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 16.3
+    },
+    {
+      "nameEn": "ALHABIB",
+      "nameAr": null,
+      "weightPct": 9.2
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Tadawul",
+      "nameAr": null,
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "ALARABIA",
+      "nameAr": null,
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Solutions by STC",
+      "nameAr": "شركة حلول",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Bupa Insurance",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Leejam Sports Co.",
+      "nameAr": null,
+      "weightPct": 2.3
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 36.76
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 13.64
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.45
+      },
+      {
+        "labelEn": "Professional Services",
+        "labelAr": null,
+        "pct": 6.66
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "REIT",
+        "labelAr": null,
+        "pct": 5.24
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 4.73
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 3.52
+      },
+      {
+        "labelEn": "Food & Staples",
+        "labelAr": null,
+        "pct": 3.05
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 7
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (Saudi Arabia)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 115473260.66,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2022-10-13_17-51-20_En.pdf"
+}

@@ -1,0 +1,127 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-14",
+  "returnPct": 10.22,
+  "ytdPct": 31.79,
+  "oneYearPct": 31.79,
+  "threeYearPct": 19.59,
+  "sinceInceptionPct": null,
+  "navPerUnit": 5.51,
+  "holdings": [
+    {
+      "nameEn": "JAHEZ",
+      "nameAr": null,
+      "weightPct": 5.19
+    },
+    {
+      "nameEn": "BALADY",
+      "nameAr": null,
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "NABA ALSAHA",
+      "nameAr": null,
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "AME",
+      "nameAr": "شركة ألف ميم ياء للمعدات والأجهزة الطبية",
+      "weightPct": 4.02
+    },
+    {
+      "nameEn": "Sure",
+      "nameAr": null,
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "UNITED MINING",
+      "nameAr": "المتحدة للتعدين",
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 3.39
+    },
+    {
+      "nameEn": "CMCER",
+      "nameAr": null,
+      "weightPct": 3.06
+    },
+    {
+      "nameEn": "PRO MEDEX",
+      "nameAr": null,
+      "weightPct": 2.75
+    },
+    {
+      "nameEn": "NETWORKERS",
+      "nameAr": null,
+      "weightPct": 2.74
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 14.58
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 12.84
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 9.83
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 8.56
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.66
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 6.22
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 4.56
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 1.61
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.55
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.13
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 25020000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/346_5_2025-01-14_18-32-41_En.pdf"
+}

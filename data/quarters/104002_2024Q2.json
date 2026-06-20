@@ -1,0 +1,71 @@
+{
+  "listingCode": "104002",
+  "internalId": "349",
+  "inceptionDate": "2009-09-01",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-07-11",
+  "returnPct": 1.74,
+  "ytdPct": 6.3,
+  "oneYearPct": 17.88,
+  "threeYearPct": 104.72,
+  "sinceInceptionPct": null,
+  "navPerUnit": 46.5088,
+  "holdings": [
+    {
+      "nameEn": "Al Awwal Murabaha Fund",
+      "nameAr": "استثمار في صندوق مرابحات الأول",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Sabkim",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Nahdi",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Lajam",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": null
+    },
+    {
+      "nameEn": "Fakeeh",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Dawaa",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Al Muhafaza",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 9501314.47,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/349_5_2024-07-11_14-35-27_En.pdf"
+}

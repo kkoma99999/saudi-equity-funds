@@ -1,0 +1,138 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-15",
+  "returnPct": 16.91,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.2942,
+  "holdings": [
+    {
+      "nameEn": "SULAIMAN ALHABIB MEDICAL",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "SAUDI AIRLINES CATERING",
+      "nameAr": "التموين",
+      "weightPct": 8.5
+    },
+    {
+      "nameEn": "SAUDI RESEARCH & MARKETING",
+      "nameAr": null,
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "THEEB RENT ACAR",
+      "nameAr": null,
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "STC SOLUTIONS",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SEERA HOLDING",
+      "nameAr": null,
+      "weightPct": 6.9
+    },
+    {
+      "nameEn": "TAWUNIYA INSURANCE",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "ALKHORAYEF WATER POWER TECH",
+      "nameAr": null,
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "LUMI RENTAL",
+      "nameAr": "لومي للتأجير",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "nameAr": "الإنماء",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 17.6
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 13.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 11.4
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 25964988.72,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2024-01-15_17-51-56_En.pdf"
+}

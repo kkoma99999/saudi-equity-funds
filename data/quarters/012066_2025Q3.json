@@ -1,0 +1,103 @@
+{
+  "listingCode": "012066",
+  "internalId": "351",
+  "inceptionDate": "2024-09-07",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 10.74,
+  "ytdPct": 3.21,
+  "oneYearPct": -3.53,
+  "threeYearPct": null,
+  "sinceInceptionPct": -2.499,
+  "navPerUnit": 9.7501,
+  "holdings": [
+    {
+      "nameEn": "Saudi International Petrochemical Co",
+      "weightPct": 15.5
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 11.5
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 11.2
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Co",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Advanced Petrochemical Company",
+      "weightPct": 7.4
+    },
+    {
+      "nameEn": "ADNOC GAS PLC",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Company",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "National Industrialization Co",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "مواد",
+        "pct": 85
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "طاقة",
+        "pct": 8
+      },
+      {
+        "labelEn": "Commodities",
+        "labelAr": "سلع",
+        "pct": 6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 93
+      },
+      {
+        "labelEn": "United Arab Emirates",
+        "labelAr": "الإمارات العربية المتحدة",
+        "pct": 6
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 1
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 549533327.76,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_17-09-18_Ar.pdf"
+}

@@ -1,0 +1,179 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-13",
+  "returnPct": -6.83,
+  "ytdPct": -20.54,
+  "oneYearPct": -14.47,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 8.5172,
+  "holdings": [
+    {
+      "nameEn": "Local Murabaha 1",
+      "nameAr": null,
+      "weightPct": 17.29
+    },
+    {
+      "nameEn": "Local Murabaha 2",
+      "nameAr": null,
+      "weightPct": 17.29
+    },
+    {
+      "nameEn": "Marketing Home Group for Trading Co.",
+      "nameAr": null,
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "Hamad Mohammed Bin Saedan Real Estate Co.",
+      "nameAr": null,
+      "weightPct": 3.61
+    },
+    {
+      "nameEn": "Dar Al Majed Real Estate Co.",
+      "nameAr": null,
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Flynas Co.",
+      "nameAr": null,
+      "weightPct": 2.77
+    },
+    {
+      "nameEn": "Alfakhera for Mens Tailoring Co.",
+      "nameAr": null,
+      "weightPct": 2.52
+    },
+    {
+      "nameEn": "Sport Clubs Co.",
+      "nameAr": null,
+      "weightPct": 2.45
+    },
+    {
+      "nameEn": "Umm Al Qura for Development and Construction Co.",
+      "nameAr": null,
+      "weightPct": 2.2
+    },
+    {
+      "nameEn": "Jamjoom Fashion Trading Co.",
+      "nameAr": null,
+      "weightPct": 1.94
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Local Public Stocks",
+        "labelAr": null,
+        "pct": 49.15
+      },
+      {
+        "labelEn": "Money Market",
+        "labelAr": null,
+        "pct": 34.58
+      },
+      {
+        "labelEn": "Cash and Cash Equivalents",
+        "labelAr": null,
+        "pct": 16.26
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Local Murabaha",
+        "labelAr": null,
+        "pct": 34.58
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": null,
+        "pct": 16.26
+      },
+      {
+        "labelEn": "Real Estate Mgmt & Dev't",
+        "labelAr": null,
+        "pct": 9.89
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 7.19
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.19
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 5.07
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 4.02
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 3.18
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 2.77
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.66
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": null,
+        "pct": 2.52
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 1.69
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": null,
+        "pct": 1.44
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 1.43
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.41
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": null,
+        "pct": 0.7
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 69868910,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/781_5_2025-10-13_15-29-05_En.pdf"
+}

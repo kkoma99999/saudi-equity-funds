@@ -1,0 +1,117 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-10-10",
+  "returnPct": -4.29,
+  "ytdPct": -2.06,
+  "oneYearPct": -7.71,
+  "threeYearPct": 46.32,
+  "sinceInceptionPct": 49.04,
+  "navPerUnit": 14.9036,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 14
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 9.9
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co",
+      "nameAr": null,
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "nameAr": null,
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "Yanbu National Petrochemicals",
+      "nameAr": null,
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "National Medical Care",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 6.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 26.5
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 18.2
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Food & Beverage",
+        "labelAr": null,
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 13.5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 4.3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 88022089.01,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2022-10-10_17-36-02_En.pdf"
+}

@@ -1,0 +1,72 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 2.08,
+  "ytdPct": 4.53,
+  "oneYearPct": 5.07,
+  "threeYearPct": 62.98,
+  "sinceInceptionPct": 255.64,
+  "navPerUnit": 35.56399,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 17.16
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "weightPct": 5.36
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 5.14
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Saudi Telecom Company",
+      "weightPct": 4.19
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "Electrical Industries Company",
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transport Services",
+      "weightPct": 3.72
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 735973103.28,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-10-15_14-43-13_Ar.pdf"
+}

@@ -1,0 +1,68 @@
+{
+  "listingCode": "014010",
+  "internalId": "352",
+  "inceptionDate": "2018-02-14",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.89,
+  "ytdPct": 1.89,
+  "oneYearPct": 8.45,
+  "threeYearPct": 2.24,
+  "sinceInceptionPct": -12.703,
+  "navPerUnit": 8.7297,
+  "holdings": [
+    {
+      "nameEn": "Jadwa REIT",
+      "nameAr": "جنوى ريت",
+      "weightPct": 25.7
+    },
+    {
+      "nameEn": "Bonyan REIT",
+      "nameAr": "بنيان ريت",
+      "weightPct": 23.7
+    },
+    {
+      "nameEn": "Al-Inma Hotel REIT",
+      "nameAr": "الإنماء ريت الفندقي",
+      "weightPct": 20.6
+    },
+    {
+      "nameEn": "Taaleem REIT",
+      "nameAr": "تعليم ريت",
+      "weightPct": 15.2
+    },
+    {
+      "nameEn": "SEDCO Capital REIT",
+      "nameAr": "سدكو كابيتال ريت",
+      "weightPct": 14.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Real Estate Funds",
+        "labelAr": "الصناديق العقارية",
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 2
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 32938533,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2026-04-14_16-49-03_Ar.pdf"
+}

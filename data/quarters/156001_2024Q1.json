@@ -1,0 +1,138 @@
+{
+  "listingCode": "156001",
+  "internalId": "367",
+  "inceptionDate": "2011-07-06",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-21",
+  "returnPct": 16.99,
+  "ytdPct": 16.99,
+  "oneYearPct": 43.51,
+  "threeYearPct": 89.31,
+  "sinceInceptionPct": 283.55,
+  "navPerUnit": 3835.5,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 10.41
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 6.73
+    },
+    {
+      "nameEn": "National Commercial Bank",
+      "nameAr": null,
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Arabian Pipes Co",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 3.51
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunication Co",
+      "nameAr": null,
+      "weightPct": 3.29
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس",
+      "weightPct": 3.18
+    },
+    {
+      "nameEn": "National Shipping Co of Saudi Arabia/The",
+      "nameAr": null,
+      "weightPct": 3.07
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance Co",
+      "nameAr": null,
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 2.61
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co.",
+      "nameAr": "العربية للخدمات الإنشائية",
+      "weightPct": 2.49
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": null,
+        "pct": 97.8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2.2
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 29.2
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 8.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 8.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 7.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 7.4
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 7.1
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 6.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 5.3
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 3.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 15040092.42,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/367_5_2024-04-21_16-03-44_En.pdf"
+}

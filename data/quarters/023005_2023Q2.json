@@ -1,0 +1,117 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-10",
+  "returnPct": 10.72,
+  "ytdPct": 20.88,
+  "oneYearPct": 9.46,
+  "threeYearPct": 80.84,
+  "sinceInceptionPct": 70.46,
+  "navPerUnit": 17.0456,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 10.6
+    },
+    {
+      "nameEn": "Saudi Airlines Catering Co",
+      "nameAr": null,
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "nameAr": null,
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Natural Gas Distribution Co",
+      "nameAr": null,
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Yanbu National Petrochemicals",
+      "nameAr": null,
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "National Environment Recycling Co",
+      "nameAr": null,
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 29
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 14
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 14.9
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": null,
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 14.6
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 5.1
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 83460872.01,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2023-07-10_16-02-57_En.pdf"
+}

@@ -1,0 +1,153 @@
+{
+  "listingCode": "008041",
+  "internalId": "327",
+  "inceptionDate": "2023-06-04",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-16",
+  "returnPct": -4.24,
+  "ytdPct": -1.46,
+  "oneYearPct": 5.2,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.7893,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 8.17
+    },
+    {
+      "nameEn": "Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 6.83
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 6.52
+    },
+    {
+      "nameEn": "Cenomi Centers",
+      "nameAr": null,
+      "weightPct": 6.52
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 6.06
+    },
+    {
+      "nameEn": "United Electronics",
+      "nameAr": "المتحدة للإلكترونيات",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "Etihad Etisalat Telecom",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "Emaar Development",
+      "nameAr": null,
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 2.97
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 17.21
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 16.47
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 11.06
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 7.96
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 7.03
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 6.58
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 6.08
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 6.06
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 2.41
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 2.24
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": null,
+        "pct": 2.07
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": null,
+        "pct": 1.56
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": null,
+        "pct": 0.71
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 89.76
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 10.24
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 36342924.71,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-07-16_13-14-29_En.pdf"
+}

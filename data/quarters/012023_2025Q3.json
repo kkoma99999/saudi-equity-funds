@@ -1,0 +1,118 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-15",
+  "returnPct": 9.15,
+  "ytdPct": 3.19,
+  "oneYearPct": -1.23,
+  "threeYearPct": 24.76,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.7906,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 19.1
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Middle East Paper Company",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "The National Shipping Co. of Saudi Arabia",
+      "nameAr": "الشركة الوطنية للنقل البحري",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 3.4
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 3.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 74
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 11
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 3
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 94
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 6
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 57890312.31,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2025-10-15_16-34-01_En.pdf"
+}

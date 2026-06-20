@@ -1,0 +1,209 @@
+{
+  "listingCode": "004017",
+  "internalId": "324",
+  "inceptionDate": "2005-11-30",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 3.02,
+  "ytdPct": 3.02,
+  "oneYearPct": -8.29,
+  "threeYearPct": 35.57,
+  "sinceInceptionPct": 58.38,
+  "navPerUnit": 15.8385,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.93
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 6.86
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.41
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Industrial Equipment",
+      "nameAr": "الدريس",
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 3.83
+    },
+    {
+      "nameEn": "Saudi Reinsurance Company",
+      "nameAr": "الإعادة السعودية",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Bupa Arabia",
+      "nameAr": "بوبا العربية",
+      "weightPct": 3.49
+    },
+    {
+      "nameEn": "Atheeb Telecommunication",
+      "nameAr": "عذيب للإتصالات",
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "Bahri",
+      "nameAr": "البحري",
+      "weightPct": 3.06
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 99.77
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 0.23
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 31.11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 12.95
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 7.21
+      },
+      {
+        "labelEn": "Consumer Retailing (Non-Essential)",
+        "labelAr": "التوزيع والتجزئة للسلع الاستهلاكية غير الأساسية",
+        "pct": 6.97
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.95
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 5.71
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "البرمجيات والخدمات",
+        "pct": 3.83
+      },
+      {
+        "labelEn": "Healthcare Equipment & Services",
+        "labelAr": "معدات وخدمات الرعاية الصحية",
+        "pct": 3.59
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 3.06
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 2.74
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "خدمات المستهلك",
+        "pct": 2.65
+      },
+      {
+        "labelEn": "Pharmaceuticals & Biotechnology",
+        "labelAr": "الأدوية والتكنولوجيا الحيوية",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.98
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 1.69
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.48
+      },
+      {
+        "labelEn": "Diversified Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 1.22
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 1.16
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 1.35
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": "المنتجات المنزلية والشخصية",
+        "pct": 0.93
+      },
+      {
+        "labelEn": "Consumer Services (Other)",
+        "labelAr": "خدمات المستهلك",
+        "pct": 0.55
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.23
+      },
+      {
+        "labelEn": "Materials (Other)",
+        "labelAr": "المواد",
+        "pct": 0.14
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 99.77
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "النقد وما يعادله",
+        "pct": 0.23
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 56540000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/324_5_2026-04-14_16-56-17_Ar.pdf"
+}

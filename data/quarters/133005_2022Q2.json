@@ -1,0 +1,79 @@
+{
+  "listingCode": "133005",
+  "internalId": "358",
+  "inceptionDate": "2016-03-29",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-17",
+  "returnPct": -12.63,
+  "ytdPct": 2.51,
+  "oneYearPct": 8.67,
+  "threeYearPct": null,
+  "sinceInceptionPct": 145.18,
+  "navPerUnit": null,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": "Middle East Paper Company (MEPCO)",
+      "nameAr": "شركة الشرق الأوسط لصناعة وإنتاج الورق",
+      "weightPct": 9.19
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 8.19
+    },
+    {
+      "nameEn": "Bank Aljazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 7.64
+    },
+    {
+      "nameEn": "eXtra (United Electronics)",
+      "nameAr": "الشركة المتحدة للإلكترونيات",
+      "weightPct": 5.56
+    },
+    {
+      "nameEn": "Catrion / Saudi Airlines Catering",
+      "nameAr": "الشركة السعودية للخطوط للتموين",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "Methanol Chemicals Company (Chemanol)",
+      "nameAr": "شركة كيمائيات الميثانول",
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "شركة علم",
+      "weightPct": 4.21
+    },
+    {
+      "nameEn": "Arabian Internet & Communications Services (Solutions by STC)",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 3.82
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/358_5_2022-07-17_12-34-29_Ar.pdf"
+}

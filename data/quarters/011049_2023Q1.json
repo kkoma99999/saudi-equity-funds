@@ -1,0 +1,97 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 8.46,
+  "ytdPct": 8.46,
+  "oneYearPct": -6.53,
+  "threeYearPct": 21.72,
+  "sinceInceptionPct": 9.81,
+  "navPerUnit": 2.12,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 8.52
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 7.37
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "nameAr": "سابك",
+      "weightPct": 6.81
+    },
+    {
+      "nameEn": "EMAAR PROPERTIES PJSC",
+      "nameAr": null,
+      "weightPct": 6.05
+    },
+    {
+      "nameEn": "UNITED INTERNATIONAL TRANSPO",
+      "nameAr": null,
+      "weightPct": 5.01
+    },
+    {
+      "nameEn": "AL HAMMADI HOLDING",
+      "nameAr": null,
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "EMIRATES TELECOM GROUP CO",
+      "nameAr": null,
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "FERTIGLOBE PLC",
+      "nameAr": null,
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.99
+    },
+    {
+      "nameEn": "HUMANSOFT HOLDING CO KSC",
+      "nameAr": null,
+      "weightPct": 3.77
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 64.99
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 23.83
+      },
+      {
+        "labelEn": "KUWAIT",
+        "labelAr": null,
+        "pct": 5.89
+      },
+      {
+        "labelEn": "QATAR",
+        "labelAr": null,
+        "pct": 5.3
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 142050000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2023-04-13_17-23-42_En.pdf"
+}

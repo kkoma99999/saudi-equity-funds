@@ -1,0 +1,72 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2025-01-16",
+  "returnPct": -1.57,
+  "ytdPct": 14.79,
+  "oneYearPct": 14.79,
+  "threeYearPct": null,
+  "sinceInceptionPct": 48.74,
+  "navPerUnit": 14.87365,
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 8.84
+    },
+    {
+      "nameEn": "The National Agriculture Development",
+      "weightPct": 7.29
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 6.72
+    },
+    {
+      "nameEn": "Sasco",
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Reinsurance",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "Ataa Educational Co",
+      "weightPct": 6.26
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "Middle East Paper Co",
+      "weightPct": 5.27
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Mediterranean & Gulf Insurance",
+      "weightPct": 4.69
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 409648304.44,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-01-16_17-23-15_Ar.pdf"
+}

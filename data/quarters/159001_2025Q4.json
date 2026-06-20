@@ -1,0 +1,148 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -6.78,
+  "ytdPct": -2.56,
+  "oneYearPct": -2.56,
+  "threeYearPct": 59.25,
+  "sinceInceptionPct": 231.52,
+  "navPerUnit": 33.15165,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 19.22
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "weightPct": 6.23
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 5.31
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 4.31
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "weightPct": 4.14
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Rei",
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 3.71
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transp",
+      "weightPct": 3.48
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "Banks",
+        "pct": 26.11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "Insurance",
+        "pct": 15.08
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "Health Care Equipment & Services",
+        "pct": 11.03
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 8.97
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "Capital Goods",
+        "pct": 8.31
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "Telecommunication Services",
+        "pct": 7.42
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution",
+        "labelAr": "Consumer Discretionary Distribution",
+        "pct": 5.98
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "Software & Services",
+        "pct": 3.71
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "Industrials",
+        "pct": 3.21
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "Utilities",
+        "pct": 2.44
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "Commercial & Professional Services",
+        "pct": 2.14
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "Consumer Services",
+        "pct": 1.97
+      },
+      {
+        "labelEn": "Cash and Cash Equivalent",
+        "labelAr": "Cash and Cash Equivalent",
+        "pct": 1.97
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "Transportation",
+        "pct": 1.36
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 0.31
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 980436194.09,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2026-01-14_17-11-15_Ar.pdf"
+}

@@ -1,0 +1,82 @@
+{
+  "listingCode": "014001",
+  "internalId": "352",
+  "inceptionDate": "2005-11-30",
+  "quarter": 1,
+  "year": 2024,
+  "asOf": "2024-04-22",
+  "returnPct": 5.73,
+  "ytdPct": 5.73,
+  "oneYearPct": 30.32,
+  "threeYearPct": 56.35,
+  "sinceInceptionPct": 22.56,
+  "navPerUnit": 1.2256,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.3
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "Al-Tamween",
+      "nameAr": "التموين",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets",
+      "nameAr": "أسواق ع العثيم",
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Al Drees",
+      "nameAr": "الدريس",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Elm",
+      "nameAr": "علم",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Al Hammadi Company",
+      "nameAr": "الحمادي",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 675390835,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/352_5_2024-04-22_12-27-12_Ar.pdf"
+}

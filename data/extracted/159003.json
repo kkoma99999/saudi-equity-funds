@@ -1,0 +1,77 @@
+{
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "riskLevel": null,
+  "performance": {
+    "latestQuarterReturnPct": 0.63,
+    "ytdPct": 0.63,
+    "oneYearPct": -5.89,
+    "threeYearPct": null,
+    "sinceInceptionPct": 36.83,
+    "asOfQuarter": 1,
+    "asOfYear": 2026
+  },
+  "holdings": [
+    {
+      "nameEn": "Co For Cooperative Insurance",
+      "weightPct": 9.26
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Riyadh Cables Group Co",
+      "weightPct": 7.85
+    },
+    {
+      "nameEn": "Aldrees Petroleum And Transportation",
+      "weightPct": 7.19
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 6.68
+    },
+    {
+      "nameEn": "Elm Co",
+      "weightPct": 5.78
+    },
+    {
+      "nameEn": "National Medical Care Co",
+      "weightPct": 5.75
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "Saudi Re For Cooperative Rei",
+      "weightPct": 4.76
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 773206051.11,
+    "currency": "SAR"
+  },
+  "source": {
+    "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2026-04-14_16-25-02_Ar.pdf",
+    "asOf": "2026-04-14",
+    "extractedBy": "claude-read",
+    "extractedAt": "2026-06-18T00:00:00.000Z"
+  }
+}

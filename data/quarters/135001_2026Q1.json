@@ -1,0 +1,118 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 4.75,
+  "ytdPct": 4.75,
+  "oneYearPct": -7.13,
+  "threeYearPct": -6.6,
+  "sinceInceptionPct": null,
+  "navPerUnit": 27.663,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 24.34
+    },
+    {
+      "nameEn": "BMK Murabaha Fund",
+      "nameAr": null,
+      "weightPct": 13.8
+    },
+    {
+      "nameEn": "Saudi Electricity Co.",
+      "nameAr": null,
+      "weightPct": 11.5
+    },
+    {
+      "nameEn": "Jarir Marketing Co.",
+      "nameAr": null,
+      "weightPct": 9.71
+    },
+    {
+      "nameEn": "Dr.Sulaiman Al Habib Medical Services Group",
+      "nameAr": null,
+      "weightPct": 8.92
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.27
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 8.12
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 3.81
+    },
+    {
+      "nameEn": "Riyadh Cement Co.",
+      "nameAr": "أسمنت الرياض",
+      "weightPct": 3.73
+    },
+    {
+      "nameEn": "Almarai Co.",
+      "nameAr": null,
+      "weightPct": 3.64
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 86.2
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 13.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 35.84
+      },
+      {
+        "labelEn": "Mutual Fund",
+        "labelAr": "صناديق الاستثمار",
+        "pct": 13.8
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.92
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 8.27
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 8.12
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.91
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 20769149.23,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2026-04-14_12-45-36_Ar.pdf"
+}

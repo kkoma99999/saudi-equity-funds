@@ -1,0 +1,174 @@
+{
+  "listingCode": "004003",
+  "internalId": "324",
+  "inceptionDate": "1995-07-26",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -4.38,
+  "ytdPct": -9.07,
+  "oneYearPct": -9.07,
+  "threeYearPct": 39.9,
+  "sinceInceptionPct": 1500.39,
+  "navPerUnit": 160.0385,
+  "holdings": [
+    {
+      "nameEn": "SAB Murabaha Deposit",
+      "nameAr": null,
+      "weightPct": 27.48
+    },
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 21.24
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 7.23
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.74
+    },
+    {
+      "nameEn": "STC",
+      "nameAr": "اس تي سي",
+      "weightPct": 5.32
+    },
+    {
+      "nameEn": "BAHRI",
+      "nameAr": "البحري",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "ALBABTAIN",
+      "nameAr": null,
+      "weightPct": 3.84
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "Jamjoom Fashion Trading Co",
+      "nameAr": null,
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "MAADEN",
+      "nameAr": "معادن",
+      "weightPct": 3.02
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Saudi Arabia (Equities)",
+        "labelAr": null,
+        "pct": 97.2
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.8
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Murabaha",
+        "labelAr": null,
+        "pct": 27.48
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 25.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 11.53
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 11.06
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": null,
+        "pct": 3.59
+      },
+      {
+        "labelEn": "Consumer Discretionary Distribution & Retail",
+        "labelAr": null,
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 3.84
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 5.87
+      },
+      {
+        "labelEn": "Capital Goods (2)",
+        "labelAr": null,
+        "pct": 2.33
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": null,
+        "pct": 1.92
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 0.97
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 0.82
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 0.78
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 0.82
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.8
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 97.2
+      },
+      {
+        "labelEn": "Cash and equivalents",
+        "labelAr": null,
+        "pct": 2.8
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 83040000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2026-01-14_11-28-51_En.pdf"
+}

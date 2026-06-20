@@ -1,0 +1,117 @@
+{
+  "listingCode": "011046",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -4.71,
+  "ytdPct": -4.51,
+  "oneYearPct": -5.2,
+  "threeYearPct": 8.15,
+  "sinceInceptionPct": 11.92,
+  "navPerUnit": 3.26,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 19.31
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 6.63
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "weightPct": 5.65
+    },
+    {
+      "nameEn": "MIDDLE EAST SPECIALIZED CABL",
+      "weightPct": 5.46
+    },
+    {
+      "nameEn": "BANK AL-JAZIRA",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "THEEB RENT A CAR CO",
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "ALMARAI CO",
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "ARRIYADH DEVELOPMENT COMPANY",
+      "weightPct": 3.91
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "JABAL OMAR DEVELOPMENT CO",
+      "weightPct": 3.59
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 35.11
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 16.88
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 8.21
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الأساسية للمستهلك",
+        "pct": 7.71
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 7.5
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 6.97
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاختيارية للمستهلك",
+        "pct": 5.87
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.65
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 3.1
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.02
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 759020000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-07-14_17-15-21_Ar.pdf"
+}

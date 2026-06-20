@@ -1,0 +1,82 @@
+{
+  "listingCode": "001052",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -1.21,
+  "ytdPct": 29.19,
+  "oneYearPct": 24.28,
+  "threeYearPct": 104.03,
+  "sinceInceptionPct": 166.72,
+  "navPerUnit": 47.35,
+  "holdings": [
+    {
+      "nameEn": "ALINMA Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.96
+    },
+    {
+      "nameEn": "ALMARAI",
+      "nameAr": "المراعي",
+      "weightPct": 5.86
+    },
+    {
+      "nameEn": "SOLUTIONS",
+      "nameAr": "حلول",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 5.35
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "nameAr": "الشرق الأوسط",
+      "weightPct": 5.06
+    },
+    {
+      "nameEn": "ALBILAD BANK",
+      "nameAr": null,
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "ALMOUWASAT",
+      "nameAr": null,
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "nameAr": "شركة الحفر العربية",
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "CATERING",
+      "nameAr": "شركة كاتريون للتموين القابضة",
+      "weightPct": 4.21
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 21326504.06,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-10-12_14-56-31_En.pdf"
+}

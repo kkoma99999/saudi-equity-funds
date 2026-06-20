@@ -1,0 +1,72 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-10-16",
+  "returnPct": 4.97,
+  "ytdPct": 7.29,
+  "oneYearPct": 17.25,
+  "threeYearPct": 41.13,
+  "sinceInceptionPct": 171.431,
+  "navPerUnit": 27.1431,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil Company",
+      "weightPct": 15.14
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 13.67
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "weightPct": 5.73
+    },
+    {
+      "nameEn": "National Gas and Industrialization Company",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Makkah Construction and Development Company",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 5.12
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Company",
+      "weightPct": 4.85
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Services Group",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Saudi Tadawul Group",
+      "weightPct": 3.55
+    },
+    {
+      "nameEn": "Americana Restaurants International",
+      "weightPct": 3.47
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 548350314.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-10-16_17-11-33_Ar.pdf"
+}

@@ -1,0 +1,72 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -5.03,
+  "ytdPct": 0.43,
+  "oneYearPct": 0.43,
+  "threeYearPct": 66.06,
+  "sinceInceptionPct": 169.21,
+  "navPerUnit": 20.0035,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom",
+      "weightPct": 7.92
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Company",
+      "weightPct": 6.25
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "weightPct": 6.21
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "weightPct": 5.38
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 4.78
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "weightPct": 4.06
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 235519629.39,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-01-12_17-01-12_Ar.pdf"
+}

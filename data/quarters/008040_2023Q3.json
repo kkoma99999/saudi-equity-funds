@@ -1,0 +1,82 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-04-02",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-10-12",
+  "returnPct": -0.6,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.3462,
+  "holdings": [
+    {
+      "nameEn": "Seera Travel Group",
+      "nameAr": null,
+      "weightPct": 6.8
+    },
+    {
+      "nameEn": "TAM Development",
+      "nameAr": null,
+      "weightPct": 6.49
+    },
+    {
+      "nameEn": "Saudi Research & Marketing",
+      "nameAr": null,
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "Perfect Presentation",
+      "nameAr": null,
+      "weightPct": 5.89
+    },
+    {
+      "nameEn": "Saudi Air Catering",
+      "nameAr": null,
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "Alamar Foods",
+      "nameAr": null,
+      "weightPct": 4.67
+    },
+    {
+      "nameEn": "Alkhorayef Water & Power",
+      "nameAr": "الخريف لتقنية المياه والطاقة",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Anaam International Holding",
+      "nameAr": null,
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "Wafrah Ind & Deve",
+      "nameAr": null,
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 19229096.59,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2023-10-12_17-18-06_En.pdf"
+}

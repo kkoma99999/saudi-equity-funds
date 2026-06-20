@@ -1,0 +1,77 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": -1.5,
+  "ytdPct": -1.5,
+  "oneYearPct": 6.84,
+  "threeYearPct": null,
+  "sinceInceptionPct": 35.037,
+  "navPerUnit": 13.5037,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 8.3
+    },
+    {
+      "nameEn": "Jabal Omar Development",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Al Rajhi Awaeed Fund",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Almasane Alkobra Mining",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": "Al-Rajhi Company for...",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Saudi Real Estate Co.",
+      "weightPct": 3
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib",
+      "weightPct": 2.9
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 629568068.05,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2025-04-15_14-40-04_Ar.pdf"
+}

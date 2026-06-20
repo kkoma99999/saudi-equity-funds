@@ -1,0 +1,173 @@
+{
+  "listingCode": "008042",
+  "internalId": "327",
+  "inceptionDate": "2023-05-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-14",
+  "returnPct": -2.14,
+  "ytdPct": 1.06,
+  "oneYearPct": -3.19,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.8715,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.78
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 8.43
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical Services",
+      "nameAr": null,
+      "weightPct": 7.17
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.83
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Aldrees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.98
+    },
+    {
+      "nameEn": "Arabian Pipes",
+      "nameAr": "الشركة العربية للأنابيب",
+      "weightPct": 4.59
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Maaden (Saudi Arabian Mining)",
+      "nameAr": null,
+      "weightPct": 3.92
+    },
+    {
+      "nameEn": "Albabtain Power & Telecom",
+      "nameAr": null,
+      "weightPct": 3.51
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 21.28
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 10.91
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 9.15
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 8.51
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 6.99
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 6.88
+      },
+      {
+        "labelEn": "Technology Applications",
+        "labelAr": null,
+        "pct": 5.83
+      },
+      {
+        "labelEn": "Retail Trade",
+        "labelAr": null,
+        "pct": 5.59
+      },
+      {
+        "labelEn": "Wholesale Trade",
+        "labelAr": null,
+        "pct": 5.27
+      },
+      {
+        "labelEn": "Real Estate Development & Management",
+        "labelAr": null,
+        "pct": 4.07
+      },
+      {
+        "labelEn": "Commercial Services",
+        "labelAr": null,
+        "pct": 2.88
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": null,
+        "pct": 2.78
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": null,
+        "pct": 2.55
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": null,
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 0.99
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": null,
+        "pct": 0.97
+      },
+      {
+        "labelEn": "Consumer Goods",
+        "labelAr": null,
+        "pct": 0.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 99.41
+      },
+      {
+        "labelEn": "GCC",
+        "labelAr": null,
+        "pct": 0.59
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 261883214.21,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2025-10-14_17-25-25_En.pdf"
+}

@@ -1,0 +1,179 @@
+{
+  "listingCode": "157002",
+  "internalId": "781",
+  "inceptionDate": "2024-08-26",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-12",
+  "returnPct": -5.87,
+  "ytdPct": -5.87,
+  "oneYearPct": -34.16,
+  "threeYearPct": null,
+  "sinceInceptionPct": -29.349,
+  "navPerUnit": 7.0651,
+  "holdings": [
+    {
+      "nameEn": "Local Murabaha",
+      "nameAr": "مرابحة محلية",
+      "weightPct": 12.39
+    },
+    {
+      "nameEn": "Um Al Qura for Development and Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 10.55
+    },
+    {
+      "nameEn": "Cash and Equivalents",
+      "nameAr": "النقد ومايعادله",
+      "weightPct": 8.26
+    },
+    {
+      "nameEn": "Al Andiyah Sports Company",
+      "nameAr": "شركة الأندية للرياضة",
+      "weightPct": 4.48
+    },
+    {
+      "nameEn": "Rasan Information Technology",
+      "nameAr": "شركة رسن لتقنية المعلومات",
+      "weightPct": 4.45
+    },
+    {
+      "nameEn": "Al Masaar Al Shamil for Education",
+      "nameAr": "شركة المسار الشامل للتعليم",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "Nas Air",
+      "nameAr": "شركة طيران ناس",
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "United International Holding Company",
+      "nameAr": "الشركة المتحدة الدولية القابضة",
+      "weightPct": 3.83
+    },
+    {
+      "nameEn": "Shary for Commerce",
+      "nameAr": "شركة شري للتجارة",
+      "weightPct": 2.96
+    },
+    {
+      "nameEn": "Saleh Abdullah Al Rashid and Sons",
+      "nameAr": "شركة صالح عبدالعزيز الراشد وأوالده",
+      "weightPct": 2.94
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 79.02
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 8.26
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 20.64
+      },
+      {
+        "labelEn": "Local Murabaha",
+        "labelAr": "مرابحة محلية",
+        "pct": 12.39
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 12.06
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "النقد ومايعادله",
+        "pct": 8.26
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 6.82
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 5.98
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 5.87
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 4.59
+      },
+      {
+        "labelEn": "Health Care Equipment and Services",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4.53
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 4.45
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 3.83
+      },
+      {
+        "labelEn": "Commercial and Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.64
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Household and Personal Products",
+        "labelAr": "المنتجات المنزلية والشخصية",
+        "pct": 2.13
+      },
+      {
+        "labelEn": "Media and Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.33
+      },
+      {
+        "labelEn": "Consumer Durables and Apparel",
+        "labelAr": "السلع طويلة الاجل",
+        "pct": 0.66
+      },
+      {
+        "labelEn": "Other Assets",
+        "labelAr": "أصول اخرى",
+        "pct": 0.33
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 39437210,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/781_5_2026-04-12_17-10-09_Ar.pdf"
+}

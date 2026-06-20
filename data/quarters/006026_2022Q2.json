@@ -1,0 +1,118 @@
+{
+  "listingCode": "006026",
+  "internalId": "326",
+  "inceptionDate": "2005-04-01",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-25",
+  "returnPct": -11.52,
+  "ytdPct": 2.35,
+  "oneYearPct": 6.1,
+  "threeYearPct": 42.24,
+  "sinceInceptionPct": 19.44,
+  "navPerUnit": 11.94,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Oil CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 18.19
+    },
+    {
+      "nameEn": "Saudi Basic Industries",
+      "nameAr": null,
+      "weightPct": 10.03
+    },
+    {
+      "nameEn": "Saudi Arabian Mining",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 10.02
+    },
+    {
+      "nameEn": "Sahara International Petrochemical",
+      "nameAr": null,
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Bawan Co",
+      "nameAr": null,
+      "weightPct": 8.79
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 7.67
+    },
+    {
+      "nameEn": "Saudi Ceramic",
+      "nameAr": null,
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "Almarai",
+      "nameAr": "المراعي",
+      "weightPct": 4.07
+    },
+    {
+      "nameEn": "Advanced Petrochemicals",
+      "nameAr": null,
+      "weightPct": 3.79
+    },
+    {
+      "nameEn": "Savola Al-Azazia United",
+      "nameAr": null,
+      "weightPct": 3.13
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 48.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 20.01
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 15.7
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 9.8
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 3.85
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.21
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 100130000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/326_5_2022-07-25_12-40-14_En.pdf"
+}

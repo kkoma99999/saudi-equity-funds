@@ -1,0 +1,138 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": -3.63,
+  "ytdPct": -3.63,
+  "oneYearPct": -33.43,
+  "threeYearPct": 8.69,
+  "sinceInceptionPct": 292.12,
+  "navPerUnit": 3.92,
+  "holdings": [
+    {
+      "nameEn": "Ladn",
+      "nameAr": "لدن",
+      "weightPct": 7.91
+    },
+    {
+      "nameEn": "Al-Afaq Educational",
+      "nameAr": "الأفق التعليمية",
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "Nufuuz",
+      "nameAr": "نفوذ",
+      "weightPct": 4.72
+    },
+    {
+      "nameEn": "Miral",
+      "nameAr": "ميرال",
+      "weightPct": 4.03
+    },
+    {
+      "nameEn": "Idarat",
+      "nameAr": "إدارات",
+      "weightPct": 3.76
+    },
+    {
+      "nameEn": "United Mining",
+      "nameAr": "المتحدة للتعدين",
+      "weightPct": 3.72
+    },
+    {
+      "nameEn": "Asaq",
+      "nameAr": "عسق",
+      "weightPct": 3.66
+    },
+    {
+      "nameEn": "Rial",
+      "nameAr": "ريال",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "Adir",
+      "nameAr": "أدير",
+      "weightPct": 3.47
+    },
+    {
+      "nameEn": "Al-Khuzama",
+      "nameAr": "الخزامى",
+      "weightPct": 3.47
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 94.24
+      },
+      {
+        "labelEn": "Cash & other",
+        "labelAr": "نقد وأخرى",
+        "pct": 5.76
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 19.63
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الإستهلاكية",
+        "pct": 15.22
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 13.85
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 11.46
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 8.81
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 7.68
+      },
+      {
+        "labelEn": "Household & Personal Products",
+        "labelAr": "المنتجات المنزلية والشخصية",
+        "pct": 5.51
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 4.85
+      },
+      {
+        "labelEn": "Technology & IT Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 3.76
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 3.47
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 12960000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-04-14_16-28-11_Ar.pdf"
+}

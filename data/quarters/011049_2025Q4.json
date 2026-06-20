@@ -1,0 +1,87 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-19",
+  "returnPct": -2.94,
+  "ytdPct": -6.48,
+  "oneYearPct": -6.48,
+  "threeYearPct": 8.4,
+  "sinceInceptionPct": 9.07,
+  "navPerUnit": 2.31,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 14.78
+    },
+    {
+      "nameEn": "SEERA GROUP HOLDING",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 4.76
+    },
+    {
+      "nameEn": "ATAA EDUCATIONAL CO",
+      "nameAr": null,
+      "weightPct": 4.68
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "ETIHAD ETISALAT CO",
+      "nameAr": "اتحاد اتصالات",
+      "weightPct": 4.12
+    },
+    {
+      "nameEn": "ADNOC LOGISTICS & SERVICES",
+      "nameAr": null,
+      "weightPct": 4.04
+    },
+    {
+      "nameEn": "SAUDI ARABIAN OIL CO",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 3.96
+    },
+    {
+      "nameEn": "EMAAR PROPERTIES PJSC",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "FLYNAS CO SJSC",
+      "nameAr": null,
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "ABU DHABI ISLAMIC BANK",
+      "nameAr": null,
+      "weightPct": 3.85
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 88.21
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 11.79
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 162800000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2026-01-19_15-10-57_En.pdf"
+}

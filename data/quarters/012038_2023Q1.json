@@ -1,0 +1,129 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-25",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-04-13",
+  "returnPct": 11.54,
+  "ytdPct": 11.54,
+  "oneYearPct": -6.17,
+  "threeYearPct": 128.23,
+  "sinceInceptionPct": 123.12,
+  "navPerUnit": 22.3119,
+  "holdings": [
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": "Nahdi Medical Co.",
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets Company",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi Aramco Base Oil Co.",
+      "weightPct": 4.2
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 9
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 13
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 14
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الصحة",
+        "pct": 4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقار",
+        "pct": 5
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 10
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 22
+      },
+      {
+        "labelEn": "Information Technology",
+        "labelAr": "تقنية المعلومات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 248601256.41,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2023-04-13_15-47-32_Ar.pdf"
+}

@@ -1,0 +1,93 @@
+{
+  "listingCode": "138001",
+  "internalId": "608",
+  "inceptionDate": "2014-11-02",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-14",
+  "returnPct": 1.03,
+  "ytdPct": 1.03,
+  "oneYearPct": -16.43,
+  "threeYearPct": 23.9,
+  "sinceInceptionPct": 63.402,
+  "navPerUnit": 16.3402,
+  "holdings": [
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecom",
+      "nameAr": "إتحاد عذيب للاتصالات",
+      "weightPct": 5.4
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Fourth Milling Company",
+      "nameAr": "المطاحن الرابعة",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "Adir Real Estate Company",
+      "nameAr": "أدير العقارية",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Saudi Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "اخرى",
+        "pct": 0
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 2238767,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/608_5_2026-04-14_15-13-42_Ar.pdf"
+}

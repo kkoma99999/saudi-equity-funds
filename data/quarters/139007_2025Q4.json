@@ -1,0 +1,112 @@
+{
+  "listingCode": "139007",
+  "internalId": "622",
+  "inceptionDate": "2024-12-18",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -11.97,
+  "ytdPct": -12.19,
+  "oneYearPct": -12.19,
+  "threeYearPct": null,
+  "sinceInceptionPct": -11.55,
+  "navPerUnit": 8.81,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.2
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 9.78
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.31
+    },
+    {
+      "nameEn": "Almarai Co Ltd",
+      "nameAr": null,
+      "weightPct": 7.64
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 6.24
+    },
+    {
+      "nameEn": "Saudi Telecom Co",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "Saudi Kayan Petrochemical Co",
+      "nameAr": null,
+      "weightPct": 4.66
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical",
+      "nameAr": null,
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "Saudi Ind Investment Group",
+      "nameAr": null,
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "Sabic Agri-Nutrients Co",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.11
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 39.85
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 19.99
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.31
+      },
+      {
+        "labelEn": "Food, Beverage & Tobacco",
+        "labelAr": null,
+        "pct": 7.64
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 5.55
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 4.61
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 1.79
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 21200000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2026-01-14_09-36-25_En.pdf"
+}

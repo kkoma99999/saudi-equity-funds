@@ -1,0 +1,128 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-15",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": "2022-07-22",
+  "returnPct": -10.92,
+  "ytdPct": 9.9,
+  "oneYearPct": 19.11,
+  "threeYearPct": 14.12,
+  "sinceInceptionPct": 635.31,
+  "navPerUnit": 73.53,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "weightPct": 19.32
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 8.47
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "weightPct": 7.74
+    },
+    {
+      "nameEn": "SAUDI ARABIAN MINING CO",
+      "weightPct": 7.73
+    },
+    {
+      "nameEn": "SAUDI BASIC INDUSTRIES CORP",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "SAHARA INTERNATIONAL PETROCH",
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "ACWA POWER CO",
+      "weightPct": 4.77
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "weightPct": 4.37
+    },
+    {
+      "nameEn": "AL HAMMADI CO FOR DEVELOPMEN",
+      "weightPct": 3.74
+    },
+    {
+      "nameEn": "UNITED ELECTRONICS CO",
+      "weightPct": 3.49
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 96.61
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.39
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "القطاع المالي",
+        "pct": 39.16
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 24.57
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.49
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 5.63
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 5.47
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "السلع الاستهلاكية الكمالية",
+        "pct": 5.02
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 4.77
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 3.39
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 2.82
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": "الصناعة",
+        "pct": 2.69
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 2817138670.8,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2022-07-22_19-16-53_Ar.pdf"
+}

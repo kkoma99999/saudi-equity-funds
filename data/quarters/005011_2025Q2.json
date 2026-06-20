@@ -1,0 +1,178 @@
+{
+  "listingCode": "005011",
+  "internalId": "325",
+  "inceptionDate": "1993-06-05",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-10",
+  "returnPct": -6.93,
+  "ytdPct": -0.18,
+  "oneYearPct": 2.61,
+  "threeYearPct": 38.06,
+  "sinceInceptionPct": 1799.95,
+  "navPerUnit": 18999.4688,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.34
+    },
+    {
+      "nameEn": "Saudi Arabia Automotive Services",
+      "nameAr": "الشركة السعودية لخدمات السيارات والمعدات",
+      "weightPct": 7.39
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "شركة اتحاد إتصالات",
+      "weightPct": 4.94
+    },
+    {
+      "nameEn": "Al-Drees Petroleum & Transport Services",
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.89
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 3.68
+    },
+    {
+      "nameEn": "Um Al Qura for Development and Construction",
+      "nameAr": "شركة أم القرى للتنمية والإعمار",
+      "weightPct": 3.22
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Company (Maaden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 2.97
+    },
+    {
+      "nameEn": "Walaa Cooperative Insurance",
+      "nameAr": "شركة ولاء للتأمين التعاوني",
+      "weightPct": 2.85
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 29.41
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10.74
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.74
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 7.39
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.59
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 5.03
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمة الاتصالات",
+        "pct": 4.94
+      },
+      {
+        "labelEn": "Software & Technology Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 4.02
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 3.44
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التامين",
+        "pct": 2.85
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 2.72
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.63
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.15
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 1.95
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "الرعاية الصحية",
+        "pct": 1.94
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "الخدمات المالية",
+        "pct": 1.91
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 1.86
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": "الإعلام",
+        "pct": 1.37
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 1.32
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 560013372.42,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/325_5_2025-07-10_15-35-30_Ar.pdf"
+}

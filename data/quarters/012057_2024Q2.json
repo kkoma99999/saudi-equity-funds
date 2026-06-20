@@ -1,0 +1,78 @@
+{
+  "listingCode": "012057",
+  "internalId": "351",
+  "inceptionDate": "2023-08-29",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": 4.24,
+  "ytdPct": 20.41,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 31.841,
+  "navPerUnit": 13.1841,
+  "holdings": [
+    {
+      "nameEn": "Jabal Omar Development Company",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "weightPct": 6.6
+    },
+    {
+      "nameEn": "ACWA POWER Co.",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "Al-Rajhi Company for Cooperative Insurance",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Elm Co.",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Co.",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Dar Alarkan Real Estate Development Co.",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Development Works Food Co.",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Al Hammadi Company For Healthcare",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": "Arabian Drilling Co.",
+      "weightPct": 3.7
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "KSA",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 382827254.75,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-21_11-45-18_Ar.pdf"
+}

@@ -1,0 +1,72 @@
+{
+  "listingCode": "001016",
+  "internalId": "321",
+  "inceptionDate": "1996-11-21",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2024-01-14",
+  "returnPct": 17.89,
+  "ytdPct": 36.26,
+  "oneYearPct": 36.26,
+  "threeYearPct": 103.76,
+  "sinceInceptionPct": null,
+  "navPerUnit": 18.46,
+  "holdings": [
+    {
+      "nameEn": "ALRAJHI BANK",
+      "weightPct": 21.34
+    },
+    {
+      "nameEn": "SAUDI ARAMCO",
+      "weightPct": 9.05
+    },
+    {
+      "nameEn": "ALINMA BANK",
+      "weightPct": 8.97
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 6.17
+    },
+    {
+      "nameEn": "MIDDLE EAST",
+      "weightPct": 5.69
+    },
+    {
+      "nameEn": "SOLUATIONS",
+      "weightPct": 5.17
+    },
+    {
+      "nameEn": "NADEC",
+      "weightPct": 4.71
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "weightPct": 4.58
+    },
+    {
+      "nameEn": "SAL SAUDI LOGISTICS",
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "ALHAMMADI",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 915206459.4,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/321_5_2024-01-14_12-57-07_Ar.pdf"
+}

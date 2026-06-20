@@ -1,0 +1,82 @@
+{
+  "listingCode": "158017",
+  "internalId": "1061",
+  "inceptionDate": null,
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-07-14",
+  "returnPct": -0.6,
+  "ytdPct": -0.03,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": 9.69,
+  "navPerUnit": 10.2186,
+  "holdings": [
+    {
+      "nameEn": "BUDGET AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MESC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "EIC AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "RIYADHCA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SAUDIRE AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "ALDREES AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "MEH AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "TAWUNIYA AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "SHAKER AB",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "CHEMICAL AB",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 153014801.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/1061_5_2025-07-14_13-36-32_En.pdf"
+}

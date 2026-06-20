@@ -1,0 +1,61 @@
+{
+  "listingCode": "011082",
+  "internalId": "350",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-20",
+  "returnPct": 2.78,
+  "ytdPct": 1.51,
+  "oneYearPct": 5,
+  "threeYearPct": -3.29,
+  "sinceInceptionPct": 1.98,
+  "navPerUnit": 0.78,
+  "holdings": [
+    {
+      "nameEn": "JADWA REIT SAUDI FUND",
+      "weightPct": 25.33
+    },
+    {
+      "nameEn": "TALEEM REIT",
+      "weightPct": 24.01
+    },
+    {
+      "nameEn": "ALAHLI REIT FUND 1",
+      "weightPct": 16.12
+    },
+    {
+      "nameEn": "SEDCO CAPITAL REIT FUND",
+      "weightPct": 12.92
+    },
+    {
+      "nameEn": "AL RAJHI REIT",
+      "weightPct": 11.07
+    },
+    {
+      "nameEn": "BONYAN REIT",
+      "weightPct": 8.45
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "REIT",
+        "labelAr": "ريت",
+        "pct": 97.9
+      },
+      {
+        "labelEn": "Cash and Equivalents",
+        "labelAr": "نقد وما يعادله",
+        "pct": 2.1
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 16640000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2026-04-20_14-33-27_Ar.pdf"
+}

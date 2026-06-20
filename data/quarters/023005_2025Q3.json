@@ -1,0 +1,122 @@
+{
+  "listingCode": "023005",
+  "internalId": "355",
+  "inceptionDate": "2015-05-31",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-10-13",
+  "returnPct": 2.7,
+  "ytdPct": -0.55,
+  "oneYearPct": -3.23,
+  "threeYearPct": 21.57,
+  "sinceInceptionPct": 81.18,
+  "navPerUnit": 18.1176,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 20.6
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co.",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Saudi Telecom Co.",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co.",
+      "nameAr": "معادن",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co.",
+      "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": "شركة علم",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "ACWA Power Co.",
+      "nameAr": "أكوا باور",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp.",
+      "nameAr": null,
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Etihad Etisalat Co.",
+      "nameAr": "شركة إتحاد إتصالات",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 26.9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 12.7
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 10
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": null,
+        "pct": 7.9
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 10.6
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": null,
+        "pct": 7.3
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": null,
+        "pct": 3.9
+      },
+      {
+        "labelEn": "Others",
+        "labelAr": null,
+        "pct": 13.8
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 7
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 102425185.62,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/355_5_2025-10-13_12-26-24_En.pdf"
+}

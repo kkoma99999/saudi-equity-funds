@@ -1,0 +1,133 @@
+{
+  "listingCode": "139005",
+  "internalId": "622",
+  "inceptionDate": "2015-01-05",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-16",
+  "returnPct": -4.85,
+  "ytdPct": 5.31,
+  "oneYearPct": 5.31,
+  "threeYearPct": 19.1,
+  "sinceInceptionPct": 10.83,
+  "navPerUnit": 22.75,
+  "holdings": [
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "الرياض",
+      "weightPct": 9.77
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co",
+      "nameAr": "أرامكو السعودية",
+      "weightPct": 9.59
+    },
+    {
+      "nameEn": "Al Hammadi Holding",
+      "nameAr": null,
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "الأهلي",
+      "weightPct": 8.27
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 6.41
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 5.59
+    },
+    {
+      "nameEn": "Saudi British Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 5.44
+    },
+    {
+      "nameEn": "Astra Industrial Group",
+      "nameAr": "أسترا الصناعية",
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "Nahdi Medical Co",
+      "nameAr": "شركة النهدي الطبية",
+      "weightPct": 3.87
+    },
+    {
+      "nameEn": "Saudi Arabian Fertilizer Co",
+      "nameAr": null,
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 17.13
+      },
+      {
+        "labelEn": "Equities",
+        "labelAr": null,
+        "pct": 82.87
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": null,
+        "pct": 32.01
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 16.66
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.59
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": null,
+        "pct": 5.31
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": null,
+        "pct": 3.87
+      },
+      {
+        "labelEn": "Industrials",
+        "labelAr": null,
+        "pct": 3.34
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": null,
+        "pct": 1.64
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 17.13
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 38600000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/622_5_2023-01-16_16-55-46_En.pdf"
+}

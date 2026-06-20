@@ -1,0 +1,87 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-16",
+  "returnPct": -0.67,
+  "ytdPct": -0.67,
+  "oneYearPct": -1.58,
+  "threeYearPct": 5.25,
+  "sinceInceptionPct": 10.09,
+  "navPerUnit": 2.5,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI BANK",
+      "nameAr": "الراجحي",
+      "weightPct": 15.78
+    },
+    {
+      "nameEn": "BATIC INVESTMENTS AND LOGIST",
+      "nameAr": null,
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "BANK ALBILAD",
+      "nameAr": "بنك البلاد",
+      "weightPct": 4.95
+    },
+    {
+      "nameEn": "ZAMIL INDUSTRIAL INVESTMENT",
+      "nameAr": "الزامل للصناعة",
+      "weightPct": 4.93
+    },
+    {
+      "nameEn": "EMAAR DEVELOPMENT PJSC",
+      "nameAr": null,
+      "weightPct": 4.83
+    },
+    {
+      "nameEn": "ALDREES PETROLEUM AND TRANSP",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "SAUDI TELECOM CO",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 4.29
+    },
+    {
+      "nameEn": "ABU DHABI ISLAMIC BANK",
+      "nameAr": null,
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "ADNOC LOGISTICS & SERVICES",
+      "nameAr": null,
+      "weightPct": 3.94
+    },
+    {
+      "nameEn": "DR SULAIMAN AL HABIB MEDICAL",
+      "nameAr": "د. سليمان الحبيب الطبية",
+      "weightPct": 3.78
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "SAUDI ARABIA",
+        "labelAr": null,
+        "pct": 83.5
+      },
+      {
+        "labelEn": "UNITED ARAB EMIRATES",
+        "labelAr": null,
+        "pct": 16.5
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 188910000,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/350_5_2025-04-16_17-39-45_En.pdf"
+}

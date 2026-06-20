@@ -1,0 +1,94 @@
+{
+  "listingCode": "004004",
+  "internalId": "324",
+  "inceptionDate": "1999-12-29",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2023-01-12",
+  "returnPct": -8.54,
+  "ytdPct": 1.46,
+  "oneYearPct": 1.46,
+  "threeYearPct": 37.03,
+  "sinceInceptionPct": null,
+  "navPerUnit": 68.9963,
+  "holdings": [
+    {
+      "nameEn": "AL RAJHI",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 19.17
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الاهلي السعودي",
+      "weightPct": 18.05
+    },
+    {
+      "nameEn": "Arab National Bank",
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 9.99
+    },
+    {
+      "nameEn": "Saudi Awwal Bank",
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 9.98
+    },
+    {
+      "nameEn": "Riyad Bank",
+      "nameAr": "بنك الرياض",
+      "weightPct": 9.54
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 9.38
+    },
+    {
+      "nameEn": "Banque Saudi Fransi",
+      "nameAr": "البنك السعودي الفرنسي",
+      "weightPct": 8.17
+    },
+    {
+      "nameEn": "Bank AlBilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Bank Al-Jazira",
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Saudi Investment Bank",
+      "nameAr": "بنك الاستثمار",
+      "weightPct": 2.14
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Banks (Saudi Arabia)",
+        "labelAr": "قطاع البنوك بالمملكة العربية السعودية",
+        "pct": 100
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Banks (Saudi Arabia)",
+        "labelAr": "قطاع البنوك بالمملكة العربية السعودية",
+        "pct": 100
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 37031705.22,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/324_5_2023-01-12_16-40-18_En.pdf"
+}

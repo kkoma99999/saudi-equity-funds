@@ -1,0 +1,103 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 1,
+  "year": 2025,
+  "asOf": "2025-04-15",
+  "returnPct": -3.87,
+  "ytdPct": -3.87,
+  "oneYearPct": -4.41,
+  "threeYearPct": -0.91,
+  "sinceInceptionPct": null,
+  "navPerUnit": 19.3692,
+  "holdings": [
+    {
+      "nameEn": "Saudi Arabian Mining Company",
+      "nameAr": "معادن",
+      "weightPct": 16.5
+    },
+    {
+      "nameEn": "Saudi Arabia Fertilizers Co.",
+      "nameAr": "الأسمدة العربية السعودية (سافكو)",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Makkah Construction and Development Co.",
+      "nameAr": "مكة",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Saudi Industrial Investment Group",
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Saudi International Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Middle East Paper Company",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "أسمنت اليمامة",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Yanbu National Petrochemical Co.",
+      "nameAr": null,
+      "weightPct": 4.1
+    },
+    {
+      "nameEn": "Almasane Alkobra Mining Co.",
+      "nameAr": null,
+      "weightPct": 4
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp",
+      "nameAr": "سابك",
+      "weightPct": 3.8
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 70
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 8
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": null,
+        "pct": 22
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": null,
+        "pct": 98
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 2
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 54580257.83,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/351_5_2025-04-15_14-15-17_En.pdf"
+}

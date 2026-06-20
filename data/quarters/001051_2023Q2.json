@@ -1,0 +1,82 @@
+{
+  "listingCode": "001051",
+  "internalId": "321",
+  "inceptionDate": "2009-12-30",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-07-12",
+  "returnPct": 16.46,
+  "ytdPct": 30.13,
+  "oneYearPct": 16.52,
+  "threeYearPct": 66.88,
+  "sinceInceptionPct": null,
+  "navPerUnit": 19.1,
+  "holdings": [
+    {
+      "nameEn": "Bawan",
+      "nameAr": "شركة بوان",
+      "weightPct": 12.75
+    },
+    {
+      "nameEn": "JABAL OMAR",
+      "nameAr": "جبل عمر",
+      "weightPct": 9.61
+    },
+    {
+      "nameEn": "CERAMIC",
+      "nameAr": null,
+      "weightPct": 7.01
+    },
+    {
+      "nameEn": "EIC",
+      "nameAr": null,
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "YAMAMAH CEMENT",
+      "nameAr": null,
+      "weightPct": 5.15
+    },
+    {
+      "nameEn": "SAUDI CEMENT",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "DAR AL ARKAN",
+      "nameAr": null,
+      "weightPct": 4.84
+    },
+    {
+      "nameEn": "YANBU CEMENT",
+      "nameAr": "أسمينت ينبع",
+      "weightPct": 4.73
+    },
+    {
+      "nameEn": "ARABIAN CEMENT",
+      "nameAr": null,
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": "JAMJOOM PHARM.",
+      "nameAr": "جمجوم فارما",
+      "weightPct": 3.88
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      {
+        "labelEn": "Saudi stocks",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 9261738.93,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/321_5_2023-07-12_17-12-45_En.pdf"
+}

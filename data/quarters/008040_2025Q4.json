@@ -1,0 +1,148 @@
+{
+  "listingCode": "008040",
+  "internalId": "327",
+  "inceptionDate": "2023-03-14",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2026-01-14",
+  "returnPct": -4.97,
+  "ytdPct": -3.45,
+  "oneYearPct": -3.45,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.5757,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.97
+    },
+    {
+      "nameEn": "Saudi National Bank",
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 7.95
+    },
+    {
+      "nameEn": "Tawuniya Insurance",
+      "nameAr": "التعاونية للتأمين",
+      "weightPct": 7.76
+    },
+    {
+      "nameEn": "Sulaiman Alhabib Medical Services",
+      "nameAr": "سليمان الحبيب للخدمات الطبية",
+      "weightPct": 6.48
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services",
+      "nameAr": "الدريس للخدمات البترولية والنقليات",
+      "weightPct": 6.07
+    },
+    {
+      "nameEn": "Saudi First Bank",
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 5.11
+    },
+    {
+      "nameEn": "ELM",
+      "nameAr": "علم",
+      "weightPct": 5.02
+    },
+    {
+      "nameEn": "Flynas",
+      "nameAr": "طيران ناس",
+      "weightPct": 4.28
+    },
+    {
+      "nameEn": "Saudi Arabian Mining (Maaden)",
+      "nameAr": "التعدين العربية السعودية",
+      "weightPct": 4.17
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Industrials (SABIC)",
+      "nameAr": "المصانع الكبرى للتعدين",
+      "weightPct": 4.05
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 33.11
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": null,
+        "pct": 11.63
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": null,
+        "pct": 9.72
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": null,
+        "pct": 8.22
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": null,
+        "pct": 6.48
+      },
+      {
+        "labelEn": "Technology",
+        "labelAr": null,
+        "pct": 6.07
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 5.02
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": null,
+        "pct": 3.7
+      },
+      {
+        "labelEn": "Retail Distribution",
+        "labelAr": null,
+        "pct": 3.41
+      },
+      {
+        "labelEn": "Consumer Goods & Services",
+        "labelAr": null,
+        "pct": 3.09
+      },
+      {
+        "labelEn": "Professional Services",
+        "labelAr": null,
+        "pct": 2.19
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 2.05
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": null,
+        "pct": 2.01
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Local (KSA)",
+        "labelAr": null,
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 114033546.82,
+    "currency": "SAR"
+  },
+  "factSheetUrlEn": "/Resources/mfpdfs/factsheet/327_5_2026-01-14_17-42-37_En.pdf"
+}

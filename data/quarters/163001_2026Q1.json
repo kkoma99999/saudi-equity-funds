@@ -1,0 +1,129 @@
+{
+  "listingCode": "163001",
+  "internalId": "2343",
+  "inceptionDate": "2021-12-12",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-04-12",
+  "returnPct": 4.47,
+  "ytdPct": 4.47,
+  "oneYearPct": -3.51,
+  "threeYearPct": 6.4,
+  "sinceInceptionPct": 30.79,
+  "navPerUnit": 13.0329,
+  "holdings": [
+    {
+      "nameEn": "SNB",
+      "weightPct": 9.8
+    },
+    {
+      "nameEn": "ARAMCO",
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": "GIG",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "ADCO",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "SABB",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "RJHI",
+      "weightPct": 7.2
+    },
+    {
+      "nameEn": "BSFR",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": "STC",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "RIBL",
+      "weightPct": 2.4
+    },
+    {
+      "nameEn": "BUILDSTA",
+      "weightPct": 2.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "Equity",
+        "pct": 69.1
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "Cash & Equivalents",
+        "pct": 30.9
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Financials",
+        "labelAr": "Financials",
+        "pct": 41.9
+      },
+      {
+        "labelEn": "Cash & Equivalents",
+        "labelAr": "Cash & Equivalents",
+        "pct": 30.9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "Energy",
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "Real Estate",
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Communications Services",
+        "labelAr": "Communications Services",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Consumer Discretionary",
+        "labelAr": "Consumer Discretionary",
+        "pct": 2.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "Materials",
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "Consumer Staples",
+        "pct": 1.1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "Saudi Arabia",
+        "pct": 69.1
+      },
+      {
+        "labelEn": "Cash and Equiv.",
+        "labelAr": "Cash and Equiv.",
+        "pct": 30.9
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 26120916.17,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/2343_5_2026-04-12_14-30-54_Ar.pdf"
+}
