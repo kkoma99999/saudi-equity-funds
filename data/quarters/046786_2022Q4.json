@@ -1,0 +1,163 @@
+{
+  "listingCode": "046786",
+  "internalId": "340",
+  "inceptionDate": "2009-01-06",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2022-12-31",
+  "returnPct": -5.5,
+  "ytdPct": 3.16,
+  "oneYearPct": 3.16,
+  "threeYearPct": 63.4,
+  "sinceInceptionPct": null,
+  "navPerUnit": 673.9785,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 10.8,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 7.5,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بنك الرياض",
+      "weightPct": 6.7,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.2,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 4.2,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك السعودي البريطاني",
+      "weightPct": 4.1,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك العربي الوطني",
+      "weightPct": 3.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة أمريكانا للمطاعم العالمية بي إل سي",
+      "weightPct": 3.6,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 3.3,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 3,
+      "estimated": true
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 39.8
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 11.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 8.5
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 1
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 0.9
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 52389824.27,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/340_5_2023-10-11_16-56-29_Ar.pdf"
+}

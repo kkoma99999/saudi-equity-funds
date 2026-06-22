@@ -15,52 +15,62 @@
     {
       "nameEn": "ALRAJHI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.9,
+      "estimated": true
     },
     {
       "nameEn": "ADVANCED",
       "nameAr": "المتقدمة",
-      "weightPct": null
+      "weightPct": 7.7,
+      "estimated": true
     },
     {
       "nameEn": "SAL",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "SULAIMAN ALHABIB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "JABAL OMAR",
       "nameAr": "جبل عمر",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "ALINMA",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "ACWA POWER",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI ARAMCO",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "BJAZ",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "SIPCHEM",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     }
   ],
   "allocations": {

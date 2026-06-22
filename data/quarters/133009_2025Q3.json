@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 9.9399,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Saudi Paper Manufacturing",
+      "nameAr": null,
+      "weightPct": 7.08
+    },
+    {
+      "nameEn": "ALINMA",
+      "nameAr": null,
+      "weightPct": 6.92
+    },
+    {
+      "nameEn": "East Pipe",
+      "nameAr": null,
+      "weightPct": 6.31
+    },
+    {
+      "nameEn": "ATHEEB TELECOM",
+      "nameAr": null,
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "CARE",
+      "nameAr": null,
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "MESC",
+      "nameAr": null,
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": null,
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": null,
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "Yamamah Cement",
+      "nameAr": null,
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": null,
+      "weightPct": 4.63
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

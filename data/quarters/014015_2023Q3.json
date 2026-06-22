@@ -11,11 +11,68 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 11.7274,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "إنماء",
+      "weightPct": 8.6
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البالد",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتصالات",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Al Othaim Markets",
+      "nameAr": "أسواق ع المتين",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": "Almunajem Foods (Tamween)",
+      "nameAr": "التموين",
+      "weightPct": 7.1
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "سيرا",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "SABCO",
+      "nameAr": "سبكو",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Marnah",
+      "nameAr": "مرنة",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Electrical Industries Company",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 4.4
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia (Local)",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 29702955,

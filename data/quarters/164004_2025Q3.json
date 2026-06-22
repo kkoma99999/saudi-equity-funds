@@ -1,0 +1,158 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-05-02",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-09-30",
+  "returnPct": 1.92,
+  "ytdPct": -0.36,
+  "oneYearPct": -3.26,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.241,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "تداول",
+      "weightPct": 9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البحري",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "ولاء",
+      "weightPct": 7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الحبيب",
+      "weightPct": 7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سماسكو",
+      "weightPct": 6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البابطين",
+      "weightPct": 6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أكوا باور",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سال",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 1.2
+      },
+      {
+        "labelEn": "Technology & Advanced Industries",
+        "labelAr": "الصناعة التقنية والمتقدمة",
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Retail & Distribution Services",
+        "labelAr": "تطبيقات وتجزئة وتوزيع الخدمات",
+        "pct": 3
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 5.1
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Capital Markets",
+        "labelAr": "أسواق الأسهم الرأسمالية",
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 5.5
+      },
+      {
+        "labelEn": "Food & Agriculture",
+        "labelAr": "الزراعة والأغذية",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 6.6
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 6.8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.4
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 12.9
+      },
+      {
+        "labelEn": "Diversified Financials",
+        "labelAr": "الخدمات المالية المتنوعة",
+        "pct": 14
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 47962480,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3023_5_2026-05-04_11-02-06_Ar.pdf"
+}

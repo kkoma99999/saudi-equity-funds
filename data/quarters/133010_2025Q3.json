@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 9.5803,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Saudi Azm for Communication and...",
+      "nameAr": null,
+      "weightPct": 9.17
+    },
+    {
+      "nameEn": "National Environmental Recycling Co.",
+      "nameAr": null,
+      "weightPct": 6.88
+    },
+    {
+      "nameEn": "Asas Makeen Real Estate...",
+      "nameAr": null,
+      "weightPct": 5.47
+    },
+    {
+      "nameEn": "Gas Arabian Services Co.",
+      "nameAr": null,
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Miral Dental Clinics Co.",
+      "nameAr": null,
+      "weightPct": 4.09
+    },
+    {
+      "nameEn": "Jahez",
+      "nameAr": null,
+      "weightPct": 3.13
+    },
+    {
+      "nameEn": "Arabian United Float Glass Co.",
+      "nameAr": null,
+      "weightPct": 3.05
+    },
+    {
+      "nameEn": "Tam Development Co.",
+      "nameAr": null,
+      "weightPct": 2.73
+    },
+    {
+      "nameEn": "Qomel Co",
+      "nameAr": null,
+      "weightPct": 2.72
+    },
+    {
+      "nameEn": "UNITED MINING",
+      "nameAr": null,
+      "weightPct": 2.6
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

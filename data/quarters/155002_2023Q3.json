@@ -1,0 +1,38 @@
+{
+  "listingCode": "155002",
+  "internalId": "366",
+  "inceptionDate": "2015-04-15",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": null,
+  "returnPct": 9.82,
+  "ytdPct": 17.06,
+  "oneYearPct": -4.11,
+  "threeYearPct": 2.73,
+  "sinceInceptionPct": -16.33,
+  "navPerUnit": 8.3669,
+  "holdings": [
+    { "nameEn": "1320", "nameAr": "الشركة السعودية لانابيب الصلب", "weightPct": 11.95 },
+    { "nameEn": "1202", "nameAr": "الشرق الأوسط لصناعة وانتاج الورق", "weightPct": 11.52 },
+    { "nameEn": "1321", "nameAr": "شركة انابيب الشرق المتكاملة للصناعة", "weightPct": 10.61 },
+    { "nameEn": "9513", "nameAr": "شركة وطني للحديد والصلب", "weightPct": 10.05 },
+    { "nameEn": "4310", "nameAr": "مدينة المعرفة الاقتصادية", "weightPct": 9.90 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 44.91 },
+      { "labelEn": "Food Production", "labelAr": "انتاج الأغذية", "pct": 9.90 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 5.49 },
+      { "labelEn": "Real Estate Management and Development", "labelAr": "إدارة وتطوير العقارات", "pct": 11.16 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأس مالية", "pct": 7.80 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 8.79 },
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 11.95 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 25583944,
+    "currency": "SAR"
+  }
+}

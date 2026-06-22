@@ -15,52 +15,62 @@
     {
       "nameEn": "RJHI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 18.5,
+      "estimated": true
     },
     {
       "nameEn": "SNB AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.3,
+      "estimated": true
     },
     {
       "nameEn": "SAFCO AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     },
     {
       "nameEn": "SIPCHEM AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.9,
+      "estimated": true
     },
     {
       "nameEn": "RIBL AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "ARNB AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.8,
+      "estimated": true
     },
     {
       "nameEn": "SABB AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
       "nameEn": "CHEMANOL AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "RESEARCH AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     },
     {
       "nameEn": "SOLUTION AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     }
   ],
   "allocations": {

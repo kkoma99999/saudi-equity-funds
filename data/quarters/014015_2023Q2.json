@@ -11,11 +11,119 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 11.7935,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.09
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets",
+      "nameAr": "أسواق ع العثيم",
+      "weightPct": 8.07
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 7.91
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SISCO",
+      "nameAr": "سيسكو",
+      "weightPct": 6.61
+    },
+    {
+      "nameEn": "Tamween (Saudi Marketing / Tamween)",
+      "nameAr": "التموين",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "Budget Saudi (United International Transportation)",
+      "nameAr": "بدجت السعودية",
+      "weightPct": 6.14
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 6.05
+    },
+    {
+      "nameEn": "Tanmiah Food",
+      "nameAr": "تنمية",
+      "weightPct": 5.55
+    },
+    {
+      "nameEn": "Seera Group",
+      "nameAr": "سيرا",
+      "weightPct": 5.06
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 20
+      },
+      {
+        "labelEn": "Retail & Trade",
+        "labelAr": "تجارة و تجزئة",
+        "pct": 17
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 15
+      },
+      {
+        "labelEn": "Petrochemicals",
+        "labelAr": "البتروكيماويات",
+        "pct": 8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 8
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "الأغذية والمشروبات",
+        "pct": 7
+      },
+      {
+        "labelEn": "Diversified/Transformative Industries",
+        "labelAr": "الصناعات التحويلية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Hotels & Tourism",
+        "labelAr": "الفنادق و السياحة",
+        "pct": 6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 29788896,

@@ -11,7 +11,68 @@
   "threeYearPct": 35,
   "sinceInceptionPct": null,
   "navPerUnit": 18.0902,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": 14.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp - SABIC",
+      "nameAr": null,
+      "weightPct": 11.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Advanced Industries Co.",
+      "nameAr": null,
+      "weightPct": 9.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "The National Co. for Glass Industries",
+      "nameAr": null,
+      "weightPct": 8.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Arabian Internet and Communications",
+      "nameAr": null,
+      "weightPct": 7.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "United Electronics Co.",
+      "nameAr": null,
+      "weightPct": 6.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": null,
+      "weightPct": 5.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Arabia Refineries co.",
+      "nameAr": null,
+      "weightPct": 4.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Company for hardware",
+      "nameAr": null,
+      "weightPct": 4.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Alrajhi bank",
+      "nameAr": null,
+      "weightPct": 3.7,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

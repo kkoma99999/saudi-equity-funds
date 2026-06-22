@@ -1,0 +1,36 @@
+{
+  "listingCode": "011049",
+  "internalId": "350",
+  "inceptionDate": "2011-10-01",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-09-30",
+  "returnPct": 2.70,
+  "ytdPct": 9.87,
+  "oneYearPct": 4.49,
+  "threeYearPct": 8.72,
+  "sinceInceptionPct": null,
+  "navPerUnit": 2.50,
+  "holdings": [
+    { "nameEn": "AL RAJHI BANK", "nameAr": "AL RAJHI BANK", "weightPct": 15.24 },
+    { "nameEn": "ABU DHABI ISLAMIC BANK", "nameAr": "ABU DHABI ISLAMIC BANK", "weightPct": 6.52 },
+    { "nameEn": "ZAMIL INDUSTRIAL INVESTMENT", "nameAr": "ZAMIL INDUSTRIAL INVESTMENT", "weightPct": 5.27 },
+    { "nameEn": "RASAN INFORMATION TECHNOLOGY", "nameAr": "RASAN INFORMATION TECHNOLOGY", "weightPct": 5.18 },
+    { "nameEn": "ALDREES PETROLEUM AND TRANSP", "nameAr": "ALDREES PETROLEUM AND TRANSP", "weightPct": 4.96 },
+    { "nameEn": "ATAA EDUCATIONAL CO", "nameAr": "ATAA EDUCATIONAL CO", "weightPct": 4.84 },
+    { "nameEn": "SAUDI TELECOM CO", "nameAr": "SAUDI TELECOM CO", "weightPct": 4.73 },
+    { "nameEn": "EMAAR PROPERTIES PJSC", "nameAr": "EMAAR PROPERTIES PJSC", "weightPct": 4.26 },
+    { "nameEn": "ADNOC LOGISTICS & SERVICES", "nameAr": "ADNOC LOGISTICS & SERVICES", "weightPct": 4.24 },
+    { "nameEn": "BANK ALBILAD", "nameAr": "BANK ALBILAD", "weightPct": 4.10 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": "المملكة العربية السعودية", "pct": 84.98 },
+      { "labelEn": "United Arab Emirates", "labelAr": "الإمارات العربية المتحدة", "pct": 15.02 }
+    ]
+  },
+  "fundSize": { "aum": 181230000, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2025-12-09_12-03-58_Ar.pdf"
+}

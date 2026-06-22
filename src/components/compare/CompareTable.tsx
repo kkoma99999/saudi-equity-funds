@@ -22,7 +22,6 @@ export function CompareTable({
     { label: t('detail.fundManager'), render: (f) => <bdi>{pickLocalized(f.managerEn, f.managerAr, lang)}</bdi> },
     { label: t('detail.objective'), render: (f) => t(`enums.objective.${f.objective}`) },
     { label: t('detail.currency'), render: (f) => t(`enums.currency.${f.currency}`) },
-    { label: t('filters.shariah'), render: (f) => t(`enums.shariah.${f.shariahCompliant}`) },
     { label: t('detail.navPerUnit'), render: (f) => <span className="tnum">{formatNumber(f.navPerUnit, lang, 4)}</span> },
     { label: t('detail.aum'), render: (f) => <span className="tnum">{formatCurrency(f.fundSize?.aum ?? f.nav, lang, f.currency)}</span> },
     { label: t('detail.quarterReturn'), render: (f) => <PercentValue points={quarterReturnOf(f)} /> },

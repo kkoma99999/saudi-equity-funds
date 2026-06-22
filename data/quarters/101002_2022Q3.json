@@ -15,52 +15,62 @@
     {
       "nameEn": "SAUDI ARAMCO",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 14,
+      "estimated": true
     },
     {
       "nameEn": "ALUJAIN",
       "nameAr": "اللجين",
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "ELM",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "MAHARAH",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "AWPT",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "ACWA POWER",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "SEERA",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "SULAIMAN ALHABIB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     },
     {
       "nameEn": "CARE",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     },
     {
       "nameEn": "ASTRA INDUSTRIAL",
       "nameAr": "استرا الصناعية",
-      "weightPct": null
+      "weightPct": 3,
+      "estimated": true
     }
   ],
   "allocations": {

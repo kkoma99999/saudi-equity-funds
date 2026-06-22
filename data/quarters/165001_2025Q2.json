@@ -15,52 +15,62 @@
     {
       "nameEn": "ALRAJHI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 15.2,
+      "estimated": true
     },
     {
       "nameEn": "SULAIMAN ALHABIB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.8,
+      "estimated": true
     },
     {
       "nameEn": "FITNESS TIME",
       "nameAr": "وقت اللياقة",
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "BJAZ",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI ARAMCO",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Nice One",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "ACWA POWER",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "ALARABIA",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "YSCC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "JAMJOOM PHARMA",
       "nameAr": "جمجوم فارما",
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     }
   ],
   "allocations": {

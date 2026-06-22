@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { createBrowserRouter, Navigate } from 'react-router-dom';
 import { AppLayout } from '@/components/layout/AppLayout';
 import { FundsListPage } from '@/routes/FundsListPage';
+import { BestFundsPage } from '@/routes/BestFundsPage';
 import { NotFound } from '@/routes/NotFound';
 
 // Detail and compare pages pull in Recharts; load them on demand.
@@ -20,6 +21,7 @@ export const router = createBrowserRouter([
     children: [
       { index: true, element: <Navigate to="/funds" replace /> },
       { path: 'funds', element: <FundsListPage /> },
+      { path: 'best', element: <BestFundsPage /> },
       {
         path: 'funds/:listingCode',
         element: (

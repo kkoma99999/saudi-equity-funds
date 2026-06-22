@@ -1,0 +1,50 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2022-12-31",
+  "returnPct": -6.90,
+  "ytdPct": -5.28,
+  "oneYearPct": -5.73,
+  "threeYearPct": 32.51,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.3172,
+  "holdings": [
+    { "nameEn": "Jabal Omar Development Co.", "nameAr": "شركة جبل عمر للتطوير", "weightPct": 8.73 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 8.39 },
+    { "nameEn": "Almasane Alkobra Mining Co", "nameAr": "شركة المصانع الكبرى للتعدين", "weightPct": 7.93 },
+    { "nameEn": "Nama Chemicals Co", "nameAr": "شركة نماء للكيماويات", "weightPct": 7.10 },
+    { "nameEn": "ALMUNAJEM", "nameAr": "شركة المنجم للأغذية", "weightPct": 6.97 },
+    { "nameEn": "Cash", "nameAr": "النقد", "weightPct": 6.93 },
+    { "nameEn": "Alujain Corp.", "nameAr": "شركة اللجين", "weightPct": 6.31 },
+    { "nameEn": "Makkah Construction and Development Co", "nameAr": "شركة مكة للإنشاء والتعمير", "weightPct": 5.88 },
+    { "nameEn": "Arabian Shield Cooperative Insurance Co.", "nameAr": "شركة الدرع العربي للتأمين التعاوني", "weightPct": 5.17 },
+    { "nameEn": "Alinma Bank", "nameAr": "مصرف الإنماء", "weightPct": 4.78 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 29.09 },
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 18.99 },
+      { "labelEn": "Real Estate Mgmt & Dev't", "labelAr": "إدارة وتطوير العقارات", "pct": 14.60 },
+      { "labelEn": "Food & Staples Retailing", "labelAr": "تجزئة الأغذية", "pct": 7.17 },
+      { "labelEn": "Cash", "labelAr": "النقد", "pct": 6.93 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 5.17 },
+      { "labelEn": "Consumer Durables & Apparel", "labelAr": "السلع طويلة الأجل", "pct": 4.75 },
+      { "labelEn": "Diversified Financials", "labelAr": "الاستثمار والتمويل", "pct": 3.37 },
+      { "labelEn": "Software & Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 3.06 },
+      { "labelEn": "Industrial", "labelAr": "الصناعي", "pct": 1.82 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 1.61 },
+      { "labelEn": "Telecommunication Services", "labelAr": "الاتصالات", "pct": 1.48 },
+      { "labelEn": "Food & Beverages", "labelAr": "إنتاج الأغذية", "pct": 1.35 },
+      { "labelEn": "Real Estate Investment Trusts", "labelAr": "الصناديق العقارية المتداولة", "pct": 0.61 }
+    ],
+    "byGeography": [
+      { "labelEn": "Kingdom of Saudi Arabia", "labelAr": "المملكة العربية السعودية", "pct": 100.0 }
+    ]
+  },
+  "fundSize": { "aum": 13165361.31, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/342_5_2023-02-28_16-30-00_Ar.pdf"
+}

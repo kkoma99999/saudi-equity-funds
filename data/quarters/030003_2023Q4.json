@@ -1,0 +1,33 @@
+{
+  "listingCode": "030003",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2023-12-31",
+  "returnPct": 10.71,
+  "ytdPct": 38.82,
+  "oneYearPct": 38.82,
+  "threeYearPct": 89.50,
+  "sinceInceptionPct": null,
+  "navPerUnit": 942.7203,
+  "holdings": [
+    { "nameEn": "SAUDI ARABIAN OIL COMPANY", "nameAr": "SAUDI ARABIAN OIL COMPANY", "weightPct": 12.85 },
+    { "nameEn": "AL RAJHI BANK", "nameAr": "AL RAJHI BANK", "weightPct": 8.76 },
+    { "nameEn": "ELM CO", "nameAr": "ELM CO", "weightPct": 5.73 },
+    { "nameEn": "SABIC Agri-Nutrients Co", "nameAr": "SABIC Agri-Nutrients Co", "weightPct": 5.45 },
+    { "nameEn": "NATIONAL GAS & INDUSTRIALIZA", "nameAr": "NATIONAL GAS & INDUSTRIALIZA", "weightPct": 5.01 },
+    { "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP", "nameAr": "SAUDI INDUSTRIAL INVESTMENT GROUP", "weightPct": 4.56 },
+    { "nameEn": "SAUDI DAIRY & FOODSTUFF CO", "nameAr": "SAUDI DAIRY & FOODSTUFF CO", "weightPct": 4.48 },
+    { "nameEn": "NATIONAL SHIPPING CO OF/THE", "nameAr": "NATIONAL SHIPPING CO OF/THE", "weightPct": 4.07 },
+    { "nameEn": "ALINMA BANK", "nameAr": "ALINMA BANK", "weightPct": 3.94 },
+    { "nameEn": "ETIHAD ETISALAT CO", "nameAr": "ETIHAD ETISALAT CO", "weightPct": 3.76 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 770323711.82, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2024-09-08_12-42-49_Ar.pdf"
+}

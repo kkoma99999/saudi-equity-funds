@@ -1,0 +1,47 @@
+{
+  "listingCode": "102010",
+  "internalId": "347",
+  "inceptionDate": "2015-09-14",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-09-30",
+  "returnPct": -0.61,
+  "ytdPct": -6.35,
+  "oneYearPct": -6.53,
+  "threeYearPct": 12.50,
+  "sinceInceptionPct": null,
+  "navPerUnit": 19.4631,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": "بنك الراجحي", "weightPct": 17.81 },
+    { "nameEn": "Alinma Bank", "nameAr": "بنك الإنماء", "weightPct": 7.48 },
+    { "nameEn": "Saudi Telecom", "nameAr": "الاتصالات السعودية", "weightPct": 6.91 },
+    { "nameEn": "Rasan Information Technology Co.", "nameAr": "رسن لتقنية المعلومات", "weightPct": 5.63 },
+    { "nameEn": "Saudi Arabian Oil Co", "nameAr": "أرامكو السعودية", "weightPct": 5.39 },
+    { "nameEn": "Etihad Etisalat Company", "nameAr": "اتحاد اتصالات", "weightPct": 5.36 },
+    { "nameEn": "Umm Al Qura for Development and Construction Co.", "nameAr": "أم القرى للتطوير والإنشاء", "weightPct": 5.31 },
+    { "nameEn": "Arabian Internet and Communication Services Co", "nameAr": "الإنترنت العربية وخدمات الاتصالات", "weightPct": 5.18 },
+    { "nameEn": "Mouwasat Medical Services Company", "nameAr": "الموساط للخدمات الطبية", "weightPct": 5.06 },
+    { "nameEn": "Elm Co", "nameAr": "شركة علم", "weightPct": 4.98 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Bank", "labelAr": "البنوك", "pct": 25.50 },
+      { "labelEn": "Telecommunication services", "labelAr": "خدمات الاتصالات", "pct": 15.90 },
+      { "labelEn": "software & Services", "labelAr": "البرمجيات والخدمات", "pct": 10.20 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 8.80 },
+      { "labelEn": "Health Care Equipment & SVC", "labelAr": "معدات الرعاية الصحية والخدمات", "pct": 8.00 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 6.20 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 5.30 },
+      { "labelEn": "Real Estate Mgmt & Development", "labelAr": "إدارة وتطوير العقارات", "pct": 5.40 },
+      { "labelEn": "Diversified Financial", "labelAr": "الخدمات المالية المتنوعة", "pct": 3.10 },
+      { "labelEn": "Commercial & Professional SVC", "labelAr": "الخدمات التجارية والمهنية", "pct": 3.00 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 2.90 },
+      { "labelEn": "Materials", "labelAr": "المواد", "pct": 2.80 },
+      { "labelEn": "Food & Beverages", "labelAr": "الأغذية والمشروبات", "pct": 2.70 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 5256744.28, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/347_5_2026-01-11_18-25-23_Ar.pdf"
+}

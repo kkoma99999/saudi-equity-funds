@@ -11,11 +11,109 @@
   "threeYearPct": 13.61,
   "sinceInceptionPct": 30.67,
   "navPerUnit": 2.2412,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اس تي سي",
+      "weightPct": 9.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أرامكو",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أبيس",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سابك",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "نادك",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الإنماء",
+      "weightPct": 3.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.4
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 14
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13
+      },
+      {
+        "labelEn": "Consumer staples retailing & distribution",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 13
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الاتصالات",
+        "pct": 11
+      },
+      {
+        "labelEn": "Commercial & professional services",
+        "labelAr": "التصنيف التجاري والمهني",
+        "pct": 7
+      },
+      {
+        "labelEn": "Real estate management & development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Consumer discretionary retailing & distribution",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 43436497,

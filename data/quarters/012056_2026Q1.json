@@ -1,0 +1,46 @@
+{
+  "listingCode": "012056",
+  "internalId": "351",
+  "inceptionDate": "2023-08-16",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2024-03-31",
+  "returnPct": 13.57,
+  "ytdPct": 13.57,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.1187,
+  "holdings": [
+    { "nameEn": "Elm Co.", "nameAr": null, "weightPct": 9.50 },
+    { "nameEn": "Ades Holding Co.", "nameAr": null, "weightPct": 9.50 },
+    { "nameEn": "Makkah Construction and Development Co.", "nameAr": null, "weightPct": 8.90 },
+    { "nameEn": "Arabian Drilling Co.", "nameAr": null, "weightPct": 8.80 },
+    { "nameEn": "Jabal Omar Development Company", "nameAr": null, "weightPct": 8.70 },
+    { "nameEn": "ACWA POWER Co.", "nameAr": null, "weightPct": 8.50 },
+    { "nameEn": "Saudi Airlines Catering Company", "nameAr": null, "weightPct": 7.70 },
+    { "nameEn": "Aldrees Petroleum and Transport Services Co.", "nameAr": null, "weightPct": 7.20 },
+    { "nameEn": "SAL Saudi Logistics Services Co.", "nameAr": null, "weightPct": 6.40 },
+    { "nameEn": "Taiba Investments Co.", "nameAr": null, "weightPct": 4.90 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Consumer Staples", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 31 },
+      { "labelEn": "Real Estate", "labelAr": "العقار", "pct": 31 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 20 },
+      { "labelEn": "Industrials", "labelAr": "الصناعات", "pct": 12 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 9 },
+      { "labelEn": "Consumer Discretionary", "labelAr": "السلع الاستهلاكية الكمالية", "pct": 9 },
+      { "labelEn": "Information Technology", "labelAr": "تقنية المعلومات", "pct": 7 },
+      { "labelEn": "Cash", "labelAr": "نقد", "pct": 8 }
+    ],
+    "byGeography": [
+      { "labelEn": "KSA", "labelAr": null, "pct": 100 }
+    ]
+  },
+  "fundSize": {
+    "aum": 260304526.78,
+    "currency": "SAR"
+  }
+}

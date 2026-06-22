@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": 2.76,
   "navPerUnit": null,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 8.01
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 6.36
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.02
+    },
+    {
+      "nameEn": "East Pipes Integrated Company for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 5.99
+    },
+    {
+      "nameEn": "Almadina Cement Company",
+      "nameAr": "شركة أسمنت المدينة",
+      "weightPct": 5.41
+    },
+    {
+      "nameEn": "National Medical Care Company",
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 5.13
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Company",
+      "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة",
+      "weightPct": 4.82
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunication Company",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 4.57
+    },
+    {
+      "nameEn": "Mouwasat Medical Services Company",
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 4.56
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "شركة أسمنت اليمامة",
+      "weightPct": 4.48
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],

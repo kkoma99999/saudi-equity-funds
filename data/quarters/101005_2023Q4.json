@@ -1,0 +1,45 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2023-12-31",
+  "returnPct": 1.03,
+  "ytdPct": 19.68,
+  "oneYearPct": 21.50,
+  "threeYearPct": 2.10,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.12,
+  "holdings": [
+    { "nameEn": "Riyadh Cement", "nameAr": "أسمنت الرياض", "weightPct": 9.66 },
+    { "nameEn": "Jahez", "nameAr": "جاهز", "weightPct": 8.82 },
+    { "nameEn": "Learning Academy", "nameAr": "أكاديمية التعلم", "weightPct": 6.70 },
+    { "nameEn": null, "nameAr": "شور", "weightPct": 6.21 },
+    { "nameEn": null, "nameAr": "نبع الصحة", "weightPct": 5.71 },
+    { "nameEn": null, "nameAr": "تدوير", "weightPct": 5.41 },
+    { "nameEn": "Canadian Medical Center", "nameAr": "المركز الطبي الكندي", "weightPct": 4.97 },
+    { "nameEn": null, "nameAr": "نولجنت", "weightPct": 4.16 },
+    { "nameEn": null, "nameAr": "ألف ميم ياء", "weightPct": 4.05 },
+    { "nameEn": null, "nameAr": "نت وركرس", "weightPct": 3.69 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 13.77 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الإستهلاكية", "pct": 9.23 },
+      { "labelEn": "Business & Professional Services", "labelAr": "الخدمات التجارية والمهنية", "pct": 7.97 },
+      { "labelEn": "Technology Applications & Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 6.21 },
+      { "labelEn": "Healthcare", "labelAr": "الرعاية الصحية", "pct": 4.97 },
+      { "labelEn": "Food Retail", "labelAr": "تجزئة الأغذية", "pct": 4.78 },
+      { "labelEn": "Pharmaceuticals", "labelAr": "الأدوية", "pct": 3.62 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 2.88 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 1.93 },
+      { "labelEn": "Food Production", "labelAr": "إنتاج الإغذية", "pct": 1.45 },
+      { "labelEn": "Real Estate Management & Development", "labelAr": "إدارة وتطوير العقار", "pct": 0.33 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 37250000, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2024-01-14_17-34-56_Ar.pdf"
+}

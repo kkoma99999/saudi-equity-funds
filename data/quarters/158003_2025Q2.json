@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 17,
+      "estimated": true
     },
     {
       "nameEn": "Alinma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 7.8,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia for Cooperative Insurance",
       "nameAr": "بوبا العربية",
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Co",
       "nameAr": "الصناعات الكهربائية",
-      "weightPct": null
+      "weightPct": 5.8,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Re for Cooperative Reinsurance",
       "nameAr": "الشركة السعودية لإعادة التأمين التعاوني",
-      "weightPct": null
+      "weightPct": 5.8,
+      "estimated": true
     },
     {
       "nameEn": "Budget Saudi",
       "nameAr": "بدجت السعودية",
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "Co for Cooperative Insurance (Tawuniya)",
       "nameAr": "شركة التأمين للتأمين التعاوني",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Riyadh Cable Group Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport Services",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "Al-Khaleej Training and Education (Shaker)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     }
   ],
   "allocations": {

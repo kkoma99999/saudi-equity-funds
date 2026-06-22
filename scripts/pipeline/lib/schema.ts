@@ -15,6 +15,7 @@ export const HoldingZ = z.object({
   nameEn: z.string().min(1),
   nameAr: z.string().nullable().optional(),
   weightPct: z.number().nullable(),
+  estimated: z.boolean().optional(),
 });
 
 export const AllocationSliceZ = z.object({

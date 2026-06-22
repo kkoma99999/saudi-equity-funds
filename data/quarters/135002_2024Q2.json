@@ -1,0 +1,36 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -5.56,
+  "ytdPct": -3.78,
+  "oneYearPct": 2.11,
+  "threeYearPct": 1.58,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.80,
+  "holdings": [
+    { "nameEn": "Riyad SAR Trade Fund", "nameAr": "صندوق ريادي للسار", "weightPct": 15.57 },
+    { "nameEn": "Riyadh Cement", "nameAr": "أسمنت الرياض", "weightPct": 6.04 },
+    { "nameEn": "Knowledge Net", "nameAr": "نت للمعرفة", "weightPct": 5.55 },
+    { "nameEn": "Saudi Aramco Base Oil", "nameAr": "أرامكو السعودية للزيوت الأساسية", "weightPct": 3.89 },
+    { "nameEn": "Tam Development", "nameAr": "تام للتطوير", "weightPct": 2.88 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Mutual Funds", "labelAr": "صناديق الاستثمار", "pct": 15.57 },
+      { "labelEn": "Software & Services", "labelAr": "البرمجيات والخدمات", "pct": 2.88 },
+      { "labelEn": "REITs", "labelAr": "صناديق الريت", "pct": 0.13 },
+      { "labelEn": "Pharma, Biotech & Life Science", "labelAr": "الأدوية والتقنية الحيوية وعلوم الحياة", "pct": 2.01 },
+      { "labelEn": "Food & Beverages", "labelAr": "الأغذية والمشروبات", "pct": 7.31 },
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 11.02 },
+      { "labelEn": "Utilities", "labelAr": "المرافق", "pct": 2.64 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 4139427, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-20-19_Ar.pdf"
+}

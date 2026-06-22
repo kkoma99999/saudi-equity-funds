@@ -1,0 +1,43 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-16",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2022-12-31",
+  "returnPct": -4.10,
+  "ytdPct": 3.75,
+  "oneYearPct": 3.75,
+  "threeYearPct": 17.43,
+  "sinceInceptionPct": 1788.70,
+  "navPerUnit": 188.87,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": null, "weightPct": 16.20 },
+    { "nameEn": "Saudi National Bank/The", "nameAr": null, "weightPct": 9.29 },
+    { "nameEn": "Bank AlBilad", "nameAr": null, "weightPct": 6.69 },
+    { "nameEn": "Saudi British Bank/The", "nameAr": null, "weightPct": 5.79 },
+    { "nameEn": "Saudi Arabian Oil Co", "nameAr": null, "weightPct": 5.29 },
+    { "nameEn": "Saudi Basic Industries Corp", "nameAr": null, "weightPct": 4.41 },
+    { "nameEn": "Sipchem", "nameAr": null, "weightPct": 4.12 },
+    { "nameEn": "Nahdi Medical Co", "nameAr": null, "weightPct": 3.96 },
+    { "nameEn": "Co for Cooperative Insurance/T", "nameAr": null, "weightPct": 3.50 },
+    { "nameEn": "Riyad Bank", "nameAr": null, "weightPct": 3.14 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Financials", "labelAr": null, "pct": 49.15 },
+      { "labelEn": "Materials", "labelAr": null, "pct": 20.71 },
+      { "labelEn": "Energy", "labelAr": null, "pct": 7.80 },
+      { "labelEn": "Cash", "labelAr": null, "pct": 6.17 },
+      { "labelEn": "Consumer Staples", "labelAr": null, "pct": 5.79 },
+      { "labelEn": "Communication Services", "labelAr": null, "pct": 3.11 },
+      { "labelEn": "Consumer Discretionary", "labelAr": null, "pct": 2.92 },
+      { "labelEn": "Health Care", "labelAr": null, "pct": 2.57 },
+      { "labelEn": "Industrials", "labelAr": null, "pct": 1.79 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 705392165.24, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-03-30_23-41-59_Ar.pdf"
+}

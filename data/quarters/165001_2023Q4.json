@@ -15,52 +15,62 @@
     {
       "nameEn": "TASNEE",
       "nameAr": "تصنيع",
-      "weightPct": null
+      "weightPct": 9.3,
+      "estimated": true
     },
     {
       "nameEn": "ADVANCED",
       "nameAr": "المتقدمة",
-      "weightPct": null
+      "weightPct": 9.1,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 9.1,
+      "estimated": true
     },
     {
       "nameEn": "FIRST MILLS",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.8,
+      "estimated": true
     },
     {
       "nameEn": "MIS",
       "nameAr": "ام آي اس",
-      "weightPct": null
+      "weightPct": 7.2,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI ARAMCO",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     },
     {
       "nameEn": "SSP",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": true
     },
     {
       "nameEn": "JAMJOOM PHARMA",
       "nameAr": "جمجوم فارما",
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "ADES",
       "nameAr": "أديس",
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     }
   ],
   "allocations": {

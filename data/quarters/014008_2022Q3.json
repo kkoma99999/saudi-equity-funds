@@ -11,11 +11,109 @@
   "threeYearPct": 11.37,
   "sinceInceptionPct": 61.13,
   "navPerUnit": 1.8635,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 13.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 8.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Tamween",
+      "nameAr": "تموين",
+      "weightPct": 5.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "eXtra (United Electronics Company)",
+      "nameAr": "إكسترا",
+      "weightPct": 5.2,
+      "estimated": true
+    },
+    {
+      "nameEn": "Maharah Human Resources Company",
+      "nameAr": "مهارة",
+      "weightPct": 4.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "SABIC (Saudi Basic Industries Corporation)",
+      "nameAr": "سابك",
+      "weightPct": 4.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "City Cement Company (Al Madina Cement)",
+      "nameAr": "أسمنت المدينة",
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Ground Services Company",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "Elm Company",
+      "nameAr": "علم",
+      "weightPct": 3.5,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 17.59
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 16.02
+      },
+      {
+        "labelEn": "Consumer Discretionary Retailing",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 10.98
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "ريت",
+        "pct": 10.51
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "خدمات التجارية والمهنية",
+        "pct": 10.45
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "نقد",
+        "pct": 5.28
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 21036952,

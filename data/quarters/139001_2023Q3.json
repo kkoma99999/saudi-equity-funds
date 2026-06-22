@@ -50,7 +50,8 @@
     {
       "nameEn": "Yanbu National Petrochemical Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.88,
+      "estimated": false
     },
     {
       "nameEn": "United International Transpo",

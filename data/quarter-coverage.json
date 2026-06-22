@@ -1,0 +1,1513 @@
+[
+  {
+    "code": "008030",
+    "name": "anb capital IPO Fund (Shariah)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006036",
+    "name": "SAB Invest Saudi Freestyle Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "004003",
+    "name": "Al Yusr Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "104004",
+    "name": "Alawwal Periodical Income Fund",
+    "excluded": true,
+    "availCount": 15,
+    "usedCount": 1,
+    "availRange": "2022Q1..2026Q1",
+    "missing": [
+      "2022Q1",
+      "2022Q2",
+      "2022Q3",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "104002",
+    "name": "Alawwal Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 15,
+    "usedCount": 15,
+    "availRange": "2022Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012064",
+    "name": "Trahum Endowment Fund",
+    "excluded": true,
+    "availCount": 9,
+    "usedCount": 1,
+    "availRange": "2024Q1..2026Q1",
+    "missing": [
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "012062",
+    "name": "Takaful Endowment Fund",
+    "excluded": true,
+    "availCount": 9,
+    "usedCount": 1,
+    "availRange": "2024Q1..2026Q1",
+    "missing": [
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "012038",
+    "name": "Al Rajhi Growth and Dividends Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012047",
+    "name": "Al Rajhi Freestyle Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "133010",
+    "name": "Derayah Nomu Market Fund",
+    "excluded": false,
+    "availCount": 4,
+    "usedCount": 4,
+    "availRange": "2025Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "164004",
+    "name": "Miyar Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 12,
+    "usedCount": 11,
+    "availRange": "2023Q2..2026Q1",
+    "missing": [
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "478001",
+    "name": "Sadara Freestyle Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 2,
+    "usedCount": 2,
+    "availRange": "2025Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "041001",
+    "name": "Kamco Saudi Equity Fund Class (A)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "041003",
+    "name": "Kamco Saudi Equity Fund Class (B)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "041004",
+    "name": "KAMCO Freestyle Saudi Equity Fund (Shariah)",
+    "excluded": false,
+    "availCount": 5,
+    "usedCount": 5,
+    "availRange": "2025Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158006",
+    "name": "GIB Saudi Equity Fund - Class C",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158005",
+    "name": "GIB Saudi Equity Fund - Class B",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158017",
+    "name": "GIB Saudi Small and Mid-Cap Equity Fund - CLASS (C)",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158016",
+    "name": "GIB Saudi Small and Mid-Cap Equity Fund - CLASS (B)",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158018",
+    "name": "GIB Saudi Small and Mid-Cap Equity Fund - Class (A)",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "003201",
+    "name": "Alistithmar Capital Saudi Companies Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "030031",
+    "name": "Jadwa Saudi Equity Fund II Class A",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 5,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [
+      "2025Q1"
+    ],
+    "extra": []
+  },
+  {
+    "code": "030016",
+    "name": "Jadwa Saudi Equity Fund - Class A",
+    "excluded": false,
+    "availCount": 11,
+    "usedCount": 10,
+    "availRange": "2023Q3..2026Q1",
+    "missing": [
+      "2025Q1"
+    ],
+    "extra": []
+  },
+  {
+    "code": "030003",
+    "name": "Jadwa Saudi Equity Fund - Class B",
+    "excluded": false,
+    "availCount": 11,
+    "usedCount": 10,
+    "availRange": "2023Q3..2026Q1",
+    "missing": [
+      "2025Q1"
+    ],
+    "extra": []
+  },
+  {
+    "code": "004017",
+    "name": "SAB Invest Saudi Conventional Freestyle Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "003219",
+    "name": "Alistithmar Capital Small-Mid Cap. Saudi Companies Fund",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 6,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "024001",
+    "name": "YAQEEN Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "030032",
+    "name": "Jadwa Saudi Equity Fund II Class B",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 5,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [
+      "2025Q1"
+    ],
+    "extra": []
+  },
+  {
+    "code": "030017",
+    "name": "Jadwa Saudi Equity Fund - Class C",
+    "excluded": false,
+    "availCount": 11,
+    "usedCount": 11,
+    "availRange": "2023Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "002002",
+    "name": "Aljazira Saudi Equities Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "030033",
+    "name": "Jadwa Saudi Equity Fund II Class C",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 6,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "133005",
+    "name": "Derayah FreeStyle Saudi Equity fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012056",
+    "name": "Al Rajhi Inclusion Fund",
+    "excluded": false,
+    "availCount": 11,
+    "usedCount": 11,
+    "availRange": "2023Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012023",
+    "name": "Al Rajhi Materials Sector Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001052",
+    "name": "Riyad Small and Medium Cap Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "003214",
+    "name": "Alistithmar Capital Freestyle Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "172001",
+    "name": "WinVeston Saudi Equity Quant Fund",
+    "excluded": false,
+    "availCount": 2,
+    "usedCount": 2,
+    "availRange": "2025Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "167004",
+    "name": "Artal Saudi Equity Freestyle Fund (Class B)",
+    "excluded": false,
+    "availCount": 5,
+    "usedCount": 5,
+    "availRange": "2025Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012065",
+    "name": "Al Rajhi Large-Cap Fund",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012066",
+    "name": "AL-Rajhi petrochemical Fund",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158003",
+    "name": "GIB Opportunistic Saudi Equity Fund - Class (C)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158002",
+    "name": "GIB Opportunistic Saudi Equity Fund - Class (B)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "158023",
+    "name": "GIB Opportunistic Saudi Equity Fund - Class (A)",
+    "excluded": false,
+    "availCount": 4,
+    "usedCount": 4,
+    "availRange": "2025Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001051",
+    "name": "Riyad Emaar Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001014",
+    "name": "Riyad Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "167003",
+    "name": "Artal Saudi Equity Freestyle Fund (Class A)",
+    "excluded": false,
+    "availCount": 5,
+    "usedCount": 5,
+    "availRange": "2025Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "003200",
+    "name": "Alistithmar Capital Saudi Equity  Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "011167",
+    "name": "SNB Capital Saudi Nomu Market Fund",
+    "excluded": false,
+    "availCount": 5,
+    "usedCount": 5,
+    "availRange": "2025Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "011083",
+    "name": "SNB Capital Saudi Small and Mid-Cap Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "011082",
+    "name": "SNB Capital Fund of REITs Fund",
+    "excluded": true,
+    "availCount": 16,
+    "usedCount": 1,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "012002",
+    "name": "Al Rajhi Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012044",
+    "name": "Al Rajhi MSCI Saudi Multi Factor Index Funds",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "030034",
+    "name": "Jadwa Saudi Equity Fund II Class D",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 6,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "030024",
+    "name": "Jadwa Saudi Equity Fund - Class D",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 6,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "023005",
+    "name": "Saudi Opportunities Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001027",
+    "name": "Riyad Blue Chip Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001025",
+    "name": "Riyad Balanced Income Fund",
+    "excluded": true,
+    "availCount": 16,
+    "usedCount": 1,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "001054",
+    "name": "Riyad Income Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001016",
+    "name": "Riyad Saudi Equity Sharia Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "157003",
+    "name": "SEDCO Capital Saudi Freestyle Artificial Intelligence Fund",
+    "excluded": false,
+    "availCount": 4,
+    "usedCount": 4,
+    "availRange": "2025Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "157002",
+    "name": "SEDCO Capital IPO Fund",
+    "excluded": true,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "138001",
+    "name": "Musharaka Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 15,
+    "usedCount": 15,
+    "availRange": "2022Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "046786",
+    "name": "Morgan Stanley Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "009006",
+    "name": "SNB Capital Healthcare & Education Sectors Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "009018",
+    "name": "SNB Capital Saudi Large-Mid Cap Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "009033",
+    "name": "SNB Capital Al Ataa Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "011044",
+    "name": "SNB Capital Saudi Trading Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "011046",
+    "name": "SNB Capital Freestyle Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "011049",
+    "name": "SNB Capital GCC Growth and Income Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012057",
+    "name": "Al Rajhi Momentum Fund",
+    "excluded": false,
+    "availCount": 11,
+    "usedCount": 11,
+    "availRange": "2023Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "012060",
+    "name": "Al Rajhi Mid/Small-Cap Fund",
+    "excluded": false,
+    "availCount": 10,
+    "usedCount": 10,
+    "availRange": "2023Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "101002",
+    "name": "Osool and Bakheet IPO Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "101001",
+    "name": "Osool and Bakheet Saudi Trading Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "101004",
+    "name": "Osool & Bakheet IPO Trading Fund Sharia Compliant",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "133007",
+    "name": "Derayah Saudi equities Fund",
+    "excluded": false,
+    "availCount": 10,
+    "usedCount": 10,
+    "availRange": "2023Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "133009",
+    "name": "Derayah Opportunistic Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2024Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "163001",
+    "name": "AlWatani Saudi Equity Fund",
+    "excluded": true,
+    "availCount": 16,
+    "usedCount": 1,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "159001",
+    "name": "Alpha Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "005032",
+    "name": "Algorithm Enhanced Saudi Equity Trading Fund Class A",
+    "excluded": false,
+    "availCount": 2,
+    "usedCount": 2,
+    "availRange": "2025Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "005020",
+    "name": "Al-Saffa Saudi Equity Trading Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "005028",
+    "name": "SAUDI FRANSI CAPITAL SAUDI EQUITY INCOME FUND",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "005033",
+    "name": "Algorithm Enhanced Saudi Equity Trading Fund Class B",
+    "excluded": false,
+    "availCount": 2,
+    "usedCount": 2,
+    "availRange": "2025Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "159003",
+    "name": "Alpha Saudi Freestyle Equity Fund",
+    "excluded": false,
+    "availCount": 12,
+    "usedCount": 12,
+    "availRange": "2023Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "045016",
+    "name": "Alinma Free-Style Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 3,
+    "usedCount": 3,
+    "availRange": "2025Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "139007",
+    "name": "ASHMORE SAUDI SHARIA EQUITY FUND - Class A",
+    "excluded": false,
+    "availCount": 5,
+    "usedCount": 5,
+    "availRange": "2025Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "139001",
+    "name": "Ashmore Saudi Equity Fund - Class A",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "139005",
+    "name": "Ashmore Saudi Equity Fund - Class B",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "139008",
+    "name": "ASHMORE SAUDI SHARIA EQUITY FUND - Class B",
+    "excluded": false,
+    "availCount": 5,
+    "usedCount": 5,
+    "availRange": "2025Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "156005",
+    "name": "BLOM FUND OF REITS FUND",
+    "excluded": true,
+    "availCount": 16,
+    "usedCount": 1,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "156001",
+    "name": "BLOM SAUDI ARABIA FUND",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006026",
+    "name": "SAB Invest Saudi Industrial Companies Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "005011",
+    "name": "Saudi Istithmar Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006032",
+    "name": "SAB Invest Saudi Construction and Cement Companies Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "506001",
+    "name": "TAM FREESTYLE SAUDI EQUITY FUND",
+    "excluded": false,
+    "availCount": 1,
+    "usedCount": 1,
+    "availRange": "2026Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001060",
+    "name": "Riyad Healthcare Equity Fund",
+    "excluded": false,
+    "availCount": 1,
+    "usedCount": 1,
+    "availRange": "2026Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "135001",
+    "name": "BMK Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 15,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2023Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "135002",
+    "name": "BMK IPO Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "135003",
+    "name": "BMK Saudi Freestyle Equity Fund Sharia Compliant",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "045005",
+    "name": "Alinma IPO Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "045001",
+    "name": "Alinma Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "056001",
+    "name": "Alkhair Capital Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "101005",
+    "name": "Osool & Bakheet Parallel Market Equity Trading Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "102004",
+    "name": "Value IPO FUND",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001056",
+    "name": "Riyad Opportunities Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "154005",
+    "name": "SICO Kingdom Equity Fund - Class A",
+    "excluded": false,
+    "availCount": 9,
+    "usedCount": 9,
+    "availRange": "2024Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "154006",
+    "name": "SICO Kingdom Equity Fund - Class B",
+    "excluded": false,
+    "availCount": 9,
+    "usedCount": 9,
+    "availRange": "2024Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "026006",
+    "name": "MEFIC SAUDI EQUITY FREESTYLE FUND",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "102010",
+    "name": "Value Freestyle Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "045017",
+    "name": "Alinma Nomu Market Equity Fund",
+    "excluded": false,
+    "availCount": 2,
+    "usedCount": 2,
+    "availRange": "2025Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006013",
+    "name": "SAB Invest Saudi Equity Income Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006003",
+    "name": "SAB Invest Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006020",
+    "name": "SAB Invest Saudi Financial Institutions Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "006019",
+    "name": "SAB Invest Saudi Companies Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "059001",
+    "name": "ENBDC Saudi Equity Freestyle Fund",
+    "excluded": false,
+    "availCount": 3,
+    "usedCount": 3,
+    "availRange": "2025Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "024006",
+    "name": "YAQEEN IPO Fund",
+    "excluded": true,
+    "availCount": 16,
+    "usedCount": 1,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "024017",
+    "name": "YAQEEN Opportunistic Fund",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 6,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "179001",
+    "name": "Quencia Saudi Equity Fund - Class A",
+    "excluded": false,
+    "availCount": 2,
+    "usedCount": 2,
+    "availRange": "2025Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "179002",
+    "name": "Quencia Saudi Equity Fund - Class B",
+    "excluded": true,
+    "availCount": 0,
+    "usedCount": 0,
+    "availRange": "-",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "036002",
+    "name": "Itqan Capital Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 14,
+    "usedCount": 14,
+    "availRange": "2022Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "004004",
+    "name": "Saudi Financial Institutions Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "001057",
+    "name": "Riyad Sharia Opportunities Fund",
+    "excluded": false,
+    "availCount": 10,
+    "usedCount": 10,
+    "availRange": "2023Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "165001",
+    "name": "Rassanh Flexible Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 13,
+    "usedCount": 13,
+    "availRange": "2023Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008040",
+    "name": "anb capital Opportunistic Fund",
+    "excluded": false,
+    "availCount": 12,
+    "usedCount": 12,
+    "availRange": "2023Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "177001",
+    "name": "Dinar Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 4,
+    "usedCount": 4,
+    "availRange": "2025Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "014001",
+    "name": "Albilad Pure Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "014008",
+    "name": "Albilad Saudi Equity Income Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008020",
+    "name": "anb capital Pure Saudi Equity Fund (Shariah)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008041",
+    "name": "anb capital Dividends Equity Fund (Shariah)",
+    "excluded": false,
+    "availCount": 12,
+    "usedCount": 12,
+    "availRange": "2023Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008043",
+    "name": "anb capital Digital & IT Equity Fund (Shariah)",
+    "excluded": false,
+    "availCount": 9,
+    "usedCount": 9,
+    "availRange": "2024Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008042",
+    "name": "anb capital Opportunistic Fund (Shariah)",
+    "excluded": false,
+    "availCount": 12,
+    "usedCount": 12,
+    "availRange": "2023Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008001",
+    "name": "anb capital Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "008002",
+    "name": "anb capital Saudi Equity Fund (Shariah)",
+    "excluded": false,
+    "availCount": 16,
+    "usedCount": 16,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "014015",
+    "name": "Albilad Freestyle Saudi Equity Fund",
+    "excluded": false,
+    "availCount": 13,
+    "usedCount": 13,
+    "availRange": "2023Q1..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "014010",
+    "name": "Albilad Fund of REIT Funds",
+    "excluded": true,
+    "availCount": 16,
+    "usedCount": 1,
+    "availRange": "2022Q2..2026Q1",
+    "missing": [
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4"
+    ],
+    "extra": []
+  },
+  {
+    "code": "003225",
+    "name": "Alistithmar Capital Parallel Market Companies Fund (Nomu)",
+    "excluded": false,
+    "availCount": 3,
+    "usedCount": 3,
+    "availRange": "2025Q3..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "159005",
+    "name": "Alpha Capital Freestyle Nomu Market Fund",
+    "excluded": false,
+    "availCount": 6,
+    "usedCount": 6,
+    "availRange": "2024Q4..2026Q1",
+    "missing": [],
+    "extra": []
+  },
+  {
+    "code": "155002",
+    "name": "Comprehensive Equity Fund",
+    "excluded": false,
+    "availCount": 7,
+    "usedCount": 7,
+    "availRange": "2022Q1..2023Q3",
+    "missing": [],
+    "extra": []
+  }
+]

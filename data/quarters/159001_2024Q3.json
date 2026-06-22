@@ -1,0 +1,51 @@
+{
+  "listingCode": "159001",
+  "internalId": "1241",
+  "inceptionDate": "2018-07-25",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": 5.58,
+  "ytdPct": 15.00,
+  "oneYearPct": 34.75,
+  "threeYearPct": 71.39,
+  "sinceInceptionPct": null,
+  "navPerUnit": 33.84846,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": "Al Rajhi Bank", "weightPct": 16.70 },
+    { "nameEn": "Alinma Bank", "nameAr": "Alinma Bank", "weightPct": 7.70 },
+    { "nameEn": "Saudi Re For Cooperative Rei", "nameAr": "Saudi Re For Cooperative Rei", "weightPct": 5.82 },
+    { "nameEn": "Catrion Catering Holding Co", "nameAr": "Catrion Catering Holding Co", "weightPct": 3.69 },
+    { "nameEn": "Elm Co", "nameAr": "Elm Co", "weightPct": 3.65 },
+    { "nameEn": "Ataa Educational Co", "nameAr": "Ataa Educational Co", "weightPct": 3.62 },
+    { "nameEn": "Aldrees Petroleum And Transport Services Co.", "nameAr": "Aldrees Petroleum And Transport Services Co.", "weightPct": 3.56 },
+    { "nameEn": "Co For Cooperative Insurance", "nameAr": "Co For Cooperative Insurance", "weightPct": 3.42 },
+    { "nameEn": "National Medical Care Co", "nameAr": "National Medical Care Co", "weightPct": 3.38 },
+    { "nameEn": "Leejam Sports Co", "nameAr": "Leejam Sports Co", "weightPct": 3.32 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "Banks", "pct": 24.40 },
+      { "labelEn": "Insurance", "labelAr": "Insurance", "pct": 18.48 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "Health Care Equipment & Svc", "pct": 9.31 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 8.80 },
+      { "labelEn": "Consumer Services", "labelAr": "Consumer Services", "pct": 6.94 },
+      { "labelEn": "Software & Services", "labelAr": "Software & Services", "pct": 6.67 },
+      { "labelEn": "Capital Goods", "labelAr": "Capital Goods", "pct": 4.79 },
+      { "labelEn": "Transportation", "labelAr": "Transportation", "pct": 3.69 },
+      { "labelEn": "Energy", "labelAr": "Energy", "pct": 3.56 },
+      { "labelEn": "Food & Beverages", "labelAr": "Food & Beverages", "pct": 3.22 },
+      { "labelEn": "Utilities", "labelAr": "Utilities", "pct": 3.09 },
+      { "labelEn": "Retailing", "labelAr": "Retailing", "pct": 2.85 },
+      { "labelEn": "Food & Staples Retailing", "labelAr": "Food & Staples Retailing", "pct": 1.92 },
+      { "labelEn": "Consumer Staples Distribution & Retail", "labelAr": "Consumer Staples Distribution & Retail", "pct": 1.48 },
+      { "labelEn": "Cash, Expenses And Cash Equivalents", "labelAr": "Cash, Expenses And Cash Equivalents", "pct": 0.82 }
+    ],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": "Saudi Arabia", "pct": 100 }
+    ]
+  },
+  "fundSize": { "aum": 542656845.28, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-03-16_12-34-24_Ar.pdf"
+}

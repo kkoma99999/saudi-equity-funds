@@ -11,11 +11,59 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 16.3492,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الإنماء",
+      "weightPct": 17.4
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": "Saudi Re (Saudi Reinsurance)",
+      "nameAr": "إعادة السعودية",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بنك",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الجبس",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البحري",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "المتقدمة",
+      "weightPct": 4.9
+    }
+  ],
   "allocations": {
-    "byAsset": [],
+    "byAsset": [
+      {
+        "labelEn": "Saudi Equity / Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 86600929,

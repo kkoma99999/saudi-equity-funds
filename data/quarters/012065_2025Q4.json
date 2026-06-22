@@ -1,0 +1,38 @@
+{
+  "listingCode": "012065",
+  "internalId": "351",
+  "inceptionDate": "2024-07-30",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2024-12-31",
+  "returnPct": -2.28,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10.2942,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": null, "weightPct": 17.30 },
+    { "nameEn": "BANK ALBILAD", "nameAr": null, "weightPct": 7.60 },
+    { "nameEn": "Saudi Telecom", "nameAr": null, "weightPct": 6.00 },
+    { "nameEn": "Bank Alazira", "nameAr": null, "weightPct": 5.30 },
+    { "nameEn": "Jabal Omar Development Company", "nameAr": null, "weightPct": 5.30 },
+    { "nameEn": "ACWA POWER Co.", "nameAr": null, "weightPct": 4.80 },
+    { "nameEn": "Saudi Industrial Investment Group", "nameAr": null, "weightPct": 4.70 },
+    { "nameEn": "Saudi Tadawul Group Holding Co.", "nameAr": null, "weightPct": 4.70 },
+    { "nameEn": "Elm Co.", "nameAr": null, "weightPct": 4.50 },
+    { "nameEn": "Saudi Arabian Mining Company", "nameAr": null, "weightPct": 4.30 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": null, "pct": 98 },
+      { "labelEn": "Cash", "labelAr": null, "pct": 2 }
+    ]
+  },
+  "fundSize": {
+    "aum": 1539644913.94,
+    "currency": "SAR"
+  }
+}

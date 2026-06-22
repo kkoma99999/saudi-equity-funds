@@ -15,52 +15,62 @@
     {
       "nameEn": "Alef Education",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 11.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Andalus Property",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.9,
+      "estimated": true
     },
     {
       "nameEn": "Al Drees",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 7.4,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Telecom Company (STC)",
       "nameAr": "الاتصالات السعودية",
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports (Al Ljam)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "Talco",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.3,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Qw (Qo Telecommunications)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.9,
+      "estimated": true
     },
     {
       "nameEn": "SAL Saudi Logistics Services",
       "nameAr": "سال اللوجستية",
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     }
   ],
   "allocations": {

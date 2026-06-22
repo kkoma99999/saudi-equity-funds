@@ -15,52 +15,62 @@
     {
       "nameEn": "Time Deposits (Wadi'a Ajal)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 13.8,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Telecom Company (STC)",
       "nameAr": "الاتصالات السعودية",
-      "weightPct": null
+      "weightPct": 7.3,
+      "estimated": true
     },
     {
       "nameEn": "Aramco",
       "nameAr": "أرامكو",
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "Adir Real Estate",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Etihad Atheeb Telecom",
       "nameAr": "إتحاد عذيب للاتصالات",
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "Al Dawaa Medical",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "Deib",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "Al Mataheen Al Rabia (Fourth Mills)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     }
   ],
   "allocations": {

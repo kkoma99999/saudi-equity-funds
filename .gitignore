@@ -52,5 +52,19 @@ _render*/
 _audit*/
 _myaudit/
 tmp_pdf*/
+tmp_render/
 /pdf_images/
 /DSaudi_fundsdataquarters/
+
+# Holdings cleanup + extraction working artifacts (regenerable scratch; the real
+# inputs are data/quarters/, data/holdings-canonical.json, data/funds.identity.json)
+data/_*
+!data/_detail_urls.json
+data/*.bak.json
+data/holdings-canonical.bak*.json
+data/all-holding-names.csv
+data/invested-companies.txt
+data/*_out.txt
+data/backfill-worklist.json
+data/gap-cell-urls.json
+data/tadawul-grids/

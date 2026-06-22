@@ -7,6 +7,7 @@
   "nav": {
     "markets": "Our Markets",
     "funds": "Funds",
+    "best": "Best Funds",
     "compare": "Compare",
     "menuMarkets": "Our Markets",
     "menuListing": "Listing",
@@ -20,12 +21,49 @@
     "markets": "Our Markets",
     "funds": "Funds",
     "mutualFunds": "Equity Funds",
+    "best": "Best Funds",
     "compare": "Compare"
   },
   "page": {
     "fundsTitle": "Saudi Equity Funds Summary",
     "scopeNote": "Local Saudi stock-market equity funds · {{count}} funds",
-    "asOf": "Fact-sheet data as of {{quarter}}"
+    "asOf": "Fact-sheet data as of {{quarter}}",
+    "bestTitle": "Best Performing Funds",
+    "bestSubtitle": "Top funds by return horizon and size"
+  },
+  "best": {
+    "viewAll": "View all →",
+    "inceptionNote": "Cumulative return since launch — periods differ by fund",
+    "coverage": "{{count}} of {{total}} funds",
+    "empty": "No data for this category yet",
+    "title": {
+      "ytd": "Best of 2026 (YTD)",
+      "y2025": "Best of 2025",
+      "y2024": "Best of 2024",
+      "y2023": "Best of 2023",
+      "y2022": "Best of 2022",
+      "span2022": "Best 2022–2026",
+      "threeYear": "Best 3-Year Return",
+      "sinceInception": "Best Since Inception",
+      "aum": "Largest by Fund Size"
+    },
+    "metricLabel": {
+      "ytd": "2026 YTD",
+      "y2025": "2025",
+      "y2024": "2024",
+      "y2023": "2023",
+      "y2022": "2022",
+      "span2022": "2022–26",
+      "threeYear": "3Y",
+      "sinceInception": "Since launch",
+      "aum": "Fund size"
+    }
+  },
+  "stats": {
+    "totalFunds": "Funds tracked",
+    "avgYtd": "Average YTD",
+    "topQuarter": "Top quarter return",
+    "shariah": "Shari'ah-compliant"
   },
   "filters": {
     "assetClass": "Asset Class",
@@ -136,7 +174,10 @@
     "overTime": "Over time",
     "quarter": "Quarter",
     "returnTrend": "Quarterly return trend",
-    "holdingsOverTime": "Holdings over time (weight %)"
+    "holdingsOverTime": "Holdings over time (weight %)",
+    "held": "Held this quarter — weight not disclosed",
+    "estimatedWeight": "Estimated from the fact sheet's chart (not a printed figure)",
+    "matrixLegend": "Each column shows that quarter's top-10 holdings.  % = disclosed weight  ·  ~% = estimated from chart  ·  • = held (weight not disclosed)  ·  — = not in the top 10 that quarter"
   },
   "compare": {
     "title": "Compare Funds",
@@ -152,5 +193,6 @@
     "field": "Field"
   },
   "ticker": { "marketStatus": "Market Status", "delayed": "Prices are delayed" },
-  "common": { "na": "N/A", "yes": "Yes", "no": "No", "loading": "Loading…" }
+  "disclaimer": { "text": "For informational guidance only — not investment advice. A personal effort that may contain errors." },
+  "common": { "na": "N/A", "yes": "Yes", "no": "No", "loading": "Loading…", "error": "Error" }
 }

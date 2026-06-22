@@ -1,0 +1,30 @@
+{
+  "listingCode": "030016",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -4.23,
+  "ytdPct": -3.34,
+  "oneYearPct": 1.94,
+  "threeYearPct": 14.46,
+  "sinceInceptionPct": 13.95,
+  "navPerUnit": 1051.2053,
+  "holdings": [],
+  "allocations": {
+    "byAsset": [
+      {
+        "labelEn": "Equity",
+        "labelAr": "أسهم",
+        "pct": 100
+      }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4002430000,
+    "currency": "SAR"
+  }
+}

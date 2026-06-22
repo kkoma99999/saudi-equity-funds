@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": 2.56,
   "navPerUnit": null,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al-Jouf Agricultural Development Company",
+      "nameAr": "شركة الجوف الزراعية",
+      "weightPct": 8.11
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 8.06
+    },
+    {
+      "nameEn": "Arabian Oil Company (Petro Rabigh)",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 8.04
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Company (MESC)",
+      "nameAr": "شركة الشرق الأوسط للكابلات",
+      "weightPct": 7.96
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 7.16
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 5.18
+    },
+    {
+      "nameEn": "Modern Mills for Food Products Company",
+      "nameAr": "شركة المطاحن الحديثة للمنتجات",
+      "weightPct": 4.99
+    },
+    {
+      "nameEn": "Al Madina Cement Company",
+      "nameAr": "شركة أسمنت المدينة",
+      "weightPct": 4.83
+    },
+    {
+      "nameEn": "Americana Restaurants International",
+      "nameAr": "شركة امريكانا للمطاعم العالمية",
+      "weightPct": 2
+    },
+    {
+      "nameEn": "Aldawaa Medical Services Company",
+      "nameAr": "شركة الدواء للخدمات الطبية",
+      "weightPct": 2
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],

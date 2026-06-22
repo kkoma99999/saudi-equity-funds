@@ -1,0 +1,50 @@
+{
+  "listingCode": "159003",
+  "internalId": "1241",
+  "inceptionDate": "2023-05-15",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": 6.32,
+  "ytdPct": 16.62,
+  "oneYearPct": 37.77,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.11066,
+  "holdings": [
+    { "nameEn": "Alinma Bank", "nameAr": "Alinma Bank", "weightPct": 7.95 },
+    { "nameEn": "Saudi Re For Cooperative Rei", "nameAr": "Saudi Re For Cooperative Rei", "weightPct": 7.10 },
+    { "nameEn": "Catrion Catering Holding Co", "nameAr": "Catrion Catering Holding Co", "weightPct": 7.01 },
+    { "nameEn": "Sasco", "nameAr": "Sasco", "weightPct": 5.76 },
+    { "nameEn": "Co For Cooperative Insurance", "nameAr": "Co For Cooperative Insurance", "weightPct": 5.31 },
+    { "nameEn": "National Medical Care Co", "nameAr": "National Medical Care Co", "weightPct": 5.28 },
+    { "nameEn": "Middle East Paper Co", "nameAr": "Middle East Paper Co", "weightPct": 5.19 },
+    { "nameEn": "Ataa Educational Co", "nameAr": "Ataa Educational Co", "weightPct": 5.15 },
+    { "nameEn": "Al Hammadi Holding", "nameAr": "Al Hammadi Holding", "weightPct": 5.14 },
+    { "nameEn": "The National Agriculture Dev", "nameAr": "The National Agriculture Dev", "weightPct": 4.99 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Insurance", "labelAr": "Insurance", "pct": 20.97 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 13.21 },
+      { "labelEn": "Health Care Equipment & Services", "labelAr": "Health Care Equipment & Services", "pct": 10.42 },
+      { "labelEn": "Software & Services", "labelAr": "Software & Services", "pct": 8.90 },
+      { "labelEn": "Banks", "labelAr": "Banks", "pct": 7.95 },
+      { "labelEn": "Capital Goods", "labelAr": "Capital Goods", "pct": 7.63 },
+      { "labelEn": "Commercial & Professional Services", "labelAr": "Commercial & Professional Services", "pct": 7.01 },
+      { "labelEn": "Consumer Discretionary Distribution", "labelAr": "Consumer Discretionary Distribution", "pct": 5.76 },
+      { "labelEn": "Consumer Services", "labelAr": "Consumer Services", "pct": 5.15 },
+      { "labelEn": "Food & Beverages", "labelAr": "Food & Beverages", "pct": 4.99 },
+      { "labelEn": "Real Estate Mgmt & Dev't", "labelAr": "Real Estate Mgmt & Dev't", "pct": 3.36 },
+      { "labelEn": "Utilities", "labelAr": "Utilities", "pct": 3.23 },
+      { "labelEn": "Cash, Expenses And Cash Equivalents", "labelAr": "Cash, Expenses And Cash Equivalents", "pct": 1.07 },
+      { "labelEn": "Consumer Staples Distribution", "labelAr": "Consumer Staples Distribution", "pct": 0.36 }
+    ],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": "Saudi Arabia", "pct": 100.0 }
+    ]
+  },
+  "fundSize": { "aum": 423965789.21, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/1241_5_2025-03-16_12-32-41_Ar.pdf"
+}

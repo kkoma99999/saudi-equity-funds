@@ -11,7 +11,68 @@
   "threeYearPct": 22,
   "sinceInceptionPct": null,
   "navPerUnit": 15.8322,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Saudi Basic Industries Corp - SABIC",
+      "nameAr": null,
+      "weightPct": 11.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": 5.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "Nama Chemicals Co.",
+      "nameAr": null,
+      "weightPct": 4.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "United Electronics Co.",
+      "nameAr": null,
+      "weightPct": 4.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "The National Co. for Glass Industries",
+      "nameAr": null,
+      "weightPct": 4.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Advanced Industries Co.",
+      "nameAr": null,
+      "weightPct": 4.2,
+      "estimated": true
+    },
+    {
+      "nameEn": "Arabian Internet and Communications",
+      "nameAr": null,
+      "weightPct": 4.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Cement Co.",
+      "nameAr": null,
+      "weightPct": 4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Umm Al-Qura Cement Co.",
+      "nameAr": null,
+      "weightPct": 3.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Alrajhi bank",
+      "nameAr": null,
+      "weightPct": 3.7,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

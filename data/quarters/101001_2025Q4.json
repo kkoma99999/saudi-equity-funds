@@ -1,0 +1,48 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2025-12-31",
+  "returnPct": -10.30,
+  "ytdPct": -13.93,
+  "oneYearPct": -13.93,
+  "threeYearPct": 18.27,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.02,
+  "holdings": [
+    { "nameEn": null, "nameAr": "سبار", "weightPct": 14.41 },
+    { "nameEn": null, "nameAr": "الإنماء", "weightPct": 5.75 },
+    { "nameEn": null, "nameAr": "كون سعودية", "weightPct": 4.66 },
+    { "nameEn": null, "nameAr": "تمكين", "weightPct": 4.41 },
+    { "nameEn": null, "nameAr": "اس بي اس", "weightPct": 4.25 },
+    { "nameEn": null, "nameAr": "معان", "weightPct": 4.05 },
+    { "nameEn": null, "nameAr": "أكوا باور", "weightPct": 3.98 },
+    { "nameEn": null, "nameAr": "أدير الصناعات الكيميائية", "weightPct": 3.68 },
+    { "nameEn": null, "nameAr": "اس بي اس", "weightPct": 3.52 },
+    { "nameEn": null, "nameAr": "بالعجمي", "weightPct": 3.51 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 17.93 },
+      { "labelEn": "Real Estate Management and Development", "labelAr": "إدارة وتطوير العقارات", "pct": 14.95 },
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 14.21 },
+      { "labelEn": "Health Care", "labelAr": "الرعاية الصحية", "pct": 7.68 },
+      { "labelEn": "Telecommunications", "labelAr": "الاتصالات", "pct": 6.75 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 5.75 },
+      { "labelEn": "Food Production", "labelAr": "إنتاج الأغذية", "pct": 5.20 },
+      { "labelEn": "Retailing and Distribution of Luxury Goods", "labelAr": "تجزئة وتوزيع السلع الكمالية", "pct": 4.98 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 4.41 },
+      { "labelEn": "Commercial and Professional Services", "labelAr": "الخدمات التجارية والمهنية", "pct": 3.98 },
+      { "labelEn": "Retailing and Distribution of Consumer Staples", "labelAr": "تجزئة وتوزيع السلع الاستهلاكية", "pct": 3.23 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 3.09 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 2.94 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 2.64 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 17810000, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-01-20_16-58-15_Ar.pdf"
+}

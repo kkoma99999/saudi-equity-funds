@@ -6,7 +6,7 @@ export function Badge({
   title,
 }: {
   children: ReactNode;
-  variant?: 'default' | 'shariah' | 'accent';
+  variant?: 'default' | 'accent';
   title?: string;
 }) {
   const cls = variant === 'default' ? 'badge' : `badge badge--${variant}`;

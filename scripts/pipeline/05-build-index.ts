@@ -19,6 +19,27 @@ const quartersDir = resolve(root, 'data/quarters');
 const shippedPath = resolve(root, 'public/data/funds.json');
 const EXTRACTED_AT = '2026-06-18T00:00:00.000Z';
 
+// Canonical holding identities (built by the canonicalize-holdings pass): maps
+// every name variant to one official Saudi-stock {cEn, cAr} so the same company
+// collapses to a single identity across quarters/funds (e.g. the holdings-over-time matrix).
+const canonPath = resolve(root, 'data/holdings-canonical.json');
+const HOLDING_CANON: Record<string, { cEn: string; cAr: string | null }> = existsSync(canonPath)
+  ? JSON.parse(readFileSync(canonPath, 'utf8'))
+  : {};
+const hnorm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ');
+function canonicalizeHoldings(holdings: unknown): unknown {
+  if (!Array.isArray(holdings)) return holdings;
+  return holdings.map((h: { nameEn?: string; nameAr?: string | null; weightPct?: number | null }) => {
+    const c =
+      HOLDING_CANON[hnorm(h.nameEn ?? '')] ?? (h.nameAr ? HOLDING_CANON['ar:' + hnorm(h.nameAr)] : undefined);
+    if (c) return { ...h, nameEn: c.cEn, nameAr: c.cAr ?? h.nameAr ?? null };
+    // No canonical match: keep a non-null English name (the schema requires one).
+    // Fall back to the Arabic name when the fact sheet printed no English label.
+    if (!h.nameEn && h.nameAr) return { ...h, nameEn: h.nameAr };
+    return h;
+  });
+}
+
 interface RawQuarter {
   listingCode: string;
   internalId?: string | null;
@@ -42,9 +63,17 @@ interface RawQuarter {
 function loadQuarters(): Map<string, RawQuarter[]> {
   const byCode = new Map<string, RawQuarter[]>();
   if (!existsSync(quartersDir)) return byCode;
+  const seen = new Set<string>(); // guard against duplicate code+year+quarter records
   for (const f of readdirSync(quartersDir).filter((f) => f.endsWith('.json'))) {
     const q = JSON.parse(readFileSync(resolve(quartersDir, f), 'utf8')) as RawQuarter;
+    q.holdings = canonicalizeHoldings(q.holdings);
     const code = q.listingCode || f.split('_')[0];
+    const dk = `${code}_${q.year}Q${q.quarter}`;
+    if (seen.has(dk)) {
+      console.warn(`  ! duplicate quarter skipped: ${dk} (${f})`);
+      continue;
+    }
+    seen.add(dk);
     if (!byCode.has(code)) byCode.set(code, []);
     byCode.get(code)!.push(q);
   }

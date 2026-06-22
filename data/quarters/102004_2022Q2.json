@@ -15,52 +15,62 @@
     {
       "nameEn": "Elm Co",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Theeb Rent a Car...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabian...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     },
     {
       "nameEn": "East Pipes...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Hammadi...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     },
     {
       "nameEn": "Scientific and...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.4,
+      "estimated": true
     },
     {
       "nameEn": "International...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.4,
+      "estimated": true
     },
     {
       "nameEn": "Nahdi Medical Co",
       "nameAr": "شركة النهدي الطبية",
-      "weightPct": null
+      "weightPct": 3.3,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.2,
+      "estimated": true
     },
     {
       "nameEn": "Dallah...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3,
+      "estimated": true
     }
   ],
   "allocations": {

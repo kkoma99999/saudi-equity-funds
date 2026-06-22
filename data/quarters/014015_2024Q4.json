@@ -11,11 +11,68 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 16.1229,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 17.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الرس",
+      "weightPct": 7.6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "نماء",
+      "weightPct": 6.4
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "البلاد",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Saudi Chemical",
+      "nameAr": "الكيميائية",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": "Cement",
+      "nameAr": "أسمنت",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "Extra",
+      "nameAr": "إكسترا",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Al Rajhi",
+      "nameAr": "الراجحي",
+      "weightPct": 4.7
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 74454108,

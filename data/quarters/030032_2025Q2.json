@@ -14,7 +14,88 @@
   "holdings": [],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
+    "bySector": [
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 18.1
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 16.1
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 12.5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 7.7
+      },
+      {
+        "labelEn": "Food & Staples / Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 5.2
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 3.4
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Health Care Equipment & Services",
+        "labelAr": "الرعاية الصحية",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Software & Services / Applications",
+        "labelAr": "التطبيقات",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 1.7
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 0.9
+      },
+      {
+        "labelEn": "Consumer Staples Retailing",
+        "labelAr": "تجزئة السلع الاستهلاكية",
+        "pct": 0.6
+      },
+      {
+        "labelEn": "Mutual Fund / Collective Investment",
+        "labelAr": "الصندوق المشترك",
+        "pct": 0.6
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "الصناديق العقارية المتداولة",
+        "pct": 0.4
+      }
+    ],
     "byGeography": []
   },
   "fundSize": {

@@ -15,7 +15,13 @@
   "allocations": {
     "byAsset": [],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 142074383,

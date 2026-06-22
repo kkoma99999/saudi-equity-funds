@@ -15,52 +15,62 @@
     {
       "nameEn": "RJHI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 19.3,
+      "estimated": true
     },
     {
       "nameEn": "SIPCHEM AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "ARABIAND AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "CHEMANOL AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "EXTRA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "ALINMA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "SHAKER AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "ZOUJAJ AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "SABIC AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     },
     {
       "nameEn": "THEEB AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     }
   ],
   "allocations": {

@@ -11,11 +11,104 @@
   "threeYearPct": 13.05,
   "sinceInceptionPct": 64.65,
   "navPerUnit": 1.8449,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 14.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سمنت نجران",
+      "weightPct": 5.5,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إكسترا",
+      "weightPct": 5.5,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "تموين",
+      "weightPct": 5.1,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الاتصالات السعودية",
+      "weightPct": 5.1,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مهارة",
+      "weightPct": 4.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.6,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أسمنت المدينة",
+      "weightPct": 4.5,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4.1,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 20.02
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 18.22
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "خدمات التجارية والمهنية",
+        "pct": 10.03
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "ريت",
+        "pct": 9.29
+      },
+      {
+        "labelEn": "Consumer Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 8.2
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 21963978,

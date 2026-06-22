@@ -11,11 +11,114 @@
   "threeYearPct": 68.55,
   "sinceInceptionPct": 57.63,
   "navPerUnit": 2.0475,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 9.32
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اس تي سي",
+      "weightPct": 8.56
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أسواق ع العثيم",
+      "weightPct": 7.73
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سينومي سنترز",
+      "weightPct": 6.16
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إكسترا",
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سابك",
+      "weightPct": 5.65
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مرافق",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "التموين",
+      "weightPct": 4.46
+    },
+    {
+      "nameEn": null,
+      "nameAr": "تنمية",
+      "weightPct": 4.24
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أسمنت المدينة",
+      "weightPct": 4.13
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 23.48
+      },
+      {
+        "labelEn": "Communication Services",
+        "labelAr": "خدمات الاتصالات",
+        "pct": 12.55
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 10.96
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 9.6
+      },
+      {
+        "labelEn": "Real Estate",
+        "labelAr": "العقارات",
+        "pct": 9.07
+      },
+      {
+        "labelEn": "Diversified/Transformation Industries",
+        "labelAr": "الصناعات التحويلية",
+        "pct": 7.98
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "التمويل",
+        "pct": 7.63
+      },
+      {
+        "labelEn": "Food / Consumer Staples",
+        "labelAr": "المواد الغذائية",
+        "pct": 4.36
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 2.78
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 27400658,

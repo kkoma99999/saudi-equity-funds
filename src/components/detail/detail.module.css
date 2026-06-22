@@ -1,8 +1,8 @@
 .header {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
   padding: var(--sp-5);
   margin-bottom: var(--sp-5);
 }
@@ -67,6 +67,18 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--sp-3);
+}
+/* "held this quarter, weight not disclosed" marker in the holdings-over-time matrix */
+.held {
+  color: var(--teal);
+  font-weight: 800;
+  cursor: help;
+}
+.matrixLegend {
+  margin: var(--sp-3) 0 0;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  line-height: 1.6;
 }
 .asOf {
   display: block;

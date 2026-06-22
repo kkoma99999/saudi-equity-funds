@@ -11,11 +11,119 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 14.2873,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 9.6
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": "Maharah",
+      "nameAr": "مهارة",
+      "weightPct": 5.8
+    },
+    {
+      "nameEn": "SISCO",
+      "nameAr": "سيسكو",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Tamween (Saudi Marketing Co.)",
+      "nameAr": "التموين",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": "Al Hammadi",
+      "nameAr": "الحمادي",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "Petro Rabigh",
+      "nameAr": "بترو رابغ",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": "أديس",
+      "weightPct": 4.2
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 19
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 16
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 11
+      },
+      {
+        "labelEn": "Telecommunication",
+        "labelAr": "الإتصالات",
+        "pct": 8
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 5
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 4
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 115389435,

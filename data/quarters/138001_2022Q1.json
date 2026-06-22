@@ -15,52 +15,62 @@
     {
       "nameEn": "ACWA Power",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 11.2,
+      "estimated": true
     },
     {
       "nameEn": "Al Inma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 9.7,
+      "estimated": true
     },
     {
       "nameEn": "Elm (Alm)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.7,
+      "estimated": true
     },
     {
       "nameEn": "Tadawul Group",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports (Al Ljam)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "United Electronics (Extra)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.3,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Industrial Investment Group (SIIG)",
       "nameAr": "الشركة السعودية للصناعات الأساسية",
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Health Care (AMGH)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     },
     {
       "nameEn": "Ma'aden (Saudi Mining Factories)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.2,
+      "estimated": true
     },
     {
       "nameEn": "Al Andalus Property",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 2.5,
+      "estimated": true
     }
   ],
   "allocations": {

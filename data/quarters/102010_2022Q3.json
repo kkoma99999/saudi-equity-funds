@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 13.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Basic Industries Corporation",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabian Oil Co",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "Alinma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 5.3,
+      "estimated": true
     },
     {
       "nameEn": "Bank Al Bilad",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "Elm Co",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Tadawul Group Holding Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "Nahdi Medical Co",
       "nameAr": "شركة النهدي الطبية",
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabian Mining Co",
       "nameAr": "التعدين العربية السعودية",
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Telecom",
       "nameAr": "الاتصالات السعودية",
-      "weightPct": null
+      "weightPct": 3.3,
+      "estimated": true
     }
   ],
   "allocations": {

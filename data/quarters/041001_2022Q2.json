@@ -15,52 +15,62 @@
     {
       "nameEn": "Aramco",
       "nameAr": "أرامكو",
-      "weightPct": null
+      "weightPct": 16.7,
+      "estimated": true
     },
     {
       "nameEn": "AlRajhi Bank",
       "nameAr": "مصرف الراجحي",
-      "weightPct": null
+      "weightPct": 14.5,
+      "estimated": true
     },
     {
       "nameEn": "SNB",
       "nameAr": "الأهلي السعودي",
-      "weightPct": null
+      "weightPct": 9.7,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "RIBL",
       "nameAr": "بنك الرياض",
-      "weightPct": null
+      "weightPct": 3.7,
+      "estimated": true
     },
     {
       "nameEn": "SABIC Agri",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     },
     {
       "nameEn": "Alinma",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 3.4,
+      "estimated": true
     },
     {
       "nameEn": "Sipchem",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.3,
+      "estimated": true
     },
     {
       "nameEn": "BSFR",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.2,
+      "estimated": true
     }
   ],
   "allocations": {

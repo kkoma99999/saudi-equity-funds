@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Drees",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Andalus Property",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.4,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Telecom Company (STC)",
       "nameAr": "الاتصالات السعودية",
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "Waqt al Liyaqa (Fit Time)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "Medical Equipment (Al Dawaa for Medical Equip)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
       "nameEn": "Talco",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
       "nameEn": "SAL Saudi Logistics Services",
       "nameAr": "سال اللوجستية",
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "Al Dawaa Medical",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     }
   ],
   "allocations": {

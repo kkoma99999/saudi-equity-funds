@@ -1,0 +1,41 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-03-31",
+  "returnPct": 1.65,
+  "ytdPct": 1.65,
+  "oneYearPct": -6.27,
+  "threeYearPct": 1.14,
+  "sinceInceptionPct": 109.94,
+  "navPerUnit": 29.58,
+  "holdings": [
+    { "nameEn": "Saudi Arabian Oil Co.", "nameAr": null, "weightPct": 14.4 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": null, "weightPct": 8.3 },
+    { "nameEn": "Alinma Bank", "nameAr": null, "weightPct": 6.5 },
+    { "nameEn": "Dr.Sulaiman Al Habib Medical Services Group", "nameAr": null, "weightPct": 6.3 },
+    { "nameEn": "Saudi Telecom Co.", "nameAr": null, "weightPct": 5.7 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": null, "pct": 25.24 },
+      { "labelEn": "Energy", "labelAr": null, "pct": 14.45 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": null, "pct": 9.09 },
+      { "labelEn": "Telecommunication Services", "labelAr": null, "pct": 6.13 },
+      { "labelEn": "Financial Services", "labelAr": null, "pct": 5.71 },
+      { "labelEn": "Insurance", "labelAr": null, "pct": 5.28 },
+      { "labelEn": "Materials", "labelAr": null, "pct": 4.22 },
+      { "labelEn": "Utilities", "labelAr": null, "pct": 3.49 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": null, "pct": 3.52 },
+      { "labelEn": "Food & Beverages", "labelAr": null, "pct": 1.76 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 22218928,
+    "currency": "SAR"
+  }
+}

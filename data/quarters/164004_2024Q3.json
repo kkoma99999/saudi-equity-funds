@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 12.654,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "SAL (Saudi Logistics Services)",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "Al Rajhi (ALRAJHI)",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "SMASCO",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Aramco (ARAMCO)",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Tadawul (TADAWUL)",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Luberef (LUBREFF)",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "SPIMACO",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Solutions (SOLUTIONS)",
+      "nameAr": null,
+      "weightPct": 5
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

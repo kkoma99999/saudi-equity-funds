@@ -15,52 +15,62 @@
     {
       "nameEn": "ALRAJHI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 15.3,
+      "estimated": true
     },
     {
       "nameEn": "ADVANCED",
       "nameAr": "المتقدمة",
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": true
     },
     {
       "nameEn": "SAVOLA GROUP",
       "nameAr": "مجموعة صافولا",
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "SULAIMAN ALHABIB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "ACWA POWER",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "TADAWUL GROUP",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "ARABIAN DRILLING",
       "nameAr": "الحفر العربية",
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI ARAMCO",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     },
     {
       "nameEn": "SAL",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     },
     {
       "nameEn": "BJAZ",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     }
   ],
   "allocations": {

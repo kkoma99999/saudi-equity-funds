@@ -1,0 +1,132 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-05-02",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2024-12-31",
+  "returnPct": -2.92,
+  "ytdPct": 13.6,
+  "oneYearPct": 13.6,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.29,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "تداول",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "معادن",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سال",
+      "weightPct": 7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "ولاء",
+      "weightPct": 6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سماسكو",
+      "weightPct": 6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سلوشنز",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "انابيب الشرق",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اديس",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بوان",
+      "weightPct": 4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 27
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 11
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 10
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 9
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 7
+      },
+      {
+        "labelEn": "Technology & Local Services",
+        "labelAr": "اختيارات وخدمات المحلية التقنية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Telecom",
+        "labelAr": "الاتصالات",
+        "pct": 4
+      },
+      {
+        "labelEn": "Retail",
+        "labelAr": "التجزئة",
+        "pct": 3
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 66392998,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3023_5_2026-05-04_10-58-14_Ar.pdf"
+}

@@ -1,0 +1,42 @@
+{
+  "listingCode": "003200",
+  "internalId": "323",
+  "inceptionDate": "2004-07-24",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2023-12-31",
+  "returnPct": 11.38,
+  "ytdPct": 28.67,
+  "oneYearPct": 28.67,
+  "threeYearPct": 87.10,
+  "sinceInceptionPct": null,
+  "navPerUnit": 521.5,
+  "holdings": [
+    { "nameEn": null, "nameAr": "أرامكو", "weightPct": 11.3 },
+    { "nameEn": null, "nameAr": "بنك الراجحي", "weightPct": 8.9 },
+    { "nameEn": null, "nameAr": "بنك الأهلي", "weightPct": 8.3 },
+    { "nameEn": null, "nameAr": "بنك الرياض", "weightPct": 5.9 },
+    { "nameEn": null, "nameAr": "سيرا", "weightPct": 5.6 },
+    { "nameEn": null, "nameAr": "أنابيب الشرق", "weightPct": 5.0 },
+    { "nameEn": null, "nameAr": "رعاية", "weightPct": 4.8 },
+    { "nameEn": null, "nameAr": "بنك الإنماء", "weightPct": 4.6 },
+    { "nameEn": null, "nameAr": "سابك", "weightPct": 4.3 },
+    { "nameEn": null, "nameAr": "العربية", "weightPct": 3.7 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 32.47 },
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 22.34 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 13.20 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 5.56 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 4.79 },
+      { "labelEn": "Healthcare", "labelAr": "الرعاية الصحية", "pct": 3.55 },
+      { "labelEn": "Media & Entertainment", "labelAr": "الإعلام والترفيه", "pct": 3.13 },
+      { "labelEn": "Other", "labelAr": "أخرى", "pct": 9.87 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 34126128, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/323_5_2024-04-01_14-03-43_Ar.pdf"
+}

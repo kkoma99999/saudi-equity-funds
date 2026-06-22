@@ -1,0 +1,49 @@
+{
+  "listingCode": "102010",
+  "internalId": "347",
+  "inceptionDate": "2015-09-14",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": 0.56,
+  "ytdPct": 4.13,
+  "oneYearPct": 11.74,
+  "threeYearPct": 34.22,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.8235,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": "Al Rajhi Bank", "weightPct": 10.02 },
+    { "nameEn": "VALUE Money Market Fund", "nameAr": "VALUE Money Market Fund", "weightPct": 7.26 },
+    { "nameEn": "Altharwah Alshahriyah Co.", "nameAr": "Altharwah Alshahriyah Co.", "weightPct": 7.01 },
+    { "nameEn": "Arabian Internet and Communications...", "nameAr": "Arabian Internet and Communications...", "weightPct": 4.73 },
+    { "nameEn": "East Pipes Integrated Company for...", "nameAr": "East Pipes Integrated Company for...", "weightPct": 4.16 },
+    { "nameEn": "Saudi Ground Services Co", "nameAr": "Saudi Ground Services Co", "weightPct": 4.16 },
+    { "nameEn": "SAL Saudi Logistics Services Co.", "nameAr": "SAL Saudi Logistics Services Co.", "weightPct": 3.97 },
+    { "nameEn": "Perfect Presentation for Commercial...", "nameAr": "Perfect Presentation for Commercial...", "weightPct": 3.84 },
+    { "nameEn": "Saudi Tadawul Group Holding Co", "nameAr": "Saudi Tadawul Group Holding Co", "weightPct": 3.57 },
+    { "nameEn": "Almunajem Foods Co", "nameAr": "Almunajem Foods Co", "weightPct": 3.34 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "Banks", "pct": 12.80 },
+      { "labelEn": "Energy", "labelAr": "Energy", "pct": 2.70 },
+      { "labelEn": "Telecommunication Services", "labelAr": "Telecommunication Services", "pct": 6.10 },
+      { "labelEn": "Insurance", "labelAr": "Insurance", "pct": 3.40 },
+      { "labelEn": "Real Estate Mgmt & Development", "labelAr": "Real Estate Mgmt & Development", "pct": 1.30 },
+      { "labelEn": "Transportation", "labelAr": "Transportation", "pct": 11.00 },
+      { "labelEn": "Cash", "labelAr": "Cash", "pct": 8.20 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 11.30 },
+      { "labelEn": "Commercial & Professional SVC", "labelAr": "Commercial & Professional SVC", "pct": 12.90 },
+      { "labelEn": "Health Care Equipment & SVC", "labelAr": "Health Care Equipment & SVC", "pct": 3.10 },
+      { "labelEn": "Food & Staples Retailing", "labelAr": "Food & Staples Retailing", "pct": 3.30 },
+      { "labelEn": "Diversified Financials", "labelAr": "Diversified Financials", "pct": 3.60 },
+      { "labelEn": "Utilities", "labelAr": "Utilities", "pct": 2.00 },
+      { "labelEn": "Software & Services", "labelAr": "Software & Services", "pct": 11.00 },
+      { "labelEn": "Mutual Funds", "labelAr": "Mutual Funds", "pct": 7.30 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 8454238.04, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/347_5_2024-11-17_11-13-12_Ar.pdf"
+}

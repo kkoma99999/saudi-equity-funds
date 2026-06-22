@@ -15,52 +15,62 @@
     {
       "nameEn": "Lajam",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 18.2,
+      "estimated": true
     },
     {
       "nameEn": "Budget",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 15.3,
+      "estimated": true
     },
     {
       "nameEn": "Almarai",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 10,
+      "estimated": true
     },
     {
       "nameEn": "Jamjoom Pharma",
       "nameAr": "جمجوم فارما",
-      "weightPct": null
+      "weightPct": 9.4,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia",
       "nameAr": "بوبا العربية",
-      "weightPct": null
+      "weightPct": 8.9,
+      "estimated": true
     },
     {
       "nameEn": "Entaj",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.4,
+      "estimated": true
     },
     {
       "nameEn": "First Mills",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.3,
+      "estimated": true
     },
     {
       "nameEn": "Al Taawuniya",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.1,
+      "estimated": true
     },
     {
       "nameEn": "Al Inma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "Invest in Al Awwal Murabaha Fund",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": true
     }
   ],
   "allocations": {

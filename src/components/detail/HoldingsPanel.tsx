@@ -53,7 +53,10 @@ export function HoldingsPanel({ holdings }: { holdings: Holding[] }) {
                   <td>
                     <bdi>{pickLocalized(h.nameEn, h.nameAr, lang)}</bdi>
                   </td>
-                  <td className={`${styles.numEnd} tnum`}>{formatPercent(h.weightPct, lang, { sign: false })}</td>
+                  <td className={`${styles.numEnd} tnum`} title={h.estimated ? t('detail.estimatedWeight') : undefined}>
+                    {h.weightPct != null && h.estimated ? '~' : ''}
+                    {formatPercent(h.weightPct, lang, { sign: false })}
+                  </td>
                 </tr>
               ))}
             </tbody>

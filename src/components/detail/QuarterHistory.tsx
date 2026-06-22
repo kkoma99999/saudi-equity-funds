@@ -13,24 +13,54 @@ import styles from './detail.module.css';
 
 const qLabel = (q: { quarter: number; year: number }) => `Q${q.quarter} ${q.year}`;
 
-/** Holding name -> { nameEn, nameAr, weight per quarter } matrix. */
-function buildMatrix(quarters: QuarterRecord[]) {
-  const norm = (s: string) => s.trim().toLocaleLowerCase().replace(/\s+/g, ' ');
-  const rows = new Map<string, { nameEn: string; nameAr?: string | null; weights: (number | null)[] }>();
+/** Holding name -> { nameEn, nameAr, weight + presence per quarter } matrix. */
+interface MatrixRow {
+  nameEn: string;
+  nameAr?: string | null;
+  weights: (number | null)[];
+  /** held that quarter (even if the weight wasn't disclosed) */
+  present: boolean[];
+  /** the weight that quarter was estimated from a chart, not a printed figure */
+  estimated: boolean[];
+}
+function buildMatrix(quarters: QuarterRecord[]): MatrixRow[] {
+  // Normalize so the same stock aligns across quarters despite case / a leading
+  // "The" / trailing corporate suffixes (e.g. "THE SAUDI NATIONAL BANK" == "Saudi National Bank").
+  const norm = (s: string) =>
+    s
+      .trim()
+      .toLocaleLowerCase()
+      .replace(/^the\s+/, '')
+      .replace(/\s+(co\.?|company|corp\.?|group|holding co\.?)$/, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  const rows = new Map<string, MatrixRow>();
   quarters.forEach((q, qi) => {
     for (const h of q.holdings ?? []) {
       const key = norm(h.nameEn);
       let row = rows.get(key);
       if (!row) {
-        row = { nameEn: h.nameEn, nameAr: h.nameAr, weights: quarters.map(() => null) };
+        row = {
+          nameEn: h.nameEn,
+          nameAr: h.nameAr,
+          weights: quarters.map(() => null),
+          present: quarters.map(() => false),
+          estimated: quarters.map(() => false),
+        };
         rows.set(key, row);
       }
       if (!row.nameAr && h.nameAr) row.nameAr = h.nameAr;
       row.weights[qi] = h.weightPct;
+      row.present[qi] = true;
+      row.estimated[qi] = !!h.estimated;
     }
   });
-  // sort by most-recent weight, then frequency
+  // Sort by how many quarters the stock was held (persistent core first, so every
+  // column — old and new — reads as full near the top), then by most-recent weight.
   return [...rows.values()].sort((a, b) => {
+    const ap = a.present.filter(Boolean).length;
+    const bp = b.present.filter(Boolean).length;
+    if (bp !== ap) return bp - ap;
     const av = a.weights.find((w) => w != null) ?? -1;
     const bv = b.weights.find((w) => w != null) ?? -1;
     return bv - av;
@@ -63,14 +93,27 @@ function HoldingsMatrix({ quarters }: { quarters: QuarterRecord[] }) {
                 <bdi>{pickLocalized(r.nameEn, r.nameAr, lang)}</bdi>
               </th>
               {r.weights.map((w, i) => (
-                <td key={i} className={`${styles.numEnd} tnum`}>
-                  {w == null ? <span className="muted">—</span> : formatPercent(w, lang, { sign: false })}
+                <td
+                  key={i}
+                  className={`${styles.numEnd} tnum`}
+                  title={r.estimated[i] && w != null ? t('detail.estimatedWeight') : undefined}
+                >
+                  {w != null ? (
+                    `${r.estimated[i] ? '~' : ''}${formatPercent(w, lang, { sign: false })}`
+                  ) : r.present[i] ? (
+                    <span className={styles.held} title={t('detail.held')}>
+                      •
+                    </span>
+                  ) : (
+                    <span className="muted">—</span>
+                  )}
                 </td>
               ))}
             </tr>
           ))}
         </tbody>
       </table>
+      <p className={styles.matrixLegend}>{t('detail.matrixLegend')}</p>
     </div>
   );
 }

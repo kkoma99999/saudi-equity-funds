@@ -11,11 +11,105 @@
   "threeYearPct": 24.65,
   "sinceInceptionPct": 50.12,
   "navPerUnit": 1.9767,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 20.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اس تي سي",
+      "weightPct": 9.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أرامكو",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "رسن",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 4
+    },
+    {
+      "nameEn": null,
+      "nameAr": "التعاونية",
+      "weightPct": 3.9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الوطنية للتعليم",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أكسترا",
+      "weightPct": 3.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الحبيب",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الدريس",
+      "weightPct": 3.1
+    }
+  ],
   "allocations": {
-    "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "byAsset": [
+      {
+        "labelEn": "Full Ownership",
+        "labelAr": "ملكية تامة",
+        "pct": 100
+      },
+      {
+        "labelEn": "Beneficial Right",
+        "labelAr": "حق منفعة",
+        "pct": 0
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 22
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 9
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 8
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 7
+      },
+      {
+        "labelEn": "Financials",
+        "labelAr": "المالية",
+        "pct": 5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 39982276,

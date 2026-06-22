@@ -11,7 +11,68 @@
   "threeYearPct": 29,
   "sinceInceptionPct": null,
   "navPerUnit": 17.1907,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "ITQAN Fund for Murabahat & Sukuk",
+      "nameAr": null,
+      "weightPct": 19,
+      "estimated": true
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": 9.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp - SABIC",
+      "nameAr": null,
+      "weightPct": 7.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Advanced Industries Co.",
+      "nameAr": null,
+      "weightPct": 4.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "United Electronics Co.",
+      "nameAr": null,
+      "weightPct": 4.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Arabian Internet and Communications",
+      "nameAr": null,
+      "weightPct": 3.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "The National Co. for Glass Industries",
+      "nameAr": null,
+      "weightPct": 3.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": null,
+      "weightPct": 3.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Company for Hardware",
+      "nameAr": null,
+      "weightPct": 3.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "UNITED INTL TRANSPORTATION CO",
+      "nameAr": null,
+      "weightPct": 3,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

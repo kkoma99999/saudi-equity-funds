@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 19.5,
+      "estimated": true
     },
     {
       "nameEn": "Bank Albilad",
       "nameAr": "بنك البلاد",
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": true
     },
     {
       "nameEn": "Almarai Co",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "Budget Saudi",
       "nameAr": "بدجت السعودية",
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "Co for Cooperative Insurance (Tawuniya)",
       "nameAr": "شركة التأمين للتأمين التعاوني",
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia for Cooperative Insurance",
       "nameAr": "بوبا العربية",
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport Services",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "Astra Industrial Group",
       "nameAr": "أسترا الصناعية",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Pipes Co",
       "nameAr": "الشركة العربية للأنابيب",
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     }
   ],
   "allocations": {

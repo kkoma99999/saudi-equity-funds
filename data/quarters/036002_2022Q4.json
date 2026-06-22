@@ -11,7 +11,68 @@
   "threeYearPct": 26.62,
   "sinceInceptionPct": null,
   "navPerUnit": 13.5402,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Holding 1 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 30.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 2 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 9.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 3 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 7.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 4 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 6.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 5 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 5.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 6 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 4.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 7 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 4.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 8 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 4.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 9 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 3.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Holding 10 (unnamed bar)",
+      "nameAr": null,
+      "weightPct": 2.7,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

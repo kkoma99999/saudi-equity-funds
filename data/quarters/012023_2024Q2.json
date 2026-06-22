@@ -1,0 +1,48 @@
+{
+  "listingCode": "012023",
+  "internalId": "351",
+  "inceptionDate": null,
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 3.14,
+  "ytdPct": 3.14,
+  "oneYearPct": 21.62,
+  "threeYearPct": 50.02,
+  "sinceInceptionPct": null,
+  "navPerUnit": 20.3037,
+  "holdings": [
+    { "nameEn": "Saudi Arabian Mining Company", "nameAr": null, "weightPct": 21.5 },
+    { "nameEn": "Saudi Arabia Fertilizers Co.", "nameAr": null, "weightPct": 10.8 },
+    { "nameEn": "Saudi Basic Industries Corp", "nameAr": null, "weightPct": 9.6 },
+    { "nameEn": "Saudi International Petrochemical Co", "nameAr": null, "weightPct": 7.7 },
+    { "nameEn": "Saudi Industrial Investment Group", "nameAr": null, "weightPct": 6.5 },
+    { "nameEn": "Makkah Construction and Development Co.", "nameAr": null, "weightPct": 5.9 },
+    { "nameEn": "Tabuk Cement Co.", "nameAr": null, "weightPct": 4.2 },
+    { "nameEn": "Alujein Corporation", "nameAr": null, "weightPct": 4.0 },
+    { "nameEn": "The National Shipping Co. of Saudi Arabia", "nameAr": null, "weightPct": 3.8 },
+    { "nameEn": "Yamama Cement Company", "nameAr": null, "weightPct": 3.5 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Equity", "labelAr": "أسهم", "pct": 100.0 }
+    ],
+    "bySector": [
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 70.0 },
+      { "labelEn": "Industrials", "labelAr": "الصناعات", "pct": 7.0 },
+      { "labelEn": "Consumer Staples", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 7.0 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 6.0 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 4.0 },
+      { "labelEn": "Real Estate", "labelAr": "العقار", "pct": 3.0 },
+      { "labelEn": "Health Care", "labelAr": "الصحة", "pct": 2.0 },
+      { "labelEn": "Cash", "labelAr": "نقد", "pct": 1.0 }
+    ],
+    "byGeography": [
+      { "labelEn": "KSA", "labelAr": null, "pct": 100.0 }
+    ]
+  },
+  "fundSize": {
+    "aum": 51504746.10,
+    "currency": "SAR"
+  }
+}

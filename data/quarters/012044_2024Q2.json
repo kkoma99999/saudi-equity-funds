@@ -1,0 +1,45 @@
+{
+  "listingCode": "012044",
+  "internalId": "351",
+  "inceptionDate": "2019-02-03",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-03-31",
+  "returnPct": 7.80,
+  "ytdPct": 7.80,
+  "oneYearPct": 26.49,
+  "threeYearPct": 49.83,
+  "sinceInceptionPct": 84.40,
+  "navPerUnit": 19.2710,
+  "holdings": [
+    { "nameEn": "Bank AlJazira", "nameAr": null, "weightPct": 10.9 },
+    { "nameEn": "Saudi Arabian Oil Co.", "nameAr": null, "weightPct": 9.8 },
+    { "nameEn": "Elm Co.", "nameAr": null, "weightPct": 7.1 },
+    { "nameEn": "Saudi Telecom", "nameAr": null, "weightPct": 6.4 },
+    { "nameEn": "Etihad Etisalat Co", "nameAr": null, "weightPct": 6.0 },
+    { "nameEn": "ACWA POWER Co.", "nameAr": null, "weightPct": 4.7 },
+    { "nameEn": "Bupa Arabia for Cooperative Insurance", "nameAr": null, "weightPct": 4.4 },
+    { "nameEn": "Saudi International Petrochemical Co", "nameAr": null, "weightPct": 3.9 },
+    { "nameEn": "Saudi Fertilizers Co.", "nameAr": null, "weightPct": 3.6 },
+    { "nameEn": "Aldrees Petroleum and Transport Services Co.", "nameAr": null, "weightPct": 2.5 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Equity", "labelAr": "أسهم", "pct": 100 }
+    ],
+    "bySector": [
+      { "labelEn": "Telecommunications", "labelAr": "الاتصالات", "pct": 12 },
+      { "labelEn": "Consumer Staples", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 7 },
+      { "labelEn": "Consumer Discretionary", "labelAr": "السلع الاستهلاكية الكمالية", "pct": 7 },
+      { "labelEn": "Health Care", "labelAr": "الصحة", "pct": 10 },
+      { "labelEn": "Industrials", "labelAr": "الصناعات", "pct": 6 }
+    ],
+    "byGeography": [
+      { "labelEn": "KSA", "labelAr": null, "pct": 100 }
+    ]
+  },
+  "fundSize": {
+    "aum": 61656759.72,
+    "currency": "SAR"
+  }
+}

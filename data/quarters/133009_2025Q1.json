@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": -0.33,
   "navPerUnit": null,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 11.72
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Co.",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 6.75
+    },
+    {
+      "nameEn": "Yamama Cement Co.",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "Etihad Atheeb Telecommunication Co. (GO Telecom)",
+      "nameAr": "شركة إتحاد عذيب للإتصالات",
+      "weightPct": 5.82
+    },
+    {
+      "nameEn": "City Cement Co. (Al Madinah Cement)",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 5.61
+    },
+    {
+      "nameEn": "Middle East Specialized Cables Co. (MESC)",
+      "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة",
+      "weightPct": 5.54
+    },
+    {
+      "nameEn": "National Agricultural Development Co. (NADEC)",
+      "nameAr": "الشركة الوطنية للتنمية الزراعية",
+      "weightPct": 4.01
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co. (Maaden)",
+      "nameAr": "شركة التعدين العربية السعودية",
+      "weightPct": 3.89
+    },
+    {
+      "nameEn": "East Pipes Integrated Co. for Industry",
+      "nameAr": "شركة أنابيب الشرق المتكاملة للصناعة",
+      "weightPct": 3.69
+    },
+    {
+      "nameEn": "Arabian Contracting Services Co. (Al Arabia)",
+      "nameAr": "الشركة العربية للتعهدات الفنية",
+      "weightPct": 3.11
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],

@@ -15,52 +15,62 @@
     {
       "nameEn": "ELM Co",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 19.8,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabia Oil N Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.8,
+      "estimated": true
     },
     {
       "nameEn": "Riyadh Cable S Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Co for Cooperative Insurance (Tawuniya)",
       "nameAr": "شركة التأمين للتأمين التعاوني",
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "Alinma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Co",
       "nameAr": "الصناعات الكهربائية",
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "ACWA Power Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     },
     {
       "nameEn": "The National Commercial Bank (SNB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     }
   ],
   "allocations": {

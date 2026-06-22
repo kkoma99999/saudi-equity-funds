@@ -1,0 +1,173 @@
+{
+  "listingCode": "046786",
+  "internalId": "340",
+  "inceptionDate": "2009-01-06",
+  "quarter": 2,
+  "year": 2023,
+  "asOf": "2023-06-30",
+  "returnPct": 16.94,
+  "ytdPct": 22.6,
+  "oneYearPct": 18.96,
+  "threeYearPct": 126.96,
+  "sinceInceptionPct": null,
+  "navPerUnit": 826.2884,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 9.1,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 6.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بنك الرياض",
+      "weightPct": 5.8,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.8,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 3.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 3.7,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 3.3,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 2.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 2.9,
+      "estimated": true
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 30.9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 9
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 8.4
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 8.2
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.9
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.6
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الادوية",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Discretionary Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 2
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.9
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 1.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الإتصالات",
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 1.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 64331933.53,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/340_5_2023-10-11_16-44-02_Ar.pdf"
+}

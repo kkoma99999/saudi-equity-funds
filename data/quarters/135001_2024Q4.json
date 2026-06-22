@@ -1,0 +1,40 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2024-12-31",
+  "returnPct": 1.47,
+  "ytdPct": -4.46,
+  "oneYearPct": -4.46,
+  "threeYearPct": 20.33,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.51,
+  "holdings": [
+    { "nameEn": "Saudi Arabian Oil", "nameAr": "أرامكو السعودية", "weightPct": 15.2 },
+    { "nameEn": "East Pipes Integrated Company for Industry", "nameAr": "الأنابيب الشرقية", "weightPct": 9.5 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 7.7 },
+    { "nameEn": "Dr. Sulaiman Al Habib Medical Services Group", "nameAr": "مجموعة د. سليمان الحبيب الطبية", "weightPct": 6.3 },
+    { "nameEn": "Alinma Bank", "nameAr": "مصرف الإنماء", "weightPct": 6.1 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 24.18 },
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 15.99 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 15.19 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 11.09 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "معدات الرعاية الصحية والخدمات", "pct": 10.15 },
+      { "labelEn": "Financial Services", "labelAr": "الخدمات المالية", "pct": 6.08 },
+      { "labelEn": "Telecommunication Services", "labelAr": "خدمات الاتصالات", "pct": 5.42 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 4.18 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": "الخدمات التجارية والمهنية", "pct": 3.61 },
+      { "labelEn": "Consumer Staples Distribution & Retail", "labelAr": "توزيع وبيع السلع الاستهلاكية الأساسية", "pct": 1.95 },
+      { "labelEn": "Food & Beverages", "labelAr": "الأغذية والمشروبات", "pct": 1.71 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 22161067, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-17-45_Ar.pdf"
+}

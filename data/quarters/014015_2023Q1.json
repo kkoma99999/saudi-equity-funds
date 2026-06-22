@@ -11,9 +11,66 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 10.676,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 12
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الإنماء",
+      "weightPct": 11.6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أسواق ع العثيم",
+      "weightPct": 9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إكسترا",
+      "weightPct": 7.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "التعاونية",
+      "weightPct": 7.5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سيسكو",
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "المتقدمة",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إتحاد إتصالات",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مرافق",
+      "weightPct": 6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "التموين",
+      "weightPct": 6
+    }
+  ],
   "allocations": {
-    "byAsset": [],
+    "byAsset": [
+      {
+        "labelEn": "Saudi Equity",
+        "labelAr": "أسهم سعودية",
+        "pct": 100
+      }
+    ],
     "bySector": [],
     "byGeography": []
   },

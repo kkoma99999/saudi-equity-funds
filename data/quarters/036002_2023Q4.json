@@ -11,7 +11,68 @@
   "threeYearPct": 36,
   "sinceInceptionPct": null,
   "navPerUnit": 16.4732,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "ITQAN Fund for Murabahat & Sukuk",
+      "nameAr": null,
+      "weightPct": 19.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": 15.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "International Co. for Water & Power Projects (ACWA Power)",
+      "nameAr": null,
+      "weightPct": 6.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "The National Co. for Glass Industries (Zoujaj)",
+      "nameAr": null,
+      "weightPct": 5.2,
+      "estimated": true
+    },
+    {
+      "nameEn": "United Electronics Co. (eXtra)",
+      "nameAr": null,
+      "weightPct": 4.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services Co. (solutions)",
+      "nameAr": null,
+      "weightPct": 3.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "4013 Dr. Sulaiman Al Habib Medical Services Group",
+      "nameAr": null,
+      "weightPct": 3.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "1120 Al Rajhi Bank",
+      "nameAr": null,
+      "weightPct": 3.2,
+      "estimated": true
+    },
+    {
+      "nameEn": "4260 United International Transportation Co. (Budget Saudi)",
+      "nameAr": null,
+      "weightPct": 2.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Al-Babtain Power & Telecommunication Co.",
+      "nameAr": null,
+      "weightPct": 2.4,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

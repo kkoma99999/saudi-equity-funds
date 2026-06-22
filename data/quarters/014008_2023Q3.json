@@ -11,11 +11,109 @@
   "threeYearPct": 34.6,
   "sinceInceptionPct": 64.9,
   "navPerUnit": 1.9913,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Madinah Cement (Cement of Madinah)",
+      "nameAr": "أسمنت المدينة",
+      "weightPct": 10.4
+    },
+    {
+      "nameEn": "SISCO",
+      "nameAr": "سيسكو",
+      "weightPct": 8.7
+    },
+    {
+      "nameEn": "Tamween (Almunajem Foods)",
+      "nameAr": "التموين",
+      "weightPct": 7
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "Marnah (Miahona)",
+      "nameAr": "مرنة",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Al Othaim Markets",
+      "nameAr": "أسواق العثيم",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Cisco (Saudi)",
+      "nameAr": "سيسكو",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": "SBC Al Rajhi",
+      "nameAr": "اس بي سي الراجحي",
+      "weightPct": 3.5
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 14.8
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 12.6
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 9.1
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.2
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 5.4
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Banks / Diversified Financials",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 4.3
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 26227246,

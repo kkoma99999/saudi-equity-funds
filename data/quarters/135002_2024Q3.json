@@ -1,0 +1,36 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": -2.03,
+  "ytdPct": -5.81,
+  "oneYearPct": -1.75,
+  "threeYearPct": -1.51,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.52,
+  "holdings": [
+    { "nameEn": "Riyad SAR Trade Fund", "nameAr": "Riyad SAR Trade Fund", "weightPct": 16.05 },
+    { "nameEn": "Riyadh Cement", "nameAr": "Riyadh Cement", "weightPct": 6.53 },
+    { "nameEn": "Saudi Aramco Base Oil", "nameAr": "Saudi Aramco Base Oil", "weightPct": 3.97 },
+    { "nameEn": "Tam Development", "nameAr": "Tam Development", "weightPct": 2.88 },
+    { "nameEn": "The Power and Water Utility", "nameAr": "The Power and Water Utility", "weightPct": 2.71 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "Health Care Equipment & Svc", "pct": 1.97 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": "Commercial & Professional Svc", "pct": 2.88 },
+      { "labelEn": "Mutual Funds", "labelAr": "Mutual Funds", "pct": 16.05 },
+      { "labelEn": "Pharma, Biotech & Life Science", "labelAr": "Pharma, Biotech & Life Science", "pct": 1.97 },
+      { "labelEn": "Food & Beverages", "labelAr": "Food & Beverages", "pct": 1.72 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 10.50 },
+      { "labelEn": "Utilities", "labelAr": "Utilities", "pct": 2.71 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 4056294, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-21-16_Ar.pdf"
+}

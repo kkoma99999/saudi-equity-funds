@@ -11,7 +11,68 @@
   "threeYearPct": 42,
   "sinceInceptionPct": null,
   "navPerUnit": 17.7997,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Itqan Fund for Murabahat & Sukuk",
+      "nameAr": null,
+      "weightPct": 20.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": 15.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp (SABIC)",
+      "nameAr": null,
+      "weightPct": 8.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "United Electronics Co.",
+      "nameAr": null,
+      "weightPct": 7.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Arabian Internet and Communications",
+      "nameAr": null,
+      "weightPct": 6.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "The National Co. for Glass Industries",
+      "nameAr": null,
+      "weightPct": 5.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": null,
+      "weightPct": 5.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "AL-BABTAIN POWER",
+      "nameAr": null,
+      "weightPct": 4.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Company for Hardware",
+      "nameAr": null,
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "Nama Chemicals Co.",
+      "nameAr": null,
+      "weightPct": 3.8,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

@@ -13,54 +13,64 @@
   "navPerUnit": 941.2082,
   "holdings": [
     {
-      "nameEn": "AL RAJHI BANK",
-      "nameAr": "الراجحي",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 12.2,
+      "estimated": true
     },
     {
-      "nameEn": "THE SAUDI NATIONAL BANK",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 7,
+      "estimated": true
     },
     {
-      "nameEn": "NATIONAL MEDICAL CARE CO.",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
-      "nameEn": "ALDREES PETROLEUM AND TRANSPORT SERVICES CO.",
-      "nameAr": "الدريس",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
-      "nameEn": "SAUDI AWWAL BANK",
+      "nameEn": null,
       "nameAr": "البنك السعودي الأول",
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
-      "nameEn": "ALINMA BANK",
-      "nameAr": "الإنماء",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 4.2,
+      "estimated": true
     },
     {
-      "nameEn": "ASTRA INDUSTRIAL GROUP",
-      "nameAr": "أسترا الصناعية",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مجموعة أسترا الصناعية",
+      "weightPct": 4.2,
+      "estimated": true
     },
     {
-      "nameEn": "MBC GROUP CO.",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "شركة مجموعة أم اي سي",
+      "weightPct": 3.8,
+      "estimated": true
     },
     {
-      "nameEn": "UNITED INTERNATIONAL TRANSPORTATION CO.",
+      "nameEn": null,
       "nameAr": "الشركة المتحدة الدولية للمواصلات",
-      "weightPct": null
+      "weightPct": 3.3,
+      "estimated": true
     },
     {
-      "nameEn": "SAHARA INTERNATIONAL PETROCHEMICAL CO.",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 3.2,
+      "estimated": true
     }
   ],
   "allocations": {

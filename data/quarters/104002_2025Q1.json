@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Awwal Fund for Murabaha",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 18.9,
+      "estimated": true
     },
     {
       "nameEn": "Al Inma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 16.9,
+      "estimated": true
     },
     {
       "nameEn": "Al Taawuniya",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 10.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Hamadi",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia",
       "nameAr": "بوبا العربية",
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Nice One",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.8,
+      "estimated": true
     },
     {
       "nameEn": "Seisco Centers",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.3,
+      "estimated": true
     },
     {
       "nameEn": "First Mills",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.2,
+      "estimated": true
     },
     {
       "nameEn": "Almarai",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 7.2,
+      "estimated": true
     },
     {
       "nameEn": "Lajam",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     }
   ],
   "allocations": {

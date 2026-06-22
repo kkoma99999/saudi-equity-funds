@@ -43,6 +43,24 @@ export function formatCurrency(
   }).format(value);
 }
 
+/** Compact currency for tight columns: "SAR 3.89B" / "SAR 194.81M". Latin digits. */
+export function formatCompactCurrency(
+  value: number | null | undefined,
+  lang: AppLanguage,
+  currency = 'SAR'
+): string {
+  if (value === null || value === undefined || Number.isNaN(value)) return '—';
+  const abs = Math.abs(value);
+  const compact = (v: number) =>
+    new Intl.NumberFormat(localeTag(lang), {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    }).format(v);
+  if (abs >= 1e9) return `${currency} ${compact(value / 1e9)}B`;
+  if (abs >= 1e6) return `${currency} ${compact(value / 1e6)}M`;
+  return formatCurrency(value, lang, currency);
+}
+
 /** Percent points -> "+8.40%" / "-1.20%". Sign is explicit for changes. */
 export function formatPercent(
   points: number | null | undefined,

@@ -15,47 +15,56 @@
     {
       "nameEn": "Al Nahdi",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 18.6,
+      "estimated": true
     },
     {
       "nameEn": "Lajam",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 18.3,
+      "estimated": true
     },
     {
       "nameEn": "Riyadh Cables",
       "nameAr": "كابلات الرياض",
-      "weightPct": null
+      "weightPct": 11.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Khabeer Growth and Income REIT",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 11.1,
+      "estimated": true
     },
     {
       "nameEn": "Sabkim",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 10.5,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "Jamjoom Pharma",
       "nameAr": "جمجوم فارما",
-      "weightPct": null
+      "weightPct": 7.4,
+      "estimated": true
     },
     {
       "nameEn": "Al Kharif",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Learning Academy",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     }
   ],
   "allocations": {

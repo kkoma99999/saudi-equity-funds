@@ -1,0 +1,43 @@
+{
+  "listingCode": "009018",
+  "internalId": "350",
+  "inceptionDate": "2002-12-15",
+  "quarter": 4,
+  "year": 2022,
+  "asOf": "2022-12-31",
+  "returnPct": -4.44,
+  "ytdPct": 5.39,
+  "oneYearPct": 5.39,
+  "threeYearPct": 14.17,
+  "sinceInceptionPct": 605.14,
+  "navPerUnit": 70.51,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": "Al Rajhi Bank", "weightPct": 17.76 },
+    { "nameEn": "Bank AlBilad", "nameAr": "Bank AlBilad", "weightPct": 9.16 },
+    { "nameEn": "Saudi Basic Industries Corp", "nameAr": "Saudi Basic Industries Corp", "weightPct": 7.19 },
+    { "nameEn": "Al Hammadi Holding", "nameAr": "Al Hammadi Holding", "weightPct": 5.69 },
+    { "nameEn": "Nahdi Medical Co", "nameAr": "Nahdi Medical Co", "weightPct": 5.42 },
+    { "nameEn": "Saudi Arabian Oil Co", "nameAr": "Saudi Arabian Oil Co", "weightPct": 4.77 },
+    { "nameEn": "Bank Al-Jazira", "nameAr": "Bank Al-Jazira", "weightPct": 4.52 },
+    { "nameEn": "Sipchem", "nameAr": "Sipchem", "weightPct": 4.29 },
+    { "nameEn": "Co for Cooperative Insurance/T", "nameAr": "Co for Cooperative Insurance/T", "weightPct": 4.28 },
+    { "nameEn": "Saudi Arabian Mining Co", "nameAr": "Saudi Arabian Mining Co", "weightPct": 3.84 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Financials", "labelAr": "Financials", "pct": 38.01 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 20.71 },
+      { "labelEn": "Consumer Staples", "labelAr": "Consumer Staples", "pct": 8.63 },
+      { "labelEn": "Health Care", "labelAr": "Health Care", "pct": 8.58 },
+      { "labelEn": "Energy", "labelAr": "Energy", "pct": 8.05 },
+      { "labelEn": "Cash", "labelAr": "CASH", "pct": 7.53 },
+      { "labelEn": "Consumer Discretionary", "labelAr": "Consumer Discretionary", "pct": 3.47 },
+      { "labelEn": "Communication Services", "labelAr": "Communication Services", "pct": 3.02 },
+      { "labelEn": "Industrials", "labelAr": "Industrials", "pct": 2.00 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 2654736140.84, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/350_5_2023-03-30_23-43-30_Ar.pdf"
+}

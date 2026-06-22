@@ -1,0 +1,49 @@
+{
+  "listingCode": "102004",
+  "internalId": "347",
+  "inceptionDate": "2008-06-09",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": 0.68,
+  "ytdPct": 5.76,
+  "oneYearPct": 11.99,
+  "threeYearPct": 50.49,
+  "sinceInceptionPct": null,
+  "navPerUnit": 66.2696,
+  "holdings": [
+    { "nameEn": "VALUE Money Market Fund", "nameAr": "صندوق قيمة لأسواق النقد", "weightPct": 14.17 },
+    { "nameEn": "Altharwah Albasharyah Co.", "nameAr": "الثروة البشرية", "weightPct": 4.72 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 4.27 },
+    { "nameEn": "Arabian Internet and Communications Services Co.", "nameAr": "العربية للإنترنت وخدمات الاتصالات", "weightPct": 2.88 },
+    { "nameEn": "SAL Saudi Logistics Services Co.", "nameAr": "سال السعودية للخدمات اللوجستية", "weightPct": 2.69 },
+    { "nameEn": "Perfect Presentation for Commercial Services Co.", "nameAr": "العرض المثالي للخدمات التجارية", "weightPct": 2.47 },
+    { "nameEn": "Saudi Tadawul Group Holding Co.", "nameAr": "مجموعة تداول السعودية القابضة", "weightPct": 2.42 },
+    { "nameEn": "Saudi Manpower Solutions Co.", "nameAr": "حلول المواهب السعودية", "weightPct": 2.28 },
+    { "nameEn": "Almunajjem Foods Co.", "nameAr": "المنجم للأغذية", "weightPct": 2.21 },
+    { "nameEn": "East Pipes Integrated Company for Industry", "nameAr": "الأنابيب الشرقية المتكاملة للصناعة", "weightPct": 2.16 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 5.90 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 2.20 },
+      { "labelEn": "Telecommunication Services", "labelAr": "خدمات الاتصالات", "pct": 3.40 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 4.00 },
+      { "labelEn": "Real Estate Mgmt & Development", "labelAr": "إدارة وتطوير العقارات", "pct": 0.10 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 6.40 },
+      { "labelEn": "Cash", "labelAr": "نقد", "pct": 35.50 },
+      { "labelEn": "Materials", "labelAr": "المواد", "pct": 3.00 },
+      { "labelEn": "Commercial & Professional SVC", "labelAr": "الخدمات التجارية والمهنية", "pct": 9.10 },
+      { "labelEn": "Health Care Equipment & SVC", "labelAr": "معدات وخدمات الرعاية الصحية", "pct": 2.10 },
+      { "labelEn": "Food & Staples Retailing", "labelAr": "تجزئة الغذاء والسلع الأساسية", "pct": 3.30 },
+      { "labelEn": "Diversified Financials", "labelAr": "الخدمات المالية المتنوعة", "pct": 2.40 },
+      { "labelEn": "Utilities", "labelAr": "المرافق", "pct": 1.30 },
+      { "labelEn": "Software & Services", "labelAr": "البرمجيات والخدمات", "pct": 7.00 },
+      { "labelEn": "Mutual Funds", "labelAr": "صناديق الاستثمار المشتركة", "pct": 14.20 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 12407498.72, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/347_5_2024-11-17_11-20-19_Ar.pdf"
+}

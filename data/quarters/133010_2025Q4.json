@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 8.8081,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Saudi Azm for Communication and Information Technology Co.",
+      "nameAr": null,
+      "weightPct": 9.17
+    },
+    {
+      "nameEn": "East Pipe",
+      "nameAr": null,
+      "weightPct": 9
+    },
+    {
+      "nameEn": "TADWEEER",
+      "nameAr": null,
+      "weightPct": 6.7
+    },
+    {
+      "nameEn": "Gas Arabian Services Co.",
+      "nameAr": null,
+      "weightPct": 5.95
+    },
+    {
+      "nameEn": "Asas Makeen Real Estate",
+      "nameAr": null,
+      "weightPct": 5.22
+    },
+    {
+      "nameEn": "Miral Dental Clinics Co.",
+      "nameAr": null,
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": "Qomel Co",
+      "nameAr": null,
+      "weightPct": 3.95
+    },
+    {
+      "nameEn": "UNITED MINING",
+      "nameAr": null,
+      "weightPct": 3.39
+    },
+    {
+      "nameEn": "Arabian United Float Glass Co.",
+      "nameAr": null,
+      "weightPct": 2.8
+    },
+    {
+      "nameEn": "JAMJOOM FASHION",
+      "nameAr": null,
+      "weightPct": 2.6
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

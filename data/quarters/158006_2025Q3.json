@@ -11,7 +11,68 @@
   "threeYearPct": 47.24,
   "sinceInceptionPct": 203.82,
   "navPerUnit": 28.1416,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": null,
+      "weightPct": 20,
+      "estimated": true
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 10,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Arabian Mining Co (Ma'aden)",
+      "nameAr": null,
+      "weightPct": 5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": null,
+      "weightPct": 4.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": null,
+      "weightPct": 4.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": null,
+      "weightPct": 4.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Re for Cooperative Insurance",
+      "nameAr": null,
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": "Bupa Arabia for Cooperative Insurance",
+      "nameAr": null,
+      "weightPct": 4,
+      "estimated": true
+    },
+    {
+      "nameEn": "ACWA Power Co",
+      "nameAr": null,
+      "weightPct": 3.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Co for Cooperative Insurance (Tawuniya)",
+      "nameAr": null,
+      "weightPct": 3.4,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

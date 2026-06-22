@@ -1,0 +1,147 @@
+{
+  "listingCode": "101001",
+  "internalId": "346",
+  "inceptionDate": "2007-05-06",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-09-30",
+  "returnPct": 2.15,
+  "ytdPct": -4.05,
+  "oneYearPct": -4.5,
+  "threeYearPct": 22.29,
+  "sinceInceptionPct": 347.69,
+  "navPerUnit": 4.48,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 12.71
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أكوا باور",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "معادن",
+      "weightPct": 4.16
+    },
+    {
+      "nameEn": null,
+      "nameAr": "النهدي",
+      "weightPct": 3.85
+    },
+    {
+      "nameEn": null,
+      "nameAr": "التعاونية",
+      "weightPct": 3.64
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الإنماء",
+      "weightPct": 3.57
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مسار",
+      "weightPct": 3.56
+    },
+    {
+      "nameEn": null,
+      "nameAr": "تمكين",
+      "weightPct": 3.45
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اس تي سي",
+      "weightPct": 3.33
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 3.32
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 17.74
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 9.43
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 8.44
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8.35
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 7.07
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 6.42
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 6.26
+      },
+      {
+        "labelEn": "Retailing and Distribution of Luxury Goods",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 5.82
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 4.6
+      },
+      {
+        "labelEn": "Commercial and Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.85
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.56
+      },
+      {
+        "labelEn": "Retailing and Distribution of Consumer Goods",
+        "labelAr": "تجزئة وتوزيع السلع الاستهلاكية",
+        "pct": 3.45
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 3.32
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 2.95
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 19150000,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-01-20_16-57-40_Ar.pdf"
+}

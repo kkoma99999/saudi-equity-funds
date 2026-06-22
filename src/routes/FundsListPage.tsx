@@ -6,7 +6,6 @@ import { useLang } from '@/i18n/useDirection';
 import { useFundQuery } from '@/state/useFundQuery';
 import { filterAndSort, TOP_PERFORMERS_SORT } from '@/state/filtering';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
-import { FilterBar } from '@/components/funds/FilterBar';
 import { FundTable } from '@/components/funds/FundTable';
 import { EmptyState } from '@/components/ui/EmptyState';
 import styles from './FundsListPage.module.css';
@@ -29,7 +28,7 @@ export function FundsListPage() {
 
   const topActive =
     q.query.sort.length === 1 &&
-    q.query.sort[0].id === 'quarterReturn' &&
+    q.query.sort[0].id === 'ytdChange' &&
     q.query.sort[0].desc;
 
   return (
@@ -47,7 +46,7 @@ export function FundsListPage() {
 
         {state.status === 'loading' && <EmptyState title={t('common.loading')} icon="⏳" />}
         {state.status === 'error' && (
-          <EmptyState title="Error" icon="⚠️">
+          <EmptyState title={t('common.error')} icon="⚠️">
             {state.error}
           </EmptyState>
         )}
@@ -57,8 +56,6 @@ export function FundsListPage() {
             const rows = filterAndSort(state.data.funds, q.query, lang);
             return (
               <>
-                <FilterBar q={q} managers={state.data.managers} />
-
                 <div className={styles.toolbar}>
                   <input
                     type="search"

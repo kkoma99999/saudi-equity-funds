@@ -1,0 +1,33 @@
+{
+  "listingCode": "030016",
+  "internalId": "356",
+  "inceptionDate": "2016-09-27",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-09-30",
+  "returnPct": 2.59,
+  "ytdPct": 26.22,
+  "oneYearPct": 22.18,
+  "threeYearPct": 83.30,
+  "sinceInceptionPct": 243.10,
+  "navPerUnit": 343.1002,
+  "holdings": [
+    { "nameEn": "SAUDI ARABIAN OIL COMPANY", "nameAr": "SAUDI ARABIAN OIL COMPANY", "weightPct": 12.32 },
+    { "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP", "nameAr": "SAUDI INDUSTRIAL INVESTMENT GROUP", "weightPct": 5.52 },
+    { "nameEn": "SAUDI DAIRY & FOODSTUFF CO", "nameAr": "SAUDI DAIRY & FOODSTUFF CO", "weightPct": 5.09 },
+    { "nameEn": "AL RAJHI BANK", "nameAr": "AL RAJHI BANK", "weightPct": 4.94 },
+    { "nameEn": "SABIC Agri-Nutrients Co", "nameAr": "SABIC Agri-Nutrients Co", "weightPct": 4.52 },
+    { "nameEn": "ELM CO", "nameAr": "ELM CO", "weightPct": 4.19 },
+    { "nameEn": "Saudi Research and Media Group", "nameAr": "Saudi Research and Media Group", "weightPct": 4.19 },
+    { "nameEn": "NATIONAL SHIPPING CO OF/THE", "nameAr": "NATIONAL SHIPPING CO OF/THE", "weightPct": 4.10 },
+    { "nameEn": "ETIHAD ETISALAT CO", "nameAr": "ETIHAD ETISALAT CO", "weightPct": 4.07 },
+    { "nameEn": "Saudi Aramco Base Oil Co.", "nameAr": "Saudi Aramco Base Oil Co.", "weightPct": 3.92 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 574982588.29, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2024-09-12_12-06-33_Ar.pdf"
+}

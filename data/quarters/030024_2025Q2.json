@@ -1,0 +1,39 @@
+{
+  "listingCode": "030024",
+  "internalId": "356",
+  "inceptionDate": null,
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-03-31",
+  "returnPct": 0.93,
+  "ytdPct": 0.93,
+  "oneYearPct": 4.93,
+  "threeYearPct": 37.53,
+  "sinceInceptionPct": 997.68,
+  "navPerUnit": 1097.6761,
+  "holdings": [
+    { "nameEn": "AL RAJHI BANK", "nameAr": null, "weightPct": 14.11 },
+    { "nameEn": "SAUDI ARABIAN OIL COMPANY", "nameAr": null, "weightPct": 7.50 },
+    { "nameEn": "ALINMA BANK", "nameAr": null, "weightPct": 5.27 },
+    { "nameEn": "NATIONAL SHIPPING CO OF/THE", "nameAr": null, "weightPct": 3.45 },
+    { "nameEn": "SABIC Agri-Nutrients Co", "nameAr": null, "weightPct": 3.44 },
+    { "nameEn": "BANK AL-JAZIRA", "nameAr": null, "weightPct": 3.35 },
+    { "nameEn": "ETIHAD ETISALAT CO", "nameAr": null, "weightPct": 3.31 },
+    { "nameEn": "MAKKAH CONSTRUCTION & DEVEPL", "nameAr": null, "weightPct": 3.26 },
+    { "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP", "nameAr": null, "weightPct": 3.14 },
+    { "nameEn": "SAUDI TELECOM CO", "nameAr": null, "weightPct": 3.00 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Equity", "labelAr": null, "pct": 100.0 }
+    ],
+    "bySector": [],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": null, "pct": 100.0 }
+    ]
+  },
+  "fundSize": {
+    "aum": 4116192756.30,
+    "currency": "SAR"
+  }
+}

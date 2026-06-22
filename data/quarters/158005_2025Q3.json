@@ -15,52 +15,62 @@
     {
       "nameEn": "Co for Cooperative Insurance (Tawuniya)",
       "nameAr": "شركة التأمين للتأمين التعاوني",
-      "weightPct": null
+      "weightPct": 20.5,
+      "estimated": true
     },
     {
       "nameEn": "ACWA Power Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.7,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia for Cooperative Insurance",
       "nameAr": "بوبا العربية",
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabia Oil (Aramco)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Co",
       "nameAr": "الصناعات الكهربائية",
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "Alinma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 3.8,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabia Mining (Maaden)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     },
     {
       "nameEn": "The National Commercial Bank (SNB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     }
   ],
   "allocations": {

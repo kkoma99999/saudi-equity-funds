@@ -1,0 +1,52 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -5.48,
+  "ytdPct": -12.63,
+  "oneYearPct": -14.47,
+  "threeYearPct": 30.43,
+  "sinceInceptionPct": null,
+  "navPerUnit": 3.22,
+  "holdings": [
+    { "nameEn": "SULAIMAN ALHABIB", "nameAr": null, "weightPct": 9.40 },
+    { "nameEn": "ACWA POWER", "nameAr": null, "weightPct": 7.11 },
+    { "nameEn": "RIYADH CABLES", "nameAr": null, "weightPct": 6.79 },
+    { "nameEn": "TADWEEER", "nameAr": null, "weightPct": 4.52 },
+    { "nameEn": "TADAWUL GROUP", "nameAr": null, "weightPct": 3.99 },
+    { "nameEn": "MARAFIQ", "nameAr": null, "weightPct": 3.87 },
+    { "nameEn": "NAHDI", "nameAr": null, "weightPct": 3.75 },
+    { "nameEn": "RETAL", "nameAr": null, "weightPct": 3.46 },
+    { "nameEn": "MASAR", "nameAr": null, "weightPct": 3.41 },
+    { "nameEn": "SAL", "nameAr": null, "weightPct": 3.31 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Equity", "labelAr": null, "pct": 100 }
+    ],
+    "bySector": [
+      { "labelEn": "Utilities", "labelAr": null, "pct": 13.54 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": null, "pct": 9.40 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": null, "pct": 7.37 },
+      { "labelEn": "Financial Services", "labelAr": null, "pct": 7.08 },
+      { "labelEn": "Real Estate Mgmt & Dev't", "labelAr": null, "pct": 6.87 },
+      { "labelEn": "Capital Goods", "labelAr": null, "pct": 6.79 },
+      { "labelEn": "Consumer Services", "labelAr": null, "pct": 6.41 },
+      { "labelEn": "Transportation", "labelAr": null, "pct": 6.38 },
+      { "labelEn": "Food & Beverages", "labelAr": null, "pct": 5.70 },
+      { "labelEn": "Software & Services", "labelAr": null, "pct": 4.78 },
+      { "labelEn": "Consumer Staples Distribution & Retail", "labelAr": null, "pct": 3.75 },
+      { "labelEn": "Insurance", "labelAr": null, "pct": 2.94 },
+      { "labelEn": "Energy", "labelAr": null, "pct": 2.76 },
+      { "labelEn": "Consumer Discretionary Distribution & Retail", "labelAr": null, "pct": 2.27 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 34220000,
+    "currency": "SAR"
+  }
+}

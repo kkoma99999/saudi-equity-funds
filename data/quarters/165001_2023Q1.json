@@ -13,54 +13,64 @@
   "navPerUnit": 10.055,
   "holdings": [
     {
-      "nameEn": "SABIC AGRI-NUTRIENTS (سابك للمغذيات الزراعية)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "SABIC AGRI-NUTRIENTS",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 14.3,
+      "estimated": true
     },
     {
-      "nameEn": "Al Rajhi (مصرف الراجحي)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "Al Rajhi",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 8.8,
+      "estimated": true
     },
     {
-      "nameEn": "SABIC (سابك)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 7,
+      "estimated": true
     },
     {
-      "nameEn": "SIPCHEM (سبكيم)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "SIPCHEM",
+      "nameAr": "سبكيم",
+      "weightPct": 6.6,
+      "estimated": true
     },
     {
-      "nameEn": "NAQE (نقي)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "NAQE",
+      "nameAr": "نقي",
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
-      "nameEn": "Al Seif Gallery (السيف غاليري)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "Al Seif Gallery",
+      "nameAr": "السيف غاليري",
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
-      "nameEn": "AMAK (اماك)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "AMAK",
+      "nameAr": "اماك",
+      "weightPct": 5.9,
+      "estimated": true
     },
     {
-      "nameEn": "Jouf Cement (اسمنت الجوف)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "Jouf Cement",
+      "nameAr": "اسمنت الجوف",
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
-      "nameEn": "Saudi Ceramics (الخزف السعودي)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "Saudi Ceramics",
+      "nameAr": "الخزف السعودي",
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
-      "nameEn": "Alinma (مصرف الانماء)",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": "Alinma",
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.2,
+      "estimated": true
     }
   ],
   "allocations": {

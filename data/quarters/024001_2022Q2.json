@@ -15,52 +15,62 @@
     {
       "nameEn": "ALRAJHI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 16,
+      "estimated": true
     },
     {
       "nameEn": "ALINMA",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "ELM",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "ALBILAD",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     },
     {
       "nameEn": "SOLUTIONS",
       "nameAr": "حلول",
-      "weightPct": null
+      "weightPct": 3,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI ARAMCO",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 2.8,
+      "estimated": true
     },
     {
       "nameEn": "BUDGET SAUDI",
       "nameAr": "بدجت السعودية",
-      "weightPct": null
+      "weightPct": 2.5,
+      "estimated": true
     },
     {
       "nameEn": "DALLAH HEALTH",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 2.2,
+      "estimated": true
     }
   ],
   "allocations": {

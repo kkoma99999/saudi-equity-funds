@@ -15,52 +15,62 @@
     {
       "nameEn": "Leejam Sports Company (LEEJAM AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.3,
+      "estimated": true
     },
     {
       "nameEn": "Middle East Specialized Cables Company (MESC AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.6,
+      "estimated": true
     },
     {
       "nameEn": "Al-Hassan G.I. Shaker Company (SHAKER AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.2,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport Services (ALDREES AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Astra Industrial Group (ASTRA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.7,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Cement Company (ARCCI AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": true
     },
     {
       "nameEn": "Banque Saudi Fransi (BJAZ AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Pipes Company (APCO AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Waha Petrochemical Company (AWPT AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia for Cooperative Insurance (BUPA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     }
   ],
   "allocations": {

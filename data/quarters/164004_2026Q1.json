@@ -1,0 +1,128 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-02-05",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-03-31",
+  "returnPct": -0.01,
+  "ytdPct": -0.01,
+  "oneYearPct": -10.48,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 11.3042,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 9.85
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البحري",
+      "weightPct": 8.79
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مجموعة تداول",
+      "weightPct": 7.75
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 7.22
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أكوا باور",
+      "weightPct": 7.15
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سيرا",
+      "weightPct": 7.07
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البابطين",
+      "weightPct": 6.62
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اديس",
+      "weightPct": 6.27
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سال",
+      "weightPct": 6.11
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الاتصالات",
+      "weightPct": 5.71
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 16.6
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 15.06
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 7.75
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 7.22
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 7.15
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 7.07
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6.62
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 6.88
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 5.71
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 45450899,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3023_5_2026-04-14_16-06-53_Ar.pdf"
+}

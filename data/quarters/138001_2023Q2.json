@@ -15,52 +15,62 @@
     {
       "nameEn": "Elm (Alm)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 11.6,
+      "estimated": true
     },
     {
       "nameEn": "Waqt al Liyaqa (Fit Time)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Dawaa Medical",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.4,
+      "estimated": true
     },
     {
       "nameEn": "Marnah",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.3,
+      "estimated": true
     },
     {
       "nameEn": "Tubi",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Aramco Saudi Arabia",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi German Medical (Almani)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "Al Andalus Property",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     },
     {
       "nameEn": "Atheeb",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.2,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 3.1,
+      "estimated": true
     }
   ],
   "allocations": {

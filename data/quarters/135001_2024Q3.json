@@ -1,0 +1,35 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": -2.57,
+  "ytdPct": -9.46,
+  "oneYearPct": -3.88,
+  "threeYearPct": 22.43,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.03,
+  "holdings": [
+    { "nameEn": "The Power and Water Utility Co. for Jubail-Yanbu", "nameAr": "The Power and Water Utility Co. for Jubail-Yanbu", "weightPct": 4.7 },
+    { "nameEn": "Tam Development Co", "nameAr": "Tam Development Co", "weightPct": 3.8 },
+    { "nameEn": "Dr. Soliman Abdel Kader Fakeeh Hospital", "nameAr": "Dr. Soliman Abdel Kader Fakeeh Hospital", "weightPct": 3.4 },
+    { "nameEn": "Saudi Aramco Base Oil", "nameAr": "Saudi Aramco Base Oil", "weightPct": 3.3 },
+    { "nameEn": "Riyadh Cement", "nameAr": "Riyadh Cement", "weightPct": 2.8 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Commercial & Professional Svc", "labelAr": "Commercial & Professional Svc", "pct": 3.80 },
+      { "labelEn": "Utilities", "labelAr": "Utilities", "pct": 4.67 },
+      { "labelEn": "Food & Beverages", "labelAr": "Food & Beverages", "pct": 2.03 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "Health Care Equipment & Svc", "pct": 3.39 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 6.55 },
+      { "labelEn": "Financials - Banks", "labelAr": "Financials - Banks", "pct": 0.25 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 21803962, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-16-40_Ar.pdf"
+}

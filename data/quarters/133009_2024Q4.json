@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": 5.01,
   "navPerUnit": null,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Middle East Specialized Cables Company (MESC)",
+      "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة",
+      "weightPct": 8.85
+    },
+    {
+      "nameEn": "Yamama Cement Company",
+      "nameAr": "شركة اسمنت اليمامة",
+      "weightPct": 6.39
+    },
+    {
+      "nameEn": "Al-Jouf Agricultural Development Company",
+      "nameAr": "شركة الجوف الزراعية",
+      "weightPct": 6.35
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing Company",
+      "nameAr": "الشركة السعودية لصناعة الورق",
+      "weightPct": 6.33
+    },
+    {
+      "nameEn": "Al Madina Cement Company",
+      "nameAr": "شركة اسمنت المدينة",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Arabian Oil Company",
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 6.27
+    },
+    {
+      "nameEn": "Seera Group Holding",
+      "nameAr": "مجموعة سيرا القابضة",
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "Saudi Networkers Services Company",
+      "nameAr": "شركة نت وركرس السعودية للخدمات",
+      "weightPct": 5.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 5.37
+    },
+    {
+      "nameEn": "National Environmental Recycling Company",
+      "nameAr": "شركة تدوير البيئة الأهلية",
+      "weightPct": 5.15
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],

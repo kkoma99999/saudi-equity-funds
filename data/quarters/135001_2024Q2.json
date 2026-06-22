@@ -1,0 +1,38 @@
+{
+  "listingCode": "135001",
+  "internalId": "583",
+  "inceptionDate": "2014-05-07",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -7.41,
+  "ytdPct": -3.34,
+  "oneYearPct": -4.04,
+  "threeYearPct": 31.75,
+  "sinceInceptionPct": null,
+  "navPerUnit": 29.68,
+  "holdings": [
+    { "nameEn": "Knowledge Net Co", "nameAr": "Knowledge Net Co", "weightPct": 6.08 },
+    { "nameEn": "The Power and Water Utility Co. for Jubail-Yanbu", "nameAr": "The Power and Water Utility Co. for Jubail-Yanbu", "weightPct": 4.55 },
+    { "nameEn": "Tam Development Co", "nameAr": "Tam Development Co", "weightPct": 3.79 },
+    { "nameEn": "Dr. Soliman Abdel Kader Fakeeh Hospital", "nameAr": "Dr. Soliman Abdel Kader Fakeeh Hospital", "weightPct": 3.45 },
+    { "nameEn": "Saudi Aramco Base Oil", "nameAr": "Saudi Aramco Base Oil", "weightPct": 3.19 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Commercial & Professional Services", "labelAr": null, "pct": 2.79 },
+      { "labelEn": "Software & Services", "labelAr": null, "pct": 6.08 },
+      { "labelEn": "Consumer Staples Distribution & Retail", "labelAr": null, "pct": 6.54 },
+      { "labelEn": "Utilities", "labelAr": null, "pct": 4.15 },
+      { "labelEn": "Food & Beverages", "labelAr": null, "pct": 2.47 },
+      { "labelEn": "Pharma, Biotech & Life Science", "labelAr": null, "pct": 3.05 },
+      { "labelEn": "Health Care Equipment & Services", "labelAr": null, "pct": 4.40 },
+      { "labelEn": "Materials", "labelAr": null, "pct": 8.09 },
+      { "labelEn": "Financials - Banks", "labelAr": null, "pct": 0.24 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 22287416, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-15-38_Ar.pdf"
+}

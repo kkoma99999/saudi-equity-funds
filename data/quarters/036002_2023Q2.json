@@ -11,7 +11,58 @@
   "threeYearPct": 39,
   "sinceInceptionPct": null,
   "navPerUnit": 15.0188,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "ITQAN FUND FOR ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "The Retired Co. for Water ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "International Co. for Water ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Riyadh Cement Co. (Saudi ...)",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "United Electronic Co.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Internet and ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "1120 ALRAJHI BANK",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Theeb Rent A Car Co.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "4260 UNITED INTL ...",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

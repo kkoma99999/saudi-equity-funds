@@ -11,7 +11,68 @@
   "threeYearPct": 43.23,
   "sinceInceptionPct": 214.64,
   "navPerUnit": 29.0872,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": null,
+      "weightPct": 19.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Real Estate Cooperative REIT",
+      "nameAr": null,
+      "weightPct": 6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport",
+      "nameAr": null,
+      "weightPct": 5.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "United International Transportation",
+      "nameAr": null,
+      "weightPct": 5.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "ACWA Power Co",
+      "nameAr": null,
+      "weightPct": 5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": null,
+      "weightPct": 5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": null,
+      "weightPct": 4.8,
+      "estimated": true
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": null,
+      "weightPct": 4.2,
+      "estimated": true
+    },
+    {
+      "nameEn": "Riyadh Cables Group Co",
+      "nameAr": null,
+      "weightPct": 3.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Al-Hassa Shaker Co",
+      "nameAr": null,
+      "weightPct": 3.5,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

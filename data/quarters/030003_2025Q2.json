@@ -14,7 +14,93 @@
   "holdings": [],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 19.8
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 15.1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 14.5
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الإتصالات",
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": "انتاج الأغذية",
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "السلع الاستهلاكية / الخدمات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 4.5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "التطبيقات",
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية",
+        "pct": 2.8
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 2.5
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 1.1
+      },
+      {
+        "labelEn": "Mutual Fund",
+        "labelAr": "الصندوق المشترك",
+        "pct": 0.8
+      },
+      {
+        "labelEn": "Consumer Staples Distribution & Retail",
+        "labelAr": "تجزئة السلع الاستهلاكية",
+        "pct": 0.6
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "العقارية المتداولة (الصناديق)",
+        "pct": 0.3
+      }
+    ],
     "byGeography": []
   },
   "fundSize": {

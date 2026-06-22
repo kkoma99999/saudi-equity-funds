@@ -15,52 +15,62 @@
     {
       "nameEn": "SAUDI CEMENT",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.6,
+      "estimated": true
     },
     {
       "nameEn": "SPCC",
       "nameAr": "سبسكو",
-      "weightPct": null
+      "weightPct": 9.5,
+      "estimated": true
     },
     {
       "nameEn": "ACC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9,
+      "estimated": true
     },
     {
       "nameEn": "YSCC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.9,
+      "estimated": true
     },
     {
       "nameEn": "CITY CEMENT",
       "nameAr": "اسمنت المدينة",
-      "weightPct": null
+      "weightPct": 8.8,
+      "estimated": true
     },
     {
       "nameEn": "HCC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.1,
+      "estimated": true
     },
     {
       "nameEn": "BAWAN",
       "nameAr": "شركة بوان",
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "NAJRAN CEMENT",
       "nameAr": "سمنت نجران",
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "YCC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "QACCO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     }
   ],
   "allocations": {

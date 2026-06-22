@@ -1,0 +1,47 @@
+{
+  "listingCode": "008030",
+  "internalId": "327",
+  "inceptionDate": "2016-05-08",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-03-31",
+  "returnPct": 8.77,
+  "ytdPct": 8.77,
+  "oneYearPct": 9.33,
+  "threeYearPct": 119.78,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.417,
+  "holdings": [
+    { "nameEn": null, "nameAr": "شركة الزيت العربية السعودية", "weightPct": 18.21 },
+    { "nameEn": null, "nameAr": "اكوا باور", "weightPct": 17.11 },
+    { "nameEn": null, "nameAr": "سليمان الحبيب", "weightPct": 10.69 },
+    { "nameEn": null, "nameAr": "الشركة العربية لخدمات الإنترنت", "weightPct": 6.11 },
+    { "nameEn": null, "nameAr": "علم", "weightPct": 5.75 },
+    { "nameEn": null, "nameAr": "الشركة العربية للتعهدات الفنية", "weightPct": 4.54 },
+    { "nameEn": null, "nameAr": "شركة الخريف لتقنية المياه والطاقة", "weightPct": 3.34 },
+    { "nameEn": null, "nameAr": "شركة العرض المتقن للخدمات التجارية", "weightPct": 3.17 },
+    { "nameEn": null, "nameAr": "امريكانا", "weightPct": 3.07 },
+    { "nameEn": null, "nameAr": "النهدي", "weightPct": 3.07 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 20.4 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 18.2 },
+      { "labelEn": "Technology Applications and Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 11.9 },
+      { "labelEn": "Health Care", "labelAr": "الرعاية الصحية", "pct": 10.7 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 5.4 },
+      { "labelEn": "Media and Entertainment", "labelAr": "الإعلام والترفيه", "pct": 4.5 },
+      { "labelEn": "Information Technology", "labelAr": "تكنولوجيا المعلومات", "pct": 3.2 },
+      { "labelEn": "Food Retail", "labelAr": "تجزئة الأغذية", "pct": 3.1 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 2.7 },
+      { "labelEn": "Food Production", "labelAr": "إنتاج الأغذية", "pct": 2.4 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 2.1 }
+    ],
+    "byGeography": [
+      { "labelEn": "Local", "labelAr": "محلي", "pct": 100.0 }
+    ]
+  },
+  "fundSize": { "aum": 84377921.61, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2023-06-04_12-12-58_Ar.pdf"
+}

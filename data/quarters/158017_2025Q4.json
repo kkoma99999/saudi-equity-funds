@@ -15,52 +15,62 @@
     {
       "nameEn": "ADVAN CED PETRO CHEMI CALS CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.5,
+      "estimated": true
     },
     {
       "nameEn": "MIDDLE EAST SPECIA LIZED CABL CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.8,
+      "estimated": true
     },
     {
       "nameEn": "ALMAW ARID MANPO WER CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.6,
+      "estimated": true
     },
     {
       "nameEn": "UNITED INTERN ATIONA PO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.2,
+      "estimated": true
     },
     {
       "nameEn": "CO FOR TRANS INSURA NCE",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.1,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI RE FOR COOPE RATIVE REI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.1,
+      "estimated": true
     },
     {
       "nameEn": "ALDRE ES PETRO AND TRANS P",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.9,
+      "estimated": true
     },
     {
       "nameEn": "ELECT RICAL INDUST RIES CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "ACIWA POWER CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "RIYADH CABLE S GROUP CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     }
   ],
   "allocations": {

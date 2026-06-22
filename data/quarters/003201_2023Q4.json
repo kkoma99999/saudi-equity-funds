@@ -1,0 +1,122 @@
+{
+  "listingCode": "003201",
+  "internalId": "323",
+  "inceptionDate": "2005-04-23",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2023-12-31",
+  "returnPct": 13.35,
+  "ytdPct": 39.68,
+  "oneYearPct": 39.68,
+  "threeYearPct": 101.78,
+  "sinceInceptionPct": 202.04,
+  "navPerUnit": 329.99,
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "بنك الراجحي",
+      "weightPct": 15.8
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "ارامكو",
+      "weightPct": 9.5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "بنك الإنماء",
+      "weightPct": 8.2
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سيرا",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 4.8
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "لومي",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سبكيم العالمية",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "العقارية",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "كيان",
+      "weightPct": 3.4
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 28.9
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 26.46
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11.69
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 7.72
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.11
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 4.59
+      },
+      {
+        "labelEn": "Real Estate Management and Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 3.46
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 3.34
+      },
+      {
+        "labelEn": "Other",
+        "labelAr": "أخرى",
+        "pct": 8.73
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 115716280,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/323_5_2024-04-01_14-05-44_Ar.pdf"
+}

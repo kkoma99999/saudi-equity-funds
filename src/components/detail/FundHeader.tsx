@@ -3,8 +3,9 @@ import { useTranslation } from 'react-i18next';
 import type { Fund } from '@/types/fund';
 import { useLang } from '@/i18n/useDirection';
 import { pickLocalized } from '@/lib/localize';
-import { formatCurrency, formatDate, formatNumber } from '@/lib/format';
+import { formatCurrency, formatDate } from '@/lib/format';
 import { Badge } from '@/components/ui/Badge';
+import { NumberValue } from '@/components/ui/values';
 import styles from './detail.module.css';
 
 function Stat({ label, value }: { label: string; value: ReactNode }) {
@@ -43,9 +44,6 @@ export function FundHeader({
             <Badge variant="accent">{t(`enums.assetClass.${fund.assetClass}`)}</Badge>
             <Badge>{t(`enums.exposure.${fund.exposure}`)}</Badge>
             <Badge>{t(`enums.objective.${fund.objective}`)}</Badge>
-            {fund.shariahCompliant === 'yes' && (
-              <Badge variant="shariah">{t('filters.shariah')}</Badge>
-            )}
             <Badge>{t(`enums.currency.${fund.currency}`)}</Badge>
           </div>
         </div>
@@ -59,7 +57,7 @@ export function FundHeader({
       </div>
 
       <div className={styles.statGrid}>
-        <Stat label={t('detail.navPerUnit')} value={<span className="tnum">{formatNumber(fund.navPerUnit, lang, 4)}</span>} />
+        <Stat label={t('detail.navPerUnit')} value={<NumberValue value={fund.navPerUnit} fractionDigits={4} />} />
         <Stat label={t('detail.aum')} value={<span className="tnum">{formatCurrency(aum, lang, fund.currency)}</span>} />
         <Stat
           label={t('detail.inception')}

@@ -1,0 +1,41 @@
+{
+  "listingCode": "155002",
+  "internalId": "366",
+  "inceptionDate": "2015-04-15",
+  "quarter": 2,
+  "year": 2022,
+  "asOf": null,
+  "returnPct": 5.05,
+  "ytdPct": 5.05,
+  "oneYearPct": 3.02,
+  "threeYearPct": 31.06,
+  "sinceInceptionPct": 10.69,
+  "navPerUnit": 11.0689,
+  "holdings": [
+    { "nameEn": "2330", "nameAr": "الشركة المتقدمة للبتروكيماويات", "weightPct": 11.56 },
+    { "nameEn": "2060", "nameAr": "شركة التصنيع الوطنية", "weightPct": 11.27 },
+    { "nameEn": "4310", "nameAr": "مدينة المعرفة الاقتصادية", "weightPct": 11.13 },
+    { "nameEn": "1320", "nameAr": "الشركة السعودية لأنابيب الصلب", "weightPct": 11.09 },
+    { "nameEn": "2050", "nameAr": "مجموعة صافولا", "weightPct": 10.67 },
+    { "nameEn": "5110", "nameAr": "الشركة السعودية للكهرباء", "weightPct": 9.31 },
+    { "nameEn": "3091", "nameAr": "شركة اسمنت الجوف", "weightPct": 8.53 },
+    { "nameEn": "2320", "nameAr": "شركة البابطين للطاقات والاتصالات", "weightPct": 8.26 },
+    { "nameEn": "9530", "nameAr": "الشركة الطبية العربية العالمية القابضة", "weightPct": 7.59 },
+    { "nameEn": "2190", "nameAr": "الشركة السعودية للخدمات الصناعية", "weightPct": 7.48 },
+    { "nameEn": "9511", "nameAr": "شركة سمو العقارية", "weightPct": 3.12 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Basic Materials", "labelAr": "المواد الاساسية", "pct": 42 },
+      { "labelEn": "Real Estate Management and Development", "labelAr": "ادارة وتطوير العقارات", "pct": 14 },
+      { "labelEn": "Food Production", "labelAr": "انتاج الأغذية", "pct": 11 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 9 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأس مالية", "pct": 8 },
+      { "labelEn": "Health Care", "labelAr": "الرعاية الصحية", "pct": 8 },
+      { "labelEn": "Transport", "labelAr": "النقل", "pct": 8 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 1247099.79, "currency": "SAR" }
+}

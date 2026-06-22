@@ -15,52 +15,62 @@
     {
       "nameEn": "ALINMA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.1,
+      "estimated": true
     },
     {
       "nameEn": "EXTRA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.4,
+      "estimated": true
     },
     {
       "nameEn": "EEC AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "RJHI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "APPC AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "SGS AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "SHAKER AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "LEEJAM AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "BUDGET AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "NADEC AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     }
   ],
   "allocations": {

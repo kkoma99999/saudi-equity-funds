@@ -15,52 +15,62 @@
     {
       "nameEn": "RJHI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 14.4,
+      "estimated": true
     },
     {
       "nameEn": "BJAZ AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.4,
+      "estimated": true
     },
     {
       "nameEn": "ALBI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "ARCCI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "ZOUJAJ AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "APPC AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "ALINMA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     },
     {
       "nameEn": "MARAFIQ AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "SOLUTION AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.7,
+      "estimated": true
     },
     {
       "nameEn": "ASTRA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     }
   ],
   "allocations": {

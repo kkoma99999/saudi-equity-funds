@@ -13,54 +13,64 @@
   "navPerUnit": 1086.2134,
   "holdings": [
     {
-      "nameEn": "AL RAJHI BANK",
-      "nameAr": "الراجحي",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 10.6,
+      "estimated": true
     },
     {
-      "nameEn": "THE SAUDI NATIONAL BANK",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
-      "nameEn": "ASTRA INDUSTRIAL GROUP",
-      "nameAr": "أسترا الصناعية",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مجموعة أسترا الصناعية",
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
-      "nameEn": "NATIONAL MEDICAL CARE CO.",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
-      "nameEn": "SAUDI AWWAL BANK",
+      "nameEn": null,
       "nameAr": "البنك السعودي الأول",
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
-      "nameEn": "ALINMA BANK",
-      "nameAr": "الإنماء",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.5,
+      "estimated": true
     },
     {
-      "nameEn": "UNITED INTERNATIONAL TRANSPORTATION CO.",
+      "nameEn": null,
       "nameAr": "الشركة المتحدة الدولية للمواصلات",
-      "weightPct": null
+      "weightPct": 3.2,
+      "estimated": true
     },
     {
-      "nameEn": "AL MOUWASAT MEDICAL SERVICES CO.",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "شركة المواساة للخدمات الطبية",
+      "weightPct": 3.1,
+      "estimated": true
     },
     {
-      "nameEn": "ALDREES PETROLEUM AND TRANSPORT SERVICES CO.",
-      "nameAr": "الدريس",
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "شركة الدريس للخدمات البترولية و النقليات",
+      "weightPct": 3.1,
+      "estimated": true
     },
     {
-      "nameEn": "SAVOLA",
-      "nameAr": null,
-      "weightPct": null
+      "nameEn": null,
+      "nameAr": "مجموعة صافولا",
+      "weightPct": 2.7,
+      "estimated": true
     }
   ],
   "allocations": {

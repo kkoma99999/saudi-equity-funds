@@ -1,0 +1,35 @@
+{
+  "listingCode": "030003",
+  "internalId": "356",
+  "inceptionDate": null,
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2023-09-28",
+  "returnPct": 2.38,
+  "ytdPct": 25.47,
+  "oneYearPct": 21.21,
+  "threeYearPct": 78.93,
+  "sinceInceptionPct": 752.07,
+  "navPerUnit": 852.073,
+  "holdings": [
+    { "nameEn": "SAUDI ARABIAN OIL COMPANY", "nameAr": null, "weightPct": 12.32 },
+    { "nameEn": "SAUDI INDUSTRIAL INVESTMENT GROUP", "nameAr": null, "weightPct": 5.52 },
+    { "nameEn": "SAUDI DAIRY & FOODSTUFF CO", "nameAr": null, "weightPct": 5.09 },
+    { "nameEn": "AL RAJHI BANK", "nameAr": null, "weightPct": 4.94 },
+    { "nameEn": "SABIC Agri-Nutrients Co", "nameAr": null, "weightPct": 4.52 },
+    { "nameEn": "ELM CO", "nameAr": null, "weightPct": 4.19 },
+    { "nameEn": "Saudi Research and Media Group", "nameAr": null, "weightPct": 4.19 },
+    { "nameEn": "NATIONAL SHIPPING CO OF/THE", "nameAr": null, "weightPct": 4.10 },
+    { "nameEn": "ETIHAD ETISALAT CO", "nameAr": null, "weightPct": 4.07 },
+    { "nameEn": "Saudi Aramco Base Oil Co.", "nameAr": null, "weightPct": 3.92 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 1287084196.96,
+    "currency": "SAR"
+  }
+}

@@ -11,11 +11,114 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 15.368,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.06
+    },
+    {
+      "nameEn": "Rasan",
+      "nameAr": "رسن",
+      "weightPct": 7.91
+    },
+    {
+      "nameEn": "Amlak",
+      "nameAr": "أملاك",
+      "weightPct": 7.8
+    },
+    {
+      "nameEn": "Tawuniya",
+      "nameAr": "التعاونية",
+      "weightPct": 6.32
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 5.68
+    },
+    {
+      "nameEn": "Saudi Chemical (Alkimiaiya)",
+      "nameAr": "الكيميائية",
+      "weightPct": 5.63
+    },
+    {
+      "nameEn": "Alkhadmat (Services)",
+      "nameAr": "الخدمات",
+      "weightPct": 5.58
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.52
+    },
+    {
+      "nameEn": "Theeb",
+      "nameAr": "ذيب",
+      "weightPct": 5.3
+    },
+    {
+      "nameEn": "National Co for Learning and Education (Ataa)",
+      "nameAr": "الوطنية للتعليم",
+      "weightPct": 4.99
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 28
+      },
+      {
+        "labelEn": "Industry / Materials manufacturing",
+        "labelAr": "الصناعة",
+        "pct": 15
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 14
+      },
+      {
+        "labelEn": "Retail & Distribution of Discretionary Goods",
+        "labelAr": "تجزئة وتوزيع السلع الكمالية",
+        "pct": 13
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 7
+      },
+      {
+        "labelEn": "Materials (Basic Materials)",
+        "labelAr": "المواد الأساسية",
+        "pct": 4
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق العامة",
+        "pct": 4
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 111537116,

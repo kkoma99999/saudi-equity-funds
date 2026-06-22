@@ -1,0 +1,35 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": -3.51,
+  "ytdPct": -8.33,
+  "oneYearPct": -7.02,
+  "threeYearPct": 16.07,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.9372,
+  "holdings": [
+    { "nameEn": "The Power and Water Utility", "nameAr": "The Power and Water Utility", "weightPct": 7.55 },
+    { "nameEn": "Saudi Aramco Base Oil", "nameAr": "Saudi Aramco Base Oil", "weightPct": 7.17 },
+    { "nameEn": "Riyadh Cement", "nameAr": "Riyadh Cement", "weightPct": 6.96 },
+    { "nameEn": "Arabian International Healthcare Holding", "nameAr": "Arabian International Healthcare Holding", "weightPct": 4.37 },
+    { "nameEn": "Tam Development", "nameAr": "Tam Development", "weightPct": 3.81 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Commercial & Professional Svc", "labelAr": "Commercial & Professional Svc", "pct": 3.94 },
+      { "labelEn": "Mutual Funds", "labelAr": "Mutual Funds", "pct": 3.76 },
+      { "labelEn": "Utilities", "labelAr": "Utilities", "pct": 7.80 },
+      { "labelEn": "Materials", "labelAr": "Materials", "pct": 14.60 },
+      { "labelEn": "Pharma, Biotech & Life Science", "labelAr": "Pharma, Biotech & Life Science", "pct": 3.89 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "Health Care Equipment & Svc", "pct": 4.51 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 6175325, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-25-07_Ar.pdf"
+}

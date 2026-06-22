@@ -11,11 +11,68 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 14.9641,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Carbon (Kayan/Karbon)",
+      "nameAr": "كاربون",
+      "weightPct": 14.9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بنوت",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Electrical Industries",
+      "nameAr": "الصناعات الكهربائية",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Al Safi",
+      "nameAr": "الصافي",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "إعادة/إتحاد",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Apex (Abees)",
+      "nameAr": "أبيس",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "Aldrees",
+      "nameAr": "الدريس",
+      "weightPct": 5.7
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 5.6
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 5
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 80927423,

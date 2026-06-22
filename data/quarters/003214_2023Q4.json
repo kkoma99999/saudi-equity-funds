@@ -1,0 +1,43 @@
+{
+  "listingCode": "003214",
+  "internalId": "323",
+  "inceptionDate": "2021-11-15",
+  "quarter": 4,
+  "year": 2023,
+  "asOf": "2023-12-31",
+  "returnPct": 14.03,
+  "ytdPct": 41.59,
+  "oneYearPct": 41.59,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.14,
+  "holdings": [
+    { "nameEn": null, "nameAr": "بنك الراجحي", "weightPct": 14.24 },
+    { "nameEn": null, "nameAr": "بنك الانماء", "weightPct": 8.88 },
+    { "nameEn": null, "nameAr": "ارامكو", "weightPct": 8.43 },
+    { "nameEn": null, "nameAr": "سيرا", "weightPct": 8.19 },
+    { "nameEn": null, "nameAr": "رعاية", "weightPct": 4.89 },
+    { "nameEn": null, "nameAr": "أنابيب الشرق", "weightPct": 4.48 },
+    { "nameEn": null, "nameAr": "لومي", "weightPct": 4.21 },
+    { "nameEn": null, "nameAr": "اسمنت اليمامة", "weightPct": 3.87 },
+    { "nameEn": null, "nameAr": "سابك", "weightPct": 3.74 },
+    { "nameEn": null, "nameAr": "العربية", "weightPct": 3.57 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 26.57 },
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 20.89 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 11.36 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 8.19 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 7.45 },
+      { "labelEn": "Healthcare", "labelAr": "الرعاية الصحية", "pct": 6.43 },
+      { "labelEn": "Media & Entertainment", "labelAr": "الإعلام والترفيه", "pct": 3.57 },
+      { "labelEn": "Real Estate Management & Development", "labelAr": "إدارة وتطوير العقارات", "pct": 3.24 },
+      { "labelEn": "Other", "labelAr": "أخرى", "pct": 12.30 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 175717347, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/323_5_2024-04-01_14-11-52_Ar.pdf"
+}

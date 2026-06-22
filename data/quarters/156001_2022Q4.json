@@ -11,9 +11,76 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": null,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Deposit 5",
+      "nameAr": null,
+      "weightPct": 12.27
+    },
+    {
+      "nameEn": "Murabaha Fund 4",
+      "nameAr": null,
+      "weightPct": 9.21
+    },
+    {
+      "nameEn": "Murabaha Fund 5",
+      "nameAr": null,
+      "weightPct": 8.78
+    },
+    {
+      "nameEn": "Deposit 9",
+      "nameAr": null,
+      "weightPct": 8.1
+    },
+    {
+      "nameEn": "Deposit 7",
+      "nameAr": null,
+      "weightPct": 6.53
+    },
+    {
+      "nameEn": "Deposit 4",
+      "nameAr": null,
+      "weightPct": 6.15
+    },
+    {
+      "nameEn": "Deposit 2",
+      "nameAr": null,
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "Deposit 3",
+      "nameAr": null,
+      "weightPct": 6.13
+    },
+    {
+      "nameEn": "Deposit 10",
+      "nameAr": null,
+      "weightPct": 6.13
+    }
+  ],
   "allocations": {
-    "byAsset": [],
+    "byAsset": [
+      {
+        "labelEn": "Murabahat & Deposits",
+        "labelAr": null,
+        "pct": 63.1
+      },
+      {
+        "labelEn": "MM Funds",
+        "labelAr": null,
+        "pct": 30.2
+      },
+      {
+        "labelEn": "Sukuk",
+        "labelAr": null,
+        "pct": 6.1
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": null,
+        "pct": 0.6
+      }
+    ],
     "bySector": [],
     "byGeography": []
   },

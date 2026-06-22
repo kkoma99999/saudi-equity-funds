@@ -49,6 +49,8 @@ export interface Holding {
   nameAr?: string | null;
   /** Portfolio weight in percent points (e.g. 8.4 = 8.4%). null = weight not disclosed in the source. */
   weightPct: number | null;
+  /** true when weightPct was estimated from an unlabeled chart (read off the % axis), not a printed figure. */
+  estimated?: boolean;
 }
 
 export interface AllocationSlice {

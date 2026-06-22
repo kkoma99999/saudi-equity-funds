@@ -1,0 +1,46 @@
+{
+  "listingCode": "012038",
+  "internalId": "351",
+  "inceptionDate": "2016-01-26",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -2.35,
+  "ytdPct": 2.21,
+  "oneYearPct": 11.48,
+  "threeYearPct": 44.00,
+  "sinceInceptionPct": null,
+  "navPerUnit": 25.8621,
+  "holdings": [
+    { "nameEn": "Saudi Arabian Oil Co.", "nameAr": "أرامكو السعودية", "weightPct": 14.98 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 13.58 },
+    { "nameEn": "Alinma Bank", "nameAr": "مصرف الإنماء", "weightPct": 5.71 },
+    { "nameEn": "National Gas and Industrialization Co.", "nameAr": "الغاز والتصنيع الأهلية", "weightPct": 5.64 },
+    { "nameEn": "Makkah Construction and Development Co.", "nameAr": "مكة للإنشاء والتعمير", "weightPct": 5.45 },
+    { "nameEn": "Al-Rajhi Company for Cooperative Insurance", "nameAr": "شركة الراجحي للتأمين التعاوني", "weightPct": 4.95 },
+    { "nameEn": "Saudi Aramco Base Oil Co.", "nameAr": "شركة أرامكو السعودية لزيوت الأساس (لوبريف)", "weightPct": 4.89 },
+    { "nameEn": "Dr. Sulaiman Al Habib Medical Group", "nameAr": "مجموعة د. سليمان الحبيب الطبية", "weightPct": 3.92 },
+    { "nameEn": "Saudi Tadawul Group Holding Co.", "nameAr": "مجموعة تداول السعودية القابضة", "weightPct": 3.64 },
+    { "nameEn": "Americana Restaurants International", "nameAr": "أمريكانا ريستورانتس", "weightPct": 3.42 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Telecommunications", "labelAr": "الاتصالات", "pct": 3 },
+      { "labelEn": "Consumer Staples", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 10 },
+      { "labelEn": "Consumer Discretionary", "labelAr": "السلع الاستهلاكية الكمالية", "pct": 3 },
+      { "labelEn": "Healthcare", "labelAr": "الصحة", "pct": 4 },
+      { "labelEn": "REITs", "labelAr": "الصناديق الطارئة المتداولة", "pct": 4 },
+      { "labelEn": "Industrials", "labelAr": "الصناعات", "pct": 6 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 6 },
+      { "labelEn": "Materials", "labelAr": "الخام", "pct": 9 },
+      { "labelEn": "Financials", "labelAr": "المالية", "pct": 22 },
+      { "labelEn": "Other", "labelAr": "أخرى", "pct": 30 }
+    ],
+    "byGeography": [
+      { "labelEn": "KSA", "labelAr": "المملكة العربية السعودية", "pct": 100 }
+    ]
+  },
+  "fundSize": { "aum": 495550069.66, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2024-07-13_06-27-59_Ar.pdf"
+}

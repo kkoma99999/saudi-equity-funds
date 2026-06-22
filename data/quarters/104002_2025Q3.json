@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Inma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 14.2,
+      "estimated": true
     },
     {
       "nameEn": "Jamjoom Pharma",
       "nameAr": "جمجوم فارما",
-      "weightPct": null
+      "weightPct": 13.5,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia",
       "nameAr": "بوبا العربية",
-      "weightPct": null
+      "weightPct": 12.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Taawuniya",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.8,
+      "estimated": true
     },
     {
       "nameEn": "First Mills",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.3,
+      "estimated": true
     },
     {
       "nameEn": "Budget",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.2,
+      "estimated": true
     },
     {
       "nameEn": "Al Kharif",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Almarai",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "Riyadh Cables",
       "nameAr": "كابلات الرياض",
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": true
     }
   ],
   "allocations": {

@@ -10,9 +10,11 @@
     "001025",
     "024006",
     "163001",
-    "157002"
+    "157002",
+    "179002"
   ],
   "reasons": {
+    "179002": "Quencia Saudi Equity Fund – Class B — dormant/empty share class: no fact-sheet data (0 quarters), no AUM, fund size only ~SAR 497K (sibling Class A 179001 is the active class)",
     "157002": "SEDCO Capital IPO Fund — IPO/multi-asset; ~49% equity Q3-2025 with large Murabaha (money market) + cash sleeves (<70% stocks)",
     "104004": "Alawwal Periodical Income Fund — holds murabaha funds + REITs (fund of funds / income)",
     "156005": "BLOM Fund of REITs Fund — holds REITs",

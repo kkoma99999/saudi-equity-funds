@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Rajhi",
       "nameAr": "مصرف الراجحي",
-      "weightPct": null
+      "weightPct": 10.3,
+      "estimated": true
     },
     {
       "nameEn": "MAADEN",
       "nameAr": "معادن",
-      "weightPct": null
+      "weightPct": 9.7,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 9.3,
+      "estimated": true
     },
     {
       "nameEn": "CHEMANOL",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.9,
+      "estimated": true
     },
     {
       "nameEn": "SIPCHEM",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "ZAIN KSA",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "TASNEE",
       "nameAr": "تصنيع",
-      "weightPct": null
+      "weightPct": 8.4,
+      "estimated": true
     },
     {
       "nameEn": "Extra",
       "nameAr": "إكسترا",
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "Alinma",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "SPM",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     }
   ],
   "allocations": {

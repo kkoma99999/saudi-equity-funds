@@ -15,52 +15,62 @@
     {
       "nameEn": "SNB AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.6,
+      "estimated": true
     },
     {
       "nameEn": "ALINMA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.4,
+      "estimated": true
     },
     {
       "nameEn": "BUDGET AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "RJHI AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "MAHARAH AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "ACWA AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "EEC AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "AWPT AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.8,
+      "estimated": true
     },
     {
       "nameEn": "ZOUJAJ AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.4,
+      "estimated": true
     },
     {
       "nameEn": "SHAKER AB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.2,
+      "estimated": true
     }
   ],
   "allocations": {

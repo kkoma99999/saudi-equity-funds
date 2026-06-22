@@ -1,0 +1,38 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 4,
+  "year": 2024,
+  "asOf": "2024-12-31",
+  "returnPct": 3.80,
+  "ytdPct": -2.63,
+  "oneYearPct": 1.97,
+  "threeYearPct": 3.86,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.13,
+  "holdings": [
+    { "nameEn": "Riyad SAR Trade Fund", "nameAr": "صندوق ريادة ريال سعودي التجاري", "weightPct": 15.50 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 14.51 },
+    { "nameEn": "Saudi Arabian Oil", "nameAr": "أرامكو السعودية", "weightPct": 13.23 },
+    { "nameEn": "Tam Development", "nameAr": "تام للتطوير", "weightPct": 2.88 },
+    { "nameEn": "Riyadh Cement Co.", "nameAr": "شركة أسمنت الرياض", "weightPct": 7.49 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Mutual Funds", "labelAr": "صناديق استثمار", "pct": 16.09 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": "الخدمات التجارية والمهنية", "pct": 2.69 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 3.38 },
+      { "labelEn": "Telecommunication Services", "labelAr": "خدمات الاتصالات", "pct": 7.33 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "معدات وخدمات الرعاية الصحية", "pct": 1.65 },
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 8.85 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 12.96 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 1.98 },
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 25.96 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 4238829, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-22-02_Ar.pdf"
+}

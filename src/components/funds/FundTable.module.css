@@ -1,9 +1,9 @@
 .wrap {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   overflow: auto;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-md);
   max-height: calc(100vh - 120px);
 }
 .table {
@@ -16,7 +16,7 @@
   position: sticky;
   top: 0;
   z-index: 1;
-  background: var(--lavender);
+  background: linear-gradient(180deg, var(--lavender-200), var(--lavender));
   color: var(--navy);
   font-weight: 800;
   text-align: start;
@@ -33,47 +33,94 @@
   color: inherit;
   font: inherit;
   font-weight: 800;
-  padding: 0.8rem 0.85rem;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.85rem 0.85rem;
   text-align: start;
+  transition: background 0.14s var(--ease);
+}
+.sortable .headerBtn {
+  cursor: pointer;
 }
 .sortable .headerBtn:hover {
-  background: var(--lavender-200);
+  background: rgba(255, 255, 255, 0.45);
 }
 .num,
 .num .headerBtn {
   text-align: end;
 }
+.num .headerBtn {
+  justify-content: flex-end;
+}
 .ind {
   font-size: var(--fs-xs);
-  color: var(--blue-700);
+  color: var(--teal-600);
   min-width: 1.2em;
 }
 .table tbody td {
-  padding: 0.7rem 0.85rem;
+  padding: 0.78rem 0.85rem;
   border-bottom: 1px solid var(--border);
   color: var(--text);
 }
+.table tbody tr {
+  transition: background 0.14s var(--ease);
+}
 .table tbody tr:nth-child(even) {
-  background: var(--surface-alt);
+  background: color-mix(in srgb, var(--surface-alt) 60%, transparent);
 }
 .table tbody tr:hover {
-  background: var(--lavender-200);
+  background: rgba(35, 91, 201, 0.07);
+  box-shadow: inset 3px 0 0 var(--teal);
+}
+html[dir='rtl'] .table tbody tr:hover {
+  box-shadow: inset -3px 0 0 var(--teal);
 }
 .nameCell {
   white-space: normal;
-  min-width: 220px;
+  min-width: 210px;
   font-weight: 700;
 }
 .nameCell a {
   color: var(--blue-700);
+  transition: color 0.14s var(--ease);
+}
+.nameCell a:hover {
+  color: var(--blue);
 }
 .rankCol {
   width: 44px;
   text-align: center;
-  color: var(--text-muted);
-  font-weight: 700;
+  color: var(--text-faint);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
 }
 .cmpCol {
   width: 56px;
   text-align: center;
+}
+
+/* Green/red return pills (scoped to numeric cells in this table) */
+.num :global(.val-up),
+.num :global(.val-down),
+.num :global(.val-flat) {
+  display: inline-block;
+  min-width: 4.7em;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: var(--fs-xs);
+  text-align: center;
+}
+.num :global(.val-up) {
+  background: var(--up-bg);
+  color: var(--up);
+}
+.num :global(.val-down) {
+  background: var(--down-bg);
+  color: var(--down);
+}
+.num :global(.val-flat) {
+  background: var(--surface-sunken);
+  color: var(--text-muted);
 }

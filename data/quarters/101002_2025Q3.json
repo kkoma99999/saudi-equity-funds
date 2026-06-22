@@ -1,0 +1,50 @@
+{
+  "listingCode": "101002",
+  "internalId": "346",
+  "inceptionDate": "2008-03-15",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-09-30",
+  "returnPct": -2.84,
+  "ytdPct": -15.11,
+  "oneYearPct": -17.37,
+  "threeYearPct": 21.47,
+  "sinceInceptionPct": null,
+  "navPerUnit": 3.13,
+  "holdings": [
+    { "nameEn": null, "nameAr": "أكوا باور", "weightPct": 9.17 },
+    { "nameEn": null, "nameAr": "كبلات", "weightPct": 8.00 },
+    { "nameEn": null, "nameAr": "مسك", "weightPct": 5.14 },
+    { "nameEn": null, "nameAr": "التهدي", "weightPct": 4.53 },
+    { "nameEn": null, "nameAr": "مرافق", "weightPct": 3.84 },
+    { "nameEn": null, "nameAr": "مجموعة تداول", "weightPct": 3.63 },
+    { "nameEn": null, "nameAr": "سل", "weightPct": 3.28 },
+    { "nameEn": null, "nameAr": "رس", "weightPct": 3.25 },
+    { "nameEn": null, "nameAr": "صابك", "weightPct": 3.23 },
+    { "nameEn": null, "nameAr": "رزق", "weightPct": 3.23 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 16.24 },
+      { "labelEn": "Real Estate Management & Development", "labelAr": "إدارة وتطوير العقارات", "pct": 9.92 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 9.15 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 8.00 },
+      { "labelEn": "Health Care", "labelAr": "الرعاية الصحية", "pct": 6.80 },
+      { "labelEn": "Financial Services", "labelAr": "الخدمات المالية", "pct": 6.58 },
+      { "labelEn": "Consumer Staples Distribution & Retail", "labelAr": "تجزئة وتوزيع السلع الاستهلاكية", "pct": 6.38 },
+      { "labelEn": "Food Production", "labelAr": "إنتاج الأغذية", "pct": 5.61 },
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 5.28 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 3.38 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 3.25 },
+      { "labelEn": "Commercial & Professional Services", "labelAr": "الخدمات التجارية والمهنية", "pct": 3.03 },
+      { "labelEn": "Software & Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 2.75 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 2.40 },
+      { "labelEn": "Consumer Discretionary Distribution & Retail", "labelAr": "تجزئة وتوزيع السلع الكمالية", "pct": 1.93 },
+      { "labelEn": "Pharmaceuticals", "labelAr": "الأدوية", "pct": 1.91 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 33210000, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-01-20_16-59-35_Ar.pdf"
+}

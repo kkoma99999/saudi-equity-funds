@@ -15,52 +15,62 @@
     {
       "nameEn": "AlRajhi Bank",
       "nameAr": "مصرف الراجحي",
-      "weightPct": null
+      "weightPct": 23,
+      "estimated": true
     },
     {
       "nameEn": "Alinma",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "Taiba",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "Etihad Etisalat",
       "nameAr": "اتحاد اتصالات",
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "Americana",
       "nameAr": "أمريكانا",
-      "weightPct": null
+      "weightPct": 5.3,
+      "estimated": true
     },
     {
       "nameEn": "AL-BABTAIN",
       "nameAr": "البابطين",
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "ALBILAD",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "YSCC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Jabal Omar",
       "nameAr": "جبل عمر",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     }
   ],
   "allocations": {

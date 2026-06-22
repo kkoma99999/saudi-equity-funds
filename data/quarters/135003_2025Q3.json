@@ -15,47 +15,56 @@
     {
       "nameEn": "Saudi Arabian Oil",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 15,
+      "estimated": false
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 13.3,
+      "estimated": false
     },
     {
       "nameEn": "Riyad Cement",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.4,
+      "estimated": false
     },
     {
       "nameEn": "DR. SULAIMAN AL HABIB",
       "nameAr": "سليمان الحبيب",
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": false
     },
     {
       "nameEn": "TAWUNIYA",
       "nameAr": "التعاونية",
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": false
     },
     {
       "nameEn": "ALINMA",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": false
     },
     {
       "nameEn": "HARAFIQ",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": false
     },
     {
       "nameEn": "Bank Al Bilad",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": false
     },
     {
       "nameEn": "BMK Saudi Freestyle Equity Fund",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.7,
+      "estimated": false
     }
   ],
   "allocations": {

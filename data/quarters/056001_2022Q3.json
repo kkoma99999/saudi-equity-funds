@@ -1,0 +1,46 @@
+{
+  "listingCode": "056001",
+  "internalId": "342",
+  "inceptionDate": "2013-09-24",
+  "quarter": 3,
+  "year": 2022,
+  "asOf": "2022-09-30",
+  "returnPct": 1.06,
+  "ytdPct": 1.74,
+  "oneYearPct": -1.83,
+  "threeYearPct": 53.92,
+  "sinceInceptionPct": null,
+  "navPerUnit": 15.3775,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 8.68 },
+    { "nameEn": "Saudi Basic Industries Corp", "nameAr": "الشركة السعودية للصناعات الأساسية", "weightPct": 8.64 },
+    { "nameEn": "Cash", "nameAr": "النقد", "weightPct": 8.62 },
+    { "nameEn": "Leejam Sports Co.", "nameAr": "شركة لجام للرياضة", "weightPct": 8.21 },
+    { "nameEn": "Elm Co.", "nameAr": "شركة علم", "weightPct": 7.29 },
+    { "nameEn": "Arabian Shield Cooperative Insurance Co.", "nameAr": "شركة الدرع العربي للتأمين التعاوني", "weightPct": 7.16 },
+    { "nameEn": "Arabian Internet and Communications Services Co.", "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات", "weightPct": 6.78 },
+    { "nameEn": "Jabal Omar Development Co.", "nameAr": "شركة جبل عمر للتطوير", "weightPct": 5.90 },
+    { "nameEn": "Saudi Tadawul Group Holding Co.", "nameAr": "شركة مجموعة تداول السعودية القابضة", "weightPct": 5.67 },
+    { "nameEn": "Almasane Alkobra Mining Co", "nameAr": "شركة المصانع الكبرى للتعدين", "weightPct": 5.45 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Cash", "labelAr": "النقد", "pct": 23.77 },
+      { "labelEn": "Real Estate Mgmt & Dev't", "labelAr": "إدارة وتطوير العقارات", "pct": 17.21 },
+      { "labelEn": "Software & Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 14.23 },
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 10.60 },
+      { "labelEn": "Diversified Financials", "labelAr": "الاستثمار والتمويل", "pct": 8.56 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 8.21 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 6.72 },
+      { "labelEn": "Real Estate Investment Trusts", "labelAr": "الصناديق العقارية المتداولة", "pct": 5.56 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 3.74 },
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 1.40 }
+    ],
+    "byGeography": [
+      { "labelEn": "Kingdom of Saudi Arabia", "labelAr": "المملكة العربية السعودية", "pct": 100 }
+    ]
+  },
+  "fundSize": { "aum": 15224056.26, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/342_5_2023-02-28_16-35-39_Ar.pdf"
+}

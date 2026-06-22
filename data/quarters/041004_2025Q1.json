@@ -15,52 +15,62 @@
     {
       "nameEn": "AlRajhi Bank",
       "nameAr": "مصرف الراجحي",
-      "weightPct": null
+      "weightPct": 24,
+      "estimated": true
     },
     {
       "nameEn": "CARE",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": true
     },
     {
       "nameEn": "Alinna Bank",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.3,
+      "estimated": true
     },
     {
       "nameEn": "Seera",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "AlBabtain",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.9,
+      "estimated": true
     },
     {
       "nameEn": "Jabal Omar",
       "nameAr": "جبل عمر",
-      "weightPct": null
+      "weightPct": 6.3,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "MESC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "APPC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "Bank AlJazira",
       "nameAr": "بنك الجزيرة",
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     }
   ],
   "allocations": {

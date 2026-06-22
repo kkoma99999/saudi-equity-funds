@@ -1,0 +1,47 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 4,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -12.36,
+  "ytdPct": -6.29,
+  "oneYearPct": 1.41,
+  "threeYearPct": 25.19,
+  "sinceInceptionPct": null,
+  "navPerUnit": 5.16,
+  "holdings": [
+    { "nameEn": "SIIG", "nameAr": null, "weightPct": 8.85 },
+    { "nameEn": "NOMLABAHI", "nameAr": null, "weightPct": 6.75 },
+    { "nameEn": "PRO MEDS", "nameAr": null, "weightPct": 6.64 },
+    { "nameEn": "MULTI BUSINESS", "nameAr": null, "weightPct": 6.06 },
+    { "nameEn": "JARZ", "nameAr": null, "weightPct": 5.99 },
+    { "nameEn": "SALAJY", "nameAr": null, "weightPct": 5.95 },
+    { "nameEn": "UNITED MINING", "nameAr": null, "weightPct": 5.70 },
+    { "nameEn": "HORIZON EDUCATIONAL", "nameAr": null, "weightPct": 5.01 },
+    { "nameEn": "TADAWEER", "nameAr": null, "weightPct": 4.76 },
+    { "nameEn": "DADA", "nameAr": null, "weightPct": 4.22 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Equity", "labelAr": null, "pct": 100.0 }
+    ],
+    "bySector": [
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": null, "pct": 26.63 },
+      { "labelEn": "Consumer Services", "labelAr": null, "pct": 17.77 },
+      { "labelEn": "Food & Beverages", "labelAr": null, "pct": 12.59 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": null, "pct": 10.82 },
+      { "labelEn": "Materials", "labelAr": null, "pct": 9.58 },
+      { "labelEn": "Software & Services", "labelAr": null, "pct": 7.43 },
+      { "labelEn": "Capital Goods", "labelAr": null, "pct": 5.86 },
+      { "labelEn": "Transportation", "labelAr": null, "pct": 3.10 },
+      { "labelEn": "Financial Services", "labelAr": null, "pct": 1.53 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 22600000,
+    "currency": "SAR"
+  }
+}

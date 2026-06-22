@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Rajhi Bank (RJHI AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 18.4,
+      "estimated": true
     },
     {
       "nameEn": "The National Commercial Bank (SNB AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.5,
+      "estimated": true
     },
     {
       "nameEn": "Alinma Bank (ALINMA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "Bupa Arabia for Cooperative Insurance (BUPA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "Co for Cooperative Insurance (TAWUNIYA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Reinsurance (SAUDIRE AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Co (EIC AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Arabia Mining (MAADEN AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.7,
+      "estimated": true
     },
     {
       "nameEn": "Saudi British Bank (SABB AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.1,
+      "estimated": true
     },
     {
       "nameEn": "ELM Co (ELM AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 2.9,
+      "estimated": true
     }
   ],
   "allocations": {

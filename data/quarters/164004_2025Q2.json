@@ -1,0 +1,147 @@
+{
+  "listingCode": "164004",
+  "internalId": "3023",
+  "inceptionDate": "2023-05-02",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -4.89,
+  "ytdPct": -2.24,
+  "oneYearPct": -3.8,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 12.0101,
+  "holdings": [
+    {
+      "nameEn": "Cash",
+      "nameAr": "نقد",
+      "weightPct": 12
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سال",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "ولاء",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "تداول",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أنابيب الشرق",
+      "weightPct": 8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أديس",
+      "weightPct": 7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سماسكو",
+      "weightPct": 6
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البابطين",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البحري",
+      "weightPct": 5
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 13
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 12
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 8
+      },
+      {
+        "labelEn": "Financial Services",
+        "labelAr": "الخدمات المالية",
+        "pct": 7
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "خدمات تجارية والمهنية",
+        "pct": 7
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 6
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": "الاتصالات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 5
+      },
+      {
+        "labelEn": "Software & Services",
+        "labelAr": "تطبيقات وخدمات تقنية",
+        "pct": 4
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "أعلام/مرئي ترفيهية",
+        "pct": 4
+      },
+      {
+        "labelEn": "Cash",
+        "labelAr": "النقد",
+        "pct": 3
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 65755537,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/3023_5_2026-05-04_11-01-34_Ar.pdf"
+}

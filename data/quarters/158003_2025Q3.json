@@ -15,52 +15,62 @@
     {
       "nameEn": "Riyadh Cable Group Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 20.2,
+      "estimated": true
     },
     {
       "nameEn": "Bank Albilad",
       "nameAr": "بنك البلاد",
-      "weightPct": null
+      "weightPct": 5.9,
+      "estimated": true
     },
     {
       "nameEn": "Alinma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 5.8,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Co",
       "nameAr": "الصناعات الكهربائية",
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
       "nameEn": "Al-Hassa N.G.I.",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "Acwa Power",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "United International Transportation",
       "nameAr": "الشركة المتحدة الدولية للمواصلات",
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport Services",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Re for Cooperative Reinsurance",
       "nameAr": "الشركة السعودية لإعادة التأمين التعاوني",
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     }
   ],
   "allocations": {

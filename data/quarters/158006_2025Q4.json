@@ -11,7 +11,68 @@
   "threeYearPct": 43.6,
   "sinceInceptionPct": 175.15,
   "navPerUnit": 25.4566,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": null,
+      "weightPct": 18.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "The Saudi National Bank",
+      "nameAr": null,
+      "weightPct": 10,
+      "estimated": true
+    },
+    {
+      "nameEn": "ACWA Power Co",
+      "nameAr": null,
+      "weightPct": 6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Electrical Industries Co",
+      "nameAr": null,
+      "weightPct": 5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": null,
+      "weightPct": 4.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Riyadh Cables Group Co",
+      "nameAr": null,
+      "weightPct": 4.5,
+      "estimated": true
+    },
+    {
+      "nameEn": "Aldrees Petroleum and Transport Services Co",
+      "nameAr": null,
+      "weightPct": 4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Co for Cooperative Insurance (Tawuniya)",
+      "nameAr": null,
+      "weightPct": 4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Arabian Oil Co (Aramco)",
+      "nameAr": null,
+      "weightPct": 4,
+      "estimated": true
+    },
+    {
+      "nameEn": "ELM Co",
+      "nameAr": null,
+      "weightPct": 3.5,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

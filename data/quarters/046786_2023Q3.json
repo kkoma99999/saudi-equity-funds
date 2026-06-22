@@ -1,0 +1,173 @@
+{
+  "listingCode": "046786",
+  "internalId": "340",
+  "inceptionDate": "2009-01-06",
+  "quarter": 3,
+  "year": 2023,
+  "asOf": "2023-09-30",
+  "returnPct": -2.33,
+  "ytdPct": 19.74,
+  "oneYearPct": 13.16,
+  "threeYearPct": 90.34,
+  "sinceInceptionPct": null,
+  "navPerUnit": 807.0179,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 7.3,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك الأهلي السعودي",
+      "weightPct": 5.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بنك الرياض",
+      "weightPct": 5,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البنك السعودي الأول",
+      "weightPct": 4.6,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الدريس للخدمات البترولية والنقليات",
+      "weightPct": 4.3,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الشركة الوطنية للرعاية الطبية",
+      "weightPct": 3.9,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 3.7,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الصحراء العالمية للبتروكيماويات",
+      "weightPct": 3.5,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الشركة المتحدة الدولية للمواصلات",
+      "weightPct": 3.4,
+      "estimated": true
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مجموعة أسترا الصناعية",
+      "weightPct": 3.2,
+      "estimated": true
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 27.7
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 9.9
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 9.5
+      },
+      {
+        "labelEn": "Basic Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 9.3
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 6.9
+      },
+      {
+        "labelEn": "Food Production",
+        "labelAr": "إنتاج الأغذية",
+        "pct": 5.7
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": "الخدمات الاستهلاكية",
+        "pct": 5.6
+      },
+      {
+        "labelEn": "Commercial & Professional Services",
+        "labelAr": "الخدمات التجارية والمهنية",
+        "pct": 3.3
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": "السلع الرأسمالية",
+        "pct": 3.2
+      },
+      {
+        "labelEn": "Media & Entertainment",
+        "labelAr": "الإعلام والترفيه",
+        "pct": 2.6
+      },
+      {
+        "labelEn": "Pharmaceuticals",
+        "labelAr": "الادوية",
+        "pct": 2.3
+      },
+      {
+        "labelEn": "Consumer Durables & Apparel Retail",
+        "labelAr": "تجزئة السلع الكمالية",
+        "pct": 2.2
+      },
+      {
+        "labelEn": "Real Estate Management & Development",
+        "labelAr": "إدارة وتطوير العقارات",
+        "pct": 1.5
+      },
+      {
+        "labelEn": "Technology Applications & Services",
+        "labelAr": "التطبيقات وخدمات التقنية",
+        "pct": 1.3
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 1.2
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 0.6
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "المملكة العربية السعودية",
+        "pct": 100
+      }
+    ]
+  },
+  "fundSize": {
+    "aum": 62922606.56,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/340_5_2023-10-11_16-44-39_Ar.pdf"
+}

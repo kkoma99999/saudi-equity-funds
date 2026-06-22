@@ -15,52 +15,62 @@
     {
       "nameEn": "Elm Co",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 21.9,
+      "estimated": true
     },
     {
       "nameEn": "Al Hammadi...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 14.6,
+      "estimated": true
     },
     {
       "nameEn": "Nahdi Medical Co",
       "nameAr": "شركة النهدي الطبية",
-      "weightPct": null
+      "weightPct": 10,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Tadawul...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.2,
+      "estimated": true
     },
     {
       "nameEn": "Tanmiah Food Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.8,
+      "estimated": true
     },
     {
       "nameEn": "Aldawaa Medical...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Internet...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "Amwaj International...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.6,
+      "estimated": true
     },
     {
       "nameEn": "International...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.4,
+      "estimated": true
     },
     {
       "nameEn": "Naqi Water Co.",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.3,
+      "estimated": true
     }
   ],
   "allocations": {

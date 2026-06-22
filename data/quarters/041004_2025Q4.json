@@ -15,52 +15,62 @@
     {
       "nameEn": "AlRajhi Bank",
       "nameAr": "مصرف الراجحي",
-      "weightPct": null
+      "weightPct": 26.5,
+      "estimated": true
     },
     {
       "nameEn": "Etihad Etisalat Co",
       "nameAr": "اتحاد اتصالات",
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "Alinma",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Catrion Catering Holding Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Acwa Power Co",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Riyad Cables Group",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "United International Transportation Co",
       "nameAr": "الشركة المتحدة الدولية للمواصلات",
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "Seera Group Holding",
       "nameAr": "مجموعة سيرا القابضة",
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Internet and Comm Ord",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "AlMarai Co",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     }
   ],
   "allocations": {

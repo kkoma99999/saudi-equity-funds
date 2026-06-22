@@ -15,52 +15,62 @@
     {
       "nameEn": "Sabkim International",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 25,
+      "estimated": true
     },
     {
       "nameEn": "Yanbu Cement",
       "nameAr": "أسمينت ينبع",
-      "weightPct": null
+      "weightPct": 18.4,
+      "estimated": true
     },
     {
       "nameEn": "Riyadh Cables",
       "nameAr": "كابلات الرياض",
-      "weightPct": null
+      "weightPct": 18.1,
+      "estimated": true
     },
     {
       "nameEn": "Seisco",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 10,
+      "estimated": true
     },
     {
       "nameEn": "Theeb",
       "nameAr": "ذيب",
-      "weightPct": null
+      "weightPct": 9.1,
+      "estimated": true
     },
     {
       "nameEn": "Lajam",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "Al Arabia",
       "nameAr": "العربية",
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "Al Watania Poultry (First Mills)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3,
+      "estimated": true
     },
     {
       "nameEn": "Al Jazira",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 2.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 2.5,
+      "estimated": true
     }
   ],
   "allocations": {

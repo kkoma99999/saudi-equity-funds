@@ -11,7 +11,58 @@
   "threeYearPct": 27,
   "sinceInceptionPct": null,
   "navPerUnit": 15.1424,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "ITQAN Fund for ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "International Co. for ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "The National Co. for ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "United Electronics Co.",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Arabian Internet and ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "1120 - Al Rajhi Bank",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "4280 - United Intl. ...",
+      "nameAr": null,
+      "weightPct": null
+    },
+    {
+      "nameEn": "Theeb Rent A Car Co.",
+      "nameAr": null,
+      "weightPct": null
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

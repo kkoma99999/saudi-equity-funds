@@ -11,7 +11,68 @@
   "threeYearPct": 2,
   "sinceInceptionPct": null,
   "navPerUnit": 13.2699,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Elm Co.",
+      "nameAr": null,
+      "weightPct": 10.6,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Basic Industries Corp. (SABIC)",
+      "nameAr": null,
+      "weightPct": 6.9,
+      "estimated": true
+    },
+    {
+      "nameEn": "United Electronics Co. (eXtra)",
+      "nameAr": null,
+      "weightPct": 5.1,
+      "estimated": true
+    },
+    {
+      "nameEn": "Nama Chemicals Co.",
+      "nameAr": null,
+      "weightPct": 4.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Alrajhi Bank",
+      "nameAr": null,
+      "weightPct": 4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Saudi Cement Co.",
+      "nameAr": null,
+      "weightPct": 3.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Arabian Internet and Communications Services",
+      "nameAr": null,
+      "weightPct": 3.4,
+      "estimated": true
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": null,
+      "weightPct": 3,
+      "estimated": true
+    },
+    {
+      "nameEn": "The National Co. for Glass Industries",
+      "nameAr": null,
+      "weightPct": 2.7,
+      "estimated": true
+    },
+    {
+      "nameEn": "Umm Al-Qura Cement Co.",
+      "nameAr": null,
+      "weightPct": 2.4,
+      "estimated": true
+    }
+  ],
   "allocations": {
     "byAsset": [
       {

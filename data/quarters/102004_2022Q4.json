@@ -15,52 +15,62 @@
     {
       "nameEn": "KASB Money Market Fund",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 23,
+      "estimated": true
     },
     {
       "nameEn": "Cash",
       "nameAr": "النقد",
-      "weightPct": null
+      "weightPct": 9.2,
+      "estimated": true
     },
     {
       "nameEn": "Jazira Capital",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "The Power and Water Utility Company...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "ANB Bank",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Drilling Co.",
       "nameAr": "شركة الحفر العربية",
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     },
     {
       "nameEn": "Elm Co",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 3.5,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Aramco Base Oil Co.",
       "nameAr": "أرامكو السعودية للزيوت الأساسية",
-      "weightPct": null
+      "weightPct": 3,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Internet and...",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 2.5,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Tadawul Group Holding Co.",
       "nameAr": "مجموعة تداول السعودية",
-      "weightPct": null
+      "weightPct": 2.2,
+      "estimated": true
     }
   ],
   "allocations": {

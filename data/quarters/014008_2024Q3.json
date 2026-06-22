@@ -11,11 +11,68 @@
   "threeYearPct": 21.67,
   "sinceInceptionPct": 93.33,
   "navPerUnit": 2.2743,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "الراجحي",
+      "weightPct": 13.8
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اس تي سي",
+      "weightPct": 10.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أرامكو",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سابك",
+      "weightPct": 5.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "ولاء",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الإنماء",
+      "weightPct": 4.5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "نادك",
+      "weightPct": 3.5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "البلاد",
+      "weightPct": 3.2
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سابك للمغذيات",
+      "weightPct": 2.9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الخدمات",
+      "weightPct": 2.8
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 43584078,

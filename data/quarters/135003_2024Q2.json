@@ -1,0 +1,37 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -9.11,
+  "ytdPct": -5.43,
+  "oneYearPct": -6.58,
+  "threeYearPct": 20.78,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.3914,
+  "holdings": [
+    { "nameEn": "The Power and Water Utility", "nameAr": "الطاقة والمياه والمرافق", "weightPct": 7.53 },
+    { "nameEn": "Saudi Aramco Base Oil", "nameAr": "أرامكو السعودية للزيوت الأساسية", "weightPct": 7.17 },
+    { "nameEn": "Riyadh Cement", "nameAr": "أسمنت الرياض", "weightPct": 6.57 },
+    { "nameEn": "Knowledge Net", "nameAr": "شبكة المعرفة", "weightPct": 5.73 },
+    { "nameEn": "Arabian International Healthcare Holding", "nameAr": "الشركة العربية الدولية القابضة للرعاية الصحية", "weightPct": 4.52 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 16.03 },
+      { "labelEn": "Utilities", "labelAr": "المرافق", "pct": 7.53 },
+      { "labelEn": "Health Care Equipment & Svc", "labelAr": "معدات وخدمات الرعاية الصحية", "pct": 4.52 },
+      { "labelEn": "Mutual Funds", "labelAr": "صناديق الاستثمار المشترك", "pct": 3.76 },
+      { "labelEn": "Food & Beverages", "labelAr": "الأغذية والمشروبات", "pct": 2.11 },
+      { "labelEn": "Commercial & Professional Svc", "labelAr": "الخدمات التجارية والمهنية", "pct": 1.89 },
+      { "labelEn": "Software & Services", "labelAr": "البرمجيات والخدمات", "pct": 1.73 },
+      { "labelEn": "Pharma, Biotech & Life Science", "labelAr": "الأدوية والتكنولوجيا الحيوية وعلوم الحياة", "pct": 1.63 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 6376547, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-05-14_15-23-55_Ar.pdf"
+}

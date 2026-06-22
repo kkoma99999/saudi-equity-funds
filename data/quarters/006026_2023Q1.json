@@ -15,52 +15,62 @@
     {
       "nameEn": "Saudi Aramco",
       "nameAr": "أرامكو السعودية",
-      "weightPct": null
+      "weightPct": 15.8,
+      "estimated": true
     },
     {
       "nameEn": "Maaden",
       "nameAr": "معادن",
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Almarai",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 7.7,
+      "estimated": true
     },
     {
       "nameEn": "Sabic",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": true
     },
     {
       "nameEn": "Sabic Agri-Nutrients",
       "nameAr": "سابك للمغذيات",
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     },
     {
       "nameEn": "Bawan",
       "nameAr": "شركة بوان",
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": true
     },
     {
       "nameEn": "Sipchem",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     },
     {
       "nameEn": "Astra Industrial",
       "nameAr": "استرا الصناعية",
-      "weightPct": null
+      "weightPct": 4.2,
+      "estimated": true
     },
     {
       "nameEn": "Almunajem",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.9,
+      "estimated": true
     },
     {
       "nameEn": "Catering",
       "nameAr": "شركة كاتريون للتموين القابضة",
-      "weightPct": null
+      "weightPct": 3.8,
+      "estimated": true
     }
   ],
   "allocations": {

@@ -11,11 +11,68 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 16.0898,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 15.7
+    },
+    {
+      "nameEn": "Walaa Cooperative Insurance",
+      "nameAr": "ولاء",
+      "weightPct": 7.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بجت",
+      "weightPct": 6.3
+    },
+    {
+      "nameEn": "Extra (United Electronics)",
+      "nameAr": "إكسترا",
+      "weightPct": 6.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "ناك",
+      "weightPct": 5.9
+    },
+    {
+      "nameEn": "Saudi Kayan",
+      "nameAr": "كيان",
+      "weightPct": 5.2
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "البلاد",
+      "weightPct": 5
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 5
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الضمان",
+      "weightPct": 4.9
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الكيميائية",
+      "weightPct": 4.7
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [],
-    "byGeography": []
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 116600121,

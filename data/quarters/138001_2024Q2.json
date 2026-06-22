@@ -15,52 +15,62 @@
     {
       "nameEn": "Talco",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.9,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports",
       "nameAr": "وقت اللياقة",
-      "weightPct": null
+      "weightPct": 7.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Andalus Property",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.2,
+      "estimated": true
     },
     {
       "nameEn": "Al Drees",
       "nameAr": "الدريس",
-      "weightPct": null
+      "weightPct": 6.9,
+      "estimated": true
     },
     {
       "nameEn": "SAL Saudi Logistics Services",
       "nameAr": "سال اللوجستية",
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "Alef Education",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "Aramco",
       "nameAr": "أرامكو",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "Miyahna",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "Al Leef",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     }
   ],
   "allocations": {

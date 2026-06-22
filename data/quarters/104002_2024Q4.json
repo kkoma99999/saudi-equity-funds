@@ -15,52 +15,62 @@
     {
       "nameEn": "Al Awwal Murabaha Fund (SAR)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 32.1,
+      "estimated": true
     },
     {
       "nameEn": "Seisco",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 11.4,
+      "estimated": true
     },
     {
       "nameEn": "Al Inma Bank",
       "nameAr": "الإنماء",
-      "weightPct": null
+      "weightPct": 11.1,
+      "estimated": true
     },
     {
       "nameEn": "Al Taawuniya",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 10.9,
+      "estimated": true
     },
     {
       "nameEn": "Lajam",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Electrical Industries",
       "nameAr": "الصناعات الكهربائية",
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "Almarai",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "Sal",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.9,
+      "estimated": true
     },
     {
       "nameEn": "Al Muhafaza",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     }
   ],
   "allocations": {

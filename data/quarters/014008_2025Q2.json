@@ -11,11 +11,85 @@
   "threeYearPct": 22.73,
   "sinceInceptionPct": 84.81,
   "navPerUnit": 2.1192,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Top holding 1 (name not printed)",
+      "nameAr": null,
+      "weightPct": 19.24
+    },
+    {
+      "nameEn": "Top holding 2 (name not printed)",
+      "nameAr": null,
+      "weightPct": 10.09
+    },
+    {
+      "nameEn": "Top holding 3 (name not printed)",
+      "nameAr": null,
+      "weightPct": 8.12
+    },
+    {
+      "nameEn": "Top holding 4 (name not printed)",
+      "nameAr": null,
+      "weightPct": 5.96
+    },
+    {
+      "nameEn": "Top holding 5 (name not printed)",
+      "nameAr": null,
+      "weightPct": 3.98
+    },
+    {
+      "nameEn": "Top holding 6 (name not printed)",
+      "nameAr": null,
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "Top holding 7 (name not printed)",
+      "nameAr": null,
+      "weightPct": 3.86
+    },
+    {
+      "nameEn": "Top holding 8 (name not printed)",
+      "nameAr": null,
+      "weightPct": 3.23
+    },
+    {
+      "nameEn": "Top holding 9 (name not printed)",
+      "nameAr": null,
+      "weightPct": 3.16
+    },
+    {
+      "nameEn": "Top holding 10 (name not printed)",
+      "nameAr": null,
+      "weightPct": 3.07
+    }
+  ],
   "allocations": {
-    "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "byAsset": [
+      {
+        "labelEn": "Full ownership (equities)",
+        "labelAr": "ملكية تامة",
+        "pct": 100
+      },
+      {
+        "labelEn": "Usufruct right",
+        "labelAr": "حق منفعة",
+        "pct": 0
+      }
+    ],
+    "bySector": [
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد",
+        "pct": 25
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 43625994,

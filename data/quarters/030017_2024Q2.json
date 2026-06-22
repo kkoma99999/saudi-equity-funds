@@ -1,0 +1,36 @@
+{
+  "listingCode": "030017",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": "2024-06-30",
+  "returnPct": -1.15,
+  "ytdPct": 9.99,
+  "oneYearPct": 25.30,
+  "threeYearPct": 66.72,
+  "sinceInceptionPct": 327.44,
+  "navPerUnit": 427.4402,
+  "holdings": [
+    { "nameEn": null, "nameAr": "مصرف الراجحي", "weightPct": 13.92 },
+    { "nameEn": null, "nameAr": "شركة الزيت العربية السعودية", "weightPct": 7.69 },
+    { "nameEn": null, "nameAr": "مكة", "weightPct": 4.94 },
+    { "nameEn": null, "nameAr": "شركة الغاز والتصنيع الأهلية (الغاز)", "weightPct": 4.52 },
+    { "nameEn": null, "nameAr": "مصرف الانماء", "weightPct": 4.41 },
+    { "nameEn": null, "nameAr": "شركة علم", "weightPct": 4.35 },
+    { "nameEn": null, "nameAr": "الشركة الوطنية السعودية للنقل البحري", "weightPct": 3.99 },
+    { "nameEn": null, "nameAr": "الشركة السعودية لمنتجات الألبان والأغذية", "weightPct": 3.54 },
+    { "nameEn": null, "nameAr": "شركة سابك للمغذيات الزراعية", "weightPct": 3.25 },
+    { "nameEn": null, "nameAr": "المجموعة السعودية", "weightPct": 2.96 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 42454039.70,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2024-09-01_15-01-36_Ar.pdf"
+}

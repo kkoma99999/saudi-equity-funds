@@ -15,52 +15,62 @@
     {
       "nameEn": "RIYADH CEMENT",
       "nameAr": "اسمنت الرياض",
-      "weightPct": null
+      "weightPct": 19,
+      "estimated": true
     },
     {
       "nameEn": "JAHEZ",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.5,
+      "estimated": true
     },
     {
       "nameEn": "SUMOU",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.3,
+      "estimated": true
     },
     {
       "nameEn": "CMCER",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "WATANI STEEL",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "ELM Co",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "MOBI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5,
+      "estimated": true
     },
     {
       "nameEn": "MAHARAH",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "ALUJAIN GROUP",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     },
     {
       "nameEn": "FIVE",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4,
+      "estimated": true
     }
   ],
   "allocations": {

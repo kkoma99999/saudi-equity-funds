@@ -8,8 +8,11 @@
   --lavender-200: #d7e0f5;
   --teal: #00a98f; /* heading accent underline */
   --teal-600: #008f79;
+  --teal-300: #4fd3bd;
   --blue: #235bc9; /* links, primary buttons */
   --blue-700: #1c49a3;
+  --gold: #c79a3a; /* premium accent — brand mark, top-performers star */
+  --gold-soft: rgba(199, 154, 58, 0.14);
 
   /* Semantic */
   --up: #1a8a4c; /* gains */
@@ -58,6 +61,14 @@
   --radius-lg: 14px;
   --shadow-sm: 0 1px 2px rgba(0, 31, 51, 0.06), 0 1px 3px rgba(0, 31, 51, 0.08);
   --shadow: 0 4px 16px rgba(0, 31, 51, 0.08);
+  --shadow-md: 0 8px 24px -6px rgba(0, 31, 51, 0.14), 0 2px 6px rgba(0, 31, 51, 0.07);
+  --shadow-lg: 0 20px 48px -12px rgba(0, 31, 51, 0.28);
+
+  /* Atmosphere & interaction */
+  --grad-nav: linear-gradient(104deg, #07273c 0%, #133f55 62%, #15485f 100%);
+  --grad-accent: linear-gradient(90deg, var(--teal), var(--teal-300));
+  --ring: 0 0 0 3px rgba(35, 91, 201, 0.28);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 
   --container: 1280px;
   --header-h: 104px;

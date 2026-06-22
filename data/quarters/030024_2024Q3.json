@@ -1,0 +1,73 @@
+{
+  "listingCode": "030024",
+  "internalId": "356",
+  "inceptionDate": "2007-06-30",
+  "quarter": 3,
+  "year": 2024,
+  "asOf": "2024-09-30",
+  "returnPct": null,
+  "ytdPct": null,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 10,
+  "holdings": [
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 16.1
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الزيت العربية السعودية",
+      "weightPct": 9.73
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مصرف الانماء",
+      "weightPct": 5.26
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الشركة الوطنية السعودية للنقل البحري",
+      "weightPct": 4.06
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة سابك للمغذيات الزراعية",
+      "weightPct": 3.77
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة الغاز والتصنيع الأهلية (الغاز)",
+      "weightPct": 3.56
+    },
+    {
+      "nameEn": null,
+      "nameAr": "المجموعة السعودية للاستثمار الصناعي",
+      "weightPct": 3.44
+    },
+    {
+      "nameEn": null,
+      "nameAr": "شركة مكة للإنشاء والتعمير",
+      "weightPct": 3.37
+    },
+    {
+      "nameEn": null,
+      "nameAr": "بنك الجزيرة",
+      "weightPct": 3.28
+    },
+    {
+      "nameEn": null,
+      "nameAr": "اتحاد الاتصالات موبايلي",
+      "weightPct": 3.21
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": null,
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-02-03_15-16-28_Ar.pdf"
+}

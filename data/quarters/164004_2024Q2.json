@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 12.484,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "SAL",
+      "nameAr": null,
+      "weightPct": 8
+    },
+    {
+      "nameEn": "ARAMCO",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "ADES",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "NAHDI",
+      "nameAr": null,
+      "weightPct": 7
+    },
+    {
+      "nameEn": "TADAWUL",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SMASCO",
+      "nameAr": null,
+      "weightPct": 6
+    },
+    {
+      "nameEn": "WALAA",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "2P",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "EAST PIPES",
+      "nameAr": null,
+      "weightPct": 5
+    },
+    {
+      "nameEn": "LUMI",
+      "nameAr": null,
+      "weightPct": 4
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

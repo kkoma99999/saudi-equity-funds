@@ -1,0 +1,92 @@
+{
+  "listingCode": "135002",
+  "internalId": "583",
+  "inceptionDate": "2014-10-29",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -1.01,
+  "ytdPct": -2.55,
+  "oneYearPct": -3.5,
+  "threeYearPct": -3.2,
+  "sinceInceptionPct": null,
+  "navPerUnit": 14.6279,
+  "holdings": [
+    {
+      "nameEn": "Riyad SAR Trade Fund",
+      "nameAr": "Riyad SAR Trade Fund",
+      "weightPct": 16
+    },
+    {
+      "nameEn": "Saudi Arabian Oil",
+      "nameAr": "Saudi Arabian Oil",
+      "weightPct": 11.4
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "Al Rajhi Bank",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "Riyadh Cement",
+      "nameAr": "Riyadh Cement",
+      "weightPct": 4.6
+    },
+    {
+      "nameEn": "Saudi Telecom",
+      "nameAr": "Saudi Telecom",
+      "weightPct": 3.1
+    }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 23.4
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 10.5
+      },
+      {
+        "labelEn": "Mutual Fund",
+        "labelAr": "صندوق استثماري",
+        "pct": 16
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 11.7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 3.8
+      },
+      {
+        "labelEn": "Consumer Staples",
+        "labelAr": "السلع الاستهلاكية الأساسية",
+        "pct": 2.1
+      },
+      {
+        "labelEn": "NOMU",
+        "labelAr": "نمو",
+        "pct": 2.1
+      },
+      {
+        "labelEn": "Utilities",
+        "labelAr": "المرافق",
+        "pct": 1.9
+      }
+    ],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 4088981.14,
+    "currency": "SAR"
+  },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-09-29_12-10-51_Ar.pdf"
+}

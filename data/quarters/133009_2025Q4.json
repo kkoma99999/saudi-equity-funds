@@ -11,7 +11,58 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": 8.6834,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Fast Top",
+      "nameAr": null,
+      "weightPct": 8.93
+    },
+    {
+      "nameEn": "Saudi Paper Manufacturing",
+      "nameAr": null,
+      "weightPct": 6.5
+    },
+    {
+      "nameEn": "Etihad Etisalat Co",
+      "nameAr": null,
+      "weightPct": 6.2
+    },
+    {
+      "nameEn": "NAHIC",
+      "nameAr": null,
+      "weightPct": 5.23
+    },
+    {
+      "nameEn": "ALDAWA",
+      "nameAr": null,
+      "weightPct": 5.09
+    },
+    {
+      "nameEn": "MOUWASAT",
+      "nameAr": null,
+      "weightPct": 5.03
+    },
+    {
+      "nameEn": "NDC",
+      "nameAr": null,
+      "weightPct": 4.88
+    },
+    {
+      "nameEn": "CITY CEMENT",
+      "nameAr": null,
+      "weightPct": 4.55
+    },
+    {
+      "nameEn": "AVALANSE",
+      "nameAr": null,
+      "weightPct": 4.32
+    },
+    {
+      "nameEn": "SHAKER",
+      "nameAr": null,
+      "weightPct": 3.88
+    }
+  ],
   "allocations": {
     "byAsset": [],
     "bySector": [

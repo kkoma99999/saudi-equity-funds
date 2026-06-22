@@ -1,0 +1,46 @@
+{
+  "listingCode": "009006",
+  "internalId": "350",
+  "inceptionDate": "1992-05-01",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-03-31",
+  "returnPct": -0.50,
+  "ytdPct": -0.50,
+  "oneYearPct": -8.62,
+  "threeYearPct": -3.21,
+  "sinceInceptionPct": 9.60,
+  "navPerUnit": 204.13,
+  "holdings": [
+    { "nameEn": "AL RAJHI BANK", "nameAr": null, "weightPct": 14.66 },
+    { "nameEn": "SAUDI TELECOM CO", "nameAr": null, "weightPct": 6.47 },
+    { "nameEn": "DR SULAIMAN AL HABIB MEDICAL", "nameAr": null, "weightPct": 6.45 },
+    { "nameEn": "DR. SOLIMAN ABDUL KADER FAKE", "nameAr": null, "weightPct": 6.32 },
+    { "nameEn": "ALDREES PETROLEUM AND TRANSP", "nameAr": null, "weightPct": 5.71 },
+    { "nameEn": "JABAL OMAR DEVELOPMENT CO", "nameAr": null, "weightPct": 5.19 },
+    { "nameEn": "NATIONAL INDUSTRIALIZATION C", "nameAr": null, "weightPct": 4.43 },
+    { "nameEn": "SAUDI BASIC INDUSTRIES CORP", "nameAr": null, "weightPct": 4.23 },
+    { "nameEn": "SAUDI AWWAL BANK", "nameAr": null, "weightPct": 3.87 },
+    { "nameEn": "SEERA GROUP HOLDING", "nameAr": null, "weightPct": 3.63 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Financials", "labelAr": null, "pct": 35.13 },
+      { "labelEn": "Health Care", "labelAr": null, "pct": 14.28 },
+      { "labelEn": "Materials", "labelAr": null, "pct": 11.83 },
+      { "labelEn": "CASH", "labelAr": null, "pct": 10.02 },
+      { "labelEn": "Communication Services", "labelAr": null, "pct": 9.01 },
+      { "labelEn": "Consumer Discretionary", "labelAr": null, "pct": 6.33 },
+      { "labelEn": "Energy", "labelAr": null, "pct": 5.71 },
+      { "labelEn": "Real Estate", "labelAr": null, "pct": 5.19 },
+      { "labelEn": "Industrials", "labelAr": null, "pct": 2.20 },
+      { "labelEn": "Consumer Staples", "labelAr": null, "pct": 0.29 }
+    ],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": {
+    "aum": 444670000,
+    "currency": "SAR"
+  }
+}

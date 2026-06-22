@@ -1,0 +1,43 @@
+{
+  "listingCode": "101005",
+  "internalId": "346",
+  "inceptionDate": "2017-04-05",
+  "quarter": 3,
+  "year": 2025,
+  "asOf": "2025-09-30",
+  "returnPct": -10.10,
+  "ytdPct": -16.87,
+  "oneYearPct": -7.14,
+  "threeYearPct": 21.72,
+  "sinceInceptionPct": null,
+  "navPerUnit": 4.64,
+  "holdings": [
+    { "nameEn": null, "nameAr": "اتحاد الكيمياء", "weightPct": 6.82 },
+    { "nameEn": null, "nameAr": "تطوير", "weightPct": 6.40 },
+    { "nameEn": null, "nameAr": "جابر", "weightPct": 6.07 },
+    { "nameEn": null, "nameAr": "خدمات المنتجون", "weightPct": 5.58 },
+    { "nameEn": null, "nameAr": "عن", "weightPct": 5.39 },
+    { "nameEn": null, "nameAr": "الأصل لخدمات", "weightPct": 5.25 },
+    { "nameEn": null, "nameAr": "روتانا", "weightPct": 4.87 },
+    { "nameEn": null, "nameAr": "بوسمة", "weightPct": 4.86 },
+    { "nameEn": null, "nameAr": "الإتقان للاستثمار", "weightPct": 4.61 },
+    { "nameEn": null, "nameAr": "أبو سعد", "weightPct": 4.57 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Health Care", "labelAr": "الرعاية الصحية", "pct": 25.29 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 21.55 },
+      { "labelEn": "Commercial & Professional Services", "labelAr": "الخدمات التجارية والمهنية", "pct": 13.05 },
+      { "labelEn": "Real Estate Management & Development", "labelAr": "إدارة وتطوير العقارات", "pct": 10.90 },
+      { "labelEn": "Technology Application & Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 7.30 },
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 6.71 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 5.57 },
+      { "labelEn": "Food Production", "labelAr": "إنتاج الأغذية", "pct": 5.43 },
+      { "labelEn": "Transportation", "labelAr": "النقل", "pct": 2.99 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 19460000, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/346_5_2026-01-20_17-03-41_Ar.pdf"
+}

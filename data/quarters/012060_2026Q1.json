@@ -1,0 +1,49 @@
+{
+  "listingCode": "012060",
+  "internalId": "351",
+  "inceptionDate": "2023-10-11",
+  "quarter": 1,
+  "year": 2026,
+  "asOf": "2026-03-31",
+  "returnPct": -1.59,
+  "ytdPct": -1.59,
+  "oneYearPct": -15.92,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 13.4449,
+  "holdings": [
+    { "nameEn": "The National Shipping Co. of Saudi Arabia", "nameAr": "الشركة الوطنية للشحن", "weightPct": 9.40 },
+    { "nameEn": "National Gas and Industrialization Co.", "nameAr": "الشركة الوطنية للغاز والتصنيع", "weightPct": 9.30 },
+    { "nameEn": "Aldrees Petroleum and Transport Services Co.", "nameAr": "شركة الدريس للبترول وخدمات النقل", "weightPct": 8.40 },
+    { "nameEn": "Bawan Company", "nameAr": "شركة بوان", "weightPct": 6.60 },
+    { "nameEn": "Bank AlBilad", "nameAr": "بنك البلاد", "weightPct": 6.50 },
+    { "nameEn": "Seera Group Holding", "nameAr": "سيرا القابضة", "weightPct": 5.00 },
+    { "nameEn": "The Company for Cooperative Insurance (Tawuniya)", "nameAr": "شركة التعاونية للتأمين", "weightPct": 4.60 },
+    { "nameEn": "Arabian Contracting Services Co.", "nameAr": "شركة الخدمات التعاقدية العربية", "weightPct": 4.40 },
+    { "nameEn": "Jamjoom Pharmaceuticals Factory Co.", "nameAr": "شركة مصنع جمجوم للأدوية", "weightPct": 4.40 },
+    { "nameEn": "Miahona Co.", "nameAr": "شركة مياهنا", "weightPct": 4.00 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Cash", "labelAr": "نقد", "pct": 1 },
+      { "labelEn": "Consumer Discretionary", "labelAr": "السلع الاستهلاكية التقديرية", "pct": 12 },
+      { "labelEn": "Consumer Staples", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 3 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 14 },
+      { "labelEn": "Financials", "labelAr": "الخدمات المالية", "pct": 18 },
+      { "labelEn": "Industrials", "labelAr": "الصناعة", "pct": 19 },
+      { "labelEn": "Information Technology", "labelAr": "تقنية المعلومات", "pct": 11 },
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 10 },
+      { "labelEn": "Money Market", "labelAr": "أسواق النقد", "pct": 1 },
+      { "labelEn": "Real Estate", "labelAr": "العقارات", "pct": 6 },
+      { "labelEn": "Telecommunication Services", "labelAr": "خدمات الاتصالات", "pct": 2 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 1 }
+    ],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": "المملكة العربية السعودية", "pct": 97 },
+      { "labelEn": "Cash", "labelAr": "نقد", "pct": 3 }
+    ]
+  },
+  "fundSize": { "aum": 1530877664.88, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/351_5_2026-04-14_17-19-10_Ar.pdf"
+}

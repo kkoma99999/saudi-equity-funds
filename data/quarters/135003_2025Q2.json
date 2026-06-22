@@ -1,0 +1,39 @@
+{
+  "listingCode": "135003",
+  "internalId": "583",
+  "inceptionDate": "2019-05-19",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -1.71,
+  "ytdPct": -5.70,
+  "oneYearPct": -4.93,
+  "threeYearPct": 1.34,
+  "sinceInceptionPct": 75.27,
+  "navPerUnit": 15.2589,
+  "holdings": [
+    { "nameEn": "Saudi Arabian Oil Co.", "nameAr": "أرامكو السعودية", "weightPct": 12.5 },
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 9.7 },
+    { "nameEn": "Riyadh Cement Co.", "nameAr": "أسمنت الرياض", "weightPct": 7.8 },
+    { "nameEn": "TAWUNIYA", "nameAr": "التعاونية", "weightPct": 6.4 },
+    { "nameEn": "DR. SULAIMAN AL HABIB", "nameAr": "دكتور سليمان الحبيب", "weightPct": 5.8 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Materials", "labelAr": "المواد الأساسية", "pct": 17.6 },
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 12.5 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 8.2 },
+      { "labelEn": "Healthcare", "labelAr": "الرعاية الصحية", "pct": 6.4 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 5.6 },
+      { "labelEn": "NOMU", "labelAr": "نمو", "pct": 5.1 },
+      { "labelEn": "Telecom", "labelAr": "الاتصالات", "pct": 4.4 },
+      { "labelEn": "Utilities", "labelAr": "المرافق", "pct": 2.9 },
+      { "labelEn": "Consumer Staples", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 3.4 },
+      { "labelEn": "Mutual Funds", "labelAr": "صناديق الاستثمار", "pct": 0.2 }
+    ],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 6756506.19, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/583_5_2025-09-29_12-12-18_Ar.pdf"
+}

@@ -4,9 +4,8 @@ import type { Fund } from '@/types/fund';
 import { useLang } from '@/i18n/useDirection';
 import { pickLocalized } from '@/lib/localize';
 import { formatCurrency, formatDate, formatNumber } from '@/lib/format';
-import { quarterReturnOf, type SortKey, type SortRule } from '@/state/filtering';
+import { type SortKey, type SortRule } from '@/state/filtering';
 import { MAX_COMPARE } from '@/state/useFundQuery';
-import { Badge } from '@/components/ui/Badge';
 import { PercentValue } from '@/components/ui/values';
 import styles from './FundTable.module.css';
 
@@ -21,11 +20,9 @@ const COLUMNS: ColumnDef[] = [
   { key: 'name', labelKey: 'table.name', sortable: true },
   { key: 'manager', labelKey: 'table.manager', sortable: true },
   { key: 'currency', labelKey: 'table.currency', sortable: true },
-  { key: 'shariah', labelKey: 'table.shariah', sortable: true },
   { key: 'objective', labelKey: 'table.objective', sortable: true },
   { key: 'navPerUnit', labelKey: 'table.navPerUnit', numeric: true, sortable: true },
   { key: 'ytdChange', labelKey: 'table.ytdChange', numeric: true, sortable: true },
-  { key: 'quarterReturn', labelKey: 'table.quarterReturn', numeric: true, sortable: true },
   { key: 'valuationDate', labelKey: 'table.valuationDate', sortable: true },
   { key: 'nav', labelKey: 'table.nav', numeric: true, sortable: true },
 ];
@@ -85,7 +82,6 @@ export function FundTable({
         <tbody>
           {rows.map((f, i) => {
             const checked = compareIds.includes(f.listingCode);
-            const qr = quarterReturnOf(f);
             return (
               <tr key={f.listingCode}>
                 <td className={styles.rankCol}>{i + 1}</td>
@@ -107,25 +103,15 @@ export function FundTable({
                   <bdi>{pickLocalized(f.managerEn, f.managerAr, lang)}</bdi>
                 </td>
                 <td>{t(`enums.currency.${f.currency}`)}</td>
-                <td>
-                  {f.shariahCompliant === 'yes' ? (
-                    <Badge variant="shariah">{t('enums.shariah.yes')}</Badge>
-                  ) : f.shariahCompliant === 'no' ? (
-                    <Badge>{t('enums.shariah.no')}</Badge>
-                  ) : (
-                    <span className="muted">—</span>
-                  )}
-                </td>
                 <td>{t(`enums.objective.${f.objective}`)}</td>
                 <td className={styles.num}>{formatNumber(f.navPerUnit, lang, 4)}</td>
                 <td className={styles.num}>
                   <PercentValue points={f.ytdChangePct} />
                 </td>
-                <td className={styles.num}>
-                  {qr === null ? <span className="muted">—</span> : <PercentValue points={qr} />}
-                </td>
                 <td className={styles.num}>{formatDate(f.valuationDate, lang)}</td>
-                <td className={styles.num}>{formatCurrency(f.nav, lang, f.currency)}</td>
+                <td className={styles.num}>
+                  {f.nav ? formatCurrency(f.nav, lang, f.currency) : <span className="muted">—</span>}
+                </td>
               </tr>
             );
           })}

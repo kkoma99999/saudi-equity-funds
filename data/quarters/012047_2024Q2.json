@@ -1,0 +1,52 @@
+{
+  "listingCode": "012047",
+  "internalId": "351",
+  "inceptionDate": "2021-09-15",
+  "quarter": 2,
+  "year": 2024,
+  "asOf": null,
+  "returnPct": 13.88,
+  "ytdPct": 13.88,
+  "oneYearPct": 41.07,
+  "threeYearPct": null,
+  "sinceInceptionPct": null,
+  "navPerUnit": 16.2797,
+  "holdings": [
+    { "nameEn": "Al Rajhi Bank", "nameAr": "مصرف الراجحي", "weightPct": 12.8 },
+    { "nameEn": "Elm Co.", "nameAr": "شركة علم", "weightPct": 7.1 },
+    { "nameEn": "ACWA POWER Co.", "nameAr": "شركة أكوا باور", "weightPct": 7.0 },
+    { "nameEn": "Makkah Construction and Development Co.", "nameAr": "شركة مكة للإنشاء والتعمير", "weightPct": 5.7 },
+    { "nameEn": "National Gas and Industrialization Co.", "nameAr": "الشركة الوطنية للغاز والتصنيع", "weightPct": 5.1 },
+    { "nameEn": "Saudi Research and Marketing Group", "nameAr": "مجموعة البحوث والتسويق السعودية", "weightPct": 4.0 },
+    { "nameEn": "Middle East Specialized Cables Catering Company and Transport Co.", "nameAr": "شركة الشرق الأوسط للكابلات المتخصصة", "weightPct": 3.9 },
+    { "nameEn": "Saudi Airlines Catering Company", "nameAr": "شركة الخطوط السعودية للتموين", "weightPct": 3.7 },
+    { "nameEn": "Aldrees Petroleum and Transport Services Co.", "nameAr": "شركة الدريس للبترول وخدمات النقل", "weightPct": 3.5 },
+    { "nameEn": "Alinma Bank", "nameAr": "مصرف الإنماء", "weightPct": 3.5 }
+  ],
+  "allocations": {
+    "byAsset": [
+      { "labelEn": "Equity", "labelAr": "أسهم", "pct": 100 }
+    ],
+    "bySector": [
+      { "labelEn": "Telecom", "labelAr": "الاتصالات", "pct": 11 },
+      { "labelEn": "Basic Consumer Goods", "labelAr": "السلع الاستهلاكية الأساسية", "pct": 13 },
+      { "labelEn": "Discretionary Consumer Goods", "labelAr": "السلع الاستهلاكية الكمالية", "pct": 5 },
+      { "labelEn": "Healthcare", "labelAr": "الصحة", "pct": 15 },
+      { "labelEn": "Industrials", "labelAr": "الصناعات", "pct": 13 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 6 },
+      { "labelEn": "Real Estate", "labelAr": "العقار", "pct": 11 },
+      { "labelEn": "Financials", "labelAr": "المالية", "pct": 8 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 5 },
+      { "labelEn": "Other", "labelAr": "أخرى", "pct": 13 }
+    ],
+    "byGeography": [
+      { "labelEn": "Saudi Arabia", "labelAr": "المملكة العربية السعودية", "pct": 91 },
+      { "labelEn": "Bahrain", "labelAr": "البحرين", "pct": 6 },
+      { "labelEn": "Other", "labelAr": "أخرى", "pct": 2 }
+    ]
+  },
+  "fundSize": {
+    "aum": 847469629.62,
+    "currency": "SAR"
+  }
+}

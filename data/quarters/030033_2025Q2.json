@@ -1,0 +1,33 @@
+{
+  "listingCode": "030033",
+  "internalId": "356",
+  "inceptionDate": "2024-11-11",
+  "quarter": 2,
+  "year": 2025,
+  "asOf": "2025-06-30",
+  "returnPct": -3.47,
+  "ytdPct": -1.27,
+  "oneYearPct": null,
+  "threeYearPct": null,
+  "sinceInceptionPct": -0.63,
+  "navPerUnit": 99.3705,
+  "holdings": [
+    { "nameEn": null, "nameAr": "مصرف الراجحي", "weightPct": 13.82 },
+    { "nameEn": null, "nameAr": "شركة الزيت العربية السعودية", "weightPct": 6.06 },
+    { "nameEn": null, "nameAr": "شركة الإتصالات السعودية", "weightPct": 5.59 },
+    { "nameEn": null, "nameAr": "مصرف الانماء", "weightPct": 5.11 },
+    { "nameEn": null, "nameAr": "الشركة الوطنية السعودية للنقل البحري", "weightPct": 3.42 },
+    { "nameEn": null, "nameAr": "شركة سابك للمغذيات الزراعية", "weightPct": 3.40 },
+    { "nameEn": null, "nameAr": "اتحاد الاتصالات موبايلي", "weightPct": 3.17 },
+    { "nameEn": null, "nameAr": "بنك الجزيرة", "weightPct": 2.90 },
+    { "nameEn": null, "nameAr": "مجموعة السعودية للإستثمار الصناعي", "weightPct": 2.82 },
+    { "nameEn": null, "nameAr": "شركة مكة للإنشاء والتعمير", "weightPct": 2.79 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [],
+    "byGeography": []
+  },
+  "fundSize": { "aum": 10802036.77, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/356_5_2025-07-16_16-30-40_Ar.pdf"
+}

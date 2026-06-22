@@ -11,10 +11,132 @@
   "threeYearPct": null,
   "sinceInceptionPct": null,
   "navPerUnit": null,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "مصرف الراجحي",
+      "weightPct": 17.95
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 8.01
+    },
+    {
+      "nameEn": "Saudi Telecom Company (STC)",
+      "nameAr": "شركة الاتصالات السعودية",
+      "weightPct": 7.09
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "مصرف الإنماء",
+      "weightPct": 6.95
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 6
+    },
+    {
+      "nameEn": "SABIC Agri-Nutrients",
+      "nameAr": "سابك للمغذيات الزراعية",
+      "weightPct": 4.91
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical Group",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.93
+    },
+    {
+      "nameEn": "Dallah Healthcare",
+      "nameAr": "دلة",
+      "weightPct": 3.8
+    },
+    {
+      "nameEn": "Etihad Etisalat (Mobily)",
+      "nameAr": "اتحاد الاتصالات",
+      "weightPct": 3.67
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "بنك البلاد",
+      "weightPct": 3.57
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": null,
+        "pct": 30.75
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": null,
+        "pct": 18.8
+      },
+      {
+        "labelEn": "Telecommunication Services",
+        "labelAr": null,
+        "pct": 12.8
+      },
+      {
+        "labelEn": "Health Care Equipment & Svc",
+        "labelAr": null,
+        "pct": 11.09
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": null,
+        "pct": 9.36
+      },
+      {
+        "labelEn": "Consumer Services",
+        "labelAr": null,
+        "pct": 2.04
+      },
+      {
+        "labelEn": "Retailing",
+        "labelAr": null,
+        "pct": 1.87
+      },
+      {
+        "labelEn": "Food & Beverages",
+        "labelAr": null,
+        "pct": 1.16
+      },
+      {
+        "labelEn": "Transport Sector",
+        "labelAr": null,
+        "pct": 1.1
+      },
+      {
+        "labelEn": "Media",
+        "labelAr": null,
+        "pct": 1.08
+      },
+      {
+        "labelEn": "Capital Goods",
+        "labelAr": null,
+        "pct": 1.06
+      },
+      {
+        "labelEn": "Food & Staples Retailing",
+        "labelAr": null,
+        "pct": 0.95
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": null,
+        "pct": 0.71
+      },
+      {
+        "labelEn": "Commercial & Professional Svc",
+        "labelAr": null,
+        "pct": 0.43
+      }
+    ],
     "byGeography": []
   },
   "fundSize": null,

@@ -15,52 +15,62 @@
     {
       "nameEn": "Arabian Pipes Company (APCO AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.5,
+      "estimated": true
     },
     {
       "nameEn": "Extra Saudi Company for Commerce (EXTRA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.3,
+      "estimated": true
     },
     {
       "nameEn": "Jamjoom Pharma (JAMJOOMP AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport Services (ALDREES AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     },
     {
       "nameEn": "Eastern Province Cement Company (EEC AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     },
     {
       "nameEn": "Lumi Rental Company (LUMI AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "Care Medical Services Company (CARE AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "Al Waha Petrochemical Company (AWPT AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.8,
+      "estimated": true
     },
     {
       "nameEn": "Company for Cooperative Insurance (TAWUNIYA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.7,
+      "estimated": true
     },
     {
       "nameEn": "Al-Hassan G.I. Shaker Company (SHAKER AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": true
     }
   ],
   "allocations": {

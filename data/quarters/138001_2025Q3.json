@@ -15,52 +15,62 @@
     {
       "nameEn": "Time Deposits (Wadi'a Ajal)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 19.3,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Telecom Company (STC)",
       "nameAr": "الاتصالات السعودية",
-      "weightPct": null
+      "weightPct": 6.3,
+      "estimated": true
     },
     {
       "nameEn": "Etihad Atheeb Telecom",
       "nameAr": "إتحاد عذيب للاتصالات",
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 5.9,
+      "estimated": true
     },
     {
       "nameEn": "Adir Real Estate",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.3,
+      "estimated": true
     },
     {
       "nameEn": "Al Dawaa Medical",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.2,
+      "estimated": true
     },
     {
       "nameEn": "Aramco",
       "nameAr": "أرامكو",
-      "weightPct": null
+      "weightPct": 5.1,
+      "estimated": true
     },
     {
       "nameEn": "Alef Education",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports (Fit time)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     }
   ],
   "allocations": {

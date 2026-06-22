@@ -11,11 +11,109 @@
   "threeYearPct": 27.85,
   "sinceInceptionPct": 94.71,
   "navPerUnit": 2.2281,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 19.2
+    },
+    {
+      "nameEn": "STC (Saudi Telecom)",
+      "nameAr": "اس تي سي",
+      "weightPct": 10
+    },
+    {
+      "nameEn": "Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 7.9
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 4.4
+    },
+    {
+      "nameEn": "Bank Albilad",
+      "nameAr": "البلاد",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": "Saudi Ground Services",
+      "nameAr": "الخدمات الأرضية",
+      "weightPct": 4
+    },
+    {
+      "nameEn": "NADEC",
+      "nameAr": "نادك",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "Dr. Sulaiman Al Habib Medical",
+      "nameAr": "سليمان الحبيب",
+      "weightPct": 3.1
+    },
+    {
+      "nameEn": "Tawuniya (Cooperative Insurance)",
+      "nameAr": "التعاونية",
+      "weightPct": 3
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 28
+      },
+      {
+        "labelEn": "Energy",
+        "labelAr": "الطاقة",
+        "pct": 10
+      },
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الإتصالات",
+        "pct": 10
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Transportation",
+        "labelAr": "النقل",
+        "pct": 8
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "الصناديق العقارية المتداولة",
+        "pct": 7
+      },
+      {
+        "labelEn": "Insurance",
+        "labelAr": "التأمين",
+        "pct": 6
+      },
+      {
+        "labelEn": "Health Care",
+        "labelAr": "الرعاية الصحية",
+        "pct": 5
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 42434108,

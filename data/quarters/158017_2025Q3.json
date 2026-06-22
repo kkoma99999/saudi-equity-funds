@@ -15,52 +15,62 @@
     {
       "nameEn": "ADVAN CED PETRO CHEMI CALS CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9,
+      "estimated": true
     },
     {
       "nameEn": "ALMAW ARID MANPO WER CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "FLYNAS CO SJSC",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.1,
+      "estimated": true
     },
     {
       "nameEn": "AL-HASSA N.G.I. R CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.8,
+      "estimated": true
     },
     {
       "nameEn": "MIDDLE EAST SPECIA CABL NCE",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.9,
+      "estimated": true
     },
     {
       "nameEn": "CO FOR COOPE RATIVE INSURA NCE",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.5,
+      "estimated": true
     },
     {
       "nameEn": "ELECT RICAL INDUST RIES CO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "ALDRE ES PETRO AND TRANS P",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.8,
+      "estimated": true
     },
     {
       "nameEn": "SAUDI COOPE RATIVE REI",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": true
     },
     {
       "nameEn": "UNITED INTERN ATIONA TRANS PO",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.5,
+      "estimated": true
     }
   ],
   "allocations": {

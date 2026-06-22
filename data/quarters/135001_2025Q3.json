@@ -15,52 +15,62 @@
     {
       "nameEn": "Saudi Arabian Oil",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 17,
+      "estimated": false
     },
     {
       "nameEn": "Al Rajhi Bank",
       "nameAr": "الراجحي",
-      "weightPct": null
+      "weightPct": 11.3,
+      "estimated": false
     },
     {
       "nameEn": "DR SULIMAN AL HABIB",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.9,
+      "estimated": false
     },
     {
       "nameEn": "Saudi Tadawul Group",
       "nameAr": "مجموعة تداول السعودية",
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": false
     },
     {
       "nameEn": "Alinma",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 7.4,
+      "estimated": false
     },
     {
       "nameEn": "Telecom",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.2,
+      "estimated": false
     },
     {
       "nameEn": "SNB",
       "nameAr": "الأهلي السعودي",
-      "weightPct": null
+      "weightPct": 6.6,
+      "estimated": false
     },
     {
       "nameEn": "Bank Al Bilad",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.6,
+      "estimated": false
     },
     {
       "nameEn": "MARAFIQ",
       "nameAr": "مرافق",
-      "weightPct": null
+      "weightPct": 3.9,
+      "estimated": false
     },
     {
       "nameEn": "Riyad Cement",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 3.8,
+      "estimated": false
     }
   ],
   "allocations": {

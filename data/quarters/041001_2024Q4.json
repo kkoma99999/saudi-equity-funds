@@ -15,52 +15,62 @@
     {
       "nameEn": "AlRajhi Bank",
       "nameAr": "مصرف الراجحي",
-      "weightPct": null
+      "weightPct": 19.7,
+      "estimated": true
     },
     {
       "nameEn": "SNB",
       "nameAr": "الأهلي السعودي",
-      "weightPct": null
+      "weightPct": 10.3,
+      "estimated": true
     },
     {
       "nameEn": "Alinma",
       "nameAr": "مصرف الانماء",
-      "weightPct": null
+      "weightPct": 7.5,
+      "estimated": true
     },
     {
       "nameEn": "RIBL",
       "nameAr": "بنك الرياض",
-      "weightPct": null
+      "weightPct": 7.4,
+      "estimated": true
     },
     {
       "nameEn": "SABB",
       "nameAr": "البنك البريطاني",
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 6,
+      "estimated": true
     },
     {
       "nameEn": "ACWA Power",
       "nameAr": "اكوا بور",
-      "weightPct": null
+      "weightPct": 4.4,
+      "estimated": true
     },
     {
       "nameEn": "Almarai",
       "nameAr": "المراعي",
-      "weightPct": null
+      "weightPct": 4.3,
+      "estimated": true
     },
     {
       "nameEn": "SABIC",
       "nameAr": "سابك",
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     },
     {
       "nameEn": "MAADEN",
       "nameAr": "معادن",
-      "weightPct": null
+      "weightPct": 4.1,
+      "estimated": true
     }
   ],
   "allocations": {

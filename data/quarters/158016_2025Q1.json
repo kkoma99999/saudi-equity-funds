@@ -15,52 +15,62 @@
     {
       "nameEn": "Budget Saudi Arabia (BUDGET AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 10.1,
+      "estimated": true
     },
     {
       "nameEn": "Company for Cooperative Insurance (TAWUNIYA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.4,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Cement Company (ARCCI AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "Astra Industrial Group (ASTRA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.6,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Company (EIC AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.2,
+      "estimated": true
     },
     {
       "nameEn": "Leejam Sports Company (LEEJAM AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7,
+      "estimated": true
     },
     {
       "nameEn": "East Pipes Integrated Company (EAT AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "Arabian Pipes Company (APCO AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.2,
+      "estimated": true
     },
     {
       "nameEn": "Cenomi Centers (CENOMICE AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.9,
+      "estimated": true
     },
     {
       "nameEn": "Banque Saudi Fransi (BJAZ AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.7,
+      "estimated": true
     }
   ],
   "allocations": {

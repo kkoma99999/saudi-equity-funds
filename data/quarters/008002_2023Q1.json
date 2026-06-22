@@ -1,0 +1,47 @@
+{
+  "listingCode": "008002",
+  "internalId": "327",
+  "inceptionDate": "1993-05-01",
+  "quarter": 1,
+  "year": 2023,
+  "asOf": "2023-03-31",
+  "returnPct": 3.53,
+  "ytdPct": 3.53,
+  "oneYearPct": -9.83,
+  "threeYearPct": 109.19,
+  "sinceInceptionPct": null,
+  "navPerUnit": 185.4199,
+  "holdings": [
+    { "nameEn": null, "nameAr": "مصرف الراجحي", "weightPct": 19.20 },
+    { "nameEn": null, "nameAr": "مصرف الانماء", "weightPct": 9.67 },
+    { "nameEn": null, "nameAr": "شركة الزيت العربية السعودية", "weightPct": 6.71 },
+    { "nameEn": null, "nameAr": "اس تي سي", "weightPct": 6.56 },
+    { "nameEn": null, "nameAr": "شركة الخريف لتقنية المياه والطاقة", "weightPct": 4.92 },
+    { "nameEn": null, "nameAr": "الشركة العربية للتعهدات الفنية", "weightPct": 4.48 },
+    { "nameEn": null, "nameAr": "بنك البلاد", "weightPct": 3.97 },
+    { "nameEn": null, "nameAr": "الشركة العربية لخدمات الإنترنت والاتصالات", "weightPct": 3.55 },
+    { "nameEn": null, "nameAr": "شركة بوبا العربية للتأمين التعاوني", "weightPct": 3.51 },
+    { "nameEn": null, "nameAr": "مجموعة سيرا القابضة", "weightPct": 3.12 }
+  ],
+  "allocations": {
+    "byAsset": [],
+    "bySector": [
+      { "labelEn": "Banks", "labelAr": "البنوك", "pct": 32.7 },
+      { "labelEn": "Utilities", "labelAr": "المرافق العامة", "pct": 9.9 },
+      { "labelEn": "Technology Applications and Services", "labelAr": "التطبيقات وخدمات التقنية", "pct": 9.2 },
+      { "labelEn": "Basic Materials", "labelAr": "المواد الأساسية", "pct": 7.4 },
+      { "labelEn": "Energy", "labelAr": "الطاقة", "pct": 6.7 },
+      { "labelEn": "Telecommunications", "labelAr": "الاتصالات", "pct": 6.5 },
+      { "labelEn": "Capital Goods", "labelAr": "السلع الرأسمالية", "pct": 5.4 },
+      { "labelEn": "Media", "labelAr": "الإعلام", "pct": 4.5 },
+      { "labelEn": "Health Care", "labelAr": "الرعاية الصحية", "pct": 4.4 },
+      { "labelEn": "Insurance", "labelAr": "التأمين", "pct": 3.5 },
+      { "labelEn": "Consumer Services", "labelAr": "الخدمات الاستهلاكية", "pct": 3.1 }
+    ],
+    "byGeography": [
+      { "labelEn": "Local", "labelAr": "محلي", "pct": 100.0 }
+    ]
+  },
+  "fundSize": { "aum": 170392459.35, "currency": "SAR" },
+  "factSheetUrlAr": "/Resources/mfpdfs/factsheet/327_5_2023-06-04_11-53-58_Ar.pdf"
+}

@@ -15,47 +15,56 @@
     {
       "nameEn": "Lajam",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 21.2,
+      "estimated": true
     },
     {
       "nameEn": "STC",
       "nameAr": "اس تي سي",
-      "weightPct": null
+      "weightPct": 14.7,
+      "estimated": true
     },
     {
       "nameEn": "Sabkim",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 12.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Nahdi",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 11,
+      "estimated": true
     },
     {
       "nameEn": "Jamjoom Pharma",
       "nameAr": "جمجوم فارما",
-      "weightPct": null
+      "weightPct": 8.7,
+      "estimated": true
     },
     {
       "nameEn": "Al Awwal Murabaha Fund",
       "nameAr": "استثمار في صندوق مرابحات الأول",
-      "weightPct": null
+      "weightPct": 8,
+      "estimated": true
     },
     {
       "nameEn": "Extra",
       "nameAr": "إكسترا",
-      "weightPct": null
+      "weightPct": 6.5,
+      "estimated": true
     },
     {
       "nameEn": "Al Jazira Bank",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.6,
+      "estimated": true
     },
     {
       "nameEn": "Elm",
       "nameAr": "علم",
-      "weightPct": null
+      "weightPct": 3.6,
+      "estimated": true
     }
   ],
   "allocations": {

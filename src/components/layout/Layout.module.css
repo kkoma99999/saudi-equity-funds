@@ -4,62 +4,7 @@
   flex-direction: column;
 }
 
-/* ---------- Top navy ticker bar ---------- */
-.topbar {
-  background: var(--navy);
-  color: var(--on-dark);
-  font-size: var(--fs-xs);
-}
-.topbarInner {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-4);
-  min-height: 40px;
-  padding-block: var(--sp-1);
-}
-.marketStatus {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-2);
-  font-weight: 700;
-  white-space: nowrap;
-}
-.statusDot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--up);
-  box-shadow: 0 0 0 3px rgba(26, 138, 76, 0.25);
-}
-.indices {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-4);
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  flex: 1;
-}
-.indexItem {
-  display: inline-flex;
-  align-items: baseline;
-  gap: var(--sp-2);
-  white-space: nowrap;
-}
-.indexSymbol {
-  font-weight: 800;
-  color: var(--on-dark);
-}
-.topbarActions {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-3);
-  margin-inline-start: auto;
-}
-.delayed {
-  color: var(--on-dark-muted);
-  white-space: nowrap;
-}
+/* ---------- Language toggle (in the slate nav) ---------- */
 .langToggle {
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.35);
@@ -73,26 +18,21 @@
   background: rgba(255, 255, 255, 0.12);
 }
 
-.tone_up {
-  color: #5cd699;
-}
-.tone_down {
-  color: #ff8e8e;
-}
-.tone_flat {
-  color: var(--on-dark-muted);
-}
-
 /* ---------- Slate nav ---------- */
 .nav {
-  background: var(--slate);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--grad-nav);
   color: var(--on-dark);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 1px 0 rgba(0, 169, 143, 0.45), var(--shadow-md);
 }
 .navInner {
   display: flex;
   align-items: center;
   gap: var(--sp-6);
-  min-height: 72px;
+  min-height: 68px;
 }
 .brand {
   display: inline-flex;
@@ -106,33 +46,63 @@
   text-decoration: none;
 }
 .brandMark {
-  width: 26px;
-  height: 26px;
-  border-radius: 6px;
-  background: linear-gradient(135deg, var(--teal), var(--blue));
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: linear-gradient(150deg, #0d3a4f, #06283b);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.brandMark svg {
+  width: 20px;
+  height: 20px;
+  display: block;
 }
 .brandText {
-  letter-spacing: 0.01em;
+  letter-spacing: -0.01em;
 }
 .menu {
   display: flex;
+  align-items: center;
   gap: var(--sp-5);
   margin-inline-start: auto;
 }
 .menuItem {
-  color: var(--on-dark);
+  position: relative;
+  color: var(--on-dark-muted);
   font-weight: 700;
   font-size: var(--fs-base);
-  padding-block: var(--sp-2);
-  border-bottom: 3px solid transparent;
+  padding-block: var(--sp-3);
+  transition: color 0.18s var(--ease);
+}
+.menuItem::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--grad-accent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.22s var(--ease);
 }
 .menuItem:hover {
   text-decoration: none;
   color: #fff;
-  border-bottom-color: rgba(255, 255, 255, 0.4);
 }
-.menuItemActive {
-  border-bottom-color: var(--teal);
+.menuItem:hover::after {
+  transform: scaleX(0.55);
+}
+.menuItemActive,
+.menuItemActive:hover {
+  color: #fff;
+}
+.menuItemActive::after {
+  transform: scaleX(1);
 }
 
 /* ---------- Breadcrumbs ---------- */
@@ -163,21 +133,26 @@
   color: var(--text-faint);
 }
 
-/* ---------- Bottom ticker ---------- */
-.bottomTicker {
+/* ---------- Disclaimer footer ---------- */
+.footer {
   flex-shrink: 0;
   background: var(--navy);
   color: var(--on-dark);
-  padding-block: var(--sp-2);
-  font-size: var(--fs-xs);
+  border-top: 2px solid transparent;
+  border-image: var(--grad-accent) 1;
+  padding-block: var(--sp-4);
 }
-.tickerItem {
-  display: inline-flex;
-  align-items: baseline;
+.disclaimer {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   gap: var(--sp-2);
-  padding-inline: var(--sp-5);
-  white-space: nowrap;
+  text-align: center;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--on-dark-muted);
 }
-.tickerSymbol {
-  font-weight: 800;
+.disclaimer span:last-child {
+  max-width: 60ch;
 }

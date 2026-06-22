@@ -11,11 +11,109 @@
   "threeYearPct": 43.6,
   "sinceInceptionPct": 84.7,
   "navPerUnit": 1.9119,
-  "holdings": [],
+  "holdings": [
+    {
+      "nameEn": "SABIC",
+      "nameAr": "سابك",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Saudi Aramco",
+      "nameAr": "أرامكو",
+      "weightPct": 9.1
+    },
+    {
+      "nameEn": "Al Rajhi Bank",
+      "nameAr": "الراجحي",
+      "weightPct": 8.8
+    },
+    {
+      "nameEn": "Alinma Bank",
+      "nameAr": "الإنماء",
+      "weightPct": 8.4
+    },
+    {
+      "nameEn": null,
+      "nameAr": "سي بي سي",
+      "weightPct": 4.7
+    },
+    {
+      "nameEn": null,
+      "nameAr": "أنابيب",
+      "weightPct": 4.3
+    },
+    {
+      "nameEn": null,
+      "nameAr": "الإنماء",
+      "weightPct": 4.2
+    },
+    {
+      "nameEn": "Abdullah Al Othaim Markets",
+      "nameAr": "أسواق العثيم",
+      "weightPct": 4
+    },
+    {
+      "nameEn": null,
+      "nameAr": "مرنة",
+      "weightPct": 3.6
+    },
+    {
+      "nameEn": "stc / Telecom",
+      "nameAr": "إتصالات",
+      "weightPct": 3.6
+    }
+  ],
   "allocations": {
     "byAsset": [],
-    "bySector": [],
-    "byGeography": []
+    "bySector": [
+      {
+        "labelEn": "Telecommunications",
+        "labelAr": "الاتصالات",
+        "pct": 16
+      },
+      {
+        "labelEn": "Food Retail",
+        "labelAr": "تجزئة الأغذية",
+        "pct": 13
+      },
+      {
+        "labelEn": "Banks",
+        "labelAr": "البنوك",
+        "pct": 10
+      },
+      {
+        "labelEn": "Materials",
+        "labelAr": "المواد الأساسية",
+        "pct": 8
+      },
+      {
+        "labelEn": "Investment & Finance",
+        "labelAr": "استثمار وتمويل",
+        "pct": 6
+      },
+      {
+        "labelEn": "Transport",
+        "labelAr": "النقل",
+        "pct": 4
+      },
+      {
+        "labelEn": "Healthcare",
+        "labelAr": "الرعاية الصحية",
+        "pct": 4
+      },
+      {
+        "labelEn": "REITs",
+        "labelAr": "الصناديق العقارية",
+        "pct": 4
+      }
+    ],
+    "byGeography": [
+      {
+        "labelEn": "Saudi Arabia",
+        "labelAr": "السعودية",
+        "pct": 100
+      }
+    ]
   },
   "fundSize": {
     "aum": 22521301,

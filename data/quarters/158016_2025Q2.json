@@ -15,52 +15,62 @@
     {
       "nameEn": "Budget Saudi Arabia (BUDGET AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.3,
+      "estimated": true
     },
     {
       "nameEn": "Middle East Specialized Cables Company (MESC AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 9.2,
+      "estimated": true
     },
     {
       "nameEn": "Electrical Industries Company (EIC AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.9,
+      "estimated": true
     },
     {
       "nameEn": "Riyadh Cables Group Company (RIYADHCA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.6,
+      "estimated": true
     },
     {
       "nameEn": "Saudi Real Estate Company (SAUDIRE AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 8.3,
+      "estimated": true
     },
     {
       "nameEn": "Aldrees Petroleum and Transport Services (ALDREES AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 7.3,
+      "estimated": true
     },
     {
       "nameEn": "Middle East Healthcare Company (MEH AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.4,
+      "estimated": true
     },
     {
       "nameEn": "Company for Cooperative Insurance (TAWUNIYA AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 6.1,
+      "estimated": true
     },
     {
       "nameEn": "Al-Hassan G.I. Shaker Company (SHAKER AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 5.4,
+      "estimated": true
     },
     {
       "nameEn": "Advanced Petrochemical Company (CHEMICAL AB)",
       "nameAr": null,
-      "weightPct": null
+      "weightPct": 4.7,
+      "estimated": true
     }
   ],
   "allocations": {
