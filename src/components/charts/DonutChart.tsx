@@ -23,6 +23,7 @@ export function DonutChart({ data, height = 240 }: { data: DonutDatum[]; height?
           outerRadius="85%"
           paddingAngle={1}
           stroke="var(--surface)"
+          isAnimationActive={false}
         >
           {data.map((_, i) => (
             <Cell key={i} fill={colorAt(i)} />

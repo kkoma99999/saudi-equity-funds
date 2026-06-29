@@ -68,3 +68,13 @@ data/*_out.txt
 data/backfill-worklist.json
 data/gap-cell-urls.json
 data/tadawul-grids/
+
+# design-sync (claude.ai/design import). Durable inputs under .design-sync/
+# (config.json, NOTES.md, conventions.md, ds-src/, previews/, overrides/) ARE
+# committed; everything below is staged scripts, regenerated build output,
+# machine verification state, and fan-out scratch.
+.ds-sync/
+ds-bundle/
+.design-sync/.cache/
+.design-sync/learnings/
+.design-sync/node_modules
